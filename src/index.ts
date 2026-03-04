@@ -326,7 +326,7 @@ function getDashboardHTML(): string {
 
   <div class="stats">
     <div class="stat-card" style="animation-delay:0.05s"><div class="stat-value">6</div><div class="stat-label">Endpoints</div></div>
-    <div class="stat-card" style="animation-delay:0.1s"><div class="stat-value">72h</div><div class="stat-label">Cache TTL</div></div>
+    <div class="stat-card" style="animation-delay:0.1s"><div class="stat-value">6h/72h</div><div class="stat-label">Cache TTL</div></div>
     <div class="stat-card" style="animation-delay:0.15s"><div class="stat-value">D1</div><div class="stat-label">Database</div></div>
     <div class="stat-card" style="animation-delay:0.2s"><div class="stat-value">~10ms</div><div class="stat-label">Cache Hit</div></div>
     <div class="stat-card" style="animation-delay:0.25s"><div class="stat-value">BDT</div><div class="stat-label">Price Output</div></div>
@@ -478,7 +478,7 @@ function getDashboardHTML(): string {
     <div class="section-title">Infrastructure</div>
     <div class="infra-grid">
       <div class="infra-card"><div class="infra-icon">⚡</div><div class="infra-name">Cloudflare Workers</div><div class="infra-detail">Edge runtime · zero cold starts · 200+ PoPs worldwide</div></div>
-      <div class="infra-card"><div class="infra-icon">🗄</div><div class="infra-name">D1 Database</div><div class="infra-detail">SQLite at the edge · 72h TTL · upsert on refresh</div></div>
+      <div class="infra-card"><div class="infra-icon">🗄</div><div class="infra-name">D1 Database</div><div class="infra-detail">SQLite at the edge · 6h/72h hybrid TTL · upsert on refresh</div></div>
       <div class="infra-card"><div class="infra-icon">🔍</div><div class="infra-name">Cheerio Parser</div><div class="infra-detail">Bundled with Wrangler · specs, price, variants, highlights</div></div>
       <div class="infra-card"><div class="infra-icon">💱</div><div class="infra-name">Price Engine</div><div class="infra-detail">EUR → BDT · configurable rate & markup via env vars</div></div>
       <div class="infra-card"><div class="infra-icon">🔄</div><div class="infra-name">Force Refresh</div><div class="infra-detail">?refresh=true bypasses + overwrites cache on any endpoint</div></div>

@@ -7,6 +7,12 @@ import type { Env, PhoneData, PhoneDetails, PriceInfo, MemoryVariant } from '../
 const REQUEST_TIMEOUT = 10_000;
 
 // ---------------------------------------------------------------------------
+// TTL Constants (Seconds)
+// ---------------------------------------------------------------------------
+const TTL_LIST = 6 * 60 * 60; // 6 hours
+const TTL_PHONE = 72 * 60 * 60; // 72 hours
+
+// ---------------------------------------------------------------------------
 // Internal helpers
 // ---------------------------------------------------------------------------
 
@@ -123,7 +129,6 @@ const parseSpecifications = ($: cheerio.CheerioAPI): Record<string, any> => {
 
 export const parseHome = async (env: Env, forceRefresh = false): Promise<PhoneData[]> => {
   const cacheKey = 'gsmarena_home';
-  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
 
   if (!forceRefresh) {
     const cached = await getFromCache(env.DB, cacheKey);
@@ -143,7 +148,7 @@ export const parseHome = async (env: Env, forceRefresh = false): Promise<PhoneDa
       .get()
       .filter(p => p.name !== '');
 
-    await setInCache(env.DB, cacheKey, phoneData, ttl);
+    await setInCache(env.DB, cacheKey, phoneData, TTL_LIST);
     return phoneData;
   } catch (err) {
     await logError(env.DB, 'Error parsing home page', err, { cacheKey });
@@ -161,8 +166,6 @@ const parseSidebarModule = async (
   heading: string,
   forceRefresh: boolean
 ): Promise<PhoneData[]> => {
-  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
-
   if (!forceRefresh) {
     const cached = await getFromCache(env.DB, cacheKey);
     if (cached) return cached as PhoneData[];
@@ -197,7 +200,7 @@ const parseSidebarModule = async (
       .get()
       .filter((p: PhoneData) => p.name !== '');
 
-    await setInCache(env.DB, cacheKey, phoneData, ttl);
+    await setInCache(env.DB, cacheKey, phoneData, TTL_LIST);
     return phoneData;
   } catch (err) {
     await logError(env.DB, `Error parsing "${heading}"`, err, { cacheKey });
@@ -238,7 +241,6 @@ export const parseBrand = async (
 ): Promise<{ phones: PhoneData[]; pages: number; totalCount: number }> => {
   const depth = Math.min(Math.max(1, pages), 3); // clamp 1–3
   const cacheKey = `gsmarena_brand_${brand}_p${depth}`;
-  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
 
   if (!forceRefresh) {
     const cached = await getFromCache(env.DB, cacheKey);
@@ -272,7 +274,7 @@ export const parseBrand = async (
     const phones = pageResults.flat();
     const result = { phones, pages: depth, totalCount: phones.length };
 
-    await setInCache(env.DB, cacheKey, result, ttl);
+    await setInCache(env.DB, cacheKey, result, TTL_LIST);
     return result;
   } catch (err) {
     await logError(env.DB, 'Error parsing brand page', err, { brand, pages: depth });
@@ -283,7 +285,6 @@ export const parseBrand = async (
 
 export const parsePhoneData = async (env: Env, item: string, forceRefresh = false): Promise<PhoneDetails> => {
   const cacheKey = `gsmarena_phone_${item}`;
-  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
   const exchangeRate = parseFloat(env.EXCHANGE_RATE);
   const markup = parseFloat(env.PRICE_MARKUP);
 
@@ -321,7 +322,7 @@ export const parsePhoneData = async (env: Env, item: string, forceRefresh = fals
       await logError(env.DB, 'No script data found for phone', null, { item });
     }
 
-    await setInCache(env.DB, cacheKey, data, ttl);
+    await setInCache(env.DB, cacheKey, data, TTL_PHONE);
     return data;
   } catch (err) {
     await logError(env.DB, 'Error parsing phone data', err, { item, cacheKey });
