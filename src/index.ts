@@ -1,5 +1,7 @@
 // src/index.ts — Cloudflare Worker entry point
 
+// @ts-ignore — Wrangler text module rule
+import builtCss from './styles.built.css';
 import { json, corsHeaders } from './lib/router';
 import { parseHome, parseBrand, parsePhoneData, parseLatestDevices, parseInStoresNow } from './lib/scraping';
 import { pruneExpiredCache } from './lib/cache';
@@ -161,15 +163,9 @@ function getDashboardHTML(): string {
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>GSM-API Dashboard</title>
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"><\/script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<style type="text/tailwindcss">
-  @theme {
-    --font-sans: 'Syne', sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-  }
-</style>
+<style>${builtCss}</style>
 </head>
 <body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased">
 
@@ -279,7 +275,8 @@ function getDashboardHTML(): string {
   </div>
 
   <div class="h-5 mb-3">
-    <span id="try-status" class="font-mono text-xs"></span>
+    <span id="try-status" class="font-mono text-xs text-emerald-400 hidden"></span>
+    <span id="try-status-err" class="font-mono text-xs text-red-400 hidden"></span>
   </div>
 
   <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
@@ -375,29 +372,41 @@ function getDashboardHTML(): string {
     return lines.length ? lines.join('\n') : JSON.stringify(d, null, 2).slice(0, 400);
   }
 
+  function setStatus(ok, text) {
+    const okEl  = document.getElementById('try-status');
+    const errEl = document.getElementById('try-status-err');
+    if (ok) {
+      okEl.textContent  = text;
+      errEl.textContent = '';
+      okEl.classList.remove('hidden');
+      errEl.classList.add('hidden');
+    } else {
+      errEl.textContent = text;
+      okEl.textContent  = '';
+      errEl.classList.remove('hidden');
+      okEl.classList.add('hidden');
+    }
+  }
+
   async function tryRequest() {
-    const method   = document.getElementById('try-method').value;
-    const pathVal  = document.getElementById('try-path').value.trim() || '/api/phones';
-    const respEl   = document.getElementById('try-response');
-    const aiEl     = document.getElementById('ai-response');
-    const statusEl = document.getElementById('try-status');
+    const method  = document.getElementById('try-method').value;
+    const pathVal = document.getElementById('try-path').value.trim() || '/api/phones';
+    const respEl  = document.getElementById('try-response');
+    const aiEl    = document.getElementById('ai-response');
     respEl.textContent = '// Loading…';
     aiEl.textContent   = '// Loading…';
-    statusEl.textContent = '';
+    setStatus(true, '');
     try {
       const t0  = performance.now();
       const res = await fetch(window.location.origin + (pathVal.startsWith('/') ? pathVal : '/' + pathVal), { method });
       const ms  = (performance.now() - t0).toFixed(0);
       const data = await res.json();
-      statusEl.innerHTML = (res.ok
-        ? '<span class="text-emerald-400">HTTP ' + res.status + '</span>'
-        : '<span class="text-red-400">HTTP '    + res.status + '</span>')
-        + ' · ' + ms + 'ms';
+      setStatus(res.ok, 'HTTP ' + res.status + ' · ' + ms + 'ms');
       respEl.textContent = JSON.stringify(data, null, 2);
       aiEl.textContent   = summarize(data);
     } catch (e) {
-      statusEl.innerHTML = '<span class="text-red-400">Network error</span>';
-      respEl.textContent = '// ' + (e instanceof Error ? e.message : String(e));
+      setStatus(false, 'Network error: ' + (e instanceof Error ? e.message : String(e)));
+      respEl.textContent = '// fetch failed';
       aiEl.textContent   = '// Error';
     }
   }

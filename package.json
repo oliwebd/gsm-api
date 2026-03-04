@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "GSMarena Scraper API on Cloudflare Workers with D1",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "dev": "tailwindcss -i src/styles.css -o src/styles.built.css --watch & wrangler dev",
+    "deploy": "tailwindcss -i src/styles.css -o src/styles.built.css --minify && wrangler deploy",
     "db:create": "wrangler d1 create gsmarena-cache",
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
     "db:migrate:remote": "wrangler d1 execute gsmarena-cache --remote --file=./schema.sql",
@@ -12,10 +12,13 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260301.1",
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1",
     "typescript": "^5.9.3",
     "wrangler": "^4.70.0"
   },
   "dependencies": {
     "cheerio": "^1.2.0"
-  }
+  },
+  "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017"
 }
