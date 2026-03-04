@@ -57,12 +57,12 @@ export default {
         });
       }
 
-      // ── GET /api/brands/:brand ───────────────────────────────────────────
       const brandMatch = url.pathname.match(/^\/api\/brands\/([^/]+)$/);
       if (brandMatch && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
+        const pages = parseInt(url.searchParams.get('pages') || '1', 10);
         const brand = decodeURIComponent(brandMatch[1]);
-        const data = await parseBrand(env, brand, forceRefresh);
+        const data = await parseBrand(env, brand, forceRefresh, pages);
         return json<ApiResponse<typeof data>>({
           success: true,
           data,

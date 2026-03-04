@@ -211,36 +211,75 @@ export const parseLatestDevices = (env: Env, forceRefresh = false) =>
 export const parseInStoresNow = (env: Env, forceRefresh = false) =>
   parseSidebarModule(env, 'gsmarena_instores', 'In stores now', forceRefresh);
 
-export const parseBrand = async (env: Env, brand: string, forceRefresh = false): Promise<PhoneData[]> => {
-  const cacheKey = `gsmarena_brand_${brand}`;
+
+// ---------------------------------------------------------------------------
+// Helper: parse .makers ul li from already-loaded HTML
+// ---------------------------------------------------------------------------
+
+const extractMakerPhones = ($: cheerio.CheerioAPI): PhoneData[] =>
+  $('.general-menu ul li, .makers ul li')
+    .map((_i, el) => ({
+      link: $(el).find('a').attr('href')?.replace('.php', '') ?? '',
+      img: $(el).find('img').attr('src') ?? '',
+      name: $(el).find('strong').text().trim(),
+    }))
+    .get()
+    .filter((p: PhoneData) => p.name !== '');
+
+// ---------------------------------------------------------------------------
+// Public: parse a brand page (with optional pagination depth 1–3)
+// ---------------------------------------------------------------------------
+
+export const parseBrand = async (
+  env: Env,
+  brand: string,
+  forceRefresh = false,
+  pages = 1
+): Promise<{ phones: PhoneData[]; pages: number; totalCount: number }> => {
+  const depth = Math.min(Math.max(1, pages), 3); // clamp 1–3
+  const cacheKey = `gsmarena_brand_${brand}_p${depth}`;
   const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
 
   if (!forceRefresh) {
     const cached = await getFromCache(env.DB, cacheKey);
-    if (cached) return cached as PhoneData[];
+    if (cached) return cached as { phones: PhoneData[]; pages: number; totalCount: number };
   }
 
   try {
-    const urlPath = brand === 'rumored' ? `${brand}.php3` : `${brand}.php`;
-    const html = await getScrapedContent(env, urlPath);
-    const $ = cheerio.load(html);
+    // Derive paginated URL from slug e.g. "samsung-phones-9"
+    // Page 1 → samsung-phones-9.php
+    // Page N → samsung-phones-f-9-0-pN.php
+    const slugMatch = brand.match(/^(.*)-phones-(\d+)$/);
 
-    const phoneData: PhoneData[] = $('.general-menu ul li, .makers ul li')
-      .map((_i, el) => ({
-        link: $(el).find('a').attr('href')?.replace('.php', '') ?? '',
-        img: $(el).find('img').attr('src') ?? '',
-        name: $(el).find('strong').text().trim(),
-      }))
-      .get()
-      .filter(p => p.name !== '');
+    const fetchPage = async (page: number): Promise<PhoneData[]> => {
+      let urlPath: string;
+      if (brand === 'rumored') {
+        urlPath = page === 1 ? 'rumored.php3' : `rumored-f-0-0-p${page}.php3`;
+      } else if (!slugMatch || page === 1) {
+        urlPath = `${brand}.php`;
+      } else {
+        const [, name, id] = slugMatch;
+        urlPath = `${name}-phones-f-${id}-0-p${page}.php`;
+      }
+      const html = await getScrapedContent(env, urlPath);
+      return extractMakerPhones(cheerio.load(html));
+    };
 
-    await setInCache(env.DB, cacheKey, phoneData, ttl);
-    return phoneData;
+    // Fetch all requested pages in parallel
+    const pagePromises = Array.from({ length: depth }, (_, i) => fetchPage(i + 1));
+    const pageResults = await Promise.all(pagePromises);
+
+    const phones = pageResults.flat();
+    const result = { phones, pages: depth, totalCount: phones.length };
+
+    await setInCache(env.DB, cacheKey, result, ttl);
+    return result;
   } catch (err) {
-    await logError(env.DB, 'Error parsing brand page', err, { cacheKey });
+    await logError(env.DB, 'Error parsing brand page', err, { brand, pages: depth });
     throw err;
   }
 };
+
 
 export const parsePhoneData = async (env: Env, item: string, forceRefresh = false): Promise<PhoneDetails> => {
   const cacheKey = `gsmarena_phone_${item}`;
