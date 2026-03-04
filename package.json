@@ -1,5 +1,5 @@
 {
-  "name": "gsmarena-api",
+  "name": "gsm-api",
   "version": "1.0.0",
   "description": "GSMarena Scraper API on Cloudflare Workers with D1",
   "scripts": {
@@ -11,11 +11,11 @@
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20240208.0",
-    "typescript": "^5.3.3",
+    "@cloudflare/workers-types": "^4.20260301.1",
+    "typescript": "^5.9.3",
     "wrangler": "^4.70.0"
   },
   "dependencies": {
-    "cheerio": "^1.0.0-rc.12"
+    "cheerio": "^1.2.0"
   }
 }

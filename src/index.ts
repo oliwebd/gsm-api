@@ -283,6 +283,16 @@ function getDashboardHTML(): string {
   .loading { opacity: 0.5; }
   .status-ok { color: var(--success); }
   .status-err { color: var(--error); }
+  .try-output-container { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+  @media (max-width: 800px) { .try-output-container { grid-template-columns: 1fr; } }
+  .output-box { position: relative; }
+  .copy-btn {
+    position: absolute; top: 8px; right: 8px;
+    background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+    color: var(--muted); padding: 4px 8px; border-radius: 4px; font-size: 0.65rem;
+    cursor: pointer; z-index: 10; transition: all 0.2s;
+  }
+  .copy-btn:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
   .cache-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
   .infra-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 56px; }
   .infra-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
@@ -470,8 +480,21 @@ function getDashboardHTML(): string {
       <input class="try-input" id="try-path" placeholder="/api/phones" value="/api/phones"/>
       <button class="btn btn-primary" onclick="tryRequest()">Send →</button>
     </div>
-    <div class="detail-label" style="margin-bottom:8px"><span id="try-status"></span></div>
-    <pre id="try-response">// Response will appear here</pre>
+    <div class="detail-label" style="margin-bottom:8px; display:flex; justify-content:space-between">
+      <span id="try-status"></span>
+    </div>
+    <div class="try-output-container">
+      <div class="output-box">
+        <div class="detail-label">JSON Response</div>
+        <button class="copy-btn" onclick="copyContent('try-response')">Copy</button>
+        <pre id="try-response">// Response will appear here</pre>
+      </div>
+      <div class="output-box">
+        <div class="detail-label">AI Content (Markdown)</div>
+        <button class="copy-btn" onclick="copyContent('ai-response')">Copy</button>
+        <pre id="ai-response" style="color:#d4d4d4">// AI-friendly summary here</pre>
+      </div>
+    </div>
   </section>
 
   <section>
@@ -511,13 +534,41 @@ function getDashboardHTML(): string {
     setTimeout(() => t.className = 'toast', 3000);
   }
 
+  function copyContent(id) {
+    const el = document.getElementById(id);
+    navigator.clipboard.writeText(el.textContent).then(() => showToast('Copied to clipboard!', 'ok'));
+  }
+
+  function formatForAI(data) {
+    if (!data || !data.success || !data.data) return 'No data to summarize.';
+    const d = data.data;
+    if (Array.isArray(d)) {
+      return '### List Summary (' + d.length + ' items)\n' + d.map(i => '- **' + i.name + '**: ' + i.link).join('\n');
+    }
+    let md = '## ' + (d.modelName || 'Device Details') + '\n';
+    if (d.price) md += '- **Price**: Official: BDT ' + d.price.official_price + ' | Unofficial: BDT ' + d.price.unofficial_price + '\n';
+    if (d.variants) md += '- **Variants**: ' + d.variants.map(v => v.rom + '/' + v.ram).join(', ') + '\n';
+    if (d.specifications) {
+      md += '\n### Key Specs\n';
+      const hl = d.specifications.hl || {};
+      for (const key in hl) {
+        md += '- **' + key + '**: ' + hl[key] + '\n';
+      }
+    }
+    md += '\n*Source: ' + (d.source || 'GSMArena') + '*';
+    return md;
+  }
+
   async function tryRequest() {
     const method = document.getElementById('try-method').value;
     const path = document.getElementById('try-path').value.trim() || '/api/phones';
     const responseEl = document.getElementById('try-response');
+    const aiEl = document.getElementById('ai-response');
     const statusEl = document.getElementById('try-status');
     responseEl.classList.add('loading');
+    aiEl.classList.add('loading');
     responseEl.textContent = '// Loading…';
+    aiEl.textContent = '// Generating summary…';
     statusEl.textContent = '';
     const url = window.location.origin + (path.startsWith('/') ? path : '/' + path);
     try {
@@ -527,11 +578,14 @@ function getDashboardHTML(): string {
       const data = await res.json();
       statusEl.innerHTML = '<span class="' + (res.ok ? 'status-ok' : 'status-err') + '">HTTP ' + res.status + '</span> · ' + elapsed + 'ms';
       responseEl.textContent = JSON.stringify(data, null, 2);
+      aiEl.textContent = formatForAI(data);
     } catch (e) {
       statusEl.innerHTML = '<span class="status-err">Network Error</span>';
       responseEl.textContent = '// ' + (e.message || 'Unknown error');
+      aiEl.textContent = '// Error occurred';
     } finally {
       responseEl.classList.remove('loading');
+      aiEl.classList.remove('loading');
     }
   }
 
