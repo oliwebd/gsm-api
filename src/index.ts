@@ -140,7 +140,7 @@ function getDashboardHTML(): string {
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>GSMarena API — Dashboard</title>
+<title>GSM-API — Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
@@ -316,7 +316,7 @@ function getDashboardHTML(): string {
 
   <header>
     <div class="badge">Live · Cloudflare Workers + D1</div>
-    <h1>GSMarena<br/><span class="hi">API</span> <span class="lo">v2</span></h1>
+    <h1>GSM<br/><span class="hi">API</span> <span class="lo">v2</span></h1>
     <p class="subtitle">High-performance phone data API. D1 caching, auto BDT price conversion, memory variant parsing — deployed globally at the edge.</p>
     <div class="header-actions">
       <a href="#try" class="btn btn-primary">▶ Try it live</a>
@@ -446,7 +446,21 @@ function getDashboardHTML(): string {
 
   <section id="try" class="try-section">
     <div class="try-title">Try it live</div>
-    <div class="try-subtitle">Make a real request to this Worker right now</div>
+    <div class="try-subtitle">Pick an endpoint or type a custom path — make a real request to this Worker</div>
+    <div class="try-row" style="margin-bottom:8px">
+      <select class="try-select" id="try-preset" onchange="applyPreset(this.value)" style="flex:none;min-width:220px">
+        <option value="">Quick-select endpoint…</option>
+        <option value="GET|/api/phones">GET /api/phones</option>
+        <option value="GET|/api/latest">GET /api/latest</option>
+        <option value="GET|/api/instores">GET /api/instores</option>
+        <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung-phones-9</option>
+        <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple-phones-48</option>
+        <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi-phones-80</option>
+        <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
+        <option value="POST|/api/cache/prune">POST /api/cache/prune</option>
+        <option value="DELETE|/api/cache">DELETE /api/cache</option>
+      </select>
+    </div>
     <div class="try-row">
       <select class="try-select" id="try-method">
         <option value="GET">GET</option>
@@ -473,13 +487,22 @@ function getDashboardHTML(): string {
   </section>
 
   <footer>
-    <div class="footer-brand"><span>GSMarena</span> API · Edge Edition</div>
+    <div class="footer-brand"><span>GSM</span>-API · Edge Edition</div>
     <div>Built by <strong>Huno</strong> · Cloudflare Workers + D1 + TypeScript</div>
   </footer>
 </div>
 
 <script>
   function toggleCard(el) { el.classList.toggle('open'); }
+
+  function applyPreset(val) {
+    if (!val) return;
+    const [method, path] = val.split('|');
+    document.getElementById('try-method').value = method;
+    document.getElementById('try-path').value = path;
+    document.getElementById('try-preset').value = val;
+    tryRequest();
+  }
 
   function showToast(msg, type = 'ok') {
     const t = document.getElementById('toast');
