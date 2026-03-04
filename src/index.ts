@@ -124,7 +124,7 @@ export default {
   },
 
   // Scheduled cron — prune expired cache daily
-  async scheduled(_event: ScheduledEvent, env: Env, _ctx: ExecutionContext): Promise<void> {
+  async scheduled(_event: ScheduledController, env: Env, _ctx: ExecutionContext): Promise<void> {
     const deleted = await pruneExpiredCache(env.DB);
     console.log(`[scheduled] Pruned ${deleted} expired cache entries`);
   },
@@ -356,6 +356,30 @@ function getDashboardHTML(): string {
           <pre>{ "success": true, "data": [{ "link": "samsung-phones-9", "img": "", "name": "Samsung" }, ...], "cached": true, "timestamp": "..." }</pre>
           <br/><div class="detail-label">Force fresh scrape</div>
           <pre>GET /api/phones?refresh=true</pre>
+        </div>
+      </div>
+
+      <div class="endpoint-card" onclick="toggleCard(this)">
+        <div class="endpoint-head">
+          <span class="method-badge method-get">GET</span>
+          <code class="endpoint-path">/api/latest</code>
+          <span class="endpoint-desc">Latest devices sidebar · supports ?refresh=true</span>
+        </div>
+        <div class="endpoint-detail">
+          <div class="detail-label">Response</div>
+          <pre>{ "success": true, "data": [{ "link": "vivo_x300_fe_5g-14491", "img": "https://fdn2.gsmarena.com/...", "name": "vivo X300 FE" }, ...] }</pre>
+        </div>
+      </div>
+
+      <div class="endpoint-card" onclick="toggleCard(this)">
+        <div class="endpoint-head">
+          <span class="method-badge method-get">GET</span>
+          <code class="endpoint-path">/api/instores</code>
+          <span class="endpoint-desc">In stores now sidebar · supports ?refresh=true</span>
+        </div>
+        <div class="endpoint-detail">
+          <div class="detail-label">Response</div>
+          <pre>{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "img": "https://fdn2.gsmarena.com/...", "name": "vivo V70" }, ...] }</pre>
         </div>
       </div>
 
