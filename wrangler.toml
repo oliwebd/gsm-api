@@ -1,0 +1,15 @@
+name = "gsmarena-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gsmarena-cache"
+database_id = "7e57b16a-6add-496b-a78e-6b1feca4d64b"
+
+[vars]
+EXCHANGE_RATE = "110"
+PRICE_MARKUP = "0.3"
+CACHE_TTL_SECONDS = "259200"

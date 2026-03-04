@@ -1,0 +1,231 @@
+// src/lib/scraping.ts
+import * as cheerio from 'cheerio';
+import { getFromCache, setInCache } from './cache';
+import { logError } from './logError';
+import type { Env, PhoneData, PhoneDetails, PriceInfo, MemoryVariant } from '../types';
+
+const REQUEST_TIMEOUT = 10_000;
+
+// ---------------------------------------------------------------------------
+// Internal helpers
+// ---------------------------------------------------------------------------
+
+const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> => {
+  const modifiedSegment = urlSegment ? urlSegment.replace(/\+/g, '_plus') : '';
+  const requestUrl = modifiedSegment
+    ? `https://www.gsmarena.com/${modifiedSegment}`
+    : `https://www.gsmarena.com/`;
+
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
+
+  try {
+    const response = await fetch(requestUrl, {
+      signal: controller.signal,
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.5',
+        'Referer': 'https://www.gsmarena.com/',
+      },
+    });
+
+    clearTimeout(timeoutId);
+
+    if (!response.ok) {
+      const errorText = await response.text();
+      const msg = `GSMarena error ${response.status}: ${errorText}`;
+      await logError(env.DB, msg, null, { urlSegment, requestUrl, status: response.status });
+      throw new Error(msg);
+    }
+
+    return await response.text();
+
+  } catch (err: any) {
+    clearTimeout(timeoutId);
+    if (err.name === 'AbortError') {
+      await logError(env.DB, 'Request timeout', err, { urlSegment, requestUrl });
+      throw new Error('Request timeout');
+    }
+    await logError(env.DB, 'Fetch error', err, { urlSegment, requestUrl });
+    throw err;
+  }
+};
+
+const slugify = (text: string): string =>
+  text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)+/g, '');
+
+const calculatePrice = (priceText: string, exchangeRate: number, markup: number): PriceInfo => {
+  const match = priceText.match(/(\d+)\s*EUR/i);
+  if (match) {
+    const priceEuro = parseInt(match[1], 10);
+    const priceBDT = priceEuro * exchangeRate;
+    const unofficialPrice = Math.floor(priceBDT / 100) * 100 + 100;
+    const officialPrice = Math.floor(unofficialPrice * (1 + markup));
+    return { unofficial_price: unofficialPrice, official_price: officialPrice };
+  }
+  return { unofficial_price: 0, official_price: 0 };
+};
+
+const parseMemoryVariants = (memoryText: string): MemoryVariant[] => {
+  const variants: MemoryVariant[] = [];
+  memoryText.split(',').forEach(part => {
+    const parts = part.trim().split(/\s+/);
+    if (parts.length >= 2) {
+      variants.push({ rom: parts[0].trim(), ram: parts[1].trim() });
+    }
+  });
+  return variants;
+};
+
+const parseSpecifications = ($: cheerio.CheerioAPI): Record<string, any> => {
+  const specs: Record<string, any> = { hl: {} };
+
+  $('#specs-list table').each((_i, el) => {
+    const table = $(el);
+    const categoryTitle = table
+      .find('tr th')
+      .first()
+      .text()
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, '_');
+
+    if (categoryTitle) {
+      specs[categoryTitle] = {};
+      table.find('tr').each((_j, rowEl) => {
+        const row = $(rowEl);
+        const title =
+          row.find('.ttl').text().trim().toLowerCase().replace(/\s+/g, '_') || 'extra';
+        const value = row.find('.nfo').text().trim();
+        if (value) specs[categoryTitle][title] = value;
+      });
+    }
+  });
+
+  $('[data-spec]').each((_i, el) => {
+    const specName = $(el).attr('data-spec')?.replace(/\s+/g, '');
+    const specValue = $(el).text().trim();
+    if (specName && specValue) specs.hl[specName] = specValue;
+  });
+
+  return specs;
+};
+
+// ---------------------------------------------------------------------------
+// Public parse functions
+// ---------------------------------------------------------------------------
+
+export const parseHome = async (env: Env, forceRefresh = false): Promise<PhoneData[]> => {
+  const cacheKey = 'gsmarena_home';
+  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
+
+  if (!forceRefresh) {
+    const cached = await getFromCache(env.DB, cacheKey);
+    if (cached) return cached as PhoneData[];
+  }
+
+  try {
+    const html = await getScrapedContent(env, '');
+    const $ = cheerio.load(html);
+
+    const phoneData: PhoneData[] = $('ul li a[href*="-phones-"]')
+      .map((_i, el) => ({
+        link: $(el).attr('href')?.replace('.php', '') ?? '',
+        img: '',
+        name: $(el).text().trim(),
+      }))
+      .get()
+      .filter(p => p.name !== '');
+
+    await setInCache(env.DB, cacheKey, phoneData, ttl);
+    return phoneData;
+  } catch (err) {
+    await logError(env.DB, 'Error parsing home page', err, { cacheKey });
+    throw err;
+  }
+};
+
+export const parseBrand = async (env: Env, brand: string, forceRefresh = false): Promise<PhoneData[]> => {
+  const cacheKey = `gsmarena_brand_${brand}`;
+  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
+
+  if (!forceRefresh) {
+    const cached = await getFromCache(env.DB, cacheKey);
+    if (cached) return cached as PhoneData[];
+  }
+
+  try {
+    const urlPath = brand === 'rumored' ? `${brand}.php3` : `${brand}.php`;
+    const html = await getScrapedContent(env, urlPath);
+    const $ = cheerio.load(html);
+
+    const phoneData: PhoneData[] = $('.general-menu ul li, .makers ul li')
+      .map((_i, el) => ({
+        link: $(el).find('a').attr('href')?.replace('.php', '') ?? '',
+        img: $(el).find('img').attr('src') ?? '',
+        name: $(el).find('strong').text().trim(),
+      }))
+      .get()
+      .filter(p => p.name !== '');
+
+    await setInCache(env.DB, cacheKey, phoneData, ttl);
+    return phoneData;
+  } catch (err) {
+    await logError(env.DB, 'Error parsing brand page', err, { cacheKey });
+    throw err;
+  }
+};
+
+export const parsePhoneData = async (env: Env, item: string, forceRefresh = false): Promise<PhoneDetails> => {
+  const cacheKey = `gsmarena_phone_${item}`;
+  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
+  const exchangeRate = parseFloat(env.EXCHANGE_RATE);
+  const markup = parseFloat(env.PRICE_MARKUP);
+
+  if (!forceRefresh) {
+    const cached = await getFromCache(env.DB, cacheKey);
+    if (cached) return cached as PhoneDetails;
+  }
+
+  try {
+    const html = await getScrapedContent(env, `${item}.php`);
+    const $ = cheerio.load(html);
+
+    const data: PhoneDetails = {};
+    const scriptText = $('script:contains("HISTORY_ITEM_ID")').first().html() ?? '';
+
+    if (scriptText) {
+      const extract = (pattern: RegExp) => pattern.exec(scriptText)?.[1];
+
+      const name = extract(/HISTORY_ITEM_NAME = "(.*?)";/);
+      const image = extract(/HISTORY_ITEM_IMAGE = "(.*?)";/);
+      const url = extract(/HISTORY_ITEM_URL = "(.*?)";/);
+
+      if (name) { data.modelName = name; data.slug = slugify(name); }
+      if (image) data.imageUrl = image;
+      if (url) data.source = url;
+
+      const priceEl = $('td[data-spec="price"]');
+      if (priceEl.length > 0) data.price = calculatePrice(priceEl.text().trim(), exchangeRate, markup);
+
+      const memoryText = $('td[data-spec="internalmemory"]').text().trim();
+      if (memoryText) data.variants = parseMemoryVariants(memoryText);
+
+      data.specifications = parseSpecifications($);
+    } else {
+      await logError(env.DB, 'No script data found for phone', null, { item });
+    }
+
+    await setInCache(env.DB, cacheKey, data, ttl);
+    return data;
+  } catch (err) {
+    await logError(env.DB, 'Error parsing phone data', err, { item, cacheKey });
+    throw err;
+  }
+};
