@@ -151,6 +151,66 @@ export const parseHome = async (env: Env, forceRefresh = false): Promise<PhoneDa
   }
 };
 
+// ---------------------------------------------------------------------------
+// Parse sidebar phone module (shared by latest & in-stores)
+// ---------------------------------------------------------------------------
+
+const parseSidebarModule = async (
+  env: Env,
+  cacheKey: string,
+  heading: string,
+  forceRefresh: boolean
+): Promise<PhoneData[]> => {
+  const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);
+
+  if (!forceRefresh) {
+    const cached = await getFromCache(env.DB, cacheKey);
+    if (cached) return cached as PhoneData[];
+  }
+
+  try {
+    const html = await getScrapedContent(env, '');
+    const $ = cheerio.load(html);
+
+    // Find the module whose h4 matches the heading
+    let targetModule: cheerio.Cheerio<any> | null = null;
+    $('.module.module-phones.module-latest').each((_i, el) => {
+      const h4 = $(el).find('h4.section-heading').first().text().trim();
+      if (h4.toLowerCase() === heading.toLowerCase()) {
+        targetModule = $(el);
+        return false; // break
+      }
+    });
+
+    if (!targetModule) {
+      await logError(env.DB, `Module "${heading}" not found`, null, { cacheKey });
+      return [];
+    }
+
+    const phoneData: PhoneData[] = (targetModule as cheerio.Cheerio<any>)
+      .find('a.module-phones-link')
+      .map((_i, el) => ({
+        link: ($(el).attr('href') ?? '').replace('.php', ''),
+        img: $(el).find('img').attr('src') ?? '',
+        name: $(el).text().replace(/\r?\n/g, '').trim(),
+      }))
+      .get()
+      .filter((p: PhoneData) => p.name !== '');
+
+    await setInCache(env.DB, cacheKey, phoneData, ttl);
+    return phoneData;
+  } catch (err) {
+    await logError(env.DB, `Error parsing "${heading}"`, err, { cacheKey });
+    throw err;
+  }
+};
+
+export const parseLatestDevices = (env: Env, forceRefresh = false) =>
+  parseSidebarModule(env, 'gsmarena_latest', 'Latest devices', forceRefresh);
+
+export const parseInStoresNow = (env: Env, forceRefresh = false) =>
+  parseSidebarModule(env, 'gsmarena_instores', 'In stores now', forceRefresh);
+
 export const parseBrand = async (env: Env, brand: string, forceRefresh = false): Promise<PhoneData[]> => {
   const cacheKey = `gsmarena_brand_${brand}`;
   const ttl = parseInt(env.CACHE_TTL_SECONDS, 10);

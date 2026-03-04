@@ -1,7 +1,7 @@
 // src/index.ts — Cloudflare Worker entry point
 
 import { json, corsHeaders } from './lib/router';
-import { parseHome, parseBrand, parsePhoneData } from './lib/scraping';
+import { parseHome, parseBrand, parsePhoneData, parseLatestDevices, parseInStoresNow } from './lib/scraping';
 import { pruneExpiredCache } from './lib/cache';
 import { logError } from './lib/logError';
 import type { Env, ApiResponse } from './types';
@@ -25,6 +25,30 @@ export default {
       if (url.pathname === '/api/phones' && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const data = await parseHome(env, forceRefresh);
+        return json<ApiResponse<typeof data>>({
+          success: true,
+          data,
+          cached: !forceRefresh,
+          timestamp: new Date().toISOString(),
+        });
+      }
+
+      // ── GET /api/latest ──────────────────────────────────────────────────
+      if (url.pathname === '/api/latest' && request.method === 'GET') {
+        const forceRefresh = url.searchParams.get('refresh') === 'true';
+        const data = await parseLatestDevices(env, forceRefresh);
+        return json<ApiResponse<typeof data>>({
+          success: true,
+          data,
+          cached: !forceRefresh,
+          timestamp: new Date().toISOString(),
+        });
+      }
+
+      // ── GET /api/instores ────────────────────────────────────────────────
+      if (url.pathname === '/api/instores' && request.method === 'GET') {
+        const forceRefresh = url.searchParams.get('refresh') === 'true';
+        const data = await parseInStoresNow(env, forceRefresh);
         return json<ApiResponse<typeof data>>({
           success: true,
           data,
@@ -301,7 +325,7 @@ function getDashboardHTML(): string {
   </header>
 
   <div class="stats">
-    <div class="stat-card" style="animation-delay:0.05s"><div class="stat-value">4</div><div class="stat-label">Endpoints</div></div>
+    <div class="stat-card" style="animation-delay:0.05s"><div class="stat-value">6</div><div class="stat-label">Endpoints</div></div>
     <div class="stat-card" style="animation-delay:0.1s"><div class="stat-value">72h</div><div class="stat-label">Cache TTL</div></div>
     <div class="stat-card" style="animation-delay:0.15s"><div class="stat-value">D1</div><div class="stat-label">Database</div></div>
     <div class="stat-card" style="animation-delay:0.2s"><div class="stat-value">~10ms</div><div class="stat-label">Cache Hit</div></div>
