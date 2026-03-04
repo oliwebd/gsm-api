@@ -9,121 +9,94 @@ import type { Env, ApiResponse } from './types';
 export default {
   async fetch(request: Request, env: Env, _ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    const { pathname } = url;
 
-    // CORS preflight
+    // ── CORS preflight ───────────────────────────────────────────────────────
     if (request.method === 'OPTIONS') return corsHeaders();
 
-    // Dashboard UI at root
-    if (url.pathname === '/' || url.pathname === '') {
+    // ── Dashboard UI ─────────────────────────────────────────────────────────
+    if (pathname === '/') {
       return new Response(getDashboardHTML(), {
         headers: { 'Content-Type': 'text/html; charset=utf-8' },
       });
     }
 
     try {
-      // ── GET /api/phones ──────────────────────────────────────────────────
-      if (url.pathname === '/api/phones' && request.method === 'GET') {
+      // ── GET /api/phones ────────────────────────────────────────────────────
+      if (pathname === '/api/phones' && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const data = await parseHome(env, forceRefresh);
-        return json<ApiResponse<typeof data>>({
-          success: true,
-          data,
-          cached: !forceRefresh,
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
-      // ── GET /api/latest ──────────────────────────────────────────────────
-      if (url.pathname === '/api/latest' && request.method === 'GET') {
+      // ── GET /api/latest ────────────────────────────────────────────────────
+      if (pathname === '/api/latest' && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const data = await parseLatestDevices(env, forceRefresh);
-        return json<ApiResponse<typeof data>>({
-          success: true,
-          data,
-          cached: !forceRefresh,
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
-      // ── GET /api/instores ────────────────────────────────────────────────
-      if (url.pathname === '/api/instores' && request.method === 'GET') {
+      // ── GET /api/instores ──────────────────────────────────────────────────
+      if (pathname === '/api/instores' && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const data = await parseInStoresNow(env, forceRefresh);
-        return json<ApiResponse<typeof data>>({
-          success: true,
-          data,
-          cached: !forceRefresh,
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
-      const brandMatch = url.pathname.match(/^\/api\/brands\/([^/]+)$/);
+      // ── GET /api/brands/:brand ─────────────────────────────────────────────
+      const brandMatch = pathname.match(/^\/api\/brands\/([^/]+)$/);
       if (brandMatch && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
-        const pages = parseInt(url.searchParams.get('pages') || '1', 10);
+        const pages = Math.max(1, parseInt(url.searchParams.get('pages') ?? '1', 10));
         const brand = decodeURIComponent(brandMatch[1]);
         const data = await parseBrand(env, brand, forceRefresh, pages);
-        return json<ApiResponse<typeof data>>({
-          success: true,
-          data,
-          cached: !forceRefresh,
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
-      // ── GET /api/phones/:slug ────────────────────────────────────────────
-      const phoneMatch = url.pathname.match(/^\/api\/phones\/([^/]+)$/);
+      // ── GET /api/phones/:slug ──────────────────────────────────────────────
+      const phoneMatch = pathname.match(/^\/api\/phones\/([^/]+)$/);
       if (phoneMatch && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const slug = decodeURIComponent(phoneMatch[1]);
         const data = await parsePhoneData(env, slug, forceRefresh);
-        return json<ApiResponse<typeof data>>({
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
+      }
+
+      // ── GET /api/cache/stats ───────────────────────────────────────────────
+      if (pathname === '/api/cache/stats' && request.method === 'GET') {
+        const now = Math.floor(Date.now() / 1000);
+        const total   = await env.DB.prepare('SELECT COUNT(*) as count FROM cache').first<{ count: number }>();
+        const live    = await env.DB.prepare('SELECT COUNT(*) as count FROM cache WHERE expires_at > ?').bind(now).first<{ count: number }>();
+        const expired = await env.DB.prepare('SELECT COUNT(*) as count FROM cache WHERE expires_at <= ?').bind(now).first<{ count: number }>();
+        return json<ApiResponse<object>>({
           success: true,
-          data,
-          cached: !forceRefresh,
+          data: { total: total?.count ?? 0, live: live?.count ?? 0, expired: expired?.count ?? 0 },
           timestamp: new Date().toISOString(),
         });
       }
 
-      // ── POST /api/cache/prune ────────────────────────────────────────────
-      if (url.pathname === '/api/cache/prune' && request.method === 'POST') {
+      // ── POST /api/cache/prune ──────────────────────────────────────────────
+      if (pathname === '/api/cache/prune' && request.method === 'POST') {
         const deleted = await pruneExpiredCache(env.DB);
-        return json<ApiResponse<{ deleted: number }>>({
-          success: true,
-          data: { deleted },
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<{ deleted: number }>>({ success: true, data: { deleted }, timestamp: new Date().toISOString() });
       }
 
-      // ── DELETE /api/cache ────────────────────────────────────────────────
-      // Wipe ALL cache entries manually
-      if (url.pathname === '/api/cache' && request.method === 'DELETE') {
+      // ── DELETE /api/cache ──────────────────────────────────────────────────
+      if (pathname === '/api/cache' && request.method === 'DELETE') {
         await env.DB.prepare('DELETE FROM cache').run();
-        return json<ApiResponse<{ message: string }>>({
-          success: true,
-          data: { message: 'All cache cleared' },
-          timestamp: new Date().toISOString(),
-        });
+        return json<ApiResponse<{ message: string }>>({ success: true, data: { message: 'All cache cleared' }, timestamp: new Date().toISOString() });
       }
 
       // ── 404 ───────────────────────────────────────────────────────────────
-      return json<ApiResponse>({
-        success: false,
-        error: `Route not found: ${url.pathname}`,
-        timestamp: new Date().toISOString(),
-      }, 404);
+      return json<ApiResponse>({ success: false, error: `Route not found: ${pathname}`, timestamp: new Date().toISOString() }, 404);
 
-    } catch (err: any) {
-      await logError(env.DB, 'Unhandled Worker error', err, { pathname: url.pathname });
-      return json<ApiResponse>({
-        success: false,
-        error: err?.message ?? 'Internal server error',
-        timestamp: new Date().toISOString(),
-      }, 500);
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Internal server error';
+      await logError(env.DB, 'Unhandled Worker error', err, { pathname });
+      return json<ApiResponse>({ success: false, error: message, timestamp: new Date().toISOString() }, 500);
     }
   },
 
-  // Scheduled cron — prune expired cache daily
   async scheduled(_event: ScheduledController, env: Env, _ctx: ExecutionContext): Promise<void> {
     const deleted = await pruneExpiredCache(env.DB);
     console.log(`[scheduled] Pruned ${deleted} expired cache entries`);
@@ -131,461 +104,301 @@ export default {
 } satisfies ExportedHandler<Env>;
 
 // ---------------------------------------------------------------------------
-// Dashboard HTML
+// Dashboard — Tailwind v4 CDN · fonts via @theme · zero inline styles
 // ---------------------------------------------------------------------------
-
 function getDashboardHTML(): string {
+
+  const stats: [string, string][] = [
+    ['7',      'Endpoints'],
+    ['6h/72h', 'Cache TTL'],
+    ['D1',     'Database'],
+    ['~10ms',  'Cache hit'],
+    ['BDT',    'Price out'],
+  ];
+
+  type Endpoint = { method: string; path: string; desc: string; example: string };
+  const endpoints: Endpoint[] = [
+    { method: 'GET',    path: '/api/phones',        desc: 'All brands list · ?refresh=true',    example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
+    { method: 'GET',    path: '/api/latest',        desc: 'Latest devices sidebar',             example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
+    { method: 'GET',    path: '/api/instores',      desc: 'In stores now sidebar',              example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
+    { method: 'GET',    path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3',          example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
+    { method: 'GET',    path: '/api/phones/:slug',  desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
+    { method: 'GET',    path: '/api/cache/stats',   desc: 'Cache row counts',                   example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
+    { method: 'POST',   path: '/api/cache/prune',   desc: 'Delete expired rows',                example: '{ "success": true, "data": { "deleted": 14 } }' },
+    { method: 'DELETE', path: '/api/cache',         desc: 'Wipe ALL cache entries',             example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
+  ];
+
+  const infra: [string, string, string][] = [
+    ['⚡', 'Cloudflare Workers', 'Edge runtime · zero cold starts · 200+ PoPs'],
+    ['🗄',  'D1 Database',       'SQLite at the edge · 6h / 72h hybrid TTL'],
+    ['🔍', 'Cheerio Parser',    'Bundled via Wrangler · specs, price, variants'],
+    ['💱', 'Price Engine',      'EUR → BDT · rate & markup via env vars'],
+    ['🔄', 'Force Refresh',     '?refresh=true bypasses + overwrites cache'],
+    ['🕐', 'Scheduled Pruning', 'Cron trigger auto-expires stale D1 rows daily'],
+  ];
+
+  const methodClass: Record<string, string> = {
+    GET:    'bg-emerald-400/10 text-emerald-400 border-emerald-400/20',
+    POST:   'bg-violet-400/10  text-violet-400  border-violet-400/20',
+    DELETE: 'bg-red-400/10    text-red-400     border-red-400/20',
+  };
+
+  const badge = (m: string) =>
+    `<span class="shrink-0 font-mono text-xs font-bold px-2.5 py-1 rounded-md border ${methodClass[m] ?? ''}">${m}</span>`;
+
+  const pathHtml = (p: string) =>
+    p.replace(/:(\w+)/g, '<span class="text-amber-400">:$1</span>');
+
+  const tryPath = (p: string) =>
+    p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610');
+
+  const sectionLabel = (text: string) =>
+    `<p class="font-mono text-xs tracking-widest uppercase text-zinc-500 mb-4 pb-3 border-b border-zinc-800">${text}</p>`;
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>GSM-API — Dashboard</title>
+<title>GSM-API Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"><\/script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --bg: #080c10;
-    --surface: #0e141c;
-    --surface2: #141d28;
-    --border: #1e2d3d;
-    --accent: #00e5ff;
-    --accent2: #ff6b35;
-    --text: #e2eaf4;
-    --muted: #5a7080;
-    --success: #22c55e;
-    --error: #ef4444;
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+  @theme {
+    --font-sans: 'Syne', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
   }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Syne', sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    min-height: 100vh;
-    overflow-x: hidden;
-  }
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--border) 1px, transparent 1px),
-      linear-gradient(90deg, var(--border) 1px, transparent 1px);
-    background-size: 48px 48px;
-    opacity: 0.4;
-    pointer-events: none;
-    z-index: 0;
-  }
-  body::after {
-    content: '';
-    position: fixed;
-    top: -200px; left: -200px;
-    width: 600px; height: 600px;
-    background: radial-gradient(circle, rgba(0,229,255,0.06) 0%, transparent 70%);
-    pointer-events: none;
-    z-index: 0;
-    animation: orb 12s ease-in-out infinite alternate;
-  }
-  @keyframes orb { to { transform: translate(60vw, 80vh); } }
-  .container { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 72px 0 48px; }
-  .badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: rgba(0,229,255,0.08); border: 1px solid rgba(0,229,255,0.25);
-    border-radius: 999px; padding: 6px 16px;
-    font-size: 12px; font-family: 'JetBrains Mono', monospace;
-    color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 24px;
-  }
-  .badge::before {
-    content: ''; width: 7px; height: 7px; border-radius: 50%;
-    background: var(--accent); box-shadow: 0 0 8px var(--accent);
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
-  h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; line-height: 1; letter-spacing: -0.03em; margin-bottom: 16px; }
-  h1 span.hi { color: var(--accent); }
-  h1 span.lo { color: var(--muted); }
-  .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 540px; line-height: 1.6; margin-bottom: 40px; }
-  .header-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 24px; border-radius: 8px;
-    font-family: 'Syne', sans-serif; font-weight: 600; font-size: 0.9rem;
-    cursor: pointer; border: none; transition: all 0.2s; text-decoration: none;
-  }
-  .btn-primary { background: var(--accent); color: var(--bg); }
-  .btn-primary:hover { background: #33eaff; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,229,255,0.25); }
-  .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
-  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
-  .btn-danger { background: rgba(239,68,68,0.12); color: var(--error); border: 1px solid rgba(239,68,68,0.25); }
-  .btn-danger:hover { background: rgba(239,68,68,0.2); }
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 48px 0; }
-  .stat-card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; padding: 20px; position: relative; overflow: hidden;
-    animation: fadeUp 0.5s both;
-  }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-  .stat-value { font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 6px; }
-  .stat-label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; font-family: 'JetBrains Mono', monospace; }
-  .section-title {
-    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em;
-    color: var(--muted); font-family: 'JetBrains Mono', monospace;
-    margin-bottom: 20px; display: flex; align-items: center; gap: 12px;
-  }
-  .section-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
-  .endpoints { margin-bottom: 56px; }
-  .endpoint-grid { display: grid; gap: 12px; }
-  .endpoint-card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; overflow: hidden;
-    transition: border-color 0.2s, box-shadow 0.2s; cursor: pointer;
-  }
-  .endpoint-card:hover { border-color: rgba(0,229,255,0.35); }
-  .endpoint-card.open { border-color: rgba(0,229,255,0.35); }
-  .endpoint-head { display: flex; align-items: center; gap: 16px; padding: 18px 20px; flex-wrap: wrap; }
-  .method-badge {
-    font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 500;
-    padding: 4px 10px; border-radius: 6px; flex-shrink: 0; letter-spacing: 0.05em;
-  }
-  .method-get { background: rgba(34,197,94,0.12); color: var(--success); border: 1px solid rgba(34,197,94,0.25); }
-  .method-post { background: rgba(124,58,237,0.12); color: #a78bfa; border: 1px solid rgba(124,58,237,0.25); }
-  .method-delete { background: rgba(239,68,68,0.12); color: var(--error); border: 1px solid rgba(239,68,68,0.25); }
-  .endpoint-path { font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; color: var(--text); flex: 1; }
-  .endpoint-path .param { color: var(--accent2); }
-  .endpoint-desc { color: var(--muted); font-size: 0.85rem; }
-  .endpoint-detail { border-top: 1px solid var(--border); padding: 16px 20px; background: rgba(0,0,0,0.2); display: none; }
-  .endpoint-card.open .endpoint-detail { display: block; }
-  pre {
-    font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: #8ecae6;
-    background: rgba(0,0,0,0.35); border: 1px solid var(--border); border-radius: 8px;
-    padding: 14px 16px; overflow-x: auto; line-height: 1.7; white-space: pre-wrap; word-break: break-word;
-  }
-  .detail-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-family: 'JetBrains Mono', monospace; margin-bottom: 8px; }
-  .try-section { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 32px; margin-bottom: 56px; }
-  .try-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 4px; }
-  .try-subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
-  .try-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
-  .try-input {
-    flex: 1; min-width: 240px; background: rgba(0,0,0,0.4);
-    border: 1px solid var(--border); border-radius: 8px; padding: 11px 16px;
-    font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text); outline: none; transition: border-color 0.2s;
-  }
-  .try-input:focus { border-color: var(--accent); }
-  .try-input::placeholder { color: var(--muted); }
-  .try-select {
-    background: rgba(0,0,0,0.4); border: 1px solid var(--border); border-radius: 8px;
-    padding: 11px 16px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text); outline: none; cursor: pointer;
-  }
-  .try-select option { background: var(--surface2); }
-  #try-response { min-height: 160px; max-height: 400px; overflow-y: auto; transition: opacity 0.2s; }
-  .loading { opacity: 0.5; }
-  .status-ok { color: var(--success); }
-  .status-err { color: var(--error); }
-  .try-output-container { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-  @media (max-width: 800px) { .try-output-container { grid-template-columns: 1fr; } }
-  .output-box { position: relative; }
-  .copy-btn {
-    position: absolute; top: 8px; right: 8px;
-    background: rgba(255,255,255,0.05); border: 1px solid var(--border);
-    color: var(--muted); padding: 4px 8px; border-radius: 4px; font-size: 0.65rem;
-    cursor: pointer; z-index: 10; transition: all 0.2s;
-  }
-  .copy-btn:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
-  .cache-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
-  .infra-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 56px; }
-  .infra-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
-  .infra-icon { font-size: 1.6rem; margin-bottom: 4px; }
-  .infra-name { font-weight: 700; font-size: 0.95rem; }
-  .infra-detail { color: var(--muted); font-size: 0.82rem; line-height: 1.5; font-family: 'JetBrains Mono', monospace; }
-  footer { border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 0.82rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
-  .footer-brand { font-weight: 700; color: var(--text); }
-  .footer-brand span { color: var(--accent); }
-  ::-webkit-scrollbar { width: 6px; height: 6px; }
-  ::-webkit-scrollbar-track { background: var(--surface); }
-  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
-  ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
-  .toast {
-    position: fixed; bottom: 24px; right: 24px;
-    background: var(--surface2); border: 1px solid var(--border);
-    border-radius: 10px; padding: 12px 20px;
-    font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
-    color: var(--text); z-index: 100;
-    transform: translateY(80px); opacity: 0;
-    transition: all 0.3s; pointer-events: none;
-  }
-  .toast.show { transform: translateY(0); opacity: 1; }
-  .toast.ok { border-color: rgba(34,197,94,0.4); color: var(--success); }
-  .toast.err { border-color: rgba(239,68,68,0.4); color: var(--error); }
 </style>
 </head>
-<body>
-<div class="toast" id="toast"></div>
-<div class="container">
+<body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased">
 
-  <header>
-    <div class="badge">Live · Cloudflare Workers + D1</div>
-    <h1>GSM<br/><span class="hi">API</span> <span class="lo">v2</span></h1>
-    <p class="subtitle">High-performance phone data API. D1 caching, auto BDT price conversion, memory variant parsing — deployed globally at the edge.</p>
-    <div class="header-actions">
-      <a href="#try" class="btn btn-primary">▶ Try it live</a>
-      <a href="#endpoints" class="btn btn-ghost">Endpoints ↓</a>
+<!-- NAV -->
+<nav class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-sm">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-xl font-extrabold tracking-tight">GSM<span class="text-cyan-400">API</span></span>
+      <span class="font-mono text-xs px-2 py-0.5 rounded-full bg-cyan-400/10 text-cyan-400 border border-cyan-400/20">v2</span>
     </div>
-  </header>
-
-  <div class="stats">
-    <div class="stat-card" style="animation-delay:0.05s"><div class="stat-value">6</div><div class="stat-label">Endpoints</div></div>
-    <div class="stat-card" style="animation-delay:0.1s"><div class="stat-value">6h/72h</div><div class="stat-label">Cache TTL</div></div>
-    <div class="stat-card" style="animation-delay:0.15s"><div class="stat-value">D1</div><div class="stat-label">Database</div></div>
-    <div class="stat-card" style="animation-delay:0.2s"><div class="stat-value">~10ms</div><div class="stat-label">Cache Hit</div></div>
-    <div class="stat-card" style="animation-delay:0.25s"><div class="stat-value">BDT</div><div class="stat-label">Price Output</div></div>
+    <span class="flex items-center gap-1.5 font-mono text-xs text-emerald-400">
+      <span class="size-1.5 rounded-full bg-emerald-400 animate-pulse"></span>Live
+    </span>
   </div>
+</nav>
 
-  <section style="margin-bottom:40px">
-    <div class="section-title">Cache Controls</div>
-    <div class="cache-actions">
-      <button class="btn btn-ghost" onclick="cacheAction('prune')">🧹 Prune Expired</button>
-      <button class="btn btn-danger" onclick="cacheAction('clear')">🗑 Clear All Cache</button>
-    </div>
-    <div id="cache-result" style="color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:0.82rem;"></div>
-  </section>
-
-  <section id="endpoints" class="endpoints">
-    <div class="section-title">API Reference</div>
-    <div class="endpoint-grid">
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-get">GET</span>
-          <code class="endpoint-path">/api/phones</code>
-          <span class="endpoint-desc">All brands list · supports ?refresh=true</span>
-        </div>
-        <div class="endpoint-detail">
-          <div class="detail-label">Response</div>
-          <pre>{ "success": true, "data": [{ "link": "samsung-phones-9", "img": "", "name": "Samsung" }, ...], "cached": true, "timestamp": "..." }</pre>
-          <br/><div class="detail-label">Force fresh scrape</div>
-          <pre>GET /api/phones?refresh=true</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-get">GET</span>
-          <code class="endpoint-path">/api/latest</code>
-          <span class="endpoint-desc">Latest devices sidebar · supports ?refresh=true</span>
-        </div>
-        <div class="endpoint-detail">
-          <div class="detail-label">Response</div>
-          <pre>{ "success": true, "data": [{ "link": "vivo_x300_fe_5g-14491", "img": "https://fdn2.gsmarena.com/...", "name": "vivo X300 FE" }, ...] }</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-get">GET</span>
-          <code class="endpoint-path">/api/instores</code>
-          <span class="endpoint-desc">In stores now sidebar · supports ?refresh=true</span>
-        </div>
-        <div class="endpoint-detail">
-          <div class="detail-label">Response</div>
-          <pre>{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "img": "https://fdn2.gsmarena.com/...", "name": "vivo V70" }, ...] }</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-get">GET</span>
-          <code class="endpoint-path">/api/brands/<span class="param">:brand</span></code>
-          <span class="endpoint-desc">Phones for a brand · supports ?refresh=true</span>
-        </div>
-        <div class="endpoint-detail">
-          <div class="detail-label">Example · /api/brands/samsung</div>
-          <pre>{ "success": true, "data": [{ "link": "samsung_galaxy_s25-12765", "img": "https://...", "name": "Samsung Galaxy S25" }, ...] }</pre>
-          <br/><div class="detail-label">Brand slugs</div>
-          <pre>samsung · apple · xiaomi · oneplus · google · oppo · vivo · realme · huawei · nokia · rumored</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-get">GET</span>
-          <code class="endpoint-path">/api/phones/<span class="param">:slug</span></code>
-          <span class="endpoint-desc">Full specs + price · supports ?refresh=true</span>
-        </div>
-        <div class="endpoint-detail">
-          <div class="detail-label">Example · /api/phones/samsung_galaxy_s25-12765</div>
-          <pre>{
-  "success": true,
-  "data": {
-    "modelName": "Samsung Galaxy S25",
-    "slug": "samsung-galaxy-s25",
-    "imageUrl": "https://fdn2.gsmarena.com/...",
-    "price": { "unofficial_price": 98100, "official_price": 127530 },
-    "variants": [{ "rom": "128GB", "ram": "12GB" }],
-    "specifications": { "hl": { "displaysize": "6.2\"", ... }, ... }
-  }
-}</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-post">POST</span>
-          <code class="endpoint-path">/api/cache/prune</code>
-          <span class="endpoint-desc">Delete expired cache rows</span>
-        </div>
-        <div class="endpoint-detail">
-          <pre>{ "success": true, "data": { "deleted": 14 }, "timestamp": "..." }</pre>
-        </div>
-      </div>
-
-      <div class="endpoint-card" onclick="toggleCard(this)">
-        <div class="endpoint-head">
-          <span class="method-badge method-delete">DELETE</span>
-          <code class="endpoint-path">/api/cache</code>
-          <span class="endpoint-desc">Wipe ALL cache entries</span>
-        </div>
-        <div class="endpoint-detail">
-          <pre>{ "success": true, "data": { "message": "All cache cleared" }, "timestamp": "..." }</pre>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="try" class="try-section">
-    <div class="try-title">Try it live</div>
-    <div class="try-subtitle">Pick an endpoint or type a custom path — make a real request to this Worker</div>
-    <div class="try-row" style="margin-bottom:8px">
-      <select class="try-select" id="try-preset" onchange="applyPreset(this.value)" style="flex:none;min-width:220px">
-        <option value="">Quick-select endpoint…</option>
-        <option value="GET|/api/phones">GET /api/phones</option>
-        <option value="GET|/api/latest">GET /api/latest</option>
-        <option value="GET|/api/instores">GET /api/instores</option>
-        <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung-phones-9</option>
-        <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple-phones-48</option>
-        <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi-phones-80</option>
-        <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
-        <option value="POST|/api/cache/prune">POST /api/cache/prune</option>
-        <option value="DELETE|/api/cache">DELETE /api/cache</option>
-      </select>
-    </div>
-    <div class="try-row">
-      <select class="try-select" id="try-method">
-        <option value="GET">GET</option>
-        <option value="POST">POST</option>
-        <option value="DELETE">DELETE</option>
-      </select>
-      <input class="try-input" id="try-path" placeholder="/api/phones" value="/api/phones"/>
-      <button class="btn btn-primary" onclick="tryRequest()">Send →</button>
-    </div>
-    <div class="detail-label" style="margin-bottom:8px; display:flex; justify-content:space-between">
-      <span id="try-status"></span>
-    </div>
-    <div class="try-output-container">
-      <div class="output-box">
-        <div class="detail-label">JSON Response</div>
-        <button class="copy-btn" onclick="copyContent('try-response')">Copy</button>
-        <pre id="try-response">// Response will appear here</pre>
-      </div>
-      <div class="output-box">
-        <div class="detail-label">AI Content (Markdown)</div>
-        <button class="copy-btn" onclick="copyContent('ai-response')">Copy</button>
-        <pre id="ai-response" style="color:#d4d4d4">// AI-friendly summary here</pre>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-title">Infrastructure</div>
-    <div class="infra-grid">
-      <div class="infra-card"><div class="infra-icon">⚡</div><div class="infra-name">Cloudflare Workers</div><div class="infra-detail">Edge runtime · zero cold starts · 200+ PoPs worldwide</div></div>
-      <div class="infra-card"><div class="infra-icon">🗄</div><div class="infra-name">D1 Database</div><div class="infra-detail">SQLite at the edge · 6h/72h hybrid TTL · upsert on refresh</div></div>
-      <div class="infra-card"><div class="infra-icon">🔍</div><div class="infra-name">Cheerio Parser</div><div class="infra-detail">Bundled with Wrangler · specs, price, variants, highlights</div></div>
-      <div class="infra-card"><div class="infra-icon">💱</div><div class="infra-name">Price Engine</div><div class="infra-detail">EUR → BDT · configurable rate & markup via env vars</div></div>
-      <div class="infra-card"><div class="infra-icon">🔄</div><div class="infra-name">Force Refresh</div><div class="infra-detail">?refresh=true bypasses + overwrites cache on any endpoint</div></div>
-      <div class="infra-card"><div class="infra-icon">🕐</div><div class="infra-name">Scheduled Pruning</div><div class="infra-detail">Cron trigger auto-expires stale D1 rows daily</div></div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-brand"><span>GSM</span>-API · Edge Edition</div>
-    <div>Built by <strong>Huno</strong> · Cloudflare Workers + D1 + TypeScript</div>
-  </footer>
+<!-- HERO -->
+<div class="max-w-5xl mx-auto px-6 pt-16 pb-10">
+  <p class="font-mono text-xs tracking-widest uppercase text-cyan-400 mb-4">Cloudflare Workers + D1</p>
+  <h1 class="text-5xl font-extrabold tracking-tight leading-none mb-4">
+    Phone data API<br/><span class="text-zinc-500">at the edge</span>
+  </h1>
+  <p class="text-zinc-400 text-lg max-w-xl mb-8 leading-relaxed">D1 caching, BDT price conversion, memory variant parsing — deployed globally.</p>
+  <div class="flex gap-3 flex-wrap">
+    <a href="#try" class="px-5 py-2.5 rounded-lg bg-cyan-400 text-zinc-950 font-bold text-sm hover:bg-cyan-300 transition-colors">▶ Try it live</a>
+    <a href="#endpoints" class="px-5 py-2.5 rounded-lg border border-zinc-700 text-zinc-300 font-semibold text-sm hover:border-cyan-400 hover:text-cyan-400 transition-colors">Endpoints ↓</a>
+  </div>
 </div>
 
+<!-- STATS -->
+<div class="max-w-5xl mx-auto px-6 pb-12">
+  <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+    ${stats.map(([v, l]) => `
+    <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
+      <div class="text-2xl font-extrabold text-cyan-400 leading-none mb-1">${v}</div>
+      <div class="font-mono text-xs text-zinc-500 uppercase tracking-widest">${l}</div>
+    </div>`).join('')}
+  </div>
+</div>
+
+<!-- CACHE CONTROLS -->
+<div class="max-w-5xl mx-auto px-6 pb-12">
+  ${sectionLabel('Cache controls')}
+  <div class="flex gap-3 flex-wrap items-center">
+    <button onclick="cacheAction('stats')" class="px-4 py-2 rounded-lg border border-zinc-700 text-zinc-300 text-sm font-semibold hover:border-zinc-500 transition-colors">📊 Stats</button>
+    <button onclick="cacheAction('prune')" class="px-4 py-2 rounded-lg border border-zinc-700 text-zinc-300 text-sm font-semibold hover:border-zinc-500 transition-colors">🧹 Prune expired</button>
+    <button onclick="cacheAction('clear')" class="px-4 py-2 rounded-lg border border-red-900 text-red-400 text-sm font-semibold hover:border-red-500 transition-colors">🗑 Clear all</button>
+    <span id="cache-result" class="font-mono text-xs text-zinc-500"></span>
+  </div>
+</div>
+
+<!-- ENDPOINTS -->
+<div id="endpoints" class="max-w-5xl mx-auto px-6 pb-12">
+  ${sectionLabel('API Reference')}
+  <div class="flex flex-col gap-2">
+    ${endpoints.map((ep, i) => `
+    <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden">
+      <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
+        class="w-full flex items-center gap-3 px-5 py-4 text-left hover:bg-zinc-800/50 transition-colors">
+        ${badge(ep.method)}
+        <code class="font-mono text-sm text-zinc-100 flex-1">${pathHtml(ep.path)}</code>
+        <span class="font-mono text-zinc-500 text-xs hidden sm:block">${ep.desc}</span>
+        <span class="text-zinc-600 text-xs ml-1">▾</span>
+      </button>
+      <div id="ep-${i}" class="hidden border-t border-zinc-800 px-5 py-4 bg-zinc-950/50">
+        <p class="font-mono text-xs text-zinc-500 uppercase tracking-widest mb-2">Example response</p>
+        <pre class="font-mono text-xs text-sky-300 bg-zinc-900 border border-zinc-800 rounded-lg p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed">${ep.example}</pre>
+        <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
+          class="mt-3 font-mono text-xs px-3 py-1.5 rounded-md bg-cyan-400/10 border border-cyan-400/20 text-cyan-400 hover:bg-cyan-400/20 transition-colors">
+          Try this →
+        </button>
+      </div>
+    </div>`).join('')}
+  </div>
+</div>
+
+<!-- TRY IT -->
+<div id="try" class="max-w-5xl mx-auto px-6 pb-16">
+  ${sectionLabel('Try it live')}
+
+  <div class="flex gap-2 flex-wrap mb-3">
+    <select id="try-preset" onchange="applyPreset(this.value)"
+      class="font-mono bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-300 outline-none focus:border-cyan-400 transition-colors">
+      <option value="">Quick-select…</option>
+      <option value="GET|/api/phones">GET /api/phones</option>
+      <option value="GET|/api/latest">GET /api/latest</option>
+      <option value="GET|/api/instores">GET /api/instores</option>
+      <option value="GET|/api/cache/stats">GET /api/cache/stats</option>
+      <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
+      <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple</option>
+      <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi</option>
+      <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
+      <option value="POST|/api/cache/prune">POST /api/cache/prune</option>
+      <option value="DELETE|/api/cache">DELETE /api/cache</option>
+    </select>
+  </div>
+
+  <div class="flex gap-2 flex-wrap mb-4">
+    <select id="try-method"
+      class="font-mono bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-sm font-bold text-zinc-300 outline-none focus:border-cyan-400 transition-colors">
+      <option>GET</option><option>POST</option><option>DELETE</option>
+    </select>
+    <input id="try-path" value="/api/phones" placeholder="/api/phones"
+      class="font-mono flex-1 min-w-48 bg-zinc-900 border border-zinc-700 rounded-lg px-4 py-2 text-sm text-zinc-100 outline-none focus:border-cyan-400 transition-colors"/>
+    <button onclick="tryRequest()"
+      class="px-5 py-2 rounded-lg bg-cyan-400 text-zinc-950 font-bold text-sm hover:bg-cyan-300 transition-colors">Send →</button>
+  </div>
+
+  <div class="h-5 mb-3">
+    <span id="try-status" class="font-mono text-xs"></span>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <div class="flex items-center justify-between">
+        <span class="font-mono text-xs text-zinc-500 uppercase tracking-widest">JSON Response</span>
+        <button onclick="copyEl('try-response')" class="font-mono text-xs text-zinc-500 hover:text-cyan-400 px-2 py-1 rounded border border-zinc-800 hover:border-cyan-400/30 transition-colors">Copy</button>
+      </div>
+      <pre id="try-response" class="font-mono text-xs text-sky-300 bg-zinc-900 border border-zinc-800 rounded-xl p-4 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap">// Response will appear here</pre>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="flex items-center justify-between">
+        <span class="font-mono text-xs text-zinc-500 uppercase tracking-widest">Summary</span>
+        <button onclick="copyEl('ai-response')" class="font-mono text-xs text-zinc-500 hover:text-cyan-400 px-2 py-1 rounded border border-zinc-800 hover:border-cyan-400/30 transition-colors">Copy</button>
+      </div>
+      <pre id="ai-response" class="font-mono text-xs text-zinc-400 bg-zinc-900 border border-zinc-800 rounded-xl p-4 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap">// Summary will appear here</pre>
+    </div>
+  </div>
+</div>
+
+<!-- INFRA -->
+<div class="max-w-5xl mx-auto px-6 pb-16">
+  ${sectionLabel('Infrastructure')}
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+    ${infra.map(([icon, name, detail]) => `
+    <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex flex-col gap-2">
+      <span class="text-2xl">${icon}</span>
+      <span class="font-bold text-sm">${name}</span>
+      <span class="font-mono text-xs text-zinc-500 leading-relaxed">${detail}</span>
+    </div>`).join('')}
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="border-t border-zinc-800 max-w-5xl mx-auto px-6 py-8 flex justify-between items-center flex-wrap gap-4 text-zinc-500 text-sm mb-4">
+  <span class="font-extrabold text-zinc-100">GSM<span class="text-cyan-400">API</span> · Edge</span>
+  <span class="font-mono">Cloudflare Workers + D1 + TypeScript</span>
+</footer>
+
+<!-- TOAST -->
+<div id="toast" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none
+  bg-zinc-900 border-zinc-700 text-zinc-100 opacity-0 translate-y-4 transition-all duration-300"></div>
+
 <script>
-  function toggleCard(el) { el.classList.toggle('open'); }
+  function loadPreset(method, path) {
+    document.getElementById('try-method').value = method;
+    document.getElementById('try-path').value = path;
+    document.getElementById('try').scrollIntoView({ behavior: 'smooth' });
+    tryRequest();
+  }
 
   function applyPreset(val) {
     if (!val) return;
     const [method, path] = val.split('|');
     document.getElementById('try-method').value = method;
     document.getElementById('try-path').value = path;
-    document.getElementById('try-preset').value = val;
     tryRequest();
   }
 
-  function showToast(msg, type = 'ok') {
+  function showToast(msg, ok) {
     const t = document.getElementById('toast');
     t.textContent = msg;
-    t.className = 'toast show ' + type;
-    setTimeout(() => t.className = 'toast', 3000);
+    t.className = t.className
+      .replace(/border-\S+/, ok ? 'border-emerald-500/40' : 'border-red-500/40')
+      .replace(/text-\S+/, ok ? 'text-emerald-400'        : 'text-red-400');
+    t.style.cssText = 'opacity:1;transform:translateY(0)';
+    setTimeout(() => { t.style.cssText = 'opacity:0;transform:translateY(1rem)'; }, 3000);
   }
 
-  function copyContent(id) {
-    const el = document.getElementById(id);
-    navigator.clipboard.writeText(el.textContent).then(() => showToast('Copied to clipboard!', 'ok'));
+  function copyEl(id) {
+    navigator.clipboard.writeText(document.getElementById(id).textContent ?? '')
+      .then(() => showToast('Copied!', true))
+      .catch(() => showToast('Copy failed', false));
   }
 
-  function formatForAI(data) {
-    if (!data || !data.success || !data.data) return 'No data to summarize.';
+  function summarize(data) {
+    if (!data?.success || !data.data) return 'No data.';
     const d = data.data;
     if (Array.isArray(d)) {
-      return '### List Summary (' + d.length + ' items)\n' + d.map(i => '- **' + i.name + '**: ' + i.link).join('\n');
+      const rows = d.slice(0, 8).map(i => '• ' + (i.name ?? i.link)).join('\n');
+      return rows + (d.length > 8 ? '\n… and ' + (d.length - 8) + ' more' : '');
     }
-    let md = '## ' + (d.modelName || 'Device Details') + '\n';
-    if (d.price) md += '- **Price**: Official: BDT ' + d.price.official_price + ' | Unofficial: BDT ' + d.price.unofficial_price + '\n';
-    if (d.variants) md += '- **Variants**: ' + d.variants.map(v => v.rom + '/' + v.ram).join(', ') + '\n';
-    if (d.specifications) {
-      md += '\n### Key Specs\n';
-      const hl = d.specifications.hl || {};
-      for (const key in hl) {
-        md += '- **' + key + '**: ' + hl[key] + '\n';
-      }
-    }
-    md += '\n*Source: ' + (d.source || 'GSMArena') + '*';
-    return md;
+    if (d.phones) return summarize({ success: true, data: d.phones });
+    const lines = [];
+    if (d.modelName)  lines.push('Model    ' + d.modelName);
+    if (d.price)      lines.push('Price    BDT ' + d.price.unofficial_price + ' unofficial · ' + d.price.official_price + ' official');
+    if (d.variants)   lines.push('Storage  ' + d.variants.map(v => v.rom + '/' + v.ram).join(' · '));
+    const hl = d.specifications?.hl ?? {};
+    Object.entries(hl).slice(0, 6).forEach(([k, v]) => lines.push((k + '         ').slice(0, 9) + v));
+    if (d.total   !== undefined) lines.push('Total: ' + d.total + '  Live: ' + d.live + '  Expired: ' + d.expired);
+    if (d.deleted !== undefined) lines.push('Deleted: ' + d.deleted + ' expired rows');
+    if (d.message)               lines.push(d.message);
+    return lines.length ? lines.join('\n') : JSON.stringify(d, null, 2).slice(0, 400);
   }
 
   async function tryRequest() {
-    const method = document.getElementById('try-method').value;
-    const path = document.getElementById('try-path').value.trim() || '/api/phones';
-    const responseEl = document.getElementById('try-response');
-    const aiEl = document.getElementById('ai-response');
+    const method   = document.getElementById('try-method').value;
+    const pathVal  = document.getElementById('try-path').value.trim() || '/api/phones';
+    const respEl   = document.getElementById('try-response');
+    const aiEl     = document.getElementById('ai-response');
     const statusEl = document.getElementById('try-status');
-    responseEl.classList.add('loading');
-    aiEl.classList.add('loading');
-    responseEl.textContent = '// Loading…';
-    aiEl.textContent = '// Generating summary…';
+    respEl.textContent = '// Loading…';
+    aiEl.textContent   = '// Loading…';
     statusEl.textContent = '';
-    const url = window.location.origin + (path.startsWith('/') ? path : '/' + path);
     try {
-      const start = performance.now();
-      const res = await fetch(url, { method });
-      const elapsed = (performance.now() - start).toFixed(0);
+      const t0  = performance.now();
+      const res = await fetch(window.location.origin + (pathVal.startsWith('/') ? pathVal : '/' + pathVal), { method });
+      const ms  = (performance.now() - t0).toFixed(0);
       const data = await res.json();
-      statusEl.innerHTML = '<span class="' + (res.ok ? 'status-ok' : 'status-err') + '">HTTP ' + res.status + '</span> · ' + elapsed + 'ms';
-      responseEl.textContent = JSON.stringify(data, null, 2);
-      aiEl.textContent = formatForAI(data);
+      statusEl.innerHTML = (res.ok
+        ? '<span class="text-emerald-400">HTTP ' + res.status + '</span>'
+        : '<span class="text-red-400">HTTP '    + res.status + '</span>')
+        + ' · ' + ms + 'ms';
+      respEl.textContent = JSON.stringify(data, null, 2);
+      aiEl.textContent   = summarize(data);
     } catch (e) {
-      statusEl.innerHTML = '<span class="status-err">Network Error</span>';
-      responseEl.textContent = '// ' + (e.message || 'Unknown error');
-      aiEl.textContent = '// Error occurred';
-    } finally {
-      responseEl.classList.remove('loading');
-      aiEl.classList.remove('loading');
+      statusEl.innerHTML = '<span class="text-red-400">Network error</span>';
+      respEl.textContent = '// ' + (e instanceof Error ? e.message : String(e));
+      aiEl.textContent   = '// Error';
     }
   }
 
@@ -593,26 +406,30 @@ function getDashboardHTML(): string {
     const resultEl = document.getElementById('cache-result');
     resultEl.textContent = 'Working…';
     try {
-      const res = await fetch(
-        type === 'prune' ? '/api/cache/prune' : '/api/cache',
-        { method: type === 'prune' ? 'POST' : 'DELETE' }
-      );
+      const cfg = {
+        prune: { url: '/api/cache/prune', method: 'POST'   },
+        clear: { url: '/api/cache',       method: 'DELETE' },
+        stats: { url: '/api/cache/stats', method: 'GET'    },
+      }[type];
+      const res  = await fetch(cfg.url, { method: cfg.method });
       const data = await res.json();
-      const msg = type === 'prune'
-        ? 'Pruned ' + data.data.deleted + ' expired entries'
-        : data.data.message;
+      let msg = '';
+      if (type === 'prune') msg = 'Pruned ' + data.data.deleted + ' rows';
+      else if (type === 'stats') msg = 'Total: ' + data.data.total + '  Live: ' + data.data.live + '  Expired: ' + data.data.expired;
+      else msg = data.data.message ?? 'Done';
       resultEl.textContent = '✓ ' + msg;
-      showToast(msg, 'ok');
+      showToast(msg, true);
     } catch (e) {
-      resultEl.textContent = '✗ ' + e.message;
-      showToast(e.message, 'err');
+      const msg = e instanceof Error ? e.message : String(e);
+      resultEl.textContent = '✗ ' + msg;
+      showToast(msg, false);
     }
   }
 
   document.getElementById('try-path').addEventListener('keydown', e => {
     if (e.key === 'Enter') tryRequest();
   });
-</script>
+<\/script>
 </body>
 </html>`;
 }
