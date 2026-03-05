@@ -106,7 +106,7 @@ init_modules_watch_stub();
 // src/index.ts
 init_checked_fetch();
 init_modules_watch_stub();
-import builtCss from "./4597995c5a71f0a6794f56d4c861b16360775106-styles.built.css";
+import builtCss from "./0000f80cdcce09e4913ec95c038e086fb5646888-styles.built.css";
 
 // src/lib/router.ts
 init_checked_fetch();
@@ -15957,27 +15957,33 @@ function getDashboardHTML() {
 </nav>
 
 <!-- HERO -->
-<div class="max-w-5xl mx-auto px-6 pt-24 pb-16">
-  <div class="space-y-4">
-    <h1 class="text-[80px] md:text-[120px] font-black tracking-tighter leading-[0.8] uppercase flex flex-col">
-      <span class="text-zinc-900 dark:text-white drop-shadow-[0_0_30px_rgba(0,0,0,0.05)] dark:drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]">GSM</span>
-      <span class="flex items-center gap-6">
-        <span class="text-cyan-500 drop-shadow-[0_0_40px_rgba(34,211,238,0.2)] dark:drop-shadow-[0_0_40px_rgba(34,211,238,0.4)]">API</span>
-        <span class="text-zinc-300 dark:text-zinc-700 tracking-normal text-4xl md:text-6xl italic -mt-2">V2</span>
-      </span>
-    </h1>
-    <p class="text-zinc-500 dark:text-zinc-500 font-mono text-sm max-w-lg leading-relaxed pt-4">
-      High-performance phone data API. D1 caching, auto BDT price conversion, memory variant parsing \u2014 deployed globally at the edge.
-    </p>
-    <div class="flex gap-4 pt-8">
-      <a href="#try" class="px-8 py-3 rounded-md bg-cyan-500 text-white dark:text-zinc-950 font-black text-xs uppercase tracking-widest hover:bg-cyan-600 dark:hover:bg-cyan-400 transition-all flex items-center gap-2 group shadow-lg shadow-cyan-500/20">
-        <svg class="w-3 h-3 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 
-        Try it live
-      </a>
-      <a href="#endpoints" class="px-8 py-3 rounded-md border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 font-bold text-xs uppercase tracking-widest hover:border-zinc-400 dark:hover:border-zinc-600 transition-all bg-white/50 dark:bg-transparent">
-        Endpoints \u2193
-      </a>
-    </div>
+<div class="max-w-5xl mx-auto px-6 pt-32 pb-24 text-center">
+  <div class="relative inline-block mb-6">
+    <div class="absolute inset-0 bg-cyan-500/20 blur-2xl rounded-full"></div>
+    <span class="relative font-mono text-[10px] font-black uppercase tracking-[0.3em] px-4 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-500">
+      v2.0 \xB7 Edge Optimized
+    </span>
+  </div>
+  
+  <h1 class="text-[60px] md:text-[100px] lg:text-[130px] font-black tracking-[-0.05em] leading-[0.8] uppercase mb-8">
+    <span class="text-zinc-900 dark:text-white inline-block hover:scale-[1.02] transition-transform duration-500 drop-shadow-sm">GSM</span>
+    <span class="text-cyan-500 inline-block hover:scale-[1.02] transition-transform duration-500 drop-shadow-[0_0_30px_rgba(34,211,238,0.3)]">API</span>
+    <span class="text-zinc-300 dark:text-zinc-800 italic text-4xl md:text-6xl lg:text-7xl ml-2">V2</span>
+  </h1>
+  
+  <p class="text-zinc-500 dark:text-zinc-400 font-mono text-sm max-w-2xl mx-auto leading-relaxed mb-12">
+    The ultimate high-performance phone database API. 
+    <span class="block mt-1 opacity-60">Global D1 caching \xB7 Real-time BDT conversion \xB7 Cheerio-powered edge parsing</span>
+  </p>
+  
+  <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+    <a href="#try" class="w-full sm:w-auto px-10 py-4 rounded-xl bg-cyan-500 text-white dark:text-zinc-950 font-black text-xs uppercase tracking-widest hover:bg-cyan-400 hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-3 shadow-[0_20px_40px_-15px_rgba(34,211,238,0.5)]">
+      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 
+      Launch Live Test
+    </a>
+    <a href="#endpoints" class="w-full sm:w-auto px-10 py-4 rounded-xl border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 font-bold text-xs uppercase tracking-widest hover:bg-zinc-50 dark:hover:bg-zinc-900 hover:border-zinc-300 dark:hover:border-zinc-700 transition-all">
+      API Reference
+    </a>
   </div>
 </div>
 
@@ -16133,7 +16139,7 @@ function getDashboardHTML() {
 </div>
 
 <!-- FOOTER -->
-<footer class="border-t border-zinc-200 dark:border-zinc-800 max-w-5xl mx-auto px-6 py-12 flex justify-between items-center flex-wrap gap-6 text-zinc-400 dark:text-zinc-600 text-[10px] font-bold uppercase tracking-widest mb-10">
+<footer class="border-t border-zinc-200 dark:border-zinc-800 max-w-5xl mx-auto px-6 py-12 flex justify-between items-center flex-wrap gap-6 text-zinc-400 dark:text-zinc-600 text-[12px] font-bold uppercase mb-10">
   <span class="font-black text-zinc-900 dark:text-zinc-400">GSM<span class="text-cyan-500">API</span> \xB7 Edge Runtime</span>
   <span class="font-mono">Cloudflare Workers \xB7 D1 \xB7 Cheerio</span>
 </footer>
@@ -16255,8 +16261,7 @@ function getDashboardHTML() {
       origin + '/api/brands/samsung-phones-9',
       origin + '/api/phones/:slug',
       origin + '/api/cache/stats'
-    ].join('
-');
+    ].join('\\n');
     navigator.clipboard.writeText(urls)
       .then(() => showToast('All API URLs copied!', true))
       .catch(() => showToast('Failed to copy', false));
