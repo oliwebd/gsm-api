@@ -227,6 +227,10 @@ function getDashboardHTML(): string {
         class="w-full flex items-center gap-3 px-5 py-4 text-left hover:bg-zinc-800/50 transition-colors">
         ${badge(ep.method)}
         <code class="font-mono text-sm text-zinc-100 flex-1">${pathHtml(ep.path)}</code>
+        <button onclick="event.stopPropagation(); copyUrl('${ep.path}')" 
+          class="font-mono text-[10px] text-zinc-500 hover:text-cyan-400 px-1.5 py-0.5 rounded border border-zinc-800 hover:border-cyan-400/30 transition-colors">
+          Copy
+        </button>
         <span class="font-mono text-zinc-500 text-xs hidden sm:block">${ep.desc}</span>
         <span class="text-zinc-600 text-xs ml-1">▾</span>
       </button>
@@ -340,7 +344,14 @@ function getDashboardHTML(): string {
 
   function copyEl(id) {
     navigator.clipboard.writeText(document.getElementById(id).textContent ?? '')
-      .then(() => showToast('Copied!', true))
+      .then(() => showToast('Copied content!', true))
+      .catch(() => showToast('Copy failed', false));
+  }
+
+  function copyUrl(path) {
+    const url = window.location.origin + (path.startsWith('/') ? path : '/' + path);
+    navigator.clipboard.writeText(url)
+      .then(() => showToast('Copied URL!', true))
       .catch(() => showToast('Copy failed', false));
   }
 
