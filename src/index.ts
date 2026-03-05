@@ -49,9 +49,14 @@ export default {
       const brandMatch = pathname.match(/^\/api\/brands\/([^/]+)$/);
       if (brandMatch && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
-        const pages = Math.max(1, parseInt(url.searchParams.get('pages') ?? '1', 10));
+        const pagesStr = url.searchParams.get('pages') || url.searchParams.get('page') || '1';
+        // Handle "1-3" or just "3"
+        const pages = pagesStr.includes('-')
+          ? parseInt(pagesStr.split('-')[1], 10)
+          : parseInt(pagesStr, 10);
+        const depth = Math.max(1, isNaN(pages) ? 1 : pages);
         const brand = decodeURIComponent(brandMatch[1]);
-        const data = await parseBrand(env, brand, forceRefresh, pages);
+        const data = await parseBrand(env, brand, forceRefresh, depth);
         return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
