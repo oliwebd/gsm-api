@@ -162,9 +162,9 @@ function getDashboardHTML(): string {
   const sectionLabel = (text: string) =>
     `<div class="mb-12">
       <div class="flex items-center gap-3 mb-4">
-        <div class="h-px flex-1 bg-zinc-800"></div>
-        <p class="font-mono text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-bold">${text}</p>
-        <div class="h-px flex-1 bg-zinc-800"></div>
+        <div class="h-px flex-1 bg-zinc-800 dark:bg-zinc-800 bg-zinc-200"></div>
+        <p class="font-mono text-[10px] tracking-[0.3em] uppercase text-zinc-400 dark:text-zinc-600 font-bold">${text}</p>
+        <div class="h-px flex-1 bg-zinc-800 dark:bg-zinc-800 bg-zinc-200"></div>
       </div>
     </div>`;
 
@@ -178,48 +178,62 @@ function getDashboardHTML(): string {
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>${builtCss}</style>
 </head>
-<body class="bg-[#050505] text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 overflow-x-hidden">
+<body class="bg-white dark:bg-[#050505] text-zinc-900 dark:text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 overflow-x-hidden transition-colors duration-300">
+
+<script>
+  (function() {
+    const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    if (theme === 'dark') document.documentElement.classList.add('dark');
+  })();
+</script>
 
 <!-- GRID BACKGROUND -->
 <div class="fixed inset-0 -z-10 pointer-events-none">
   <!-- The Grid -->
-  <div class="absolute inset-0 bg-[linear-gradient(to_right,#111111_1px,transparent_1px),linear-gradient(to_bottom,#111111_1px,transparent_1px)] bg-[size:4.5rem_4.5rem]"></div>
-  <!-- Top Glow -->
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.1),transparent_60%)]"></div>
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#f0f0f0_1px,transparent_1px),linear-gradient(to_bottom,#f0f0f0_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#111111_1px,transparent_1px),linear-gradient(to_bottom,#111111_1px,transparent_1px)] bg-[size:4.5rem_4.5rem]"></div>
+  <!-- Glows -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.05),transparent_60%)] dark:bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.1),transparent_60%)]"></div>
+  <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.03),transparent_70%)] dark:bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.05),transparent_70%)] blur-[100px]"></div>
 </div>
 
 <!-- NAV -->
-<nav class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-sm">
+<nav class="sticky top-0 z-50 border-b border-zinc-200 dark:border-zinc-800 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-sm transition-colors">
   <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
     <div class="flex items-center gap-3">
-      <span class="text-xl font-extrabold tracking-tight">GSM<span class="text-cyan-400">API</span></span>
-      <span class="font-mono text-xs px-2 py-0.5 rounded-full bg-cyan-400/10 text-cyan-400 border border-cyan-400/20">v2</span>
+      <span class="text-xl font-extrabold tracking-tight text-zinc-900 dark:text-white">GSM<span class="text-cyan-500">API</span></span>
+      <span class="font-mono text-xs px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-500 border border-cyan-500/20">v2</span>
     </div>
-    <span class="flex items-center gap-1.5 font-mono text-xs text-emerald-400">
-      <span class="size-1.5 rounded-full bg-emerald-400 animate-pulse"></span>Live
-    </span>
+    <div class="flex items-center gap-6">
+      <button onclick="toggleTheme()" class="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors text-zinc-500 dark:text-zinc-400" title="Toggle Theme">
+        <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 9H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707M17.657 17.657l-.707-.707M6.343 6.343l-.707-.707M12 5a7 7 0 100 14 7 7 0 000-14z"/></svg>
+        <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+      </button>
+      <span class="flex items-center gap-1.5 font-mono text-xs text-emerald-500">
+        <span class="size-1.5 rounded-full bg-emerald-500 animate-pulse"></span>Live
+      </span>
+    </div>
   </div>
 </nav>
 
 <!-- HERO -->
 <div class="max-w-5xl mx-auto px-6 pt-24 pb-16">
   <div class="space-y-4">
-    <h1 class="text-[120px] font-black tracking-tighter leading-[0.8] uppercase flex flex-col">
-      <span class="text-white drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]">GSM</span>
+    <h1 class="text-[80px] md:text-[120px] font-black tracking-tighter leading-[0.8] uppercase flex flex-col">
+      <span class="text-zinc-900 dark:text-white drop-shadow-[0_0_30px_rgba(0,0,0,0.05)] dark:drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]">GSM</span>
       <span class="flex items-center gap-6">
-        <span class="text-cyan-400 drop-shadow-[0_0_40px_rgba(34,211,238,0.4)]">API</span>
-        <span class="text-zinc-700 tracking-normal text-6xl italic -mt-2">V2</span>
+        <span class="text-cyan-500 drop-shadow-[0_0_40px_rgba(34,211,238,0.2)] dark:drop-shadow-[0_0_40px_rgba(34,211,238,0.4)]">API</span>
+        <span class="text-zinc-300 dark:text-zinc-700 tracking-normal text-4xl md:text-6xl italic -mt-2">V2</span>
       </span>
     </h1>
-    <p class="text-zinc-500 font-mono text-sm max-w-lg leading-relaxed pt-4">
+    <p class="text-zinc-500 dark:text-zinc-500 font-mono text-sm max-w-lg leading-relaxed pt-4">
       High-performance phone data API. D1 caching, auto BDT price conversion, memory variant parsing — deployed globally at the edge.
     </p>
     <div class="flex gap-4 pt-8">
-      <a href="#try" class="px-8 py-3 rounded-md bg-cyan-400 text-zinc-950 font-black text-xs uppercase tracking-widest hover:bg-cyan-300 transition-all flex items-center gap-2 group">
+      <a href="#try" class="px-8 py-3 rounded-md bg-cyan-500 text-white dark:text-zinc-950 font-black text-xs uppercase tracking-widest hover:bg-cyan-600 dark:hover:bg-cyan-400 transition-all flex items-center gap-2 group shadow-lg shadow-cyan-500/20">
         <svg class="w-3 h-3 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 
         Try it live
       </a>
-      <a href="#endpoints" class="px-8 py-3 rounded-md border border-zinc-800 text-zinc-300 font-bold text-xs uppercase tracking-widest hover:border-zinc-600 transition-all">
+      <a href="#endpoints" class="px-8 py-3 rounded-md border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 font-bold text-xs uppercase tracking-widest hover:border-zinc-400 dark:hover:border-zinc-600 transition-all bg-white/50 dark:bg-transparent">
         Endpoints ↓
       </a>
     </div>
@@ -230,9 +244,9 @@ function getDashboardHTML(): string {
 <div class="max-w-5xl mx-auto px-6 pb-20">
   <div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
     ${stats.map(([v, l]) => `
-    <div class="bg-zinc-900/20 border border-white/5 rounded-xl p-6 backdrop-blur-sm group hover:border-cyan-400/30 transition-all">
-      <div class="text-3xl font-black text-cyan-400 tracking-tighter mb-1">${v}</div>
-      <div class="font-mono text-[9px] text-zinc-600 uppercase tracking-[0.2em] font-bold group-hover:text-zinc-400 transition-colors">${l}</div>
+    <div class="bg-white/50 dark:bg-zinc-900/20 border border-zinc-200 dark:border-white/5 rounded-xl p-6 backdrop-blur-sm group hover:border-cyan-500/30 transition-all shadow-sm">
+      <div class="text-3xl font-black text-cyan-600 dark:text-cyan-400 tracking-tighter mb-1">${v}</div>
+      <div class="font-mono text-[9px] text-zinc-400 dark:text-zinc-600 uppercase tracking-[0.2em] font-bold group-hover:text-zinc-600 dark:group-hover:text-zinc-400 transition-colors">${l}</div>
     </div>`).join('')}
   </div>
 </div>
@@ -240,26 +254,26 @@ function getDashboardHTML(): string {
 <!-- CACHE CONTROLS -->
 <div class="max-w-5xl mx-auto px-6 pb-20">
   <div class="flex gap-4 items-center">
-    <button onclick="cacheAction('prune')" class="px-6 py-2 rounded-md bg-zinc-900/50 border border-zinc-800 text-zinc-300 text-[10px] font-bold uppercase tracking-widest hover:bg-zinc-800 transition-all flex items-center gap-2">
-      <span class="text-orange-400">✓</span> Prune Expired
+    <button onclick="cacheAction('prune')" class="px-6 py-2 rounded-md bg-white dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 text-[10px] font-bold uppercase tracking-widest hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all flex items-center gap-2 shadow-sm">
+      <span class="text-orange-500 dark:text-orange-400">✓</span> Prune Expired
     </button>
-    <button onclick="cacheAction('clear')" class="px-6 py-2 rounded-md bg-red-900/10 border border-red-900/30 text-red-500 text-[10px] font-bold uppercase tracking-widest hover:bg-red-900/20 transition-all flex items-center gap-2">
+    <button onclick="cacheAction('clear')" class="px-6 py-2 rounded-md bg-red-50 dark:bg-red-900/10 border border-red-100 dark:border-red-900/30 text-red-600 dark:text-red-500 text-[10px] font-bold uppercase tracking-widest hover:bg-red-100 dark:hover:bg-red-900/20 transition-all flex items-center gap-2 shadow-sm">
       <span class="text-red-600">🗑</span> Clear All Cache
     </button>
-    <span id="cache-result" class="font-mono text-[10px] text-zinc-600 ml-4 font-bold uppercase tracking-widest"></span>
+    <span id="cache-result" class="font-mono text-[10px] text-zinc-400 dark:text-zinc-600 ml-4 font-bold uppercase tracking-widest"></span>
   </div>
 </div>
 
 <!-- ENDPOINTS -->
 <div id="endpoints" class="max-w-5xl mx-auto px-6 pb-24">
-  <div class="flex items-center justify-between mb-10 pb-4 border-b border-white/5">
+  <div class="flex items-center justify-between mb-10 pb-4 border-b border-zinc-200 dark:border-white/5">
     <div class="space-y-1">
-      <p class="font-mono text-[10px] tracking-[0.4em] uppercase text-cyan-400/60 font-black">Endpoints</p>
-      <h2 class="text-2xl font-black tracking-tight text-white uppercase">API Reference</h2>
+      <p class="font-mono text-[10px] tracking-[0.4em] uppercase text-cyan-600 dark:text-cyan-400/60 font-black">Endpoints</p>
+      <h2 class="text-2xl font-black tracking-tight text-zinc-900 dark:text-white uppercase">API Reference</h2>
     </div>
-    <button onclick="copyAllUrls()" class="group relative px-6 py-2.5 rounded-full bg-zinc-900 border border-white/10 overflow-hidden transition-all hover:border-cyan-400/50 shadow-2xl">
-      <div class="absolute inset-0 bg-gradient-to-tr from-cyan-400/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-      <span class="relative font-mono text-[10px] font-black text-zinc-400 group-hover:text-cyan-400 uppercase tracking-widest flex items-center gap-2">
+    <button onclick="copyAllUrls()" class="group relative px-6 py-2.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 overflow-hidden transition-all hover:border-cyan-500/50 shadow-sm hover:shadow-cyan-500/10">
+      <div class="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+      <span class="relative font-mono text-[10px] font-black text-zinc-500 dark:text-zinc-400 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 uppercase tracking-widest flex items-center gap-2">
         <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
         Copy All URLs
       </span>
@@ -268,45 +282,45 @@ function getDashboardHTML(): string {
   
   <div class="space-y-2">
     ${endpoints.map((ep, i) => `
-    <div class="group relative bg-[#080808] border border-white/5 rounded-2xl overflow-hidden transition-all hover:bg-[#0a0a0a] hover:border-white/10 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)]">
+    <div class="group relative bg-[#fcfcfc] dark:bg-[#080808] border border-zinc-200 dark:border-white/5 rounded-2xl overflow-hidden transition-all hover:bg-white dark:hover:bg-[#0a0a0a] hover:border-zinc-300 dark:hover:border-white/10 shadow-sm hover:shadow-xl hover:shadow-black/5 dark:hover:shadow-black/50">
       <!-- Glow Ornament -->
-      <div class="absolute -left-10 -top-10 w-40 h-40 bg-cyan-400/5 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity"></div>
+      <div class="absolute -left-10 -top-10 w-40 h-40 bg-cyan-500/5 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity"></div>
       
       <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
-        class="w-full flex items-center gap-4 px-6 py-5 text-left relative z-10">
-        <div class="shrink-0">${badge(ep.method)}</div>
+        class="w-full flex items-center gap-4 px-6 py-5 text-left relative z-10 transition-colors">
+        <div class="shrink-0 transition-transform group-hover:scale-105">${badge(ep.method)}</div>
         <div class="flex-1 min-w-0">
-          <code class="block font-mono text-sm text-zinc-100 tracking-tight mb-0.5 group-hover:text-cyan-400 transition-colors uppercase font-bold">${pathHtml(ep.path)}</code>
-          <p class="font-mono text-[9px] text-zinc-600 uppercase tracking-[0.1em] font-black opacity-60">
+          <code class="block font-mono text-sm text-zinc-800 dark:text-zinc-100 tracking-tight mb-0.5 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors uppercase font-bold">${pathHtml(ep.path)}</code>
+          <p class="font-mono text-[9px] text-zinc-400 dark:text-zinc-600 uppercase tracking-[0.1em] font-black opacity-60">
             ${ep.desc.includes('supports') ? ep.desc : ep.desc + ' · supports ?refresh=true'}
           </p>
         </div>
-        <div class="text-zinc-800 group-hover:text-zinc-500 transition-colors">
+        <div class="text-zinc-300 dark:text-zinc-800 group-hover:text-zinc-500 transition-colors">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
         </div>
       </button>
 
-      <div id="ep-${i}" class="hidden border-t border-white/5 bg-[#050505]/80">
+      <div id="ep-${i}" class="hidden border-t border-zinc-100 dark:border-white/5 bg-zinc-50/50 dark:bg-[#050505]/80">
         <div class="p-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
-                <div class="w-1 h-3 bg-cyan-400 rounded-full"></div>
-                <h4 class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest font-black">Data Structure</h4>
+                <div class="w-1 h-3 bg-cyan-500 rounded-full"></div>
+                <h4 class="font-mono text-[10px] text-zinc-500 dark:text-zinc-500 uppercase tracking-widest font-black">Data Structure</h4>
               </div>
-              <div class="bg-black/50 border border-white/5 rounded-xl p-6 relative">
-                 <pre class="font-mono text-[11px] text-sky-400/90 leading-relaxed overflow-x-auto whitespace-pre selection:bg-cyan-500/30">${ep.example}</pre>
-                 <button onclick="copyRaw('${ep.example.replace(/\n/g, '\\n')}')" class="absolute top-4 right-4 p-2 rounded-md bg-white/5 hover:bg-white/10 text-zinc-500 hover:text-white transition-colors">
+              <div class="bg-white dark:bg-black/50 border border-zinc-200 dark:border-white/5 rounded-xl p-6 relative shadow-inner">
+                 <pre class="font-mono text-[11px] text-sky-600 dark:text-sky-400/90 leading-relaxed overflow-x-auto whitespace-pre selection:bg-cyan-500/30">${ep.example}</pre>
+                 <button onclick="copyRaw('${ep.example.replace(/\n/g, '\\n')}')" class="absolute top-4 right-4 p-2 rounded-md bg-zinc-100 dark:bg-white/5 hover:bg-zinc-200 dark:hover:bg-white/10 text-zinc-500 hover:text-zinc-900 dark:hover:text-white transition-colors">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3"/></svg>
                  </button>
               </div>
             </div>
             <div class="lg:col-span-5 flex flex-col justify-end items-end gap-6 text-right">
-              <p class="font-mono text-[10px] text-zinc-600 leading-relaxed max-w-xs">
+              <p class="font-mono text-[10px] text-zinc-400 dark:text-zinc-600 leading-relaxed max-w-xs uppercase font-bold tracking-wider">
                 Run a direct test against this endpoint using prefilled data from our edge nodes.
               </p>
               <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
-                class="group flex items-center gap-3 px-8 py-3 rounded-full bg-cyan-400 text-zinc-950 font-black text-[10px] uppercase tracking-[2px] transition-all hover:scale-[1.02] hover:shadow-[0_10px_30px_-5px_rgba(34,211,238,0.4)]">
+                class="group flex items-center gap-3 px-8 py-3 rounded-full bg-cyan-500 text-white dark:text-zinc-950 font-black text-[10px] uppercase tracking-[2px] transition-all hover:scale-[1.02] hover:shadow-[0_10px_30px_-5px_rgba(34,211,238,0.4)]">
                 Launch Live Test 
                 <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
               </button>
@@ -324,7 +338,7 @@ function getDashboardHTML(): string {
 
   <div class="flex gap-2 flex-wrap mb-3">
     <select id="try-preset" onchange="applyPreset(this.value)"
-      class="font-mono bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-300 outline-none focus:border-cyan-400 transition-colors">
+      class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
       <option value="GET|/api/phones">GET /api/phones</option>
       <option value="GET|/api/latest">GET /api/latest</option>
@@ -341,46 +355,46 @@ function getDashboardHTML(): string {
 
   <div class="flex gap-2 flex-wrap mb-4">
     <select id="try-method"
-      class="font-mono bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-sm font-bold text-zinc-300 outline-none focus:border-cyan-400 transition-colors">
+      class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm font-bold text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option>GET</option><option>POST</option><option>DELETE</option>
     </select>
     <input id="try-path" value="/api/phones" placeholder="/api/phones"
-      class="font-mono flex-1 min-w-48 bg-zinc-900 border border-zinc-700 rounded-lg px-4 py-2 text-sm text-zinc-100 outline-none focus:border-cyan-400 transition-colors"/>
+      class="font-mono flex-1 min-w-48 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-4 py-2 text-sm text-zinc-900 dark:text-zinc-100 outline-none focus:border-cyan-500 transition-colors shadow-sm placeholder:text-zinc-300"/>
     <button onclick="tryRequest()"
-      class="px-5 py-2 rounded-lg bg-cyan-400 text-zinc-950 font-bold text-sm hover:bg-cyan-300 transition-colors">Send →</button>
+      class="px-8 py-2 rounded-lg bg-cyan-500 text-white dark:text-zinc-950 font-black text-sm hover:bg-cyan-600 dark:hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20">Send →</button>
   </div>
 
   <div class="h-5 mb-3">
-    <span id="try-status" class="font-mono text-xs text-emerald-400 hidden"></span>
-    <span id="try-status-err" class="font-mono text-xs text-red-400 hidden"></span>
+    <span id="try-status" class="font-mono text-xs text-emerald-600 dark:text-emerald-400 hidden font-bold"></span>
+    <span id="try-status-err" class="font-mono text-xs text-red-600 dark:text-red-400 hidden font-bold"></span>
   </div>
 
     <div class="flex flex-col gap-2">
       <div class="flex items-center justify-between">
-        <span class="font-mono text-xs text-zinc-500 uppercase tracking-widest">JSON Response</span>
-        <button onclick="copyEl('try-response')" class="font-mono text-xs text-zinc-500 hover:text-cyan-400 px-2 py-1 rounded border border-zinc-800 hover:border-cyan-400/30 transition-colors">Copy</button>
+        <span class="font-mono text-[9px] text-zinc-400 dark:text-zinc-600 uppercase tracking-widest font-black">JSON Response</span>
+        <button onclick="copyEl('try-response')" class="font-mono text-[10px] text-zinc-400 dark:text-zinc-600 hover:text-cyan-600 dark:hover:text-cyan-400 px-3 py-1 rounded bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 transition-colors shadow-sm uppercase font-bold tracking-tighter">Copy JSON</button>
       </div>
-      <pre id="try-response" class="font-mono text-xs text-sky-300 bg-zinc-900 border border-zinc-800 rounded-xl p-4 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap">// Response will appear here</pre>
+      <pre id="try-response" class="font-mono text-xs text-sky-700 dark:text-sky-300 bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-900 rounded-xl p-6 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap shadow-inner selection:bg-cyan-500/20">// Response will appear here</pre>
     </div>
 </div>
 
 <!-- INFRA -->
-<div class="max-w-5xl mx-auto px-6 pb-16">
+<div class="max-w-5xl mx-auto px-6 pb-24">
   ${sectionLabel('Infrastructure')}
-  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
     ${infra.map(([icon, name, detail]) => `
-    <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 flex flex-col gap-2">
-      <span class="text-2xl">${icon}</span>
-      <span class="font-bold text-sm">${name}</span>
-      <span class="font-mono text-xs text-zinc-500 leading-relaxed">${detail}</span>
+    <div class="bg-white/50 dark:bg-zinc-900/40 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6 flex flex-col gap-3 backdrop-blur-sm group hover:border-zinc-300 dark:hover:border-zinc-600 transition-all shadow-sm">
+      <span class="text-3xl transition-transform group-hover:scale-110 duration-500">${icon}</span>
+      <span class="font-black text-xs uppercase tracking-widest text-zinc-900 dark:text-white">${name}</span>
+      <span class="font-mono text-[10px] text-zinc-400 dark:text-zinc-600 leading-relaxed font-bold">${detail}</span>
     </div>`).join('')}
   </div>
 </div>
 
 <!-- FOOTER -->
-<footer class="border-t border-zinc-800 max-w-5xl mx-auto px-6 py-8 flex justify-between items-center flex-wrap gap-4 text-zinc-500 text-sm mb-4">
-  <span class="font-extrabold text-zinc-100">GSM<span class="text-cyan-400">API</span> · Edge</span>
-  <span class="font-mono">Cloudflare Workers + D1 + TypeScript</span>
+<footer class="border-t border-zinc-200 dark:border-zinc-800 max-w-5xl mx-auto px-6 py-12 flex justify-between items-center flex-wrap gap-6 text-zinc-400 dark:text-zinc-600 text-[10px] font-bold uppercase tracking-widest mb-10">
+  <span class="font-black text-zinc-900 dark:text-zinc-400">GSM<span class="text-cyan-500">API</span> · Edge Runtime</span>
+  <span class="font-mono">Cloudflare Workers · D1 · Cheerio</span>
 </footer>
 
 <!-- TOAST -->
@@ -437,70 +451,68 @@ function getDashboardHTML(): string {
       .catch(() => showToast('Copy failed', false));
   }
 
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
 
-  function setStatus(ok, text) {
-    const okEl  = document.getElementById('try-status');
-    const errEl = document.getElementById('try-status-err');
-    if (ok) {
-      okEl.textContent  = text;
-      errEl.textContent = '';
-      okEl.classList.remove('hidden');
+    function loadPreset(method, path) {
+      document.getElementById('try-method').value = method;
+      document.getElementById('try-path').value = path;
+      tryRequest();
+    }
+
+    function applyPreset(v) {
+      if (!v) return;
+      const [m, p] = v.split('|');
+      document.getElementById('try-method').value = m;
+      document.getElementById('try-path').value = p;
+    }
+
+    async function tryRequest() {
+      const m = document.getElementById('try-method').value;
+      const p = document.getElementById('try-path').value;
+      const resEl = document.getElementById('try-response');
+      const stEl = document.getElementById('try-status');
+      const errEl = document.getElementById('try-status-err');
+
+      resEl.textContent = '// Loading from edge...';
+      stEl.classList.add('hidden');
       errEl.classList.add('hidden');
-    } else {
-      errEl.textContent = text;
-      okEl.textContent  = '';
-      errEl.classList.remove('hidden');
-      okEl.classList.add('hidden');
-    }
-  }
 
-  async function tryRequest() {
-    const method  = document.getElementById('try-method').value;
-    const pathVal = document.getElementById('try-path').value.trim() || '/api/phones';
-    const respEl  = document.getElementById('try-response');
-    respEl.textContent = '// Loading…';
-    setStatus(true, '');
-    try {
-      const t0  = performance.now();
-      const res = await fetch(window.location.origin + (pathVal.startsWith('/') ? pathVal : '/' + pathVal), { method });
-      const ms  = (performance.now() - t0).toFixed(0);
-      const data = await res.json();
-      setStatus(res.ok, 'HTTP ' + res.status + ' · ' + ms + 'ms');
-      respEl.textContent = JSON.stringify(data, null, 2);
-    } catch (e) {
-      setStatus(false, 'Network error: ' + (e instanceof Error ? e.message : String(e)));
-      respEl.textContent = '// fetch failed';
-    }
-  }
+      const start = Date.now();
+      try {
+        const response = await fetch(p, { method: m });
+        const latency = Date.now() - start;
+        const data = await response.json();
 
-  async function cacheAction(type) {
-    const resultEl = document.getElementById('cache-result');
-    resultEl.textContent = 'Working…';
-    try {
-      const cfg = {
-        prune: { url: '/api/cache/prune', method: 'POST'   },
-        clear: { url: '/api/cache',       method: 'DELETE' },
-        stats: { url: '/api/cache/stats', method: 'GET'    },
-      }[type];
-      const res  = await fetch(cfg.url, { method: cfg.method });
-      const data = await res.json();
-      let msg = '';
-      if (type === 'prune') msg = 'Pruned ' + data.data.deleted + ' rows';
-      else if (type === 'stats') msg = 'Total: ' + data.data.total + '  Live: ' + data.data.live + '  Expired: ' + data.data.expired;
-      else msg = data.data.message ?? 'Done';
-      resultEl.textContent = '✓ ' + msg;
-      showToast(msg, true);
-    } catch (e) {
-      const msg = e instanceof Error ? e.message : String(e);
-      resultEl.textContent = '✗ ' + msg;
-      showToast(msg, false);
-    }
-  }
+        resEl.textContent = JSON.stringify(data, null, 2);
+        stEl.textContent = 'HTTP ' + response.status + ' · ' + latency + 'ms';
+        stEl.classList.remove('hidden');
 
-  document.getElementById('try-path').addEventListener('keydown', e => {
-    if (e.key === 'Enter') tryRequest();
-  });
-<\/script>
+        if (!response.ok) {
+          errEl.textContent = 'Error: ' + (data.error || 'Request failed');
+          errEl.classList.remove('hidden');
+        }
+      } catch (err) {
+        resEl.textContent = '// Error: ' + err.message;
+        errEl.textContent = 'Connection failed';
+        errEl.classList.remove('hidden');
+      }
+    }
+
+    async function cacheAction(type) {
+      const el = document.getElementById('cache-result');
+      el.textContent = '...ing';
+      try {
+        let url = '/api/cache';
+        let method = 'DELETE';
+        if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
+      }, 2000);
+    }
+  </script>
 </body>
-</html>`;
+</html>\`;
 }
