@@ -223,23 +223,33 @@ function getDashboardHTML(): string {
     <p class="font-mono text-xs tracking-widest uppercase text-zinc-500">API Reference</p>
     <button onclick="copyAllUrls()" class="font-mono text-[10px] text-cyan-400/70 hover:text-cyan-400 px-2.5 py-1 rounded border border-cyan-400/20 hover:border-cyan-400/40 transition-colors bg-cyan-400/5">Copy all API Reference</button>
   </div>
-  <div class="flex flex-col gap-2">
+  <div class="space-y-3">
     ${endpoints.map((ep, i) => `
-    <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden">
+    <div class="group bg-zinc-900/40 border border-zinc-800/60 rounded-xl overflow-hidden hover:border-cyan-400/30 transition-all duration-300">
       <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
-        class="w-full flex items-center gap-3 px-5 py-4 text-left hover:bg-zinc-800/50 transition-colors">
-        ${badge(ep.method)}
-        <code class="font-mono text-sm text-zinc-100 flex-1">${pathHtml(ep.path)}</code>
-        <span class="font-mono text-zinc-500 text-xs hidden sm:block">${ep.desc}</span>
-        <span class="text-zinc-600 text-xs ml-1">▾</span>
+        class="w-full flex items-center gap-4 px-5 py-5 text-left transition-colors">
+        <div class="shrink-0">${badge(ep.method)}</div>
+        <div class="flex-1 min-w-0">
+          <code class="block font-mono text-sm text-zinc-100 mb-0.5 truncate">${pathHtml(ep.path)}</code>
+          <span class="block font-mono text-[10px] text-zinc-500 uppercase tracking-tight">${ep.desc}</span>
+        </div>
+        <div class="text-zinc-600 group-hover:text-cyan-400/50 transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
       </button>
-      <div id="ep-${i}" class="hidden border-t border-zinc-800 px-5 py-4 bg-zinc-950/50">
-        <p class="font-mono text-xs text-zinc-500 uppercase tracking-widest mb-2">Example response</p>
-        <pre class="font-mono text-xs text-sky-300 bg-zinc-900 border border-zinc-800 rounded-lg p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed">${ep.example}</pre>
-        <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
-          class="mt-3 font-mono text-xs px-3 py-1.5 rounded-md bg-cyan-400/10 border border-cyan-400/20 text-cyan-400 hover:bg-cyan-400/20 transition-colors">
-          Try this →
-        </button>
+      <div id="ep-${i}" class="hidden border-t border-zinc-800/50 bg-zinc-950/30">
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Example JSON Response</span>
+            <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
+              class="font-mono text-[10px] text-cyan-400 hover:text-cyan-300 transition-colors">
+              Try this endpoint →
+            </button>
+          </div>
+          <div class="relative group/pre">
+            <pre class="font-mono text-[11px] text-sky-300 bg-zinc-950 border border-zinc-800/80 rounded-lg p-5 overflow-x-auto whitespace-pre leading-relaxed scrollbar-thin scrollbar-thumb-zinc-800">${ep.example}</pre>
+          </div>
+        </div>
       </div>
     </div>`).join('')}
   </div>
