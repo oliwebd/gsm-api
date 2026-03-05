@@ -510,6 +510,49 @@ function getDashboardHTML(): string {
         let url = '/api/cache';
         let method = 'DELETE';
         if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
+        if (type === 'prune') { url = '/api/cache/prune'; method = 'POST'; }
+
+        const res = await fetch(url, { method });
+        const data = await res.json();
+        el.textContent = JSON.stringify(data.data || data);
+        toast('Action completed');
+      } catch (e) {
+        el.textContent = 'Error: ' + e.message;
+      }
+    }
+
+    function copyEl(id) {
+      const txt = document.getElementById(id).textContent;
+      navigator.clipboard.writeText(txt);
+      toast('JSON Copied');
+    }
+
+    function copyRaw(txt) {
+      navigator.clipboard.writeText(txt);
+      toast('Copied to clipboard');
+    }
+
+    function copyAllUrls() {
+      const urls = [
+        'https://gsm-api.oliwebd.workers.dev/api/phones',
+        'https://gsm-api.oliwebd.workers.dev/api/latest',
+        'https://gsm-api.oliwebd.workers.dev/api/instores',
+        'https://gsm-api.oliwebd.workers.dev/api/brands/:brand',
+        'https://gsm-api.oliwebd.workers.dev/api/phones/:slug',
+        'https://gsm-api.oliwebd.workers.dev/api/cache/stats'
+      ].join('\\n');
+      navigator.clipboard.writeText(urls);
+      toast('All API URLs Copied');
+    }
+
+    function toast(msg) {
+      const t = document.getElementById('toast-ok');
+      t.textContent = msg;
+      t.style.opacity = '1';
+      t.style.transform = 'translateY(0)';
+      setTimeout(() => {
+        t.style.opacity = '0';
+        t.style.transform = 'translateY(1rem)';
       }, 2000);
     }
   </script>
