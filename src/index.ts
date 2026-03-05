@@ -398,25 +398,18 @@ function getDashboardHTML(): string {
 </footer>
 
 <!-- TOAST -->
-<div id="toast-ok"  class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-emerald-500/40 text-emerald-400 opacity-0 transition-all duration-300" style="transform:translateY(1rem)"></div>
-<div id="toast-err" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-red-500/40 text-red-400 opacity-0 transition-all duration-300" style="transform:translateY(1rem)"></div>
+<div id="toast-ok"  class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-emerald-500/40 text-emerald-400 opacity-0 transition-all duration-300 shadow-2xl" style="transform:translateY(1rem)"></div>
+<div id="toast-err" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-red-500/40 text-red-400 opacity-0 transition-all duration-300 shadow-2xl" style="transform:translateY(1rem)"></div>
 
 <script>
-  function loadPreset(method, path) {
-    document.getElementById('try-method').value = method;
-    document.getElementById('try-path').value = path;
-    document.getElementById('try').scrollIntoView({ behavior: 'smooth' });
-    tryRequest();
+  // THEME ENGINE
+  function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.classList.toggle('dark');
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
   }
 
-  function applyPreset(val) {
-    if (!val) return;
-    const [method, path] = val.split('|');
-    document.getElementById('try-method').value = method;
-    document.getElementById('try-path').value = path;
-    tryRequest();
-  }
-
+  // NOTIFICATIONS
   function showToast(msg, ok) {
     const t = document.getElementById(ok ? 'toast-ok' : 'toast-err');
     const other = document.getElementById(ok ? 'toast-err' : 'toast-ok');
@@ -428,134 +421,110 @@ function getDashboardHTML(): string {
     setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateY(1rem)'; }, 3000);
   }
 
+  // DASHBOARD ACTIONS
+  async function cacheAction(type) {
+    const el = document.getElementById('cache-result');
+    el.textContent = 'Processing...';
+    try {
+      let url = '/api/cache';
+      let method = 'DELETE';
+      if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
+      if (type === 'prune') { url = '/api/cache/prune'; method = 'POST'; }
+
+      const res = await fetch(url, { method });
+      const data = await res.json();
+      el.textContent = JSON.stringify(data.data || data);
+      showToast('Cache ' + type + ' successful', true);
+    } catch (e) {
+      el.textContent = 'Error: ' + e.message;
+      showToast('Cache operation failed', false);
+    }
+  }
+
+  function loadPreset(method, path) {
+    document.getElementById('try-method').value = method;
+    document.getElementById('try-path').value = path;
+    document.getElementById('try').scrollIntoView({ behavior: 'smooth' });
+    tryRequest();
+  }
+
+  function applyPreset(v) {
+    if (!v) return;
+    const [m, p] = v.split('|');
+    document.getElementById('try-method').value = m;
+    document.getElementById('try-path').value = p;
+    tryRequest();
+  }
+
+  async function tryRequest() {
+    const m = document.getElementById('try-method').value;
+    const p = document.getElementById('try-path').value;
+    const resEl = document.getElementById('try-response');
+    const stEl = document.getElementById('try-status');
+    const errEl = document.getElementById('try-status-err');
+
+    resEl.textContent = '// Fetching data from edge...';
+    stEl.classList.add('hidden');
+    errEl.classList.add('hidden');
+
+    const start = Date.now();
+    try {
+      const response = await fetch(p, { method: m });
+      const latency = Date.now() - start;
+      const data = await response.json();
+
+      resEl.textContent = JSON.stringify(data, null, 2);
+      stEl.textContent = 'HTTP ' + response.status + ' · ' + latency + 'ms';
+      stEl.classList.remove('hidden');
+
+      if (!response.ok) {
+        errEl.textContent = 'Error: ' + (data.error || 'Request failed');
+        errEl.classList.remove('hidden');
+        showToast('Request failed: ' + response.status, false);
+      } else {
+        showToast('Success: ' + latency + 'ms', true);
+      }
+    } catch (err) {
+      resEl.textContent = '// Error: ' + err.message;
+      errEl.textContent = 'Connection failed';
+      errEl.classList.remove('hidden');
+      showToast('Network error', false);
+    }
+  }
+
   function copyEl(id) {
-    navigator.clipboard.writeText(document.getElementById(id).textContent ?? '')
-      .then(() => showToast('Copied content!', true))
-      .catch(() => showToast('Copy failed', false));
+    const txt = document.getElementById(id).textContent;
+    navigator.clipboard.writeText(txt)
+      .then(() => showToast('Content copied!', true))
+      .catch(() => showToast('Failed to copy', false));
+  }
+
+  function copyRaw(txt) {
+    navigator.clipboard.writeText(txt)
+      .then(() => showToast('Copied to clipboard', true))
+      .catch(() => showToast('Failed to copy', false));
   }
 
   function copyAllUrls() {
     const origin = window.location.origin;
-    const paths = [
-      '/api/phones',
-      '/api/latest',
-      '/api/instores',
-      '/api/brands/samsung-phones-9',
-      '/api/phones/samsung_galaxy_s25-13610',
-      '/api/cache/stats',
-      '/api/cache/prune'
-    ];
-    const urls = paths.map(p => origin + p).join('\\n');
+    const urls = [
+      origin + '/api/phones',
+      origin + '/api/latest',
+      origin + '/api/instores',
+      origin + '/api/brands/samsung-phones-9',
+      origin + '/api/phones/:slug',
+      origin + '/api/cache/stats'
+    ].join('\n');
     navigator.clipboard.writeText(urls)
-      .then(() => showToast('Copied all URLs!', true))
-      .catch(() => showToast('Copy failed', false));
+      .then(() => showToast('All API URLs copied!', true))
+      .catch(() => showToast('Failed to copy', false));
   }
 
-  <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const isDark = html.classList.toggle('dark');
-      localStorage.setItem('theme', isDark ? 'dark' : 'light');
-    }
-
-    function loadPreset(method, path) {
-      document.getElementById('try-method').value = method;
-      document.getElementById('try-path').value = path;
-      tryRequest();
-    }
-
-    function applyPreset(v) {
-      if (!v) return;
-      const [m, p] = v.split('|');
-      document.getElementById('try-method').value = m;
-      document.getElementById('try-path').value = p;
-    }
-
-    async function tryRequest() {
-      const m = document.getElementById('try-method').value;
-      const p = document.getElementById('try-path').value;
-      const resEl = document.getElementById('try-response');
-      const stEl = document.getElementById('try-status');
-      const errEl = document.getElementById('try-status-err');
-
-      resEl.textContent = '// Loading from edge...';
-      stEl.classList.add('hidden');
-      errEl.classList.add('hidden');
-
-      const start = Date.now();
-      try {
-        const response = await fetch(p, { method: m });
-        const latency = Date.now() - start;
-        const data = await response.json();
-
-        resEl.textContent = JSON.stringify(data, null, 2);
-        stEl.textContent = 'HTTP ' + response.status + ' · ' + latency + 'ms';
-        stEl.classList.remove('hidden');
-
-        if (!response.ok) {
-          errEl.textContent = 'Error: ' + (data.error || 'Request failed');
-          errEl.classList.remove('hidden');
-        }
-      } catch (err) {
-        resEl.textContent = '// Error: ' + err.message;
-        errEl.textContent = 'Connection failed';
-        errEl.classList.remove('hidden');
-      }
-    }
-
-    async function cacheAction(type) {
-      const el = document.getElementById('cache-result');
-      el.textContent = '...ing';
-      try {
-        let url = '/api/cache';
-        let method = 'DELETE';
-        if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
-        if (type === 'prune') { url = '/api/cache/prune'; method = 'POST'; }
-
-        const res = await fetch(url, { method });
-        const data = await res.json();
-        el.textContent = JSON.stringify(data.data || data);
-        toast('Action completed');
-      } catch (e) {
-        el.textContent = 'Error: ' + e.message;
-      }
-    }
-
-    function copyEl(id) {
-      const txt = document.getElementById(id).textContent;
-      navigator.clipboard.writeText(txt);
-      toast('JSON Copied');
-    }
-
-    function copyRaw(txt) {
-      navigator.clipboard.writeText(txt);
-      toast('Copied to clipboard');
-    }
-
-    function copyAllUrls() {
-      const urls = [
-        'https://gsm-api.oliwebd.workers.dev/api/phones',
-        'https://gsm-api.oliwebd.workers.dev/api/latest',
-        'https://gsm-api.oliwebd.workers.dev/api/instores',
-        'https://gsm-api.oliwebd.workers.dev/api/brands/:brand',
-        'https://gsm-api.oliwebd.workers.dev/api/phones/:slug',
-        'https://gsm-api.oliwebd.workers.dev/api/cache/stats'
-      ].join('\\n');
-      navigator.clipboard.writeText(urls);
-      toast('All API URLs Copied');
-    }
-
-    function toast(msg) {
-      const t = document.getElementById('toast-ok');
-      t.textContent = msg;
-      t.style.opacity = '1';
-      t.style.transform = 'translateY(0)';
-      setTimeout(() => {
-        t.style.opacity = '0';
-        t.style.transform = 'translateY(1rem)';
-      }, 2000);
-    }
-  </script>
+  // Enter key support for try-path
+  document.getElementById('try-path')?.addEventListener('keydown', e => {
+    if (e.key === 'Enter') tryRequest();
+  });
+</script>
 </body>
-</html>\`;
+</html>`;
 }
