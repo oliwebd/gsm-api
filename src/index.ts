@@ -279,8 +279,8 @@ function getDashboardHTML(): string {
     <button onclick="copyAllUrls()" class="group relative px-6 py-2.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 overflow-hidden transition-all hover:border-cyan-500/50 shadow-sm hover:shadow-cyan-500/10">
       <div class="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
       <span class="relative font-mono text-[10px] font-black text-zinc-500 dark:text-zinc-400 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 uppercase tracking-widest flex items-center gap-2">
-        <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-        Copy All URLs
+        <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+        Copy API Reference
       </span>
     </button>
   </div>
@@ -407,6 +407,8 @@ function getDashboardHTML(): string {
 <div id="toast-err" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-red-500/40 text-red-400 opacity-0 transition-all duration-300 shadow-2xl" style="transform:translateY(1rem)"></div>
 
 <script>
+  const RAW_ENDPOINTS = ${JSON.stringify(endpoints)};
+
   // THEME ENGINE
   function toggleTheme() {
     const html = document.documentElement;
@@ -512,16 +514,17 @@ function getDashboardHTML(): string {
 
   function copyAllUrls() {
     const origin = window.location.origin;
-    const urls = [
-      origin + '/api/phones',
-      origin + '/api/latest',
-      origin + '/api/instores',
-      origin + '/api/brands/samsung-phones-9',
-      origin + '/api/phones/:slug',
-      origin + '/api/cache/stats'
-    ].join('\\n');
-    navigator.clipboard.writeText(urls)
-      .then(() => showToast('All API URLs copied!', true))
+    let fullText = "GSM-API v2.0 - API Reference\\\\n\\\\n";
+    
+    RAW_ENDPOINTS.forEach(ep => {
+      fullText += '[' + ep.method + '] ' + origin + ep.path + '\\\\n';
+      fullText += 'Description: ' + ep.desc + '\\\\n';
+      fullText += 'Example Response:\\\\n' + ep.example + '\\\\n';
+      fullText += '----------------------------------------\\\\n\\\\n';
+    });
+
+    navigator.clipboard.writeText(fullText.trim())
+      .then(() => showToast('API Reference copied!', true))
       .catch(() => showToast('Failed to copy', false));
   }
 
