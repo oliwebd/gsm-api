@@ -2,9 +2,10 @@
 
 export interface Env {
   DB: D1Database;
-  EXCHANGE_RATE: string;
-  PRICE_MARKUP: string;
-  CACHE_TTL_SECONDS: string;
+  EXCHANGE_RATE: string;     // e.g., "110"
+  PRICE_MARKUP: string;      // e.g., "0.3" for 30%
+  CACHE_TTL_SECONDS: string; // e.g., "259200" for 3 days
+  ADMIN_KEY: string;         // Secret key for cache deletion endpoints
 }
 
 export interface PhoneData {

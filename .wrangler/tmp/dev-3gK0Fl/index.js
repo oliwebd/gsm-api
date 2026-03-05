@@ -32,7 +32,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// .wrangler/tmp/bundle-HB7qDq/checked-fetch.js
+// .wrangler/tmp/bundle-BcntCq/checked-fetch.js
 function checkURL(request, init) {
   const url = request instanceof URL ? request : new URL(
     (typeof request === "string" ? new Request(request, init) : request).url
@@ -50,7 +50,7 @@ function checkURL(request, init) {
 }
 var urls;
 var init_checked_fetch = __esm({
-  ".wrangler/tmp/bundle-HB7qDq/checked-fetch.js"() {
+  ".wrangler/tmp/bundle-BcntCq/checked-fetch.js"() {
     "use strict";
     urls = /* @__PURE__ */ new Set();
     __name(checkURL, "checkURL");
@@ -95,11 +95,11 @@ var require_boolbase = __commonJS({
   }
 });
 
-// .wrangler/tmp/bundle-HB7qDq/middleware-loader.entry.ts
+// .wrangler/tmp/bundle-BcntCq/middleware-loader.entry.ts
 init_checked_fetch();
 init_modules_watch_stub();
 
-// .wrangler/tmp/bundle-HB7qDq/middleware-insertion-facade.js
+// .wrangler/tmp/bundle-BcntCq/middleware-insertion-facade.js
 init_checked_fetch();
 init_modules_watch_stub();
 
@@ -116,16 +116,16 @@ var json = /* @__PURE__ */ __name((data2, status = 200) => new Response(JSON.str
   headers: {
     "Content-Type": "application/json",
     "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Methods": "GET, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type"
+    "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
+    "Access-Control-Allow-Headers": "*"
   }
 }), "json");
 var corsHeaders = /* @__PURE__ */ __name(() => new Response(null, {
   status: 204,
   headers: {
     "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Methods": "GET, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type"
+    "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
+    "Access-Control-Allow-Headers": "*"
   }
 }), "corsHeaders");
 
@@ -15849,10 +15849,16 @@ var src_default = {
         });
       }
       if (pathname === "/api/cache/prune" && request.method === "POST") {
+        if (url.searchParams.get("key") !== env.ADMIN_KEY) {
+          return json({ success: false, error: "Unauthorized: Invalid or missing admin key", timestamp: (/* @__PURE__ */ new Date()).toISOString() }, 401);
+        }
         const deleted = await pruneExpiredCache(env.DB);
         return json({ success: true, data: { deleted }, timestamp: (/* @__PURE__ */ new Date()).toISOString() });
       }
       if (pathname === "/api/cache" && request.method === "DELETE") {
+        if (url.searchParams.get("key") !== env.ADMIN_KEY) {
+          return json({ success: false, error: "Unauthorized: Invalid or missing admin key", timestamp: (/* @__PURE__ */ new Date()).toISOString() }, 401);
+        }
         await env.DB.prepare("DELETE FROM cache").run();
         return json({ success: true, data: { message: "All cache cleared" }, timestamp: (/* @__PURE__ */ new Date()).toISOString() });
       }
@@ -15883,8 +15889,8 @@ function getDashboardHTML() {
     { method: "GET", path: "/api/brands/:brand", desc: "Brand phones \xB7 ?pages=1\u20133", example: 'Slugs: samsung-phones-9 \xB7 apple-phones-48 \xB7 xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
     { method: "GET", path: "/api/phones/:slug", desc: "Full specs + price \xB7 ?refresh=true", example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
     { method: "GET", path: "/api/cache/stats", desc: "Cache row counts", example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
-    { method: "POST", path: "/api/cache/prune", desc: "Delete expired rows", example: '{ "success": true, "data": { "deleted": 14 } }' },
-    { method: "DELETE", path: "/api/cache", desc: "Wipe ALL cache entries", example: '{ "success": true, "data": { "message": "All cache cleared" } }' }
+    { method: "POST", path: "/api/cache/prune", desc: "Delete expired rows \xB7 requires ?key=", example: '{ "success": true, "data": { "deleted": 14 } }' },
+    { method: "DELETE", path: "/api/cache", desc: "Wipe ALL cache entries \xB7 requires ?key=", example: '{ "success": true, "data": { "message": "All cache cleared" } }' }
   ];
   const infra = [
     ['<svg class="w-6 h-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>', "Cloudflare Workers", "Edge runtime \xB7 zero cold starts \xB7 200+ PoPs"],
@@ -16171,18 +16177,31 @@ function getDashboardHTML() {
 
   // DASHBOARD ACTIONS
   async function cacheAction(type) {
+    let keyStr = '';
+    if (type === 'prune' || type === 'clear') {
+      const key = prompt('Admin Key required for this action:');
+      if (key === null) return; // cancelled
+      keyStr = '?key=' + encodeURIComponent(key);
+    }
+
     const el = document.getElementById('cache-result');
     el.textContent = 'Processing...';
     try {
-      let url = '/api/cache';
+      let url = '/api/cache' + keyStr;
       let method = 'DELETE';
       if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
-      if (type === 'prune') { url = '/api/cache/prune'; method = 'POST'; }
+      if (type === 'prune') { url = '/api/cache/prune' + keyStr; method = 'POST'; }
 
       const res = await fetch(url, { method });
       const data = await res.json();
-      el.textContent = JSON.stringify(data.data || data);
-      showToast('Cache ' + type + ' successful', true);
+      el.textContent = JSON.stringify(data.data || data.error || data);
+      
+      if (res.ok && data.success) {
+        showToast('Cache ' + type + ' successful', true);
+      } else {
+        showToast(data.error || 'Operation failed', false);
+      }
+      
     } catch (e) {
       el.textContent = 'Error: ' + e.message;
       showToast('Cache operation failed', false);
@@ -16324,7 +16343,7 @@ var jsonError = /* @__PURE__ */ __name(async (request, env, _ctx, middlewareCtx)
 }, "jsonError");
 var middleware_miniflare3_json_error_default = jsonError;
 
-// .wrangler/tmp/bundle-HB7qDq/middleware-insertion-facade.js
+// .wrangler/tmp/bundle-BcntCq/middleware-insertion-facade.js
 var __INTERNAL_WRANGLER_MIDDLEWARE__ = [
   middleware_ensure_req_body_drained_default,
   middleware_miniflare3_json_error_default
@@ -16358,7 +16377,7 @@ function __facade_invoke__(request, env, ctx, dispatch, finalMiddleware) {
 }
 __name(__facade_invoke__, "__facade_invoke__");
 
-// .wrangler/tmp/bundle-HB7qDq/middleware-loader.entry.ts
+// .wrangler/tmp/bundle-BcntCq/middleware-loader.entry.ts
 var __Facade_ScheduledController__ = class ___Facade_ScheduledController__ {
   constructor(scheduledTime, cron, noRetry) {
     this.scheduledTime = scheduledTime;

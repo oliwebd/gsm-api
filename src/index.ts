@@ -84,12 +84,18 @@ export default {
 
       // ── POST /api/cache/prune ──────────────────────────────────────────────
       if (pathname === '/api/cache/prune' && request.method === 'POST') {
+        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
+          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
+        }
         const deleted = await pruneExpiredCache(env.DB);
         return json<ApiResponse<{ deleted: number }>>({ success: true, data: { deleted }, timestamp: new Date().toISOString() });
       }
 
       // ── DELETE /api/cache ──────────────────────────────────────────────────
       if (pathname === '/api/cache' && request.method === 'DELETE') {
+        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
+          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
+        }
         await env.DB.prepare('DELETE FROM cache').run();
         return json<ApiResponse<{ message: string }>>({ success: true, data: { message: 'All cache cleared' }, timestamp: new Date().toISOString() });
       }
@@ -131,8 +137,8 @@ function getDashboardHTML(): string {
     { method: 'GET', path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3', example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
     { method: 'GET', path: '/api/phones/:slug', desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
     { method: 'GET', path: '/api/cache/stats', desc: 'Cache row counts', example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
-    { method: 'POST', path: '/api/cache/prune', desc: 'Delete expired rows', example: '{ "success": true, "data": { "deleted": 14 } }' },
-    { method: 'DELETE', path: '/api/cache', desc: 'Wipe ALL cache entries', example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
+    { method: 'POST', path: '/api/cache/prune', desc: 'Delete expired rows · requires ?key=', example: '{ "success": true, "data": { "deleted": 14 } }' },
+    { method: 'DELETE', path: '/api/cache', desc: 'Wipe ALL cache entries · requires ?key=', example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
   ];
 
   const infra: [string, string, string][] = [
@@ -430,18 +436,31 @@ function getDashboardHTML(): string {
 
   // DASHBOARD ACTIONS
   async function cacheAction(type) {
+    let keyStr = '';
+    if (type === 'prune' || type === 'clear') {
+      const key = prompt('Admin Key required for this action:');
+      if (key === null) return; // cancelled
+      keyStr = '?key=' + encodeURIComponent(key);
+    }
+
     const el = document.getElementById('cache-result');
     el.textContent = 'Processing...';
     try {
-      let url = '/api/cache';
+      let url = '/api/cache' + keyStr;
       let method = 'DELETE';
       if (type === 'stats') { url = '/api/cache/stats'; method = 'GET'; }
-      if (type === 'prune') { url = '/api/cache/prune'; method = 'POST'; }
+      if (type === 'prune') { url = '/api/cache/prune' + keyStr; method = 'POST'; }
 
       const res = await fetch(url, { method });
       const data = await res.json();
-      el.textContent = JSON.stringify(data.data || data);
-      showToast('Cache ' + type + ' successful', true);
+      el.textContent = JSON.stringify(data.data || data.error || data);
+      
+      if (res.ok && data.success) {
+        showToast('Cache ' + type + ' successful', true);
+      } else {
+        showToast(data.error || 'Operation failed', false);
+      }
+      
     } catch (e) {
       el.textContent = 'Error: ' + e.message;
       showToast('Cache operation failed', false);
