@@ -317,8 +317,8 @@ function getDashboardHTML(): string {
 </footer>
 
 <!-- TOAST -->
-<div id="toast" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none
-  bg-zinc-900 border-zinc-700 text-zinc-100 opacity-0 translate-y-4 transition-all duration-300"></div>
+<div id="toast-ok"  class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-emerald-500/40 text-emerald-400 opacity-0 transition-all duration-300" style="transform:translateY(1rem)"></div>
+<div id="toast-err" class="fixed bottom-6 right-6 z-50 font-mono px-4 py-3 rounded-xl border text-sm pointer-events-none bg-zinc-900 border-red-500/40 text-red-400 opacity-0 transition-all duration-300" style="transform:translateY(1rem)"></div>
 
 <script>
   function loadPreset(method, path) {
@@ -337,13 +337,14 @@ function getDashboardHTML(): string {
   }
 
   function showToast(msg, ok) {
-    const t = document.getElementById('toast');
+    const t = document.getElementById(ok ? 'toast-ok' : 'toast-err');
+    const other = document.getElementById(ok ? 'toast-err' : 'toast-ok');
+    other.style.opacity = '0';
+    other.style.transform = 'translateY(1rem)';
     t.textContent = msg;
-    t.className = t.className
-      .replace(/border-\S+/, ok ? 'border-emerald-500/40' : 'border-red-500/40')
-      .replace(/text-\S+/, ok ? 'text-emerald-400'        : 'text-red-400');
-    t.style.cssText = 'opacity:1;transform:translateY(0)';
-    setTimeout(() => { t.style.cssText = 'opacity:0;transform:translateY(1rem)'; }, 3000);
+    t.style.opacity = '1';
+    t.style.transform = 'translateY(0)';
+    setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateY(1rem)'; }, 3000);
   }
 
   function copyEl(id) {
