@@ -172,7 +172,14 @@ function getDashboardHTML(): string {
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>${builtCss}</style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased">
+<body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30">
+
+<!-- PREMIUM BACKGROUND -->
+<div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_-20%,rgba(34,211,238,0.08),transparent_70%)]"></div>
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+  <div class="absolute inset-0 bg-zinc-950/20 backdrop-blur-[100px]"></div>
+</div>
 
 <!-- NAV -->
 <nav class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-sm">
