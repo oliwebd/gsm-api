@@ -175,10 +175,16 @@ function getDashboardHTML(): string {
 <body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30">
 
 <!-- PREMIUM BACKGROUND -->
-<div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
-  <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_-20%,rgba(34,211,238,0.08),transparent_70%)]"></div>
-  <div class="absolute inset-0 bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
-  <div class="absolute inset-0 bg-zinc-950/20 backdrop-blur-[100px]"></div>
+<div class="fixed inset-0 -z-10 bg-[#030303] overflow-hidden pointer-events-none">
+  <!-- Primary Glow -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-[radial-gradient(ellipse_at_center,rgba(34,211,238,0.15),transparent_70%)] blur-[120px]"></div>
+  <!-- Secondary Accents -->
+  <div class="absolute top-1/4 -left-1/4 w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.1),transparent_70%)] blur-[100px]"></div>
+  <div class="absolute bottom-1/4 -right-1/4 w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(34,211,238,0.1),transparent_70%)] blur-[100px]"></div>
+  <!-- Modern Grid -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_at_top,white,transparent_80%)]"></div>
+  <!-- Grain Overlay -->
+  <div class="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
 </div>
 
 <!-- NAV -->
