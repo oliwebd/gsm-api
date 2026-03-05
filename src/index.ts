@@ -219,7 +219,10 @@ function getDashboardHTML(): string {
 
 <!-- ENDPOINTS -->
 <div id="endpoints" class="max-w-5xl mx-auto px-6 pb-12">
-  ${sectionLabel('API Reference')}
+  <div class="flex items-center justify-between mb-4 pb-3 border-b border-zinc-800">
+    <p class="font-mono text-xs tracking-widest uppercase text-zinc-500">API Reference</p>
+    <button onclick="copyAllUrls()" class="font-mono text-[10px] text-cyan-400/70 hover:text-cyan-400 px-2.5 py-1 rounded border border-cyan-400/20 hover:border-cyan-400/40 transition-colors bg-cyan-400/5">Copy all URLs</button>
+  </div>
   <div class="flex flex-col gap-2">
     ${endpoints.map((ep, i) => `
     <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden">
@@ -352,6 +355,18 @@ function getDashboardHTML(): string {
     const url = window.location.origin + (path.startsWith('/') ? path : '/' + path);
     navigator.clipboard.writeText(url)
       .then(() => showToast('Copied URL!', true))
+      .catch(() => showToast('Copy failed', false));
+  }
+
+  function copyAllUrls() {
+    const urls = Array.from(document.querySelectorAll('#endpoints code'))
+      .map(el => {
+        const path = el.textContent.trim().split('?')[0]; // simple path
+        return window.location.origin + (path.startsWith('/') ? path : '/' + path);
+      })
+      .join('\\n');
+    navigator.clipboard.writeText(urls)
+      .then(() => showToast('Copied all URLs!', true))
       .catch(() => showToast('Copy failed', false));
   }
 
