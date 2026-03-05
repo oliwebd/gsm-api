@@ -279,7 +279,6 @@ function getDashboardHTML(): string {
     <span id="try-status-err" class="font-mono text-xs text-red-400 hidden"></span>
   </div>
 
-  <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
     <div class="flex flex-col gap-2">
       <div class="flex items-center justify-between">
         <span class="font-mono text-xs text-zinc-500 uppercase tracking-widest">JSON Response</span>
@@ -287,14 +286,6 @@ function getDashboardHTML(): string {
       </div>
       <pre id="try-response" class="font-mono text-xs text-sky-300 bg-zinc-900 border border-zinc-800 rounded-xl p-4 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap">// Response will appear here</pre>
     </div>
-    <div class="flex flex-col gap-2">
-      <div class="flex items-center justify-between">
-        <span class="font-mono text-xs text-zinc-500 uppercase tracking-widest">Summary</span>
-        <button onclick="copyEl('ai-response')" class="font-mono text-xs text-zinc-500 hover:text-cyan-400 px-2 py-1 rounded border border-zinc-800 hover:border-cyan-400/30 transition-colors">Copy</button>
-      </div>
-      <pre id="ai-response" class="font-mono text-xs text-zinc-400 bg-zinc-900 border border-zinc-800 rounded-xl p-4 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap">// Summary will appear here</pre>
-    </div>
-  </div>
 </div>
 
 <!-- INFRA -->
@@ -353,28 +344,6 @@ function getDashboardHTML(): string {
       .catch(() => showToast('Copy failed', false));
   }
 
-  function summarize(data) {
-    if (!data || !data.success || !data.data) return 'No data to summarize.';
-    const d = data.data;
-    if (Array.isArray(d)) {
-      return '### List Summary (' + d.length + ' items)\\n' + d.map(i => '- **' + i.name + '**: ' + i.link).join('\\n');
-    }
-    let md = '## ' + (d.modelName || 'Device Details') + '\\n';
-    if (d.price) md += '- **Price**: Official: BDT ' + d.price.official_price + ' | Unofficial: BDT ' + d.price.unofficial_price + '\\n';
-    if (d.variants) md += '- **Variants**: ' + d.variants.map(v => v.rom + '/' + v.ram).join(', ') + '\\n';
-    if (d.specifications) {
-      md += '\\n### Key Specs\\n';
-      const hl = d.specifications.hl || {};
-      for (const key in hl) {
-        md += '- **' + key + '**: ' + hl[key] + '\\n';
-      }
-    }
-    if (d.total !== undefined) md += '- **Total**: ' + d.total + '  **Live**: ' + d.live + '  **Expired**: ' + d.expired + '\\n';
-    if (d.deleted !== undefined) md += '- **Deleted**: ' + d.deleted + ' expired rows\\n';
-    if (d.message) md += '- **Message**: ' + d.message + '\\n';
-    md += '\\n*Source: ' + (d.source || 'GSMArena') + '*';
-    return md;
-  }
 
   function setStatus(ok, text) {
     const okEl  = document.getElementById('try-status');
@@ -396,9 +365,7 @@ function getDashboardHTML(): string {
     const method  = document.getElementById('try-method').value;
     const pathVal = document.getElementById('try-path').value.trim() || '/api/phones';
     const respEl  = document.getElementById('try-response');
-    const aiEl    = document.getElementById('ai-response');
     respEl.textContent = '// Loading…';
-    aiEl.textContent   = '// Loading…';
     setStatus(true, '');
     try {
       const t0  = performance.now();
@@ -407,11 +374,9 @@ function getDashboardHTML(): string {
       const data = await res.json();
       setStatus(res.ok, 'HTTP ' + res.status + ' · ' + ms + 'ms');
       respEl.textContent = JSON.stringify(data, null, 2);
-      aiEl.textContent   = summarize(data);
     } catch (e) {
       setStatus(false, 'Network error: ' + (e instanceof Error ? e.message : String(e)));
       respEl.textContent = '// fetch failed';
-      aiEl.textContent   = '// Error';
     }
   }
 
