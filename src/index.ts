@@ -140,13 +140,13 @@ function getDashboardHTML(): string {
   ];
 
   const methodClass: Record<string, string> = {
-    GET: 'bg-emerald-400/10 text-emerald-400 border-emerald-400/20',
-    POST: 'bg-violet-400/10  text-violet-400  border-violet-400/20',
-    DELETE: 'bg-red-400/10    text-red-400     border-red-400/20',
+    GET: 'from-emerald-400/20 to-teal-400/20 text-emerald-400 border-emerald-400/30',
+    POST: 'from-violet-400/20 to-fuchsia-400/20 text-violet-400 border-violet-400/30',
+    DELETE: 'from-red-400/20 to-orange-400/20 text-red-400 border-red-400/30',
   };
 
   const badge = (m: string) =>
-    `<span class="shrink-0 font-mono text-xs font-bold px-2.5 py-1 rounded-md border ${methodClass[m] ?? ''}">${m}</span>`;
+    `<span class="shrink-0 font-mono text-[10px] font-bold px-2.5 py-1 rounded-md border bg-gradient-to-br shadow-sm ${methodClass[m] ?? ''}">${m}</span>`;
 
   const pathHtml = (p: string) =>
     p.replace(/:(\w+)/g, '<span class="text-amber-400">:$1</span>');
@@ -155,7 +155,12 @@ function getDashboardHTML(): string {
     p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610');
 
   const sectionLabel = (text: string) =>
-    `<p class="font-mono text-xs tracking-widest uppercase text-zinc-500 mb-4 pb-3 border-b border-zinc-800">${text}</p>`;
+    `<div class="group/label mb-8">
+      <p class="font-mono text-[10px] tracking-[0.2em] uppercase text-zinc-500 mb-2">${text}</p>
+      <div class="h-px w-full bg-zinc-800 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent -translate-x-full group-hover/label:translate-x-full transition-transform duration-1000"></div>
+      </div>
+    </div>`;
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -223,31 +228,33 @@ function getDashboardHTML(): string {
     <p class="font-mono text-xs tracking-widest uppercase text-zinc-500">API Reference</p>
     <button onclick="copyAllUrls()" class="font-mono text-[10px] text-cyan-400/70 hover:text-cyan-400 px-2.5 py-1 rounded border border-cyan-400/20 hover:border-cyan-400/40 transition-colors bg-cyan-400/5">Copy all API Reference</button>
   </div>
-  <div class="space-y-3">
+  <div class="grid grid-cols-1 gap-4">
     ${endpoints.map((ep, i) => `
-    <div class="group bg-zinc-900/40 border border-zinc-800/60 rounded-xl overflow-hidden hover:border-cyan-400/30 transition-all duration-300">
+    <div class="group bg-zinc-900/30 border border-zinc-800/50 rounded-2xl overflow-hidden hover:border-cyan-400/40 hover:bg-zinc-900/50 hover:-translate-y-1 transition-all duration-500 shadow-2xl shadow-zinc-950/50">
       <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
-        class="w-full flex items-center gap-4 px-5 py-5 text-left transition-colors">
-        <div class="shrink-0">${badge(ep.method)}</div>
-        <div class="flex-1 min-w-0">
-          <code class="block font-mono text-sm text-zinc-100 mb-0.5 truncate">${pathHtml(ep.path)}</code>
-          <span class="block font-mono text-[10px] text-zinc-500 uppercase tracking-tight">${ep.desc}</span>
+        class="w-full flex items-center gap-5 px-6 py-6 text-left relative overflow-hidden">
+        <div class="shrink-0 relative z-10">${badge(ep.method)}</div>
+        <div class="flex-1 min-w-0 relative z-10">
+          <code class="block font-mono text-sm text-zinc-100 mb-1 group-hover:text-cyan-300 transition-colors uppercase tracking-tight">${pathHtml(ep.path)}</code>
+          <span class="block font-sans text-[11px] font-bold text-zinc-500 uppercase tracking-widest opacity-80">${ep.desc}</span>
         </div>
-        <div class="text-zinc-600 group-hover:text-cyan-400/50 transition-colors">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        <div class="text-zinc-700 group-hover:text-cyan-400 transition-all duration-300 rotate-0 group-aria-expanded:rotate-180">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
         </div>
+        <div class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
       </button>
-      <div id="ep-${i}" class="hidden border-t border-zinc-800/50 bg-zinc-950/30">
-        <div class="p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Example JSON Response</span>
+      <div id="ep-${i}" class="hidden border-t border-zinc-800/50 bg-zinc-950/40 backdrop-blur-md">
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-[10px] text-zinc-500 uppercase tracking-[0.2em] font-medium">Expected Payload</span>
             <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
-              class="font-mono text-[10px] text-cyan-400 hover:text-cyan-300 transition-colors">
-              Try this endpoint →
+              class="px-3 py-1.5 rounded-full font-mono text-[10px] bg-cyan-400/10 border border-cyan-400/30 text-cyan-400 hover:bg-cyan-400 hover:text-zinc-950 transition-all duration-300 font-bold uppercase tracking-wider">
+              Launch Test →
             </button>
           </div>
           <div class="relative group/pre">
-            <pre class="font-mono text-[11px] text-sky-300 bg-zinc-950 border border-zinc-800/80 rounded-lg p-5 overflow-x-auto whitespace-pre leading-relaxed scrollbar-thin scrollbar-thumb-zinc-800">${ep.example}</pre>
+            <div class="absolute inset-0 bg-cyan-400/5 blur-xl opacity-0 group-hover/pre:opacity-100 transition-opacity duration-700"></div>
+            <pre class="relative font-mono text-[11px] text-sky-300 bg-zinc-950/80 border border-zinc-800/80 rounded-xl p-6 overflow-x-auto whitespace-pre leading-relaxed scrollbar-thin scrollbar-thumb-zinc-800 selection:bg-cyan-400/30 shadow-inner">${ep.example}</pre>
           </div>
         </div>
       </div>
