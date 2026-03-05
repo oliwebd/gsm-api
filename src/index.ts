@@ -155,10 +155,11 @@ function getDashboardHTML(): string {
     p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610');
 
   const sectionLabel = (text: string) =>
-    `<div class="group/label mb-8">
-      <p class="font-mono text-[10px] tracking-[0.2em] uppercase text-zinc-500 mb-2">${text}</p>
-      <div class="h-px w-full bg-zinc-800 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent -translate-x-full group-hover/label:translate-x-full transition-transform duration-1000"></div>
+    `<div class="mb-12">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="h-px flex-1 bg-zinc-800"></div>
+        <p class="font-mono text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-bold">${text}</p>
+        <div class="h-px flex-1 bg-zinc-800"></div>
       </div>
     </div>`;
 
@@ -172,19 +173,14 @@ function getDashboardHTML(): string {
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>${builtCss}</style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30">
+<body class="bg-[#050505] text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 overflow-x-hidden">
 
-<!-- PREMIUM BACKGROUND -->
-<div class="fixed inset-0 -z-10 bg-[#030303] overflow-hidden pointer-events-none">
-  <!-- Primary Glow -->
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-[radial-gradient(ellipse_at_center,rgba(34,211,238,0.15),transparent_70%)] blur-[120px]"></div>
-  <!-- Secondary Accents -->
-  <div class="absolute top-1/4 -left-1/4 w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.1),transparent_70%)] blur-[100px]"></div>
-  <div class="absolute bottom-1/4 -right-1/4 w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(34,211,238,0.1),transparent_70%)] blur-[100px]"></div>
-  <!-- Modern Grid -->
-  <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_at_top,white,transparent_80%)]"></div>
-  <!-- Grain Overlay -->
-  <div class="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
+<!-- GRID BACKGROUND -->
+<div class="fixed inset-0 -z-10 pointer-events-none">
+  <!-- The Grid -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#111111_1px,transparent_1px),linear-gradient(to_bottom,#111111_1px,transparent_1px)] bg-[size:4.5rem_4.5rem]"></div>
+  <!-- Top Glow -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.1),transparent_60%)]"></div>
 </div>
 
 <!-- NAV -->
@@ -201,73 +197,82 @@ function getDashboardHTML(): string {
 </nav>
 
 <!-- HERO -->
-<div class="max-w-5xl mx-auto px-6 pt-16 pb-10">
-  <p class="font-mono text-xs tracking-widest uppercase text-cyan-400 mb-4">Cloudflare Workers + D1</p>
-  <h1 class="text-5xl font-extrabold tracking-tight leading-none mb-4">
-    Phone data API<br/><span class="text-zinc-500">at the edge</span>
-  </h1>
-  <p class="text-zinc-400 text-lg max-w-xl mb-8 leading-relaxed">D1 caching, BDT price conversion, memory variant parsing — deployed globally.</p>
-  <div class="flex gap-3 flex-wrap">
-    <a href="#try" class="px-5 py-2.5 rounded-lg bg-cyan-400 text-zinc-950 font-bold text-sm hover:bg-cyan-300 transition-colors">▶ Try it live</a>
-    <a href="#endpoints" class="px-5 py-2.5 rounded-lg border border-zinc-700 text-zinc-300 font-semibold text-sm hover:border-cyan-400 hover:text-cyan-400 transition-colors">Endpoints ↓</a>
+<div class="max-w-5xl mx-auto px-6 pt-24 pb-16">
+  <div class="space-y-4">
+    <h1 class="text-[120px] font-black tracking-tighter leading-[0.8] uppercase flex flex-col">
+      <span class="text-white drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]">GSM</span>
+      <span class="flex items-center gap-6">
+        <span class="text-cyan-400 drop-shadow-[0_0_40px_rgba(34,211,238,0.4)]">API</span>
+        <span class="text-zinc-700 tracking-normal text-6xl italic -mt-2">V2</span>
+      </span>
+    </h1>
+    <p class="text-zinc-500 font-mono text-sm max-w-lg leading-relaxed pt-4">
+      High-performance phone data API. D1 caching, auto BDT price conversion, memory variant parsing — deployed globally at the edge.
+    </p>
+    <div class="flex gap-4 pt-8">
+      <a href="#try" class="px-8 py-3 rounded-md bg-cyan-400 text-zinc-950 font-black text-xs uppercase tracking-widest hover:bg-cyan-300 transition-all flex items-center gap-2 group">
+        <svg class="w-3 h-3 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 
+        Try it live
+      </a>
+      <a href="#endpoints" class="px-8 py-3 rounded-md border border-zinc-800 text-zinc-300 font-bold text-xs uppercase tracking-widest hover:border-zinc-600 transition-all">
+        Endpoints ↓
+      </a>
+    </div>
   </div>
 </div>
 
 <!-- STATS -->
-<div class="max-w-5xl mx-auto px-6 pb-12">
-  <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+<div class="max-w-5xl mx-auto px-6 pb-20">
+  <div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
     ${stats.map(([v, l]) => `
-    <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
-      <div class="text-2xl font-extrabold text-cyan-400 leading-none mb-1">${v}</div>
-      <div class="font-mono text-xs text-zinc-500 uppercase tracking-widest">${l}</div>
+    <div class="bg-zinc-900/20 border border-white/5 rounded-xl p-6 backdrop-blur-sm group hover:border-cyan-400/30 transition-all">
+      <div class="text-3xl font-black text-cyan-400 tracking-tighter mb-1">${v}</div>
+      <div class="font-mono text-[9px] text-zinc-600 uppercase tracking-[0.2em] font-bold group-hover:text-zinc-400 transition-colors">${l}</div>
     </div>`).join('')}
   </div>
 </div>
 
 <!-- CACHE CONTROLS -->
-<div class="max-w-5xl mx-auto px-6 pb-12">
-  ${sectionLabel('Cache controls')}
-  <div class="flex gap-3 flex-wrap items-center">
-    <button onclick="cacheAction('stats')" class="px-4 py-2 rounded-lg border border-zinc-700 text-zinc-300 text-sm font-semibold hover:border-zinc-500 transition-colors">📊 Stats</button>
-    <button onclick="cacheAction('prune')" class="px-4 py-2 rounded-lg border border-zinc-700 text-zinc-300 text-sm font-semibold hover:border-zinc-500 transition-colors">🧹 Prune expired</button>
-    <button onclick="cacheAction('clear')" class="px-4 py-2 rounded-lg border border-red-900 text-red-400 text-sm font-semibold hover:border-red-500 transition-colors">🗑 Clear all</button>
-    <span id="cache-result" class="font-mono text-xs text-zinc-500"></span>
+<div class="max-w-5xl mx-auto px-6 pb-20">
+  <div class="flex gap-4 items-center">
+    <button onclick="cacheAction('prune')" class="px-6 py-2 rounded-md bg-zinc-900/50 border border-zinc-800 text-zinc-300 text-[10px] font-bold uppercase tracking-widest hover:bg-zinc-800 transition-all flex items-center gap-2">
+      <span class="text-orange-400">✓</span> Prune Expired
+    </button>
+    <button onclick="cacheAction('clear')" class="px-6 py-2 rounded-md bg-red-900/10 border border-red-900/30 text-red-500 text-[10px] font-bold uppercase tracking-widest hover:bg-red-900/20 transition-all flex items-center gap-2">
+      <span class="text-red-600">🗑</span> Clear All Cache
+    </button>
+    <span id="cache-result" class="font-mono text-[10px] text-zinc-600 ml-4 font-bold uppercase tracking-widest"></span>
   </div>
 </div>
 
 <!-- ENDPOINTS -->
-<div id="endpoints" class="max-w-5xl mx-auto px-6 pb-12">
-  <div class="flex items-center justify-between mb-4 pb-3 border-b border-zinc-800">
-    <p class="font-mono text-xs tracking-widest uppercase text-zinc-500">API Reference</p>
-    <button onclick="copyAllUrls()" class="font-mono text-[10px] text-cyan-400/70 hover:text-cyan-400 px-2.5 py-1 rounded border border-cyan-400/20 hover:border-cyan-400/40 transition-colors bg-cyan-400/5">Copy all API Reference</button>
+<div id="endpoints" class="max-w-5xl mx-auto px-6 pb-24">
+  <div class="flex items-center justify-between mb-8 opacity-40">
+    <p class="font-mono text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-bold">API REFERENCE</p>
+    <button onclick="copyAllUrls()" class="text-[9px] font-bold text-zinc-500 hover:text-cyan-400 uppercase tracking-widest transition-colors">Copy all API Reference</button>
   </div>
-  <div class="grid grid-cols-1 gap-4">
+  <div class="space-y-1">
     ${endpoints.map((ep, i) => `
-    <div class="group bg-zinc-900/30 border border-zinc-800/50 rounded-2xl overflow-hidden hover:border-cyan-400/40 hover:bg-zinc-900/50 hover:-translate-y-1 transition-all duration-500 shadow-2xl shadow-zinc-950/50">
+    <div class="group border-b border-zinc-900/50 hover:bg-zinc-900/20 transition-all">
       <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
-        class="w-full flex items-center gap-5 px-6 py-6 text-left relative overflow-hidden">
-        <div class="shrink-0 relative z-10">${badge(ep.method)}</div>
-        <div class="flex-1 min-w-0 relative z-10">
-          <code class="block font-mono text-sm text-zinc-100 mb-1 group-hover:text-cyan-300 transition-colors uppercase tracking-tight">${pathHtml(ep.path)}</code>
-          <span class="block font-sans text-[11px] font-bold text-zinc-500 uppercase tracking-widest opacity-80">${ep.desc}</span>
-        </div>
-        <div class="text-zinc-700 group-hover:text-cyan-400 transition-all duration-300 rotate-0 group-aria-expanded:rotate-180">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-        </div>
-        <div class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+        class="w-full flex items-center gap-8 py-5 text-left">
+        <span class="font-mono text-[9px] font-black text-emerald-500/60 uppercase tracking-widest w-12 text-center border border-emerald-500/20 rounded py-1">${ep.method}</span>
+        <code class="font-mono text-sm text-zinc-300 flex-1 tracking-tight">${pathHtml(ep.path)}</code>
+        <span class="font-mono text-[10px] text-zinc-600 truncate max-w-[240px] hidden md:block">
+          ${ep.desc.includes('supports') ? ep.desc : ep.desc + ' · supports ?refresh=true'}
+        </span>
       </button>
-      <div id="ep-${i}" class="hidden border-t border-zinc-800/50 bg-zinc-950/40 backdrop-blur-md">
-        <div class="p-6">
-          <div class="flex items-center justify-between mb-4">
-            <span class="font-mono text-[10px] text-zinc-500 uppercase tracking-[0.2em] font-medium">Expected Payload</span>
-            <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
-              class="px-3 py-1.5 rounded-full font-mono text-[10px] bg-cyan-400/10 border border-cyan-400/30 text-cyan-400 hover:bg-cyan-400 hover:text-zinc-950 transition-all duration-300 font-bold uppercase tracking-wider">
+      <div id="ep-${i}" class="hidden border-t border-zinc-900 pb-8 pt-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <p class="font-mono text-[9px] text-zinc-600 uppercase tracking-widest mb-4 font-bold">Example Schema</p>
+            <pre class="font-mono text-[10px] text-sky-400/80 leading-relaxed overflow-x-auto selection:bg-cyan-500/20">${ep.example}</pre>
+          </div>
+          <div class="flex items-end justify-end">
+             <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
+              class="px-6 py-2 rounded bg-cyan-400/10 border border-cyan-400/30 text-cyan-400 font-bold text-[10px] uppercase tracking-widest hover:bg-cyan-400 hover:text-zinc-950 transition-all">
               Launch Test →
             </button>
-          </div>
-          <div class="relative group/pre">
-            <div class="absolute inset-0 bg-cyan-400/5 blur-xl opacity-0 group-hover/pre:opacity-100 transition-opacity duration-700"></div>
-            <pre class="relative font-mono text-[11px] text-sky-300 bg-zinc-950/80 border border-zinc-800/80 rounded-xl p-6 overflow-x-auto whitespace-pre leading-relaxed scrollbar-thin scrollbar-thumb-zinc-800 selection:bg-cyan-400/30 shadow-inner">${ep.example}</pre>
           </div>
         </div>
       </div>
