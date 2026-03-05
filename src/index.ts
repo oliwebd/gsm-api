@@ -67,8 +67,8 @@ export default {
       // ── GET /api/cache/stats ───────────────────────────────────────────────
       if (pathname === '/api/cache/stats' && request.method === 'GET') {
         const now = Math.floor(Date.now() / 1000);
-        const total   = await env.DB.prepare('SELECT COUNT(*) as count FROM cache').first<{ count: number }>();
-        const live    = await env.DB.prepare('SELECT COUNT(*) as count FROM cache WHERE expires_at > ?').bind(now).first<{ count: number }>();
+        const total = await env.DB.prepare('SELECT COUNT(*) as count FROM cache').first<{ count: number }>();
+        const live = await env.DB.prepare('SELECT COUNT(*) as count FROM cache WHERE expires_at > ?').bind(now).first<{ count: number }>();
         const expired = await env.DB.prepare('SELECT COUNT(*) as count FROM cache WHERE expires_at <= ?').bind(now).first<{ count: number }>();
         return json<ApiResponse<object>>({
           success: true,
@@ -111,37 +111,37 @@ export default {
 function getDashboardHTML(): string {
 
   const stats: [string, string][] = [
-    ['7',      'Endpoints'],
+    ['7', 'Endpoints'],
     ['6h/72h', 'Cache TTL'],
-    ['D1',     'Database'],
-    ['~10ms',  'Cache hit'],
-    ['BDT',    'Price out'],
+    ['D1', 'Database'],
+    ['~10ms', 'Cache hit'],
+    ['BDT', 'Price out'],
   ];
 
   type Endpoint = { method: string; path: string; desc: string; example: string };
   const endpoints: Endpoint[] = [
-    { method: 'GET',    path: '/api/phones',        desc: 'All brands list · ?refresh=true',    example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
-    { method: 'GET',    path: '/api/latest',        desc: 'Latest devices sidebar',             example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
-    { method: 'GET',    path: '/api/instores',      desc: 'In stores now sidebar',              example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
-    { method: 'GET',    path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3',          example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
-    { method: 'GET',    path: '/api/phones/:slug',  desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
-    { method: 'GET',    path: '/api/cache/stats',   desc: 'Cache row counts',                   example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
-    { method: 'POST',   path: '/api/cache/prune',   desc: 'Delete expired rows',                example: '{ "success": true, "data": { "deleted": 14 } }' },
-    { method: 'DELETE', path: '/api/cache',         desc: 'Wipe ALL cache entries',             example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
+    { method: 'GET', path: '/api/phones', desc: 'All brands list · ?refresh=true', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
+    { method: 'GET', path: '/api/latest', desc: 'Latest devices sidebar', example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
+    { method: 'GET', path: '/api/instores', desc: 'In stores now sidebar', example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
+    { method: 'GET', path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3', example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
+    { method: 'GET', path: '/api/phones/:slug', desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
+    { method: 'GET', path: '/api/cache/stats', desc: 'Cache row counts', example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
+    { method: 'POST', path: '/api/cache/prune', desc: 'Delete expired rows', example: '{ "success": true, "data": { "deleted": 14 } }' },
+    { method: 'DELETE', path: '/api/cache', desc: 'Wipe ALL cache entries', example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
   ];
 
   const infra: [string, string, string][] = [
     ['⚡', 'Cloudflare Workers', 'Edge runtime · zero cold starts · 200+ PoPs'],
-    ['🗄',  'D1 Database',       'SQLite at the edge · 6h / 72h hybrid TTL'],
-    ['🔍', 'Cheerio Parser',    'Bundled via Wrangler · specs, price, variants'],
-    ['💱', 'Price Engine',      'EUR → BDT · rate & markup via env vars'],
-    ['🔄', 'Force Refresh',     '?refresh=true bypasses + overwrites cache'],
+    ['🗄', 'D1 Database', 'SQLite at the edge · 6h / 72h hybrid TTL'],
+    ['🔍', 'Cheerio Parser', 'Bundled via Wrangler · specs, price, variants'],
+    ['💱', 'Price Engine', 'EUR → BDT · rate & markup via env vars'],
+    ['🔄', 'Force Refresh', '?refresh=true bypasses + overwrites cache'],
     ['🕐', 'Scheduled Pruning', 'Cron trigger auto-expires stale D1 rows daily'],
   ];
 
   const methodClass: Record<string, string> = {
-    GET:    'bg-emerald-400/10 text-emerald-400 border-emerald-400/20',
-    POST:   'bg-violet-400/10  text-violet-400  border-violet-400/20',
+    GET: 'bg-emerald-400/10 text-emerald-400 border-emerald-400/20',
+    POST: 'bg-violet-400/10  text-violet-400  border-violet-400/20',
     DELETE: 'bg-red-400/10    text-red-400     border-red-400/20',
   };
 
@@ -354,23 +354,26 @@ function getDashboardHTML(): string {
   }
 
   function summarize(data) {
-    if (!data?.success || !data.data) return 'No data.';
+    if (!data || !data.success || !data.data) return 'No data to summarize.';
     const d = data.data;
     if (Array.isArray(d)) {
-      const rows = d.slice(0, 8).map(i => '• ' + (i.name ?? i.link)).join('\n');
-      return rows + (d.length > 8 ? '\n… and ' + (d.length - 8) + ' more' : '');
+      return '### List Summary (' + d.length + ' items)\\n' + d.map(i => '- **' + i.name + '**: ' + i.link).join('\\n');
     }
-    if (d.phones) return summarize({ success: true, data: d.phones });
-    const lines = [];
-    if (d.modelName)  lines.push('Model    ' + d.modelName);
-    if (d.price)      lines.push('Price    BDT ' + d.price.unofficial_price + ' unofficial · ' + d.price.official_price + ' official');
-    if (d.variants)   lines.push('Storage  ' + d.variants.map(v => v.rom + '/' + v.ram).join(' · '));
-    const hl = d.specifications?.hl ?? {};
-    Object.entries(hl).slice(0, 6).forEach(([k, v]) => lines.push((k + '         ').slice(0, 9) + v));
-    if (d.total   !== undefined) lines.push('Total: ' + d.total + '  Live: ' + d.live + '  Expired: ' + d.expired);
-    if (d.deleted !== undefined) lines.push('Deleted: ' + d.deleted + ' expired rows');
-    if (d.message)               lines.push(d.message);
-    return lines.length ? lines.join('\n') : JSON.stringify(d, null, 2).slice(0, 400);
+    let md = '## ' + (d.modelName || 'Device Details') + '\\n';
+    if (d.price) md += '- **Price**: Official: BDT ' + d.price.official_price + ' | Unofficial: BDT ' + d.price.unofficial_price + '\\n';
+    if (d.variants) md += '- **Variants**: ' + d.variants.map(v => v.rom + '/' + v.ram).join(', ') + '\\n';
+    if (d.specifications) {
+      md += '\\n### Key Specs\\n';
+      const hl = d.specifications.hl || {};
+      for (const key in hl) {
+        md += '- **' + key + '**: ' + hl[key] + '\\n';
+      }
+    }
+    if (d.total !== undefined) md += '- **Total**: ' + d.total + '  **Live**: ' + d.live + '  **Expired**: ' + d.expired + '\\n';
+    if (d.deleted !== undefined) md += '- **Deleted**: ' + d.deleted + ' expired rows\\n';
+    if (d.message) md += '- **Message**: ' + d.message + '\\n';
+    md += '\\n*Source: ' + (d.source || 'GSMArena') + '*';
+    return md;
   }
 
   function setStatus(ok, text) {
