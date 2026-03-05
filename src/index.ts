@@ -145,13 +145,13 @@ function getDashboardHTML(): string {
   ];
 
   const methodClass: Record<string, string> = {
-    GET: 'from-emerald-400/20 to-teal-400/20 text-emerald-400 border-emerald-400/30',
-    POST: 'from-violet-400/20 to-fuchsia-400/20 text-violet-400 border-violet-400/30',
-    DELETE: 'from-red-400/20 to-orange-400/20 text-red-400 border-red-400/30',
+    GET: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+    POST: 'bg-violet-500/10 text-violet-400 border-violet-500/20',
+    DELETE: 'bg-red-500/10 text-red-500 border-red-500/20',
   };
 
   const badge = (m: string) =>
-    `<span class="shrink-0 font-mono text-[10px] font-bold px-2.5 py-1 rounded-md border bg-gradient-to-br shadow-sm ${methodClass[m] ?? ''}">${m}</span>`;
+    `<span class="shrink-0 font-mono text-[9px] font-black px-2 py-0.5 rounded border uppercase tracking-widest ${methodClass[m] ?? ''}">${m}</span>`;
 
   const pathHtml = (p: string) =>
     p.replace(/:(\w+)/g, '<span class="text-amber-400">:$1</span>');
@@ -252,34 +252,65 @@ function getDashboardHTML(): string {
 
 <!-- ENDPOINTS -->
 <div id="endpoints" class="max-w-5xl mx-auto px-6 pb-24">
-  <div class="flex items-center justify-between mb-8">
-    <p class="font-mono text-xs tracking-[0.3em] uppercase text-zinc-400 font-black">API REFERENCE</p>
-    <button onclick="copyAllUrls()" class="text-xs font-black text-cyan-400 hover:text-white uppercase tracking-widest transition-all px-4 py-2 rounded-md bg-cyan-400/10 border border-cyan-400/30 hover:bg-cyan-400 hover:border-cyan-400 hover:text-zinc-950 shadow-[0_0_20px_rgba(34,211,238,0.1)]">
-      Copy all API Reference
+  <div class="flex items-center justify-between mb-10 pb-4 border-b border-white/5">
+    <div class="space-y-1">
+      <p class="font-mono text-[10px] tracking-[0.4em] uppercase text-cyan-400/60 font-black">Endpoints</p>
+      <h2 class="text-2xl font-black tracking-tight text-white uppercase">API Reference</h2>
+    </div>
+    <button onclick="copyAllUrls()" class="group relative px-6 py-2.5 rounded-full bg-zinc-900 border border-white/10 overflow-hidden transition-all hover:border-cyan-400/50 shadow-2xl">
+      <div class="absolute inset-0 bg-gradient-to-tr from-cyan-400/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+      <span class="relative font-mono text-[10px] font-black text-zinc-400 group-hover:text-cyan-400 uppercase tracking-widest flex items-center gap-2">
+        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+        Copy All URLs
+      </span>
     </button>
   </div>
-  <div class="space-y-1">
+  
+  <div class="space-y-2">
     ${endpoints.map((ep, i) => `
-    <div class="group border-b border-zinc-900/50 hover:bg-zinc-900/20 transition-all">
+    <div class="group relative bg-[#080808] border border-white/5 rounded-2xl overflow-hidden transition-all hover:bg-[#0a0a0a] hover:border-white/10 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)]">
+      <!-- Glow Ornament -->
+      <div class="absolute -left-10 -top-10 w-40 h-40 bg-cyan-400/5 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity"></div>
+      
       <button onclick="document.getElementById('ep-${i}').classList.toggle('hidden')"
-        class="w-full flex items-center gap-8 py-5 text-left">
-        <span class="font-mono text-[9px] font-black text-emerald-500/60 uppercase tracking-widest w-12 text-center border border-emerald-500/20 rounded py-1">${ep.method}</span>
-        <code class="font-mono text-sm text-zinc-300 flex-1 tracking-tight">${pathHtml(ep.path)}</code>
-        <span class="font-mono text-[10px] text-zinc-600 truncate max-w-[240px] hidden md:block">
-          ${ep.desc.includes('supports') ? ep.desc : ep.desc + ' · supports ?refresh=true'}
-        </span>
+        class="w-full flex items-center gap-4 px-6 py-5 text-left relative z-10">
+        <div class="shrink-0">${badge(ep.method)}</div>
+        <div class="flex-1 min-w-0">
+          <code class="block font-mono text-sm text-zinc-100 tracking-tight mb-0.5 group-hover:text-cyan-400 transition-colors uppercase font-bold">${pathHtml(ep.path)}</code>
+          <p class="font-mono text-[9px] text-zinc-600 uppercase tracking-[0.1em] font-black opacity-60">
+            ${ep.desc.includes('supports') ? ep.desc : ep.desc + ' · supports ?refresh=true'}
+          </p>
+        </div>
+        <div class="text-zinc-800 group-hover:text-zinc-500 transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+        </div>
       </button>
-      <div id="ep-${i}" class="hidden border-t border-zinc-900 pb-8 pt-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div>
-            <p class="font-mono text-[9px] text-zinc-600 uppercase tracking-widest mb-4 font-bold">Example Schema</p>
-            <pre class="font-mono text-[10px] text-sky-400/80 leading-relaxed overflow-x-auto selection:bg-cyan-500/20">${ep.example}</pre>
-          </div>
-          <div class="flex items-end justify-end">
-             <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
-              class="px-6 py-2 rounded bg-cyan-400/10 border border-cyan-400/30 text-cyan-400 font-bold text-[10px] uppercase tracking-widest hover:bg-cyan-400 hover:text-zinc-950 transition-all">
-              Launch Test →
-            </button>
+
+      <div id="ep-${i}" class="hidden border-t border-white/5 bg-[#050505]/80">
+        <div class="p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-1 h-3 bg-cyan-400 rounded-full"></div>
+                <h4 class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest font-black">Data Structure</h4>
+              </div>
+              <div class="bg-black/50 border border-white/5 rounded-xl p-6 relative">
+                 <pre class="font-mono text-[11px] text-sky-400/90 leading-relaxed overflow-x-auto whitespace-pre selection:bg-cyan-500/30">${ep.example}</pre>
+                 <button onclick="copyRaw('${ep.example.replace(/\n/g, '\\n')}')" class="absolute top-4 right-4 p-2 rounded-md bg-white/5 hover:bg-white/10 text-zinc-500 hover:text-white transition-colors">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3"/></svg>
+                 </button>
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex flex-col justify-end items-end gap-6 text-right">
+              <p class="font-mono text-[10px] text-zinc-600 leading-relaxed max-w-xs">
+                Run a direct test against this endpoint using prefilled data from our edge nodes.
+              </p>
+              <button onclick="loadPreset('${ep.method}','${tryPath(ep.path)}')"
+                class="group flex items-center gap-3 px-8 py-3 rounded-full bg-cyan-400 text-zinc-950 font-black text-[10px] uppercase tracking-[2px] transition-all hover:scale-[1.02] hover:shadow-[0_10px_30px_-5px_rgba(34,211,238,0.4)]">
+                Launch Live Test 
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
           </div>
         </div>
       </div>
