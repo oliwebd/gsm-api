@@ -252,9 +252,11 @@ function getDashboardHTML(): string {
 
 <!-- ENDPOINTS -->
 <div id="endpoints" class="max-w-5xl mx-auto px-6 pb-24">
-  <div class="flex items-center justify-between mb-8 opacity-40">
-    <p class="font-mono text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-bold">API REFERENCE</p>
-    <button onclick="copyAllUrls()" class="text-[9px] font-bold text-zinc-500 hover:text-cyan-400 uppercase tracking-widest transition-colors">Copy all API Reference</button>
+  <div class="flex items-center justify-between mb-8">
+    <p class="font-mono text-xs tracking-[0.3em] uppercase text-zinc-400 font-black">API REFERENCE</p>
+    <button onclick="copyAllUrls()" class="text-xs font-black text-cyan-400 hover:text-white uppercase tracking-widest transition-all px-4 py-2 rounded-md bg-cyan-400/10 border border-cyan-400/30 hover:bg-cyan-400 hover:border-cyan-400 hover:text-zinc-950 shadow-[0_0_20px_rgba(34,211,238,0.1)]">
+      Copy all API Reference
+    </button>
   </div>
   <div class="space-y-1">
     ${endpoints.map((ep, i) => `
