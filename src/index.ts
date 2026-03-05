@@ -136,12 +136,12 @@ function getDashboardHTML(): string {
   ];
 
   const infra: [string, string, string][] = [
-    ['⚡', 'Cloudflare Workers', 'Edge runtime · zero cold starts · 200+ PoPs'],
-    ['🗄', 'D1 Database', 'SQLite at the edge · 6h / 72h hybrid TTL'],
-    ['🔍', 'Cheerio Parser', 'Bundled via Wrangler · specs, price, variants'],
-    ['💱', 'Price Engine', 'EUR → BDT · rate & markup via env vars'],
-    ['🔄', 'Force Refresh', '?refresh=true bypasses + overwrites cache'],
-    ['🕐', 'Scheduled Pruning', 'Cron trigger auto-expires stale D1 rows daily'],
+    ['<svg class="w-6 h-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>', 'Cloudflare Workers', 'Edge runtime · zero cold starts · 200+ PoPs'],
+    ['<svg class="w-6 h-6 text-blue-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>', 'D1 Database', 'SQLite at the edge · 6h / 72h hybrid TTL'],
+    ['<svg class="w-6 h-6 text-emerald-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>', 'Cheerio Parser', 'Bundled via Wrangler · specs, price, variants'],
+    ['<svg class="w-6 h-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>', 'Price Engine', 'EUR → BDT · rate & markup via env vars'],
+    ['<svg class="w-6 h-6 text-cyan-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>', 'Force Refresh', '?refresh=true bypasses + overwrites cache'],
+    ['<svg class="w-6 h-6 text-rose-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>', 'Scheduled Pruning', 'Cron trigger auto-expires stale D1 rows daily'],
   ];
 
   const methodClass: Record<string, string> = {
@@ -399,7 +399,7 @@ function getDashboardHTML(): string {
 <!-- FOOTER -->
 <footer class="border-t border-zinc-200 dark:border-zinc-800 max-w-5xl mx-auto px-6 py-12 flex justify-between items-center flex-wrap gap-6 text-zinc-400 dark:text-zinc-600 text-[12px] font-bold uppercase mb-10">
   <span class="font-black text-zinc-900 dark:text-zinc-400">GSM<span class="text-cyan-500">API</span> · Edge Runtime</span>
-  <span class="font-mono">Cloudflare Workers · D1 · Cheerio</span>
+  <span class="font-mono text-sm">Cloudflare Workers · D1 · Cheerio</span>
 </footer>
 
 <!-- TOAST -->

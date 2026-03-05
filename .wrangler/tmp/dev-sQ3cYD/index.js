@@ -106,7 +106,7 @@ init_modules_watch_stub();
 // src/index.ts
 init_checked_fetch();
 init_modules_watch_stub();
-import builtCss from "./8cb09452ddec7577f76013116e80cf3317926e71-styles.built.css";
+import builtCss from "./4ea59a33f5a790f75561505dcfb0586ca370ca38-styles.built.css";
 
 // src/lib/router.ts
 init_checked_fetch();
@@ -15887,12 +15887,12 @@ function getDashboardHTML() {
     { method: "DELETE", path: "/api/cache", desc: "Wipe ALL cache entries", example: '{ "success": true, "data": { "message": "All cache cleared" } }' }
   ];
   const infra = [
-    ["\u26A1", "Cloudflare Workers", "Edge runtime \xB7 zero cold starts \xB7 200+ PoPs"],
-    ["\u{1F5C4}", "D1 Database", "SQLite at the edge \xB7 6h / 72h hybrid TTL"],
-    ["\u{1F50D}", "Cheerio Parser", "Bundled via Wrangler \xB7 specs, price, variants"],
-    ["\u{1F4B1}", "Price Engine", "EUR \u2192 BDT \xB7 rate & markup via env vars"],
-    ["\u{1F504}", "Force Refresh", "?refresh=true bypasses + overwrites cache"],
-    ["\u{1F550}", "Scheduled Pruning", "Cron trigger auto-expires stale D1 rows daily"]
+    ['<svg class="w-6 h-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>', "Cloudflare Workers", "Edge runtime \xB7 zero cold starts \xB7 200+ PoPs"],
+    ['<svg class="w-6 h-6 text-blue-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>', "D1 Database", "SQLite at the edge \xB7 6h / 72h hybrid TTL"],
+    ['<svg class="w-6 h-6 text-emerald-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>', "Cheerio Parser", "Bundled via Wrangler \xB7 specs, price, variants"],
+    ['<svg class="w-6 h-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>', "Price Engine", "EUR \u2192 BDT \xB7 rate & markup via env vars"],
+    ['<svg class="w-6 h-6 text-cyan-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>', "Force Refresh", "?refresh=true bypasses + overwrites cache"],
+    ['<svg class="w-6 h-6 text-rose-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>', "Scheduled Pruning", "Cron trigger auto-expires stale D1 rows daily"]
   ];
   const methodClass = {
     GET: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
@@ -16140,7 +16140,7 @@ function getDashboardHTML() {
 <!-- FOOTER -->
 <footer class="border-t border-zinc-200 dark:border-zinc-800 max-w-5xl mx-auto px-6 py-12 flex justify-between items-center flex-wrap gap-6 text-zinc-400 dark:text-zinc-600 text-[12px] font-bold uppercase mb-10">
   <span class="font-black text-zinc-900 dark:text-zinc-400">GSM<span class="text-cyan-500">API</span> \xB7 Edge Runtime</span>
-  <span class="font-mono">Cloudflare Workers \xB7 D1 \xB7 Cheerio</span>
+  <span class="font-mono text-sm">Cloudflare Workers \xB7 D1 \xB7 Cheerio</span>
 </footer>
 
 <!-- TOAST -->
