@@ -4,6 +4,7 @@
   "description": "GSMarena Scraper API on Cloudflare Workers with D1",
   "scripts": {
     "dev": "tailwindcss -i src/styles.css -o src/styles.built.css --watch & wrangler dev",
+    "build": "tailwindcss -i src/styles.css -o src/styles.built.css --minify",
     "deploy": "tailwindcss -i src/styles.css -o src/styles.built.css --minify && wrangler deploy",
     "db:create": "wrangler d1 create gsmarena-cache",
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
