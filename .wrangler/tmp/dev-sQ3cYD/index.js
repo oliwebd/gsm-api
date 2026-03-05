@@ -15918,15 +15918,14 @@ function getDashboardHTML() {
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>${builtCss}</style>
-</head>
-<body class="bg-white dark:bg-[#050505] text-zinc-900 dark:text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 overflow-x-hidden transition-colors duration-300">
-
 <script>
   (function() {
     const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     if (theme === 'dark') document.documentElement.classList.add('dark');
   })();
 <\/script>
+</head>
+<body class="bg-white dark:bg-[#050505] text-zinc-900 dark:text-zinc-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 overflow-x-hidden transition-colors duration-300">
 
 <!-- GRID BACKGROUND -->
 <div class="fixed inset-0 -z-10 pointer-events-none">
