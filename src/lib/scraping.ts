@@ -253,6 +253,12 @@ export const parseBrand = async (
     // Page N → samsung-phones-f-9-0-pN.php
     const slugMatch = brand.match(/^(.*)-phones-(\d+)$/);
 
+    let brandNameText = '';
+    if (brand !== 'rumored') {
+      const rawName = slugMatch ? slugMatch[1] : brand;
+      brandNameText = rawName.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+    }
+
     const fetchPage = async (page: number): Promise<PhoneData[]> => {
       let urlPath: string;
       if (brand === 'rumored') {
@@ -264,7 +270,16 @@ export const parseBrand = async (
         urlPath = `${name}-phones-f-${id}-0-p${page}.php`;
       }
       const html = await getScrapedContent(env, urlPath);
-      return extractMakerPhones(cheerio.load(html));
+      const phones = extractMakerPhones(cheerio.load(html));
+
+      return phones.map(p => {
+        let newName = p.name;
+        if (brandNameText && !newName.toLowerCase().startsWith(brandNameText.toLowerCase())) {
+          newName = `${brandNameText} ${newName}`;
+        }
+        newName = newName.replace(/\+/g, ' Plus').replace(/\s+/g, ' ').trim();
+        return { ...p, name: newName };
+      });
     };
 
     // Fetch all requested pages in parallel

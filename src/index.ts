@@ -60,6 +60,16 @@ export default {
         return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
       }
 
+      // ── GET /api/rumored ───────────────────────────────────────────────────
+      if (pathname === '/api/rumored' && request.method === 'GET') {
+        const forceRefresh = url.searchParams.get('refresh') === 'true';
+        const pagesStr = url.searchParams.get('pages') || url.searchParams.get('page') || '1';
+        const pages = parseInt(pagesStr, 10);
+        const depth = Math.max(1, isNaN(pages) ? 1 : pages);
+        const data = await parseBrand(env, 'rumored', forceRefresh, depth);
+        return json<ApiResponse<typeof data>>({ success: true, data, cached: !forceRefresh, timestamp: new Date().toISOString() });
+      }
+
       // ── GET /api/phones/:slug ──────────────────────────────────────────────
       const phoneMatch = pathname.match(/^\/api\/phones\/([^/]+)$/);
       if (phoneMatch && request.method === 'GET') {
@@ -135,6 +145,7 @@ function getDashboardHTML(): string {
     { method: 'GET', path: '/api/latest', desc: 'Latest devices sidebar', example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
     { method: 'GET', path: '/api/instores', desc: 'In stores now sidebar', example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
     { method: 'GET', path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3', example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
+    { method: 'GET', path: '/api/rumored', desc: 'Rumored devices · ?pages=1–3', example: '{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 12 } }' },
     { method: 'GET', path: '/api/phones/:slug', desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
     { method: 'GET', path: '/api/cache/stats', desc: 'Cache row counts', example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
     { method: 'POST', path: '/api/cache/prune', desc: 'Delete expired rows · requires ?key=', example: '{ "success": true, "data": { "deleted": 14 } }' },
@@ -358,6 +369,7 @@ function getDashboardHTML(): string {
       <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
       <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple</option>
       <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi</option>
+      <option value="GET|/api/rumored">GET /api/rumored</option>
       <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
       <option value="POST|/api/cache/prune">POST /api/cache/prune</option>
       <option value="DELETE|/api/cache">DELETE /api/cache</option>
