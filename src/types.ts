@@ -26,6 +26,7 @@ export interface MemoryVariant {
 
 export interface PhoneDetails {
   modelName?: string;
+  brand?: string;
   imageUrl?: string;
   slug?: string;
   source?: string;

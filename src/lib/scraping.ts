@@ -10,7 +10,9 @@ const REQUEST_TIMEOUT = 10_000;
 // TTL Constants (Seconds)
 // ---------------------------------------------------------------------------
 const TTL_LIST = 6 * 60 * 60; // 6 hours
-const TTL_PHONE = 72 * 60 * 60; // 72 hours
+const TTL_PHONE_DEFAULT = 72 * 60 * 60; // 72 hours
+const TTL_PHONE_WEEK = 7 * 24 * 60 * 60; // 1 week
+const TTL_PHONE_3MONTHS = 90 * 24 * 60 * 60; // 90 days (approx 3 months)
 
 // ---------------------------------------------------------------------------
 // Internal helpers
@@ -322,7 +324,15 @@ export const parsePhoneData = async (env: Env, item: string, forceRefresh = fals
       const image = extract(/HISTORY_ITEM_IMAGE = "(.*?)";/);
       const url = extract(/HISTORY_ITEM_URL = "(.*?)";/);
 
-      if (name) { data.modelName = name; data.slug = slugify(name); }
+      if (name) {
+        data.modelName = name;
+        data.slug = slugify(name);
+        // Extract brand from slug: first part before any '-' or '_'
+        const firstPart = data.slug.split(/[-_]/)[0];
+        if (firstPart) {
+          data.brand = firstPart.charAt(0).toUpperCase() + firstPart.slice(1);
+        }
+      }
       if (image) data.imageUrl = image;
       if (url) data.source = url;
 
@@ -337,7 +347,28 @@ export const parsePhoneData = async (env: Env, item: string, forceRefresh = fals
       await logError(env.DB, 'No script data found for phone', null, { item });
     }
 
-    await setInCache(env.DB, cacheKey, data, TTL_PHONE);
+    // Determine Smart TTL
+    let ttl = TTL_PHONE_DEFAULT;
+    const specs = data.specifications || {};
+
+    // Check for "Available" status -> 1 week
+    const status = specs.launch?.status || '';
+    if (status.toLowerCase().includes('available')) {
+      ttl = TTL_PHONE_WEEK;
+    }
+
+    // Check for complete "our_tests" data -> 3 months (precedence)
+    const tests = specs.our_tests || {};
+    const hasPerformance = !!tests.performance;
+    const hasDisplay = !!tests.display;
+    const hasLoudspeaker = !!tests.loudspeaker;
+    const hasBattery = !!tests.battery;
+
+    if (hasPerformance && hasDisplay && hasLoudspeaker && hasBattery) {
+      ttl = TTL_PHONE_3MONTHS;
+    }
+
+    await setInCache(env.DB, cacheKey, data, ttl);
     return data;
   } catch (err) {
     await logError(env.DB, 'Error parsing phone data', err, { item, cacheKey });
