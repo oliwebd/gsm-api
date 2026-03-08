@@ -1,7 +1,7 @@
 {
   "name": "gsm-api",
   "version": "1.0.0",
-  "description": "GSMarena Scraper API on Cloudflare Workers with D1",
+  "description": "Smartphone Database Scraper API on Cloudflare Workers with D1",
   "scripts": {
     "dev": "tailwindcss -i src/styles.css -o src/styles.built.css --watch & wrangler dev",
     "build": "tailwindcss -i src/styles.css -o src/styles.built.css --minify",

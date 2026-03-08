@@ -110,6 +110,15 @@ export default {
         return json<ApiResponse<{ message: string }>>({ success: true, data: { message: 'All cache cleared' }, timestamp: new Date().toISOString() });
       }
 
+      // ── GET /api/logs ─────────────────────────────────────────────────────
+      if (pathname === '/api/logs' && request.method === 'GET') {
+        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
+          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
+        }
+        const logs = await env.DB.prepare('SELECT * FROM error_log ORDER BY created_at DESC LIMIT 20').all();
+        return json<ApiResponse<typeof logs.results>>({ success: true, data: logs.results, timestamp: new Date().toISOString() });
+      }
+
       // ── 404 ───────────────────────────────────────────────────────────────
       return json<ApiResponse>({ success: false, error: `Route not found: ${pathname}`, timestamp: new Date().toISOString() }, 404);
 
