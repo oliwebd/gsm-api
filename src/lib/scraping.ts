@@ -6,7 +6,7 @@ import type { Env, PhoneData, PhoneDetails, PriceInfo, MemoryVariant } from '../
 
 const REQUEST_TIMEOUT = 30_000; // ScraperAPI can be slower, give it 30 s
 
-const SCRAPER_API_KEY = '62057244a977eca69b0d9df0c0b8f490';
+const SCRAPER_API_KEY = 'b2bbc52335fa4fc8b1deb272d324e5a4';
 
 // ---------------------------------------------------------------------------
 // TTL Constants (Seconds)
@@ -68,9 +68,9 @@ const getScraperContent = async (env: Env, urlSegment: string): Promise<string> 
     : `https://www.gsmarena.com/`;
 
   const scraperUrl =
-    `https://api.scraperapi.com/?api_key=${SCRAPER_API_KEY}` +
-    `&url=${encodeURIComponent(targetUrl)}` +
-    `&country_code=us&device_type=desktop&max_cost=1`;
+    `https://api.scrapingant.com/v2/general?url=${encodeURIComponent(targetUrl)}` +
+    `&x-api-key=${SCRAPER_API_KEY}` +
+    `&browser=false`;
 
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
