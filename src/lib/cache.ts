@@ -28,6 +28,17 @@ export const setInCache = async (
   ttlSeconds: number
 ): Promise<void> => {
   try {
+    // Don't cache empty objects — they indicate a failed / incomplete scrape
+    if (
+      data !== null &&
+      typeof data === 'object' &&
+      !Array.isArray(data) &&
+      Object.keys(data).length === 0
+    ) {
+      console.warn(`[cache] Skipping empty-object write for key "${key}"`);
+      return;
+    }
+
     const now = Math.floor(Date.now() / 1000);
     const expiresAt = now + ttlSeconds;
     const serialized = JSON.stringify(data);

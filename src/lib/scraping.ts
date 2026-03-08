@@ -4,7 +4,9 @@ import { getFromCache, setInCache } from './cache';
 import { logError } from './logError';
 import type { Env, PhoneData, PhoneDetails, PriceInfo, MemoryVariant } from '../types';
 
-const REQUEST_TIMEOUT = 10_000;
+const REQUEST_TIMEOUT = 30_000; // ScraperAPI can be slower, give it 30 s
+
+const SCRAPER_API_KEY = '62057244a977eca69b0d9df0c0b8f490';
 
 // ---------------------------------------------------------------------------
 // TTL Constants (Seconds)
@@ -20,30 +22,44 @@ const TTL_PHONE_3MONTHS = 90 * 24 * 60 * 60; // 90 days (approx 3 months)
 
 const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> => {
   const modifiedSegment = urlSegment ? urlSegment.replace(/\+/g, '_plus') : '';
-  const requestUrl = modifiedSegment
+  const targetUrl = modifiedSegment
     ? `https://www.gsmarena.com/${modifiedSegment}`
     : `https://www.gsmarena.com/`;
+
+  const scraperUrl =
+    `https://api.scraperapi.com/?api_key=${SCRAPER_API_KEY}` +
+    `&url=${encodeURIComponent(targetUrl)}` +
+    `&country_code=us&device_type=desktop&max_cost=1`;
 
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
 
   try {
-    const response = await fetch(requestUrl, {
-      signal: controller.signal,
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-        'Accept-Language': 'en-US,en;q=0.5',
-        'Referer': 'https://www.gsmarena.com/',
-      },
-    });
+    const response = await fetch(scraperUrl, { signal: controller.signal });
 
     clearTimeout(timeoutId);
 
     if (!response.ok) {
-      const errorText = await response.text();
-      const msg = `GSMarena error ${response.status}: ${errorText}`;
-      await logError(env.DB, msg, null, { urlSegment, requestUrl, status: response.status });
+      const respBody = await response.text();
+      const status = response.status;
+      const msg = `ScraperAPI error ${status}: ${response.statusText}`;
+
+      const headersObject: Record<string, string> = {};
+      const sensitiveHeaders = ['set-cookie', 'authorization', 'cookie'];
+      response.headers.forEach((value, key) => {
+        if (!sensitiveHeaders.includes(key.toLowerCase())) {
+          headersObject[key] = value;
+        }
+      });
+
+      await logError(env.DB, msg, null, {
+        urlSegment,
+        targetUrl,
+        status,
+        statusText: response.statusText,
+        headers: headersObject,
+        bodySnippet: respBody.slice(0, 1000),
+      });
       throw new Error(msg);
     }
 
@@ -52,10 +68,12 @@ const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> 
   } catch (err: any) {
     clearTimeout(timeoutId);
     if (err.name === 'AbortError') {
-      await logError(env.DB, 'Request timeout', err, { urlSegment, requestUrl });
+      await logError(env.DB, 'Request timeout', err, { urlSegment, targetUrl });
       throw new Error('Request timeout');
     }
-    await logError(env.DB, 'Fetch error', err, { urlSegment, requestUrl });
+    if (!(err.message && err.message.startsWith('ScraperAPI error'))) {
+      await logError(env.DB, 'Fetch error', err, { urlSegment, targetUrl });
+    }
     throw err;
   }
 };
