@@ -20,7 +20,48 @@ const TTL_PHONE_3MONTHS = 90 * 24 * 60 * 60; // 90 days (approx 3 months)
 // Internal helpers
 // ---------------------------------------------------------------------------
 
-const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> => {
+/**
+ * Tier 1: Direct fetch to GSMarena (No proxy)
+ * Attempt this first for non-critical pages to save ScraperAPI credits.
+ */
+const getRawContent = async (env: Env, urlSegment: string): Promise<string> => {
+  const modifiedSegment = urlSegment ? urlSegment.replace(/\+/g, '_plus') : '';
+  const targetUrl = modifiedSegment
+    ? `https://www.gsmarena.com/${modifiedSegment}`
+    : `https://www.gsmarena.com/`;
+
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 10_000); // Faster timeout for raw 
+
+  try {
+    const response = await fetch(targetUrl, {
+      signal: controller.signal,
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.5',
+        'Referer': 'https://www.gsmarena.com/',
+      },
+    });
+
+    clearTimeout(timeoutId);
+
+    if (!response.ok) {
+      throw new Error(`Raw fetch failed with status ${response.status}`);
+    }
+
+    return await response.text();
+  } catch (err: any) {
+    clearTimeout(timeoutId);
+    throw err;
+  }
+};
+
+/**
+ * Tier 2: ScraperAPI fetch (Proxy)
+ * Used for critical pages or as a fallback when direct fetch is blocked.
+ */
+const getScraperContent = async (env: Env, urlSegment: string): Promise<string> => {
   const modifiedSegment = urlSegment ? urlSegment.replace(/\+/g, '_plus') : '';
   const targetUrl = modifiedSegment
     ? `https://www.gsmarena.com/${modifiedSegment}`
@@ -68,13 +109,26 @@ const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> 
   } catch (err: any) {
     clearTimeout(timeoutId);
     if (err.name === 'AbortError') {
-      await logError(env.DB, 'Request timeout', err, { urlSegment, targetUrl });
-      throw new Error('Request timeout');
+      await logError(env.DB, 'ScraperAPI timeout', err, { urlSegment, targetUrl });
+      throw new Error('ScraperAPI timeout');
     }
     if (!(err.message && err.message.startsWith('ScraperAPI error'))) {
-      await logError(env.DB, 'Fetch error', err, { urlSegment, targetUrl });
+      await logError(env.DB, 'ScraperAPI fetch error', err, { urlSegment, targetUrl });
     }
     throw err;
+  }
+};
+
+/**
+ * Tier 3: Smart Fetch
+ * Tries Raw first, then ScraperAPI.
+ */
+const getSmartContent = async (env: Env, urlSegment: string): Promise<string> => {
+  try {
+    return await getRawContent(env, urlSegment);
+  } catch (err) {
+    console.warn(`[scrape] Raw fetch failed for "${urlSegment}", falling back to ScraperAPI...`);
+    return await getScraperContent(env, urlSegment);
   }
 };
 
@@ -156,7 +210,7 @@ export const parseHome = async (env: Env, forceRefresh = false): Promise<PhoneDa
   }
 
   try {
-    const html = await getScrapedContent(env, '');
+    const html = await getSmartContent(env, '');
     const $ = cheerio.load(html);
 
     const phoneData: PhoneData[] = $('ul li a[href*="-phones-"]')
@@ -192,7 +246,7 @@ const parseSidebarModule = async (
   }
 
   try {
-    const html = await getScrapedContent(env, '');
+    const html = await getSmartContent(env, '');
     const $ = cheerio.load(html);
 
     // Find the module whose h4 matches the heading
@@ -289,7 +343,7 @@ export const parseBrand = async (
         const [, name, id] = slugMatch;
         urlPath = `${name}-phones-f-${id}-0-p${page}.php`;
       }
-      const html = await getScrapedContent(env, urlPath);
+      const html = await getSmartContent(env, urlPath);
       const phones = extractMakerPhones(cheerio.load(html));
 
       return phones.map(p => {
@@ -329,7 +383,7 @@ export const parsePhoneData = async (env: Env, item: string, forceRefresh = fals
   }
 
   try {
-    const html = await getScrapedContent(env, `${item}.php`);
+    const html = await getScraperContent(env, `${item}.php`);
     const $ = cheerio.load(html);
 
     const data: PhoneDetails = {};
