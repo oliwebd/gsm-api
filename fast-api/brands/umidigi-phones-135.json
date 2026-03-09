@@ -1,0 +1,398 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "umidigi_note_100-14271",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-note-100-4g.jpg",
+        "name": "Umidigi Note 100 4G"
+      },
+      {
+        "link": "umidigi_g9x-13963",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9x.jpg",
+        "name": "Umidigi G9x"
+      },
+      {
+        "link": "umidigi_note_100_5g-13725",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-note-100.jpg",
+        "name": "Umidigi Note 100"
+      },
+      {
+        "link": "umidigi_note_100a-13726",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-note-100a.jpg",
+        "name": "Umidigi Note 100A"
+      },
+      {
+        "link": "umidigi_g100-13728",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g100.jpg",
+        "name": "Umidigi G100"
+      },
+      {
+        "link": "umidigi_g100a-13727",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g100a.jpg",
+        "name": "Umidigi G100A"
+      },
+      {
+        "link": "umidigi_g9a-13323",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9a.jpg",
+        "name": "Umidigi G9A"
+      },
+      {
+        "link": "umidigi_g9c-13324",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9c.jpg",
+        "name": "Umidigi G9C"
+      },
+      {
+        "link": "umidigi_g9t-13325",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9t.jpg",
+        "name": "Umidigi G9T"
+      },
+      {
+        "link": "umidigi_g7_tab_pro-13330",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g7-tab-pro.jpg",
+        "name": "Umidigi G7 Tab Pro"
+      },
+      {
+        "link": "umidigi_g9_tab-13331",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9-tab.jpg",
+        "name": "Umidigi G9 Tab"
+      },
+      {
+        "link": "umidigi_g9_5g-13284",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9.jpg",
+        "name": "Umidigi G9 5G"
+      },
+      {
+        "link": "umidigi_g6_5g-13012",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g6.jpg",
+        "name": "Umidigi G6 5G"
+      },
+      {
+        "link": "umidigi_a15t-13013",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a15t.jpg",
+        "name": "Umidigi A15T"
+      },
+      {
+        "link": "umidigi_bison_x20-13014",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x20.jpg",
+        "name": "Umidigi Bison X20"
+      },
+      {
+        "link": "umidigi_g1_tab_mini-13034",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1-tab-mini.jpg",
+        "name": "Umidigi G1 Tab Mini"
+      },
+      {
+        "link": "umidigi_g3_tab_ultra-13033",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-tab-ultra.jpg",
+        "name": "Umidigi G3 Tab Ultra"
+      },
+      {
+        "link": "umidigi_g5a-13020",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g5a.jpg",
+        "name": "Umidigi G5A"
+      },
+      {
+        "link": "umidigi_g5-13021",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g5.jpg",
+        "name": "Umidigi G5"
+      },
+      {
+        "link": "umidigi_a15-13022",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a15.jpg",
+        "name": "Umidigi A15"
+      },
+      {
+        "link": "umidigi_a15c-13023",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a15c.jpg",
+        "name": "Umidigi A15C"
+      },
+      {
+        "link": "umidigi_g1_plus-13024",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1-plus.jpg",
+        "name": "Umidigi G1 Plus"
+      },
+      {
+        "link": "umidigi_c1_plus-13025",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-c1-plus.jpg",
+        "name": "Umidigi C1 Plus"
+      },
+      {
+        "link": "umidigi_g5_mecha-13026",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g5-mecha.jpg",
+        "name": "Umidigi G5 Mecha"
+      },
+      {
+        "link": "umidigi_active_t1-13036",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-active-t1.jpg",
+        "name": "Umidigi Active T1"
+      },
+      {
+        "link": "umidigi_a15_tab-13037",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a15-tab.jpg",
+        "name": "Umidigi A15 Tab"
+      },
+      {
+        "link": "umidigi_g5_tab-13038",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g5-tab-.jpg",
+        "name": "Umidigi G5 Tab"
+      },
+      {
+        "link": "umidigi_g2_tab-13039",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g2-tab.jpg",
+        "name": "Umidigi G2 Tab"
+      },
+      {
+        "link": "umidigi_g1_tab-13040",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1-tab.jpg",
+        "name": "Umidigi G1 Tab"
+      },
+      {
+        "link": "umidigi_g3-13027",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3.jpg",
+        "name": "Umidigi G3"
+      },
+      {
+        "link": "umidigi_g3_plus-13028",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-plus.jpg",
+        "name": "Umidigi G3 Plus"
+      },
+      {
+        "link": "umidigi_g3_max-13029",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-max.jpg",
+        "name": "Umidigi G3 Max"
+      },
+      {
+        "link": "umidigi_f3_pro-13030",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f3-pro.jpg",
+        "name": "Umidigi F3 Pro"
+      },
+      {
+        "link": "umidigi_g2-13031",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g2.jpg",
+        "name": "Umidigi G2"
+      },
+      {
+        "link": "umidigi_c2-13032",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-c2.jpg",
+        "name": "Umidigi C2"
+      },
+      {
+        "link": "umidigi_a13_pro_max-13041",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a13-pro-max.jpg",
+        "name": "Umidigi A13 Pro Max"
+      },
+      {
+        "link": "umidigi_g1_max-13042",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1-max.jpg",
+        "name": "Umidigi G1 Max"
+      },
+      {
+        "link": "umidigi_c1_max-13043",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-c1-max.jpg",
+        "name": "Umidigi C1 Max"
+      },
+      {
+        "link": "umidigi_a13_pro_5g-13044",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a13-pro.jpg",
+        "name": "Umidigi A13 Pro 5G"
+      },
+      {
+        "link": "umidigi_f3_5g-13060",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f3-5g.jpg",
+        "name": "Umidigi F3 5G"
+      },
+      {
+        "link": "umidigi_g1-13061",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1.jpg",
+        "name": "Umidigi G1"
+      },
+      {
+        "link": "umidigi_c1-13062",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-c1.jpg",
+        "name": "Umidigi C1"
+      },
+      {
+        "link": "umidigi_bison_2_pro-13063",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison2-pro.jpg",
+        "name": "Umidigi Bison 2 Pro"
+      },
+      {
+        "link": "umidigi_bison_2-13064",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison2.jpg",
+        "name": "Umidigi Bison 2"
+      },
+      {
+        "link": "umidigi_power_7s-13065",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power-7s.jpg",
+        "name": "Umidigi Power 7S"
+      },
+      {
+        "link": "umidigi_power_7-13066",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power-7s.jpg",
+        "name": "Umidigi Power 7"
+      },
+      {
+        "link": "umidigi_power_7_max-13067",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power-7-max.jpg",
+        "name": "Umidigi Power 7 Max"
+      },
+      {
+        "link": "umidigi_f3-13068",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f3.jpg",
+        "name": "Umidigi F3"
+      },
+      {
+        "link": "umidigi_f3s-13069",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f3s.jpg",
+        "name": "Umidigi F3S"
+      },
+      {
+        "link": "umidigi_f3_se-13070",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f3-se.jpg",
+        "name": "Umidigi F3 SE"
+      },
+      {
+        "link": "umidigi_a13s-13072",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a13s.jpg",
+        "name": "Umidigi A13S"
+      },
+      {
+        "link": "umidigi_a13-13073",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a13.jpg",
+        "name": "Umidigi A13"
+      },
+      {
+        "link": "umidigi_a13_pro-13074",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a13-pro.jpg",
+        "name": "Umidigi A13 Pro"
+      },
+      {
+        "link": "umidigi_bison_gt2_pro_5g-13076",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umudigi-bison-gt2-pro-5g.jpg",
+        "name": "Umidigi Bison GT2 Pro 5G"
+      },
+      {
+        "link": "umidigi_bison_gt2_5g-13075",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umudigi-bison-gt2-5g.jpg",
+        "name": "Umidigi Bison GT2 5G"
+      },
+      {
+        "link": "umidigi_bison_gt2_pro-13077",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umudigi-bison-gt2-pro.jpg",
+        "name": "Umidigi Bison GT2 Pro"
+      },
+      {
+        "link": "umidigi_bison_gt2-13078",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umudigi-bison-gt2.jpg",
+        "name": "Umidigi Bison GT2"
+      },
+      {
+        "link": "umidigi_bison_x10s_nfc-13079",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10s-nfc.jpg",
+        "name": "Umidigi Bison X10S NFC"
+      },
+      {
+        "link": "umidigi_bison_x10g_nfc-13080",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10g-nfc.jpg",
+        "name": "Umidigi Bison X10G NFC"
+      },
+      {
+        "link": "umidigi_bison_x10s-13081",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10s.jpg",
+        "name": "Umidigi Bison X10S"
+      },
+      {
+        "link": "umidigi_bison_x10g-13082",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10g.jpg",
+        "name": "Umidigi Bison X10G"
+      },
+      {
+        "link": "umidigi_power_5s-13083",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power-5s.jpg",
+        "name": "Umidigi Power 5S"
+      },
+      {
+        "link": "umidigi_a11s-13084",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a11s.jpg",
+        "name": "Umidigi A11S"
+      },
+      {
+        "link": "umidigi_bison_x10_pro-13097",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10-pro.jpg",
+        "name": "Umidigi Bison X10 Pro"
+      },
+      {
+        "link": "umidigi_bison_x10-13098",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10-.jpg",
+        "name": "Umidigi Bison X10"
+      },
+      {
+        "link": "umidigi_a11_pro_max-13100",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a11-pro-max-.jpg",
+        "name": "Umidigi A11 Pro Max"
+      },
+      {
+        "link": "umidigi_bison_pro-13099",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-pro.jpg",
+        "name": "Umidigi Bison Pro"
+      },
+      {
+        "link": "umidigi_power_5-13105",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power5.jpg",
+        "name": "Umidigi Power 5"
+      },
+      {
+        "link": "umidigi_a11-13106",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a11.jpg",
+        "name": "Umidigi A11"
+      },
+      {
+        "link": "umidigi_a9_pro_2021-13107",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a9-pro.jpg",
+        "name": "Umidigi A9 Pro 2021"
+      },
+      {
+        "link": "umidigi_a9-13108",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a9.jpg",
+        "name": "Umidigi A9"
+      },
+      {
+        "link": "umidigi_a9_pro-13109",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a9-pro.jpg",
+        "name": "Umidigi A9 Pro"
+      },
+      {
+        "link": "umidigi_bison-13110",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison.jpg",
+        "name": "Umidigi Bison"
+      },
+      {
+        "link": "umidigi_a11_tab-13113",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a11-tab-.jpg",
+        "name": "Umidigi A11 Tab"
+      },
+      {
+        "link": "umidigi_g3_tab-13114",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-tab-.jpg",
+        "name": "Umidigi G3 Tab"
+      },
+      {
+        "link": "umidigi_f1-9524",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f1.jpg",
+        "name": "Umidigi F1"
+      },
+      {
+        "link": "umidigi_one_max-9525",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-one-max.jpg",
+        "name": "Umidigi One Max"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 77
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.603Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.733Z"
+}

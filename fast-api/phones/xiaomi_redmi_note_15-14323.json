@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Redmi Note 15 4G",
+    "slug": "xiaomi-redmi-note-15-4g",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-15-4g-global.jpg",
+    "source": "xiaomi_redmi_note_15-14323.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Redmi Note 15 4G",
+        "released-hl": "Released 2026, January 06",
+        "body-hl": "183.7g, 7.9mm thickness",
+        "os-hl": "Android 15, up to 4 major upgrades, HyperOS 2",
+        "storage-hl": "128GB/256GB/512GB storage, microSDXC",
+        "displaysize-hl": "6.77\"",
+        "displayres-hl": "1080x2392 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Helio G100 Ultra",
+        "batsize-hl": "6000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, December 18",
+        "status": "Available. Released 2026, January 06",
+        "dimensions": "164 x 75.4 x 7.9 mm (6.46 x 2.97 x 0.31 in)",
+        "weight": "183.7 g (6.49 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)",
+        "displaytype": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, 3200 nits (peak)",
+        "displaysize": "6.77 inches, 110.9 cm2 (~89.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2392 pixels (~388 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15, up to 4 major Android upgrades, HyperOS 2",
+        "chipset": "Mediatek Helio G100 Ultra (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM, 512GB 8GB RAM",
+        "cam1modules": "108 MP, f/1.7, 24mm (wide), 1/1.67\", 0.64µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30/60fps",
+        "cam2modules": "20 MP, f/2.2, (wide), 1/4.0\", 0.7µm",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity",
+        "batdescription1": "6000 mAh",
+        "colors": "Black, Forest Green, Glacier Blue, Purple",
+        "models": "2510DRA23E, 2510DRA23G",
+        "sar-eu": "0.98 W/kg (head)     0.96 W/kg (body)",
+        "price": "$ 216.28 / £ 146.99 / € 209.90"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, December 18",
+        "status": "Available. Released 2026, January 06"
+      },
+      "body": {
+        "dimensions": "164 x 75.4 x 7.9 mm (6.46 x 2.97 x 0.31 in)",
+        "weight": "183.7 g (6.49 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, 3200 nits (peak)",
+        "size": "6.77 inches, 110.9 cm2 (~89.7% screen-to-body ratio)",
+        "resolution": "1080 x 2392 pixels (~388 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15, up to 4 major Android upgrades, HyperOS 2",
+        "chipset": "Mediatek Helio G100 Ultra (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "108 MP, f/1.7, 24mm (wide), 1/1.67\", 0.64µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.2, (wide), 1/4.0\", 0.7µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "33W wired\n18W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Forest Green, Glacier Blue, Purple",
+        "models": "2510DRA23E, 2510DRA23G",
+        "sar_eu": "0.98 W/kg (head)     0.96 W/kg (body)",
+        "price": "$ 216.28 / £ 146.99 / € 209.90"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "55:02h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:31.362Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:31.484Z"
+}

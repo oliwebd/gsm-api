@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "oneplus_turbo_6_5g-14260",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-turbo-6.jpg",
+        "name": "Oneplus Turbo 6"
+      },
+      {
+        "link": "oneplus_turbo_6v_5g-14404",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-turbo-6v.jpg",
+        "name": "Oneplus Turbo 6V"
+      },
+      {
+        "link": "oneplus_15r_5g-14358",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-15r.jpg",
+        "name": "Oneplus 15R"
+      },
+      {
+        "link": "oneplus_pad_go_2_5g-14343",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-go2.jpg",
+        "name": "Oneplus Pad Go 2"
+      },
+      {
+        "link": "oneplus_watch_3_lite-14365",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch-3-lite.jpg",
+        "name": "Oneplus Watch 3 Lite"
+      },
+      {
+        "link": "oneplus_ace_6t_5g-14315",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-6t.jpg",
+        "name": "Oneplus Ace 6T"
+      },
+      {
+        "link": "oneplus_15_5g-14206",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-15.jpg",
+        "name": "Oneplus 15"
+      },
+      {
+        "link": "oneplus_ace_6_5g-14259",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace6.jpg",
+        "name": "Oneplus Ace 6"
+      },
+      {
+        "link": "oneplus_nord_5_5g-13992",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord5.jpg",
+        "name": "Oneplus Nord 5"
+      },
+      {
+        "link": "oneplus_nord_ce5_5g-13792",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce5.jpg",
+        "name": "Oneplus Nord CE5"
+      },
+      {
+        "link": "oneplus_watch_3_43mm-13957",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch3-43mm.jpg",
+        "name": "Oneplus Watch 3 43mm"
+      },
+      {
+        "link": "oneplus_pad_lite-13956",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-lite.jpg",
+        "name": "Oneplus Pad Lite"
+      },
+      {
+        "link": "oneplus_pad_3_(global)-13881",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-2-pro.jpg",
+        "name": "Oneplus Pad 3"
+      },
+      {
+        "link": "oneplus_13s_5g-13818",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13s-.jpg",
+        "name": "Oneplus 13s"
+      },
+      {
+        "link": "oneplus_ace_5_ultra_5g-13891",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-5-ultra.jpg",
+        "name": "Oneplus Ace 5 Ultra"
+      },
+      {
+        "link": "oneplus_ace_5_racing_5g-13892",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-5-racing.jpg",
+        "name": "Oneplus Ace 5 Racing"
+      },
+      {
+        "link": "oneplus_pad_2_pro-13860",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-2-pro.jpg",
+        "name": "Oneplus Pad 2 Pro"
+      },
+      {
+        "link": "oneplus_13t_5g-13791",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13t.jpg",
+        "name": "Oneplus 13T"
+      },
+      {
+        "link": "oneplus_watch_3-13668",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch3.jpg",
+        "name": "Oneplus Watch 3"
+      },
+      {
+        "link": "oneplus_13r-13548",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
+        "name": "Oneplus 13R"
+      },
+      {
+        "link": "oneplus_ace_5_pro-13591",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace5-pro.jpg",
+        "name": "Oneplus Ace 5 Pro"
+      },
+      {
+        "link": "oneplus_ace_5-13592",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace5.jpg",
+        "name": "Oneplus Ace 5"
+      },
+      {
+        "link": "oneplus_pad_3-13593",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad3.jpg",
+        "name": "Oneplus Pad 3 (China)"
+      },
+      {
+        "link": "oneplus_13-13477",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13.jpg",
+        "name": "Oneplus 13"
+      },
+      {
+        "link": "oneplus_nord_4-13200",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord4.jpg",
+        "name": "Oneplus Nord 4"
+      },
+      {
+        "link": "oneplus_pad_2-13210",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad2.jpg",
+        "name": "Oneplus Pad 2"
+      },
+      {
+        "link": "oneplus_watch_2r-13209",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch-2r.jpg",
+        "name": "Oneplus Watch 2R"
+      },
+      {
+        "link": "oneplus_ace_3_pro-13179",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace3-pro.jpg",
+        "name": "Oneplus Ace 3 Pro"
+      },
+      {
+        "link": "oneplus_pad_pro-13180",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-pro.jpg",
+        "name": "Oneplus Pad Pro"
+      },
+      {
+        "link": "oneplus_watch_2_(esim)-13181",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch2-china.jpg",
+        "name": "Oneplus Watch 2 (eSIM)"
+      },
+      {
+        "link": "oneplus_nord_ce4_lite-13166",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce4-lite-intl.jpg",
+        "name": "Oneplus Nord CE4 Lite"
+      },
+      {
+        "link": "oneplus_nord_ce4_lite_(india)-13155",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce4-lite-.jpg",
+        "name": "Oneplus Nord CE4 Lite (India)"
+      },
+      {
+        "link": "oneplus_ace_3v-12889",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-3v.jpg",
+        "name": "Oneplus Ace 3V"
+      },
+      {
+        "link": "oneplus_nord_ce4-12892",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce4-.jpg",
+        "name": "Oneplus Nord CE4"
+      },
+      {
+        "link": "oneplus_watch_2-12843",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch-2.jpg",
+        "name": "Oneplus Watch 2"
+      },
+      {
+        "link": "oneplus_nord_n30_se-12811",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n30-se-5g.jpg",
+        "name": "Oneplus Nord N30 SE"
+      },
+      {
+        "link": "oneplus_12r-12727",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-12r-new.jpg",
+        "name": "Oneplus 12R"
+      },
+      {
+        "link": "oneplus_12-12725",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-12.jpg",
+        "name": "Oneplus 12"
+      },
+      {
+        "link": "oneplus_ace_3-12775",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace3.jpg",
+        "name": "Oneplus Ace 3"
+      },
+      {
+        "link": "oneplus_open-12619",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-open-10.jpg",
+        "name": "Oneplus Open"
+      },
+      {
+        "link": "oneplus_pad_go-12614",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-go.jpg",
+        "name": "Oneplus Pad Go"
+      },
+      {
+        "link": "oneplus_ace_2_pro-12473",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-2-pro.jpg",
+        "name": "Oneplus Ace 2 Pro"
+      },
+      {
+        "link": "oneplus_nord_ce3-11977",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce3-5g.jpg",
+        "name": "Oneplus Nord CE3"
+      },
+      {
+        "link": "oneplus_nord_3-12135",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-3r.jpg",
+        "name": "Oneplus Nord 3"
+      },
+      {
+        "link": "oneplus_nord_n30-12220",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n30-5g.jpg",
+        "name": "Oneplus Nord N30"
+      },
+      {
+        "link": "oneplus_nord_ce_3_lite-12198",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-3-lite-.jpg",
+        "name": "Oneplus Nord CE 3 Lite"
+      },
+      {
+        "link": "oneplus_ace_2v-12158",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-2v.jpg",
+        "name": "Oneplus Ace 2V"
+      },
+      {
+        "link": "oneplus_pad-12112",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad.jpg",
+        "name": "Oneplus Pad"
+      },
+      {
+        "link": "oneplus_11r-11915",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace2.jpg",
+        "name": "Oneplus 11R"
+      },
+      {
+        "link": "oneplus_ace_2-12103",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace2.jpg",
+        "name": "Oneplus Ace 2"
+      },
+      {
+        "link": "oneplus_11-11893",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-11.jpg",
+        "name": "Oneplus 11"
+      },
+      {
+        "link": "oneplus_nord_n300-11949",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n300-5g.jpg",
+        "name": "Oneplus Nord N300"
+      },
+      {
+        "link": "oneplus_nord_watch-11899",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-watch.jpg",
+        "name": "Oneplus Nord Watch"
+      },
+      {
+        "link": "oneplus_ace_pro-11745",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10t-5g.jpg",
+        "name": "Oneplus Ace Pro"
+      },
+      {
+        "link": "oneplus_nord_n20_se-11738",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n20-se.jpg",
+        "name": "Oneplus Nord N20 SE"
+      },
+      {
+        "link": "oneplus_10t-11622",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10t-5g.jpg",
+        "name": "Oneplus 10T"
+      },
+      {
+        "link": "oneplus_nord_2t-11517",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-2t.jpg",
+        "name": "Oneplus Nord 2T"
+      },
+      {
+        "link": "oneplus_ace_racing-11529",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-race.jpg",
+        "name": "Oneplus Ace Racing"
+      },
+      {
+        "link": "oneplus_nord_n20_5g-11218",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n20-5g-.jpg",
+        "name": "Oneplus Nord N20 5G"
+      },
+      {
+        "link": "oneplus_10r_150w-11598",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10r.jpg",
+        "name": "Oneplus 10R 150W"
+      },
+      {
+        "link": "oneplus_10r-11445",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10r.jpg",
+        "name": "Oneplus 10R"
+      },
+      {
+        "link": "oneplus_nord_ce_2_lite_5g-11344",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-2-lite-5g-0.jpg",
+        "name": "Oneplus Nord CE 2 Lite 5G"
+      },
+      {
+        "link": "oneplus_ace-11488",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace.jpg",
+        "name": "Oneplus Ace"
+      },
+      {
+        "link": "oneplus_10_pro-11234",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10-pro.jpg",
+        "name": "Oneplus 10 Pro"
+      },
+      {
+        "link": "oneplus_nord_ce_2_5g-11269",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-2-5g.jpg",
+        "name": "Oneplus Nord CE 2 5G"
+      },
+      {
+        "link": "oneplus_9rt_5g-11148",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-rt-r.jpg",
+        "name": "Oneplus 9RT 5G"
+      },
+      {
+        "link": "oneplus_nord_2_5g-10960",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-2-5g-new.jpg",
+        "name": "Oneplus Nord 2 5G"
+      },
+      {
+        "link": "oneplus_nord_n200_5g-10961",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n200-5g.jpg",
+        "name": "Oneplus Nord N200 5G"
+      },
+      {
+        "link": "oneplus_nord_ce_5g-10944",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-5g.jpg",
+        "name": "Oneplus Nord CE 5G"
+      },
+      {
+        "link": "oneplus_9_pro-10806",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-pro-.jpg",
+        "name": "Oneplus 9 Pro"
+      },
+      {
+        "link": "oneplus_9-10747",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-.jpg",
+        "name": "Oneplus 9"
+      },
+      {
+        "link": "oneplus_9r-10807",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9r.jpg",
+        "name": "Oneplus 9R"
+      },
+      {
+        "link": "oneplus_watch-10808",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch.jpg",
+        "name": "Oneplus Watch"
+      },
+      {
+        "link": "oneplus_nord_n10_5g-10556",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n10-5g-.jpg",
+        "name": "Oneplus Nord N10 5G"
+      },
+      {
+        "link": "oneplus_nord_n100-10557",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n100-.jpg",
+        "name": "Oneplus Nord N100"
+      },
+      {
+        "link": "oneplus_8t-10420",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8t.jpg",
+        "name": "Oneplus 8T"
+      },
+      {
+        "link": "oneplus_8t+_5g-10512",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8t.jpg",
+        "name": "Oneplus 8T Plus 5G"
+      },
+      {
+        "link": "oneplus_nord-10289",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord.jpg",
+        "name": "Oneplus Nord"
+      },
+      {
+        "link": "oneplus_8_pro-9919",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8-pro.jpg",
+        "name": "Oneplus 8 Pro"
+      },
+      {
+        "link": "oneplus_8-10161",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8.jpg",
+        "name": "Oneplus 8"
+      },
+      {
+        "link": "oneplus_8_5g_uw_(verizon)-10226",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8-5g-uw.jpg",
+        "name": "Oneplus 8 5G UW (Verizon)"
+      },
+      {
+        "link": "oneplus_8_5g_(t_mobile)-10229",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8-5g-t-mobile.jpg",
+        "name": "Oneplus 8 5G (T-Mobile)"
+      },
+      {
+        "link": "oneplus_7t_pro_5g_mclaren-9928",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7t-pro-5g-mclaren-edition-.jpg",
+        "name": "Oneplus 7T Pro 5G McLaren"
+      },
+      {
+        "link": "oneplus_7t_pro-9872",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7t-pro.jpg",
+        "name": "Oneplus 7T Pro"
+      },
+      {
+        "link": "oneplus_7t-9816",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7t-.jpg",
+        "name": "Oneplus 7T"
+      },
+      {
+        "link": "oneplus_7_pro_5g-9704",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7-pro-r1.jpg",
+        "name": "Oneplus 7 Pro 5G"
+      },
+      {
+        "link": "oneplus_7_pro-9689",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7-pro-r1.jpg",
+        "name": "Oneplus 7 Pro"
+      },
+      {
+        "link": "oneplus_7-9623",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7--.jpg",
+        "name": "Oneplus 7"
+      },
+      {
+        "link": "oneplus_6t_mclaren-9469",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-6t-mclaren-edition.jpg",
+        "name": "Oneplus 6T McLaren"
+      },
+      {
+        "link": "oneplus_6t-9350",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-6t-thunder-purple.jpg",
+        "name": "Oneplus 6T"
+      },
+      {
+        "link": "oneplus_6-9109",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-6-red.jpg",
+        "name": "Oneplus 6"
+      },
+      {
+        "link": "oneplus_5t-8912",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-5t.jpg",
+        "name": "Oneplus 5T"
+      },
+      {
+        "link": "oneplus_5-8647",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-5.jpg",
+        "name": "Oneplus 5"
+      },
+      {
+        "link": "oneplus_3t-8416",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-3t-.jpg",
+        "name": "Oneplus 3T"
+      },
+      {
+        "link": "oneplus_3-7995",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-3-.jpg",
+        "name": "Oneplus 3"
+      },
+      {
+        "link": "oneplus_x-7630",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-x.jpg",
+        "name": "Oneplus X"
+      },
+      {
+        "link": "oneplus_2-6902",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-two.jpg",
+        "name": "Oneplus 2"
+      },
+      {
+        "link": "oneplus_one-6327",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-one.jpg",
+        "name": "Oneplus One"
+      },
+      {
+        "link": "oneplus_v_fold-12391",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-fold-r.jpg",
+        "name": "Oneplus V Fold"
+      },
+      {
+        "link": "oneplus_nord_2_lite-11530",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-2-lite-5g-0.jpg",
+        "name": "Oneplus Nord 2 Lite"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:05.937Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.095Z"
+}

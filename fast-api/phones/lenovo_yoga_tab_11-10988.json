@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo Yoga Tab 11",
+    "slug": "lenovo-yoga-tab-11",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-tab-11.jpg",
+    "source": "lenovo_yoga_tab_11-10988.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Yoga Tab 11",
+        "released-hl": "Released 2021, June 31",
+        "body-hl": "655g, 7.9mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/8",
+        "chipset-hl": "Helio G90T",
+        "batsize-hl": "7700",
+        "battype-hl": "20W",
+        "comment": "Versions: Wi-fi only; LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2021, June 28",
+        "status": "Available. Released 2021, June 31",
+        "dimensions": "256.8 mm x 169 mm x 7.9-8.3 mm",
+        "weight": "655 g (1.44 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM (cellular model only)",
+        "bodyother": "Built-in stainless steel kickstand\nStylus support",
+        "displaytype": "IPS LCD, Dolby Vision, 400 nits",
+        "displaysize": "11.0 inches, 344.4 cm2 (~79.4% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~212 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek MT6785 Helio G90T (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM, 256GB 8GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP\nTOF 3D, (biometrics sensor)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Tuned by JBL",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Face recognition, accelerometer, gyro",
+        "batdescription1": "Li-Po 7700 mAh",
+        "colors": "Storm Gray",
+        "price": "About 350 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2021, June 28",
+        "status": "Available. Released 2021, June 31"
+      },
+      "body": {
+        "dimensions": "256.8 mm x 169 mm x 7.9-8.3 mm",
+        "weight": "655 g (1.44 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM (cellular model only)",
+        "extra": "Built-in stainless steel kickstand\nStylus support"
+      },
+      "display": {
+        "type": "IPS LCD, Dolby Vision, 400 nits",
+        "size": "11.0 inches, 344.4 cm2 (~79.4% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~212 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek MT6785 Helio G90T (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP\nTOF 3D, (biometrics sensor)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Tuned by JBL"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Face recognition, accelerometer, gyro"
+      },
+      "battery": {
+        "type": "Li-Po 7700 mAh",
+        "charging": "20W wired"
+      },
+      "misc": {
+        "colors": "Storm Gray",
+        "price": "About 350 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:20.235Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:20.364Z"
+}

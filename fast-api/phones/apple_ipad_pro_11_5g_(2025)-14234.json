@@ -1,0 +1,172 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad Pro 11 (2025)",
+    "slug": "apple-ipad-pro-11-2025",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-11-2024.jpg",
+    "source": "apple_ipad_pro_11_5g_(2025)-14234.php",
+    "price": {
+      "unofficial_price": 121100,
+      "official_price": 157430
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "2TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad Pro 11 (2025)",
+        "released-hl": "Released 2025, October 22",
+        "body-hl": "444g (Wi-Fi), 446g (5G), 5.3mm thickness",
+        "os-hl": "iPadOS 26, up to iPadOS 26.3",
+        "storage-hl": "256GB/512GB/2TB storage, no card slot",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1668x2420 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Apple M5",
+        "batsize-hl": "8160",
+        "battype-hl": "40W",
+        "comment": "Also known as Apple iPad Pro 11-inch (M5)\nWi-Fi + Cellular & GPS: A3358 (Global), A3359 (China)\nWi-Fi only, w/o GPS: A3357",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3358 - cellular model only",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 77, 78, 79 SA/NSA/Sub6 - A3358, A3359 - cellular model only",
+        "speed": "HSPA, LTE, 5G - cellular model only",
+        "year": "2025, October 16",
+        "status": "Available. Released 2025, October 22",
+        "dimensions": "249.7 x 177.5 x 5.3 mm (9.83 x 6.99 x 0.21 in)",
+        "weight": "444 g (Wi-Fi), 446 g (5G) (1.03 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM - cellular model only",
+        "bodyother": "Stylus support",
+        "displaytype": "Ultra Retina Tandem OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (HBM), 1600 nits (peak)",
+        "displaysize": "11.0 inches, 364.8 cm2 (~82.3% screen-to-body ratio)",
+        "displayresolution": "1668 x 2420 pixels, 3:2 ratio (~267 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating, Mohs level 4",
+        "displayother": "Antireflective coating\nNano-texture display glass option on 1TB and 2TB models",
+        "os": "iPadOS 26, upgradable to iPadOS 26.3",
+        "chipset": "Apple M5",
+        "cpu": "9-core (3 performance cores, 6 efficiency cores) - 256/512GB models10-core (4 performance cores, 6 efficiency cores) - 1/2TB models",
+        "gpu": "Apple GPU (10-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM, 2TB 16GB RAM",
+        "cam1modules": "12 MP, f/1.8, (wide), dual pixel PDAF\nTOF 3D LiDAR scanner (depth)",
+        "cam1features": "Quad-LED dual-tone flash, HDR",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS, ProRes (4K, 1080p)",
+        "cam2modules": "12 MP, f/2.0, 122˚ (ultrawide)",
+        "cam2features": "Face detection, HDR, panorama",
+        "cam2video": "1080p@25/30/60fps, gyro-EIS, HDR",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE, EDR",
+        "gps": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 4 (Thunderbolt 3), DisplayPort, magnetic connector",
+        "sensors": "Face ID, accelerometer, gyro, compass, barometer",
+        "batdescription1": "Li-Po 8160 mAh",
+        "colors": "Silver, Space Black",
+        "models": "A3357, A3358, A3359",
+        "price": "About 1100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3358 - cellular model only",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3359 - cellular model only",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 77, 78, 79 SA/NSA/Sub6 - A3358, A3359 - cellular model only",
+        "speed": "HSPA, LTE, 5G - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, October 16",
+        "status": "Available. Released 2025, October 22"
+      },
+      "body": {
+        "dimensions": "249.7 x 177.5 x 5.3 mm (9.83 x 6.99 x 0.21 in)",
+        "weight": "444 g (Wi-Fi), 446 g (5G) (1.03 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM - cellular model only",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "Ultra Retina Tandem OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (HBM), 1600 nits (peak)",
+        "size": "11.0 inches, 364.8 cm2 (~82.3% screen-to-body ratio)",
+        "resolution": "1668 x 2420 pixels, 3:2 ratio (~267 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating, Mohs level 4",
+        "extra": "Antireflective coating\nNano-texture display glass option on 1TB and 2TB models"
+      },
+      "platform": {
+        "os": "iPadOS 26, upgradable to iPadOS 26.3",
+        "chipset": "Apple M5",
+        "cpu": "9-core (3 performance cores, 6 efficiency cores) - 256/512GB models10-core (4 performance cores, 6 efficiency cores) - 1/2TB models",
+        "gpu": "Apple GPU (10-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM, 2TB 16GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, (wide), dual pixel PDAF\nTOF 3D LiDAR scanner (depth)",
+        "features": "Quad-LED dual-tone flash, HDR",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS, ProRes (4K, 1080p)"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.0, 122˚ (ultrawide)",
+        "features": "Face detection, HDR, panorama",
+        "video": "1080p@25/30/60fps, gyro-EIS, HDR"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE, EDR",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 4 (Thunderbolt 3), DisplayPort, magnetic connector"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 8160 mAh",
+        "charging": "50% in 30 min"
+      },
+      "misc": {
+        "colors": "Silver, Space Black",
+        "models": "A3357, A3358, A3359",
+        "price": "About 1100 EUR"
+      },
+      "eu_label": {
+        "energy": "Class G",
+        "battery": "71:00h endurance, 1000 cycles",
+        "free_fall": "Class E (47 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:18.809Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:20.018Z"
+}

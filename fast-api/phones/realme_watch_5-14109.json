@@ -1,0 +1,122 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme Watch 5",
+    "slug": "realme-watch-5",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-watch5.jpg",
+    "source": "realme_watch_5-14109.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme Watch 5",
+        "released-hl": "Released 2025, October 28",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "1.97\"",
+        "displayres-hl": "390x450 pixels",
+        "batsize-hl": "460",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, September 19",
+        "status": "Available. Released 2025, October 28",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m)",
+        "displaytype": "AMOLED, 600 nits (peak)",
+        "displaysize": "1.97 inches",
+        "displayresolution": "390 x 450 pixels (~302 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "memoryother": "eMMC",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, compass",
+        "batdescription1": "Li-Ion 460 mAh",
+        "colors": "Black, Titanium",
+        "models": "RMW2501",
+        "price": "$ 41.90 / € 62.00"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, September 19",
+        "status": "Available. Released 2025, October 28"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m)"
+      },
+      "display": {
+        "type": "AMOLED, 600 nits (peak)",
+        "size": "1.97 inches",
+        "resolution": "390 x 450 pixels (~302 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified",
+        "extra": "eMMC"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 460 mAh"
+      },
+      "misc": {
+        "colors": "Black, Titanium",
+        "models": "RMW2501",
+        "price": "$ 41.90 / € 62.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:40.232Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:40.329Z"
+}

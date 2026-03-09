@@ -1,0 +1,423 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "sharp_aquos_sense10_5g-14289",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense10.jpg",
+        "name": "Sharp Aquos sense10"
+      },
+      {
+        "link": "sharp_aquos_wish5_5g-13995",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-wish-5.jpg",
+        "name": "Sharp Aquos wish5"
+      },
+      {
+        "link": "sharp_aquos_r10_5g-13934",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r10.jpg",
+        "name": "Sharp Aquos R10"
+      },
+      {
+        "link": "sharp_aquos_sense9-13622",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense9.jpg",
+        "name": "Sharp Aquos sense9"
+      },
+      {
+        "link": "sharp_aquos_r9_pro-13479",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r9-pro.jpg",
+        "name": "Sharp Aquos R9 pro"
+      },
+      {
+        "link": "sharp_aquos_r9-13483",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r9.jpg",
+        "name": "Sharp Aquos R9"
+      },
+      {
+        "link": "sharp_aquos_wish4-13484",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-wish4.jpg",
+        "name": "Sharp Aquos wish4"
+      },
+      {
+        "link": "sharp_aquos_sense8-12904",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense8.jpg",
+        "name": "Sharp Aquos sense8"
+      },
+      {
+        "link": "sharp_aquos_r8s-12903",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r8s.jpg",
+        "name": "Sharp Aquos R8s"
+      },
+      {
+        "link": "sharp_aquos_r8s_pro-12902",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r8s-pro-.jpg",
+        "name": "Sharp Aquos R8s pro"
+      },
+      {
+        "link": "sharp_aquos_r7s-12605",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r7s.jpg",
+        "name": "Sharp Aquos R7s"
+      },
+      {
+        "link": "sharp_aquos_v7_plus-12606",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-v7-plus.jpg",
+        "name": "Sharp Aquos V7 Plus"
+      },
+      {
+        "link": "sharp_aquos_sense7_plus-12565",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense7-plus.jpg",
+        "name": "Sharp Aquos sense7 plus"
+      },
+      {
+        "link": "sharp_aquos_sense7-12564",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense7.jpg",
+        "name": "Sharp Aquos sense7"
+      },
+      {
+        "link": "sharp_aquos_v6_plus-11868",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-v6plus.jpg",
+        "name": "Sharp Aquos V6 Plus"
+      },
+      {
+        "link": "sharp_aquos_v6-11867",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-v6.jpg",
+        "name": "Sharp Aquos V6"
+      },
+      {
+        "link": "sharp_aquos_wish-11847",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-wish.jpg",
+        "name": "Sharp Aquos wish"
+      },
+      {
+        "link": "sharp_aquos_zero6-11846",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-zero6.jpg",
+        "name": "Sharp Aquos zero6"
+      },
+      {
+        "link": "sharp_aquos_sense5g-11845",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense5g.jpg",
+        "name": "Sharp Aquos sense5G"
+      },
+      {
+        "link": "sharp_aquos_sense4_plus-11844",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense4plus.jpg",
+        "name": "Sharp Aquos sense4 plus"
+      },
+      {
+        "link": "sharp_aquos_zero_2-10259",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-zero2.jpg",
+        "name": "Sharp Aquos Zero 2"
+      },
+      {
+        "link": "sharp_aquos_r5g-11843",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquosr5g.jpg",
+        "name": "Sharp Aquos R5G"
+      },
+      {
+        "link": "sharp_aquos_v-9962",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-v.jpg",
+        "name": "Sharp Aquos V"
+      },
+      {
+        "link": "sharp_aquos_r3-11839",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquosa3.jpg",
+        "name": "Sharp Aquos R3"
+      },
+      {
+        "link": "sharp_aquos_zero-9512",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-zero.jpg",
+        "name": "Sharp Aquos Zero"
+      },
+      {
+        "link": "sharp_aquos_r2_compact-9406",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r2-compact-.jpg",
+        "name": "Sharp Aquos R2 compact"
+      },
+      {
+        "link": "sharp_aquos_d10-9311",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-d10-.jpg",
+        "name": "Sharp Aquos D10"
+      },
+      {
+        "link": "sharp_aquos_b10-9275",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquous-b10-.jpg",
+        "name": "Sharp Aquos B10"
+      },
+      {
+        "link": "sharp_aquos_c10-9274",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquous-c10-.jpg",
+        "name": "Sharp Aquos C10"
+      },
+      {
+        "link": "sharp_aquos_s3_high-9233",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-s3-1.jpg",
+        "name": "Sharp Aquos S3 High"
+      },
+      {
+        "link": "sharp_aquos_r2-9193",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r2.jpg",
+        "name": "Sharp Aquos R2"
+      },
+      {
+        "link": "sharp_aquos_s3-9138",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-s3-1.jpg",
+        "name": "Sharp Aquos S3"
+      },
+      {
+        "link": "sharp_aquos_s3_mini-8822",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-s3-mini.jpg",
+        "name": "Sharp Aquos S3 mini"
+      },
+      {
+        "link": "sharp_pi-9060",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-pi.jpg",
+        "name": "Sharp Pi"
+      },
+      {
+        "link": "sharp_r1s-9059",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-r1s1.jpg",
+        "name": "Sharp R1S"
+      },
+      {
+        "link": "sharp_aquos_s2-8797",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-s2.jpg",
+        "name": "Sharp Aquos S2"
+      },
+      {
+        "link": "sharp_z3-8787",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-z3.jpg",
+        "name": "Sharp Z3"
+      },
+      {
+        "link": "sharp_z2-8410",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-z2.jpg",
+        "name": "Sharp Z2"
+      },
+      {
+        "link": "sharp_ms1-8409",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-ms1.jpg",
+        "name": "Sharp MS1"
+      },
+      {
+        "link": "sharp_aquos_xx-7252",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-xx.jpg",
+        "name": "Sharp Aquos Xx"
+      },
+      {
+        "link": "sharp_aquos_crystal_2-7251",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-crystal-2.jpg",
+        "name": "Sharp Aquos Crystal 2"
+      },
+      {
+        "link": "sharp_aquos_crystal-6590",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-crystal.jpg",
+        "name": "Sharp Aquos Crystal"
+      },
+      {
+        "link": "sharp_sh530u-5056",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-sh530u.jpg",
+        "name": "Sharp SH530U"
+      },
+      {
+        "link": "sharp_se_02-4632",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-se-02.jpg",
+        "name": "Sharp SE-02"
+      },
+      {
+        "link": "sharp_aquos_sh80f-4207",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/orange-sharp-AQUOS-PHONE-SH80F.jpg",
+        "name": "Sharp Aquos SH80F"
+      },
+      {
+        "link": "sharp_aquos_sh8298u-4149",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sh8298u.jpg",
+        "name": "Sharp Aquos SH8298U"
+      },
+      {
+        "link": "sharp_fx-3460",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-fx.jpg",
+        "name": "Sharp FX"
+      },
+      {
+        "link": "sharp_aquos__941sh-3142",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-941sh.jpg",
+        "name": "Sharp AQUOS 941SH"
+      },
+      {
+        "link": "sharp_940sh-3143",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-940sh.jpg",
+        "name": "Sharp 940SH"
+      },
+      {
+        "link": "sharp_936sh-3053",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-936sh.jpg",
+        "name": "Sharp 936SH"
+      },
+      {
+        "link": "sharp_934sh-3052",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-934sh.jpg",
+        "name": "Sharp 934SH"
+      },
+      {
+        "link": "sharp_930sh-2768",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-930sh.jpg",
+        "name": "Sharp 930SH"
+      },
+      {
+        "link": "sharp_923sh-2762",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-923sh.jpg",
+        "name": "Sharp 923SH"
+      },
+      {
+        "link": "sharp_825sh-2761",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-825sh.jpg",
+        "name": "Sharp 825SH"
+      },
+      {
+        "link": "sharp_sx862-2371",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-sx862.jpg",
+        "name": "Sharp SX862"
+      },
+      {
+        "link": "sharp_gx18-2335",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx18.jpg",
+        "name": "Sharp GX18"
+      },
+      {
+        "link": "sharp_880sh-2099",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-880sh.gif",
+        "name": "Sharp 880SH"
+      },
+      {
+        "link": "sharp_gx34-2184",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx34.jpg",
+        "name": "Sharp GX34"
+      },
+      {
+        "link": "sharp_gx33-2058",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx33.gif",
+        "name": "Sharp GX33"
+      },
+      {
+        "link": "sharp_705sh-1570",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-705sh.gif",
+        "name": "Sharp 705SH"
+      },
+      {
+        "link": "sharp_904-1490",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-904sh.gif",
+        "name": "Sharp 904"
+      },
+      {
+        "link": "sharp_770sh-1519",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-770sh.gif",
+        "name": "Sharp 770SH"
+      },
+      {
+        "link": "sharp_550sh-1474",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-550sh.gif",
+        "name": "Sharp 550SH"
+      },
+      {
+        "link": "sharp_gx29-1473",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx29.gif",
+        "name": "Sharp GX29"
+      },
+      {
+        "link": "sharp_903-1241",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-903.gif",
+        "name": "Sharp 903"
+      },
+      {
+        "link": "sharp_703-1240",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-703.gif",
+        "name": "Sharp 703"
+      },
+      {
+        "link": "sharp_gx17-1246",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx17.gif",
+        "name": "Sharp GX17"
+      },
+      {
+        "link": "sharp_gx40-1466",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx40.gif",
+        "name": "Sharp GX40"
+      },
+      {
+        "link": "sharp_902-895",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sh902.gif",
+        "name": "Sharp 902"
+      },
+      {
+        "link": "sharp_802-896",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/sh802.gif",
+        "name": "Sharp 802"
+      },
+      {
+        "link": "sharp_tm200-938",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shtm200.gif",
+        "name": "Sharp TM200"
+      },
+      {
+        "link": "sharp_gx25_gz200-924",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx25.gif",
+        "name": "Sharp GX25/GZ200"
+      },
+      {
+        "link": "sharp_tm150-872",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shtm150.gif",
+        "name": "Sharp TM150"
+      },
+      {
+        "link": "sharp_tm100-714",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shtm100.gif",
+        "name": "Sharp TM100"
+      },
+      {
+        "link": "sharp_v801sh-645",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shv801.gif",
+        "name": "Sharp V801SH"
+      },
+      {
+        "link": "sharp_gx30-629",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx30.gif",
+        "name": "Sharp GX30"
+      },
+      {
+        "link": "sharp_gx15_gz100-779",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx15.gif",
+        "name": "Sharp GX15/GZ100"
+      },
+      {
+        "link": "sharp_gx22-595",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx22.gif",
+        "name": "Sharp GX22"
+      },
+      {
+        "link": "sharp_gx20-510",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx20.gif",
+        "name": "Sharp GX20"
+      },
+      {
+        "link": "sharp_gx10i-461",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx10i.gif",
+        "name": "Sharp GX10i"
+      },
+      {
+        "link": "sharp_gx10-460",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx10.gif",
+        "name": "Sharp GX10"
+      },
+      {
+        "link": "sharp_gx1-459",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/shgx1.gif",
+        "name": "Sharp GX1"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 82
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.859Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.998Z"
+}

@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo S5",
+    "slug": "lenovo-s5",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-s5-.jpg",
+    "source": "lenovo_s5-9116.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo S5",
+        "released-hl": "Released 2018, March",
+        "body-hl": "155g, 7.8mm thickness",
+        "os-hl": "Android 8.0, ZUI 3.7",
+        "storage-hl": "32GB/64GB/128GB storage, microSDXC",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon 625",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat7 300/100 Mbps",
+        "year": "2018, March. Released 2018, March",
+        "status": "Discontinued",
+        "dimensions": "154 x 73.5 x 7.8 mm (6.06 x 2.89 x 0.31 in)",
+        "weight": "155 g (5.47 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.7 inches, 83.8 cm2 (~74.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~424 ppi density)",
+        "os": "Android 8.0 (Oreo), ZUI 3.7",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 3GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, PDAF\n13 MP B/W",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "16 MP, f/2.2, 26mm (wide), 1/3.06\", 1.0µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 3000 mAh, non-removable",
+        "colors": "Midnight Black, Flame Red",
+        "models": "K520",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat7 300/100 Mbps"
+      },
+      "launch": {
+        "announced": "2018, March. Released 2018, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "154 x 73.5 x 7.8 mm (6.06 x 2.89 x 0.31 in)",
+        "weight": "155 g (5.47 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.7 inches, 83.8 cm2 (~74.1% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~424 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), ZUI 3.7",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 3GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, PDAF\n13 MP B/W",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.2, 26mm (wide), 1/3.06\", 1.0µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Midnight Black, Flame Red",
+        "models": "K520",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:28.549Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:28.908Z"
+}

@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Magic V6",
+    "slug": "honor-magic-v6",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-v6.jpg",
+    "source": "honor_magic_v6_5g-14518.php",
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Magic V6",
+        "released-hl": "Exp. release 2026, March",
+        "body-hl": "219g or 224g, 4mm thickness",
+        "os-hl": "Android 16, up to 7 major upgrades",
+        "storage-hl": "512GB/1TB storage, no card slot",
+        "displaysize-hl": "7.95\"",
+        "displayres-hl": "2172x2352 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Snapdragon 8 Elite Gen 5",
+        "batsize-hl": "6660",
+        "battype-hl": "80W66W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, March 01",
+        "status": "Coming soon. Exp. release 2026, March",
+        "dimensions": "Unfolded: 156.7 x 145.6 x 4.0 mm or 4.1 mmFolded: 156.7 x 74.5 x 8.8 mm or 9.0 mm",
+        "weight": "219 g or 224 g (7.72 oz)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nStylus support (both displays)",
+        "displaytype": "Foldable LTPO2 AMOLED, 1B colors, 120Hz, 4320Hz PWM, 5000 nits (peak)",
+        "displaysize": "7.95 inches, 203.2 cm2 (~89.1% screen-to-body ratio)",
+        "displayresolution": "2172 x 2352 pixels (~403 ppi density)",
+        "displayprotection": "Honor Super Armored Inner Screen",
+        "displayother": "Anti-reflective coating\nCover display:\nLTPO2 OLED, 1B colors, 120Hz, 4320Hz PWM, 6000 nits (peak)\n6.52 inches, 1080 x 2420 pixels, 406 ppi, Honor Anti-scratch NanoCrystal Shield\nAnti-reflective coating",
+        "os": "Android 16, up to 7 major Android upgrades, MagicOS 10",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840",
+        "memoryslot": "No",
+        "internalmemory": "512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "50 MP, f/1.6, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n64 MP, f/2.5, 70mm (periscope telephoto), 1/2.0\", 0.7µm, PDAF, OIS, 3x optical zoom\n50 MP, f/2.2, 13mm, 122˚ (ultrawide), AF",
+        "cam1features": "Laser AF, LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps (10-bit), 1080p@30/60fps, gyro-EIS, OIS",
+        "cam2modules": "20 MP, f/2.2, (wide)\nCover camera:\n20 MP, f/2.2, (wide)",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps, gyro-EIS",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, Display Port 1.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Si/C Li-Ion 6660 mAh",
+        "colors": "Gold, Red, White, Black",
+        "models": "PNM-AN10, PNM-AN20"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, March 01",
+        "status": "Coming soon. Exp. release 2026, March"
+      },
+      "body": {
+        "dimensions": "Unfolded: 156.7 x 145.6 x 4.0 mm or 4.1 mmFolded: 156.7 x 74.5 x 8.8 mm or 9.0 mm",
+        "weight": "219 g or 224 g (7.72 oz)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nStylus support (both displays)"
+      },
+      "display": {
+        "type": "Foldable LTPO2 AMOLED, 1B colors, 120Hz, 4320Hz PWM, 5000 nits (peak)",
+        "size": "7.95 inches, 203.2 cm2 (~89.1% screen-to-body ratio)",
+        "resolution": "2172 x 2352 pixels (~403 ppi density)",
+        "protection": "Honor Super Armored Inner Screen",
+        "extra": "Anti-reflective coating\nCover display:\nLTPO2 OLED, 1B colors, 120Hz, 4320Hz PWM, 6000 nits (peak)\n6.52 inches, 1080 x 2420 pixels, 406 ppi, Honor Anti-scratch NanoCrystal Shield\nAnti-reflective coating"
+      },
+      "platform": {
+        "os": "Android 16, up to 7 major Android upgrades, MagicOS 10",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.6, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n64 MP, f/2.5, 70mm (periscope telephoto), 1/2.0\", 0.7µm, PDAF, OIS, 3x optical zoom\n50 MP, f/2.2, 13mm, 122˚ (ultrawide), AF",
+        "features": "Laser AF, LED flash, HDR, panorama",
+        "video": "4K@30/60fps (10-bit), 1080p@30/60fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.2, (wide)\nCover camera:\n20 MP, f/2.2, (wide)",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, Display Port 1.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6660 mAh",
+        "charging": "80W wired\n66W wireless\nReverse wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gold, Red, White, Black",
+        "models": "PNM-AN10, PNM-AN20"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.845Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.000Z"
+}

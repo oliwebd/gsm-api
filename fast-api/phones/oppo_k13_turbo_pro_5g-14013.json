@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo K13 Turbo Pro",
+    "slug": "oppo-k13-turbo-pro",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k13-turbo-pro.jpg",
+    "source": "oppo_k13_turbo_pro_5g-14013.php",
+    "price": {
+      "unofficial_price": 37500,
+      "official_price": 48750
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo K13 Turbo Pro",
+        "released-hl": "Released 2025, July 25",
+        "body-hl": "208g, 7.3mm thickness",
+        "os-hl": "Android 15, ColorOS 15",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1280x2800 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8s Gen 4",
+        "batsize-hl": "7000",
+        "battype-hl": "80W",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700 / 2100",
+        "net4g": "1, 3, 5, 8, 19, 28, 34, 38, 39, 40, 41, 42, 48",
+        "net5g": "1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, July 21",
+        "status": "Available. Released 2025, July 25",
+        "dimensions": "162.8 x 77.2 x 7.3 mm (6.41 x 3.04 x 0.29 in)",
+        "weight": "208 g (7.34 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Built-in cooling fan\nIPX8/IPX9 water resistant (high pressure water jets; immersible up to 2m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 1600 nits (peak)",
+        "displaysize": "6.8 inches, 112.8 cm2 (~89.8% screen-to-body ratio)",
+        "displayresolution": "1280 x 2800 pixels, 19.5:9 ratio (~453 ppi density)",
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+        "cpu": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+        "gpu": "Adreno 825",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, 27mm (wide), PDAF, OIS\n2 MP",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30fps",
+        "cam2modules": "16 MP, f/2.4, 22mm (wide)",
+        "cam2features": "1080p@30fps",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "7000 mAh",
+        "colors": "Silver Knight, Purple Phantom, Midnight Maverick",
+        "models": "PLE110",
+        "price": "About 340 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800",
+        "3g_bands": "HSDPA 850 / 1700 / 2100",
+        "4g_bands": "1, 3, 5, 8, 19, 28, 34, 38, 39, 40, 41, 42, 48",
+        "5g_bands": "1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, July 21",
+        "status": "Available. Released 2025, July 25"
+      },
+      "body": {
+        "dimensions": "162.8 x 77.2 x 7.3 mm (6.41 x 3.04 x 0.29 in)",
+        "weight": "208 g (7.34 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Built-in cooling fan\nIPX8/IPX9 water resistant (high pressure water jets; immersible up to 2m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 1600 nits (peak)",
+        "size": "6.8 inches, 112.8 cm2 (~89.8% screen-to-body ratio)",
+        "resolution": "1280 x 2800 pixels, 19.5:9 ratio (~453 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+        "cpu": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+        "gpu": "Adreno 825"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 27mm (wide), PDAF, OIS\n2 MP",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.4, 22mm (wide)",
+        "features": "1080p@30fps",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "7000 mAh",
+        "charging": "80W wired, 13.5W PD, 44W UFCS, 33W PPS\nReverse wired"
+      },
+      "misc": {
+        "colors": "Silver Knight, Purple Phantom, Midnight Maverick",
+        "models": "PLE110",
+        "price": "About 340 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:38.215Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:38.863Z"
+}

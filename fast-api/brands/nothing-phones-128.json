@@ -1,0 +1,88 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "nothing_phone_(4a)_pro_5g-14529",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-4a-pro.jpg",
+        "name": "Nothing Phone (4a) Pro"
+      },
+      {
+        "link": "nothing_phone_(4a)_5g-14503",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-4a.jpg",
+        "name": "Nothing Phone (4a)"
+      },
+      {
+        "link": "nothing_phone_(3a)_lite_5g-14267",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a-lite-.jpg",
+        "name": "Nothing Phone (3a) Lite"
+      },
+      {
+        "link": "nothing_cmf_watch_3_pro-14217",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-watch-3-pro.jpg",
+        "name": "Nothing CMF Watch 3 Pro"
+      },
+      {
+        "link": "nothing_cmf_watch_pro_2-14218",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-watch-2.jpg",
+        "name": "Nothing CMF Watch Pro 2"
+      },
+      {
+        "link": "nothing_cmf_watch_pro-14219",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-watch-pro.jpg",
+        "name": "Nothing CMF Watch Pro"
+      },
+      {
+        "link": "nothing_phone_(3)_5g-13969",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3-new.jpg",
+        "name": "Nothing Phone (3)"
+      },
+      {
+        "link": "nothing_cmf_phone_2_pro_5g-13821",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-phone-2-pro.jpg",
+        "name": "Nothing CMF Phone 2 Pro"
+      },
+      {
+        "link": "nothing_phone_(3a)_pro-13649",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a-pro-new.jpg",
+        "name": "Nothing Phone (3a) Pro"
+      },
+      {
+        "link": "nothing_phone_(3a)-13672",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a-new.jpg",
+        "name": "Nothing Phone (3a)"
+      },
+      {
+        "link": "nothing_phone_(2a)_plus-13243",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-2a-plus.jpg",
+        "name": "Nothing Phone (2a) Plus"
+      },
+      {
+        "link": "nothing_cmf_phone_1-13122",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-phone-1-ofic.jpg",
+        "name": "Nothing CMF Phone 1"
+      },
+      {
+        "link": "nothing_phone_(2a)-12760",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-2a.jpg",
+        "name": "Nothing Phone (2a)"
+      },
+      {
+        "link": "nothing_phone_(2)-12386",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone2_.jpg",
+        "name": "Nothing Phone (2)"
+      },
+      {
+        "link": "nothing_phone_(1)-11636",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-1.jpg",
+        "name": "Nothing Phone (1)"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 15
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.191Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.338Z"
+}

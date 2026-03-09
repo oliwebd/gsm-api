@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Watch S4",
+    "slug": "xiaomi-watch-s4",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-watch-s4.jpg",
+    "source": "xiaomi_watch_s4-13476.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Watch S4",
+        "released-hl": "Released 2024, October 29",
+        "body-hl": "44.5g, 12mm thickness",
+        "os-hl": "HyperOS 2",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "486",
+        "comment": "Versions: eSIM & NFC (China), Bluetooth & NFC (China), Bluetooth only (International)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, October 29",
+        "status": "Available. Released 2024, October 29",
+        "dimensions": "47.3 x 47.3 x 12 mm (1.86 x 1.86 x 0.47 in)",
+        "weight": "44.5 g (1.59 oz)",
+        "build": "Aluminum alloy frame, stainless steel bezel",
+        "sim": "eSIM (market/region dependent)",
+        "bodyother": "Waterproof (5ATM)",
+        "displaytype": "AMOLED, 1500 nits (HBM), 2200 nits (peak)",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "displayprotection": "Scratch/drop-proof glass",
+        "os": "HyperOS 2",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2",
+        "batdescription1": "Li-Po 486 mAh",
+        "colors": "Black, Silver, Rainbow",
+        "models": "M2424W1, M2425W1",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, October 29",
+        "status": "Available. Released 2024, October 29"
+      },
+      "body": {
+        "dimensions": "47.3 x 47.3 x 12 mm (1.86 x 1.86 x 0.47 in)",
+        "weight": "44.5 g (1.59 oz)",
+        "build": "Aluminum alloy frame, stainless steel bezel",
+        "sim": "eSIM (market/region dependent)",
+        "extra": "Waterproof (5ATM)"
+      },
+      "display": {
+        "type": "AMOLED, 1500 nits (HBM), 2200 nits (peak)",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)",
+        "protection": "Scratch/drop-proof glass"
+      },
+      "platform": {
+        "os": "HyperOS 2"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "Li-Po 486 mAh"
+      },
+      "misc": {
+        "colors": "Black, Silver, Rainbow",
+        "models": "M2424W1, M2425W1",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:33.149Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:33.246Z"
+}

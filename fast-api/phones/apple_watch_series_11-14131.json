@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch Series 11",
+    "slug": "apple-watch-series-11",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch11.jpg",
+    "source": "apple_watch_series_11-14131.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch Series 11",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "34.6g (42mm), 43.1g (46mm), 9.7mm thickness",
+        "os-hl": "watchOS 26, up to watchOS 26.3",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "1.96\"",
+        "displayres-hl": "496x416 pixels",
+        "chipset-hl": "Apple S10",
+        "comment": "Versions: A3335, A3337 (North America, Europe, Asia Pacific); A3452, A3453 (China mainland)\nApple Watch Series 11 GPS + Cellular 42mm Titanium Case (A3335, A3452)\nApple Watch Series 11 GPS + Cellular 46mm Titanium Case (A3337, A3452)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, September 09",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "46 x 39 x 9.7 mm (1.81 x 1.54 x 0.38 in)",
+        "weight": "34.6 g (42mm), 43.1 g (46mm) (1.52 oz)",
+        "build": "Sapphire crystal front, ceramic/sapphire crystal back, titanium frame (grade 5)",
+        "sim": "eSIM",
+        "bodyother": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)\nDepth gauge to 6m",
+        "displaytype": "Retina LTPO3 OLED, 2000 nits (peak)",
+        "displaysize": "1.96 inches",
+        "displayresolution": "496 x 416 pixels (~330 ppi density)",
+        "displayprotection": "Sapphire crystal glass",
+        "displayother": "Wide-angle OLED",
+        "os": "watchOS 26, upgradable to watchOS 26.3",
+        "chipset": "Apple S10",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR",
+        "memoryslot": "No",
+        "internalmemory": "64GB",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)",
+        "featuresother": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support (gen2 chip)\nMedia playback",
+        "batdescription1": "Li-Ion",
+        "colors": "Slate, Gold, Natural",
+        "models": "A3335, A3337, A3452, A3453",
+        "sar-us": "1.19 W/kg (head)",
+        "sar-eu": "0.97 W/kg (head)",
+        "price": "€ 789.00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "extra": "1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, September 09",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "46 x 39 x 9.7 mm (1.81 x 1.54 x 0.38 in)",
+        "weight": "34.6 g (42mm), 43.1 g (46mm) (1.52 oz)",
+        "build": "Sapphire crystal front, ceramic/sapphire crystal back, titanium frame (grade 5)",
+        "sim": "eSIM",
+        "extra": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)\nDepth gauge to 6m"
+      },
+      "display": {
+        "type": "Retina LTPO3 OLED, 2000 nits (peak)",
+        "size": "1.96 inches",
+        "resolution": "496 x 416 pixels (~330 ppi density)",
+        "protection": "Sapphire crystal glass",
+        "extra": "Wide-angle OLED"
+      },
+      "platform": {
+        "os": "watchOS 26, upgradable to watchOS 26.3",
+        "chipset": "Apple S10",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)",
+        "extra": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support (gen2 chip)\nMedia playback"
+      },
+      "battery": {
+        "type": "Li-Ion",
+        "charging": "Wireless, 0-80% in 30 min"
+      },
+      "misc": {
+        "colors": "Slate, Gold, Natural",
+        "models": "A3335, A3337, A3452, A3453",
+        "sar": "1.19 W/kg (head)",
+        "sar_eu": "0.97 W/kg (head)",
+        "price": "€ 789.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:19.310Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:19.603Z"
+}

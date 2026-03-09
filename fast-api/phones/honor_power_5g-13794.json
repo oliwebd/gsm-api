@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Power",
+    "slug": "honor-power",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-power.jpg",
+    "source": "honor_power_5g-13794.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Power",
+        "released-hl": "Released 2025, April 18",
+        "body-hl": "209g, 8mm thickness",
+        "os-hl": "Android 15, MagicOS 9",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1224x2700 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 7 Gen 3",
+        "batsize-hl": "8000",
+        "battype-hl": "66W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 15",
+        "status": "Available. Released 2025, April 18",
+        "dimensions": "163.7 x 76.7 x 8 mm (6.44 x 3.02 x 0.31 in)",
+        "weight": "209 g (7.37 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Manufacturer-rated water-resistant (up to 50cm for 1 min)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, HDR, 4000 nits (peak)",
+        "displaysize": "6.78 inches, 111.5 cm2 (~88.8% screen-to-body ratio)",
+        "displayresolution": "1224 x 2700 pixels (~437 ppi density)",
+        "displayprotection": "Scratch/drop-resistant glass",
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Qualcomm SM7550-AB Snapdragon 7 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.63 GHz Cortex-A715 & 3x2.4 GHz Cortex-A715 & 4x1.8 GHz Cortex-A510)",
+        "gpu": "Adreno 720",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "cam1modules": "50 MP, f/2.0, (wide), 1/1.56\", 1.0µm, PDAF, OIS\n5 MP, (ultrawide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps, gyro-EIS",
+        "cam2modules": "16 MP, f/2.5, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS, BDS (B1I+B1c+B2a), GALILEO (E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity (ultrasonic)",
+        "featuresother": "Satellite connectivity support (messaging only) - 512 GB model only",
+        "batdescription1": "Si/C Li-Ion 8000 mAh",
+        "colors": "Black, White, Gold",
+        "models": "DVD-AN00",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 15",
+        "status": "Available. Released 2025, April 18"
+      },
+      "body": {
+        "dimensions": "163.7 x 76.7 x 8 mm (6.44 x 3.02 x 0.31 in)",
+        "weight": "209 g (7.37 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Manufacturer-rated water-resistant (up to 50cm for 1 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, HDR, 4000 nits (peak)",
+        "size": "6.78 inches, 111.5 cm2 (~88.8% screen-to-body ratio)",
+        "resolution": "1224 x 2700 pixels (~437 ppi density)",
+        "protection": "Scratch/drop-resistant glass"
+      },
+      "platform": {
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Qualcomm SM7550-AB Snapdragon 7 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.63 GHz Cortex-A715 & 3x2.4 GHz Cortex-A715 & 4x1.8 GHz Cortex-A510)",
+        "gpu": "Adreno 720"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/2.0, (wide), 1/1.56\", 1.0µm, PDAF, OIS\n5 MP, (ultrawide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS, BDS (B1I+B1c+B2a), GALILEO (E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity (ultrasonic)",
+        "extra": "Satellite connectivity support (messaging only) - 512 GB model only"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 8000 mAh",
+        "charging": "66W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Gold",
+        "models": "DVD-AN00",
+        "price": "About 240 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:35.802Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.923Z"
+}

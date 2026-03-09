@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "doogee_blade_10_energy-14492",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-10-energy.jpg",
+        "name": "Doogee Blade 10 Energy"
+      },
+      {
+        "link": "doogee_blade_10_pro_energy-14493",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-10-pro-energy.jpg",
+        "name": "Doogee Blade 10 Pro Energy"
+      },
+      {
+        "link": "doogee_blade_10_ultra_energy-14494",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-10-ultra-energy.jpg",
+        "name": "Doogee Blade 10 Ultra Energy"
+      },
+      {
+        "link": "doogee_blade_20_pro-14495",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-20-pro.jpg",
+        "name": "Doogee Blade 20 Pro"
+      },
+      {
+        "link": "doogee_blade_20_max-14496",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-20-max.jpg",
+        "name": "Doogee Blade 20 Max"
+      },
+      {
+        "link": "doogee_anywise_w1_pro-14472",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-anywise-w1-pro.jpg",
+        "name": "Doogee Anywise W1 Pro"
+      },
+      {
+        "link": "doogee_anywise_w1-14473",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-anywise-w1.jpg",
+        "name": "Doogee Anywise W1"
+      },
+      {
+        "link": "doogee_fire_5_pro-14467",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire5-pro.jpg",
+        "name": "Doogee Fire 5 Pro"
+      },
+      {
+        "link": "doogee_fire_5_ultra-14468",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire5-ultra.jpg",
+        "name": "Doogee Fire 5 Ultra"
+      },
+      {
+        "link": "doogee_fire_7_pro_5g-14469",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire5-ultra.jpg",
+        "name": "Doogee Fire 7 Pro"
+      },
+      {
+        "link": "doogee_fire_7_ultra_5g-14470",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire7-ultra.jpg",
+        "name": "Doogee Fire 7 Ultra"
+      },
+      {
+        "link": "doogee_tab_g6_max-14471",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-g6-max.jpg",
+        "name": "Doogee Tab G6 Max"
+      },
+      {
+        "link": "doogee_s200_ultra_5g-14204",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200-ultra.jpg",
+        "name": "Doogee S200 Ultra"
+      },
+      {
+        "link": "doogee_note_58-14199",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-note-58.jpg",
+        "name": "Doogee Note 58"
+      },
+      {
+        "link": "doogee_note_58_pro-14200",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-note-58-pro.jpg",
+        "name": "Doogee Note 58 Pro"
+      },
+      {
+        "link": "doogee_fire_5-14201",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire5.jpg",
+        "name": "Doogee Fire 5"
+      },
+      {
+        "link": "doogee_v_max_play_5g-14202",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-max-play.jpg",
+        "name": "Doogee V Max Play"
+      },
+      {
+        "link": "doogee_v_max_lr_5g-14203",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-max-play.jpg",
+        "name": "Doogee V Max LR"
+      },
+      {
+        "link": "doogee_s200_max_5g-14076",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200-max.jpg",
+        "name": "Doogee S200 Max"
+      },
+      {
+        "link": "doogee_fire_3_ultra-14077",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire3-ultra.jpg",
+        "name": "Doogee Fire 3 Ultra"
+      },
+      {
+        "link": "doogee_fire_3_pro-14078",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire3-ultra.jpg",
+        "name": "Doogee Fire 3 Pro"
+      },
+      {
+        "link": "doogee_fire_7_5g-14079",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire7.jpg",
+        "name": "Doogee Fire 7"
+      },
+      {
+        "link": "doogee_blade_gt_pro_5g-13973",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-gt-pro.jpg",
+        "name": "Doogee Blade GT Pro"
+      },
+      {
+        "link": "doogee_blade_gt_play_5g-13972",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-gt-play.jpg",
+        "name": "Doogee Blade GT Play"
+      },
+      {
+        "link": "doogee_v_pad_5g-13971",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-pad.jpg",
+        "name": "Doogee V Pad"
+      },
+      {
+        "link": "doogee_tab_e3_max-13926",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-e3-max.jpg",
+        "name": "Doogee Tab E3 Max"
+      },
+      {
+        "link": "doogee_tab_e3_pro-13925",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-e3-pro.jpg",
+        "name": "Doogee Tab E3 Pro"
+      },
+      {
+        "link": "doogee_tab_e3+-13924",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-e3-plus.jpg",
+        "name": "Doogee Tab E3 Plus"
+      },
+      {
+        "link": "doogee_tab_e3-13923",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-e3.jpg",
+        "name": "Doogee Tab E3"
+      },
+      {
+        "link": "doogee_tab_g6+-13914",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-g6.jpg",
+        "name": "Doogee Tab G6 Plus"
+      },
+      {
+        "link": "doogee_tab_g6-13913",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-g6.jpg",
+        "name": "Doogee Tab G6"
+      },
+      {
+        "link": "doogee_tab_a9_pro+-13912",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a-9.jpg",
+        "name": "Doogee Tab A9 Pro Plus"
+      },
+      {
+        "link": "doogee_tab_a9_pro-13911",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a9-pro.jpg",
+        "name": "Doogee Tab A9 Pro"
+      },
+      {
+        "link": "doogee_tab_a9+-13910",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a9-plus.jpg",
+        "name": "Doogee Tab A9 Plus"
+      },
+      {
+        "link": "doogee_tab_a9-13909",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a-9.jpg",
+        "name": "Doogee Tab A9"
+      },
+      {
+        "link": "doogee_blade20_play_5g-13902",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade20-play.jpg",
+        "name": "Doogee Blade20 Play"
+      },
+      {
+        "link": "doogee_blade20_turbo_5g-13901",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade20-turbo-5g.jpg",
+        "name": "Doogee Blade20 Turbo"
+      },
+      {
+        "link": "doogee_blade20_ultra-13900",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade20-ultra.jpg",
+        "name": "Doogee Blade20 Ultra"
+      },
+      {
+        "link": "doogee_blade20-13899",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade20.jpg",
+        "name": "Doogee Blade20"
+      },
+      {
+        "link": "doogee_note59_pro+-13836",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n59-pro-plus.jpg",
+        "name": "Doogee Note59 Pro Plus"
+      },
+      {
+        "link": "doogee_note59_pro-13835",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n59-pro.jpg",
+        "name": "Doogee Note59 Pro"
+      },
+      {
+        "link": "doogee_note_59-13834",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n59.jpg",
+        "name": "Doogee Note 59"
+      },
+      {
+        "link": "doogee_v_max_s-13833",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-max-s.jpg",
+        "name": "Doogee V Max S"
+      },
+      {
+        "link": "doogee_u11_pro-13832",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-u11-pro.jpg",
+        "name": "Doogee U11 Pro"
+      },
+      {
+        "link": "doogee_blade_gt_ultra-13739",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-gt-ultra.jpg",
+        "name": "Doogee Blade GT Ultra"
+      },
+      {
+        "link": "doogee_fire_6_max-13740",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire6-max.jpg",
+        "name": "Doogee Fire 6 Max"
+      },
+      {
+        "link": "doogee_s200_plus-13741",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200-plus.jpg",
+        "name": "Doogee S200 Plus"
+      },
+      {
+        "link": "doogee_s119-13632",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s119.jpg",
+        "name": "Doogee S119"
+      },
+      {
+        "link": "doogee_s118_pro-13631",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s118-pro.jpg",
+        "name": "Doogee S118 Pro"
+      },
+      {
+        "link": "doogee_blade_gt-13596",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade-gt.jpg",
+        "name": "Doogee Blade GT"
+      },
+      {
+        "link": "doogee_fire_6_power-13580",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire6-power.jpg",
+        "name": "Doogee Fire 6 Power"
+      },
+      {
+        "link": "doogee_fire_6-13579",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-fire6.jpg",
+        "name": "Doogee Fire 6"
+      },
+      {
+        "link": "doogee_s200x-13578",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200x.jpg",
+        "name": "Doogee S200X"
+      },
+      {
+        "link": "doogee_v40-13577",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v40.jpg",
+        "name": "Doogee V40"
+      },
+      {
+        "link": "doogee_v40_pro-13411",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v40-pro.jpg",
+        "name": "Doogee V40 Pro"
+      },
+      {
+        "link": "doogee_t40_pro-13420",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t40-pro.jpg",
+        "name": "Doogee T40 Pro"
+      },
+      {
+        "link": "doogee_t40-13421",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t40.jpg",
+        "name": "Doogee T40"
+      },
+      {
+        "link": "doogee_v_max_pro-13422",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-max-pro.jpg",
+        "name": "Doogee V Max Pro"
+      },
+      {
+        "link": "doogee_n55_plus-13399",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n55-plus.jpg",
+        "name": "Doogee N55 Plus"
+      },
+      {
+        "link": "doogee_n55_pro-13398",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n55-pro.jpg",
+        "name": "Doogee N55 Pro"
+      },
+      {
+        "link": "doogee_n55-13397",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-n55.jpg",
+        "name": "Doogee N55"
+      },
+      {
+        "link": "doogee_s200-13394",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200.jpg",
+        "name": "Doogee S200"
+      },
+      {
+        "link": "doogee_blade10_max-13392",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade10-max.jpg",
+        "name": "Doogee Blade10 Max"
+      },
+      {
+        "link": "doogee_blade10_ultra-13391",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade10-ultra.jpg",
+        "name": "Doogee Blade10 Ultra"
+      },
+      {
+        "link": "doogee_blade10_pro-13390",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade10-pro.jpg",
+        "name": "Doogee Blade10 Pro"
+      },
+      {
+        "link": "doogee_blade10-13389",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-blade10.jpg",
+        "name": "Doogee Blade10"
+      },
+      {
+        "link": "doogee_s_cyber-13388",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s-cyber.jpg",
+        "name": "Doogee S Cyber"
+      },
+      {
+        "link": "doogee_s_punk-13387",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s-punk.jpg",
+        "name": "Doogee S Punk"
+      },
+      {
+        "link": "doogee_s118-13386",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s118.jpg",
+        "name": "Doogee S118"
+      },
+      {
+        "link": "doogee_v_max_plus-13382",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v-max-plus.jpg",
+        "name": "Doogee V Max Plus"
+      },
+      {
+        "link": "doogee_s41_max-13381",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/googee-s41-pro.jpg",
+        "name": "Doogee S41 Max"
+      },
+      {
+        "link": "doogee_s41_plus-13380",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s41-plus-.jpg",
+        "name": "Doogee S41 Plus"
+      },
+      {
+        "link": "doogee_s41t-13379",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/googee-s41-pro.jpg",
+        "name": "Doogee S41T"
+      },
+      {
+        "link": "doogee_v20s-13159",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-v20s.jpg",
+        "name": "Doogee V20S"
+      },
+      {
+        "link": "doogee_t10w-13425",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10w.jpg",
+        "name": "Doogee T10W"
+      },
+      {
+        "link": "doogee_r08-13423",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-r08.jpg",
+        "name": "Doogee R08"
+      },
+      {
+        "link": "doogee_r20-13424",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-r20.jpg",
+        "name": "Doogee R20"
+      },
+      {
+        "link": "doogee_t30_max-12869",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t30-max.jpg",
+        "name": "Doogee T30 Max"
+      },
+      {
+        "link": "doogee_t30e-13419",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t30e.jpg",
+        "name": "Doogee T30E"
+      },
+      {
+        "link": "doogee_t30se-13418",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t30se.jpg",
+        "name": "Doogee T30SE"
+      },
+      {
+        "link": "doogee_t30s-13413",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t30s.jpg",
+        "name": "Doogee T30S"
+      },
+      {
+        "link": "doogee_dk10-12858",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-dk10.jpg",
+        "name": "Doogee DK10"
+      },
+      {
+        "link": "doogee_smini-12647",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-smini.jpg",
+        "name": "Doogee Smini"
+      },
+      {
+        "link": "doogee_v30_pro-12634",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/googee-v30-pro-.jpg",
+        "name": "Doogee V30 Pro"
+      },
+      {
+        "link": "doogee_v31gt-12573",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/googee-v31gt.jpg",
+        "name": "Doogee V31GT"
+      },
+      {
+        "link": "doogee_s41_pro-12574",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/googee-s41-pro.jpg",
+        "name": "Doogee S41 Pro"
+      },
+      {
+        "link": "doogee_t30_ultra-13406",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t30-ultra.jpg",
+        "name": "Doogee T30 Ultra"
+      },
+      {
+        "link": "doogee_t20_ultra-13405",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t20-ultra.jpg",
+        "name": "Doogee T20 Ultra"
+      },
+      {
+        "link": "doogee_t10pro-12575",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10-pro.jpg",
+        "name": "Doogee T10Pro"
+      },
+      {
+        "link": "doogee_t10plus-12576",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10-plus.jpg",
+        "name": "Doogee T10Plus"
+      },
+      {
+        "link": "doogee_u10_pro-13402",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-u10-pro.jpg",
+        "name": "Doogee U10 Pro"
+      },
+      {
+        "link": "doogee_u10-12577",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-u10.jpg",
+        "name": "Doogee U10"
+      },
+      {
+        "link": "doogee_u9-13403",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-u9.jpg",
+        "name": "Doogee U9"
+      },
+      {
+        "link": "doogee_t20mini_kid-12578",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t20mini-kid.jpg",
+        "name": "Doogee T20mini Kid"
+      },
+      {
+        "link": "doogee_s110-12509",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s110.jpg",
+        "name": "Doogee S110"
+      },
+      {
+        "link": "doogee_r10-12510",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-r10.jpg",
+        "name": "Doogee R10"
+      },
+      {
+        "link": "doogee_t10e-12511",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10e.jpg",
+        "name": "Doogee T10E"
+      },
+      {
+        "link": "doogee_t20mini_pro-13404",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t20-mini-pro.jpg",
+        "name": "Doogee T20mini Pro"
+      },
+      {
+        "link": "doogee_t20mini-12512",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t20-mini.jpg",
+        "name": "Doogee T20mini"
+      },
+      {
+        "link": "doogee_t20s-12412",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t20s.jpg",
+        "name": "Doogee T20S"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:07.430Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:07.784Z"
+}

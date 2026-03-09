@@ -1,0 +1,180 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Redmi Note 14 Pro+ 5G",
+    "slug": "xiaomi-redmi-note-14-pro-5g",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14-pro-plus-5g-gl.jpg",
+    "source": "xiaomi_redmi_note_14_pro+_5g_(global)-13612.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Redmi Note 14 Pro+ 5G",
+        "released-hl": "Released 2025, January 15",
+        "body-hl": "205g or 210g, 8.8mm thickness",
+        "os-hl": "Android 14, up to 3 major upgrades, HyperOS",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1220x2712 pixels",
+        "camerapixels-hl": "200",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 7s Gen 3",
+        "batsize-hl": "5110",
+        "battype-hl": "120W",
+        "comment": "Not to be confused with Xiaomi Redmi Note 14 Pro+ 5G for India and China",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42, 48, 66",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, January 10",
+        "status": "Available. Released 2025, January 15",
+        "dimensions": "162.5 x 74.7 x 8.8 mm (6.40 x 2.94 x 0.35 in)",
+        "weight": "205 g or 210 g (7.23 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorrila Glass 7i) or silicone polymer back (eco leather), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 68B colors, 120Hz, 1920Hz PWM, HDR10+, Dolby Vision, 3000 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~88.5% screen-to-body ratio)",
+        "displayresolution": "1220 x 2712 pixels, 20:9 ratio (~446 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2, Mohs level 5",
+        "os": "Android 14, up to 3 major Android upgrades, HyperOS",
+        "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+        "gpu": "Adreno 810",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm\n2 MP (macro)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@24/30fps, 1080p@30/60/120fps, gyro-EIS, OIS",
+        "cam2modules": "20 MP, f/2.2, 21mm (wide), 1/4.0\", 0.7µm",
+        "cam2features": "HDR, panorama",
+        "cam2video": "1080p@30/60fps",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/6e, dual-band, Wi-Fi Direct (/6e is market/region dependent)",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS (L1+L5), GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity",
+        "batdescription1": "5110 mAh",
+        "colors": "Lavender Purple, Frost Blue, Midnight Black, Sand Gold",
+        "models": "24115RA8EG",
+        "sar-eu": "0.99 W/kg (head)     1.00 W/kg (body)",
+        "price": "$ 339.50 / £ 267.00 / € 289.99",
+        "tbench": "AnTuTu: 750292 (v10)\nGeekBench: 3234 (v6)\n3DMark: 1049 (Wild Life Extreme)",
+        "batlife2": "Active use score 10:40h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42, 48, 66",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, January 10",
+        "status": "Available. Released 2025, January 15"
+      },
+      "body": {
+        "dimensions": "162.5 x 74.7 x 8.8 mm (6.40 x 2.94 x 0.35 in)",
+        "weight": "205 g or 210 g (7.23 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorrila Glass 7i) or silicone polymer back (eco leather), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 68B colors, 120Hz, 1920Hz PWM, HDR10+, Dolby Vision, 3000 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~88.5% screen-to-body ratio)",
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~446 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2, Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 14, up to 3 major Android upgrades, HyperOS",
+        "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+        "gpu": "Adreno 810"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm\n2 MP (macro)",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@24/30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.2, 21mm (wide), 1/4.0\", 0.7µm",
+        "features": "HDR, panorama",
+        "video": "1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/6e, dual-band, Wi-Fi Direct (/6e is market/region dependent)",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS (L1+L5), GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "infrared_port": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity"
+      },
+      "battery": {
+        "type": "5110 mAh",
+        "charging": "120W wired"
+      },
+      "misc": {
+        "colors": "Lavender Purple, Frost Blue, Midnight Black, Sand Gold",
+        "models": "24115RA8EG",
+        "sar_eu": "0.99 W/kg (head)     1.00 W/kg (body)",
+        "price": "$ 339.50 / £ 267.00 / € 289.99"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 750292 (v10)\nGeekBench: 3234 (v6)\n3DMark: 1049 (Wild Life Extreme)",
+        "display": "1200 nits max brightness (measured)",
+        "loudspeaker": "-26.5 LUFS (Good)",
+        "battery": "Active use score 10:40h"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "50:09h endurance, 1000 cycles",
+        "free_fall": "Class C (90 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:32.685Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:32.831Z"
+}

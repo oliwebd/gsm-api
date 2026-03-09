@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Edge (2025)",
+    "slug": "motorola-edge-2025",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-2025.jpg",
+    "source": "motorola_edge_(2025)-13907.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Edge (2025)",
+        "released-hl": "Released 2025, June 06",
+        "body-hl": "181g, 8mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1220x2712 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 7400 Ultra",
+        "batsize-hl": "5200",
+        "battype-hl": "68W15W",
+        "comment": "Also known as Motorola Edge (gen 6)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 42, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, May 27",
+        "status": "Available. Released 2025, June 06",
+        "dimensions": "161.2 x 73.1 x 8 mm (6.35 x 2.88 x 0.31 in)",
+        "weight": "181 g (6.38 oz)",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "P-OLED, 1B colors, 120Hz, HDR10+, 4500 nits peak",
+        "displaysize": "6.7 inches, 108.4 cm2 (~92.0% screen-to-body ratio)",
+        "displayresolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7400 Ultra (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n10 MP, f2.0, 73mm (telephoto), 1/3.94\", 1.0µm, PDAF, 3x optical zoom, OIS\n50 MP, f/2.0, 12mm, 122˚ (ultrawide), 0.64µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS",
+        "cam2modules": "50 MP, f/1.9, (wide), 0.64µm, PDAF",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS, GALILEO, BDS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Smart Connect support",
+        "batdescription1": "5200 mAh",
+        "colors": "Deep Forest",
+        "models": "XT2519",
+        "price": "$ 331.89"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 42, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, May 27",
+        "status": "Available. Released 2025, June 06"
+      },
+      "body": {
+        "dimensions": "161.2 x 73.1 x 8 mm (6.35 x 2.88 x 0.31 in)",
+        "weight": "181 g (6.38 oz)",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 120Hz, HDR10+, 4500 nits peak",
+        "size": "6.7 inches, 108.4 cm2 (~92.0% screen-to-body ratio)",
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "protection": "Corning Gorilla Glass 7i"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7400 Ultra (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n10 MP, f2.0, 73mm (telephoto), 1/3.94\", 1.0µm, PDAF, 3x optical zoom, OIS\n50 MP, f/2.0, 12mm, 122˚ (ultrawide), 0.64µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/1.9, (wide), 0.64µm, PDAF",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Smart Connect support"
+      },
+      "battery": {
+        "type": "5200 mAh",
+        "charging": "68W wired\n15W wireless"
+      },
+      "misc": {
+        "colors": "Deep Forest",
+        "models": "XT2519",
+        "price": "$ 331.89"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:11.666Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:11.886Z"
+}

@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor MagicPad4",
+    "slug": "honor-magicpad4",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magicpad4.jpg",
+    "source": "honor_magicpad4-14511.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor MagicPad4",
+        "released-hl": "Exp. release 2026, March",
+        "body-hl": "450g, 4.8mm thickness",
+        "os-hl": "Android 16, MagicOS 10",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "12.3\"",
+        "displayres-hl": "1920x3000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Gen 5",
+        "batsize-hl": "10100",
+        "battype-hl": "66W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2026, February 25",
+        "status": "Coming soon. Exp. release 2026, March",
+        "dimensions": "273.4 x 178.8 x 4.8 mm (10.76 x 7.04 x 0.19 in)",
+        "weight": "450 g (0.99 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "OLED, 1B colors, 165Hz, 5280Hz PWM, 2400 nits (peak)",
+        "displaysize": "12.3 inches, 443.2 cm2 (~90.7% screen-to-body ratio)",
+        "displayresolution": "1920 x 3000 pixels (~290 ppi density)",
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 829",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 16GB RAM",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1features": "LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "9 MP, f/2.2",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "optionalother": "IMAX Enhanced",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, ASHA",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.2, OTG, accessory connector pins",
+        "sensors": "Accelerometer, proximity (accessories only), gyro",
+        "batdescription1": "Si/C Li-Ion 10100 mAh",
+        "colors": "Gray, White"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2026, February 25",
+        "status": "Coming soon. Exp. release 2026, March"
+      },
+      "body": {
+        "dimensions": "273.4 x 178.8 x 4.8 mm (10.76 x 7.04 x 0.19 in)",
+        "weight": "450 g (0.99 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "OLED, 1B colors, 165Hz, 5280Hz PWM, 2400 nits (peak)",
+        "size": "12.3 inches, 443.2 cm2 (~90.7% screen-to-body ratio)",
+        "resolution": "1920 x 3000 pixels (~290 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 829"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 16GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "features": "LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "9 MP, f/2.2",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (8 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "IMAX Enhanced"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, ASHA",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.2, OTG, accessory connector pins"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 10100 mAh",
+        "charging": "66W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, White"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.989Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.239Z"
+}

@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch Series 9",
+    "slug": "apple-watch-series-9",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch-series9.jpg",
+    "source": "apple_watch_series_9-12561.php",
+    "price": {
+      "unofficial_price": 69400,
+      "official_price": 90220
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch Series 9",
+        "released-hl": "Released 2023, September 22",
+        "body-hl": "42.3g (41mm), 51.5g (45mm), 10.7mm thickness",
+        "os-hl": "watchOS 10, up to watchOS 26.3",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "1.9\"",
+        "displayres-hl": "484x396 pixels",
+        "chipset-hl": "Apple S9",
+        "batsize-hl": "308",
+        "battype-hl": "5W",
+        "comment": "A2982 41mm, A2984 45mm (International); A2982 41mm, A2984 45mm (USA, LATAM, Canada); A2983 41mm, A2985 45mm (China, Hong Kong)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "speed": "HSPA, LTE",
+        "year": "2023, September 12",
+        "status": "Available. Released 2023, September 22",
+        "dimensions": "45 x 38 x 10.7 mm (1.77 x 1.50 x 0.42 in)",
+        "weight": "42.3 g (41mm), 51.5 g (45mm) (1.48 oz)",
+        "build": "Sapphire crystal front, ceramic/sapphire crystal back, stainless steel frame",
+        "sim": "eSIM",
+        "bodyother": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)",
+        "displaytype": "Retina LTPO OLED, 2000 nits (peak)",
+        "displaysize": "1.9 inches",
+        "displayresolution": "484 x 396 pixels (~326 ppi density)",
+        "displayprotection": "Sapphire crystal glass",
+        "os": "watchOS 10, upgradable to watchOS 26.3",
+        "chipset": "Apple S9",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR",
+        "memoryslot": "No",
+        "internalmemory": "64GB",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body)",
+        "featuresother": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support (gen2 chip)",
+        "batdescription1": "Li-Ion 308 mAh",
+        "colors": "Graphite, Silver, Gold, Red",
+        "models": "A2982, A2984, A2983, A2985, Watch7,3, Watch7,4",
+        "sar-us": "1.02 W/kg (head)",
+        "sar-eu": "0.64 W/kg (head)",
+        "price": "About 630 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "extra": "1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, September 12",
+        "status": "Available. Released 2023, September 22"
+      },
+      "body": {
+        "dimensions": "45 x 38 x 10.7 mm (1.77 x 1.50 x 0.42 in)",
+        "weight": "42.3 g (41mm), 51.5 g (45mm) (1.48 oz)",
+        "build": "Sapphire crystal front, ceramic/sapphire crystal back, stainless steel frame",
+        "sim": "eSIM",
+        "extra": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)"
+      },
+      "display": {
+        "type": "Retina LTPO OLED, 2000 nits (peak)",
+        "size": "1.9 inches",
+        "resolution": "484 x 396 pixels (~326 ppi density)",
+        "protection": "Sapphire crystal glass"
+      },
+      "platform": {
+        "os": "watchOS 10, upgradable to watchOS 26.3",
+        "chipset": "Apple S9",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body)",
+        "extra": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support (gen2 chip)"
+      },
+      "battery": {
+        "type": "Li-Ion 308 mAh",
+        "charging": "Wireless, 0-80% in 45 min"
+      },
+      "misc": {
+        "colors": "Graphite, Silver, Gold, Red",
+        "models": "A2982, A2984, A2983, A2985, Watch7,3, Watch7,4",
+        "sar": "1.02 W/kg (head)",
+        "sar_eu": "0.64 W/kg (head)",
+        "price": "About 630 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:21.696Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:21.936Z"
+}

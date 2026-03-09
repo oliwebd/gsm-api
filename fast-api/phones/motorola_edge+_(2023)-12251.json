@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Edge+ (2023)",
+    "slug": "motorola-edge-2023",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-plus-2023.jpg",
+    "source": "motorola_edge+_(2023)-12251.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Edge+ (2023)",
+        "released-hl": "Released 2023, May 19",
+        "body-hl": "203g, 8.6mm thickness",
+        "os-hl": "Android 13, up to Android 14",
+        "storage-hl": "512GB storage, no card slot",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 8 Gen 2",
+        "batsize-hl": "5100",
+        "battype-hl": "68W15W",
+        "comment": "Also known as Motorola Edge Plus 2023",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 41, 46, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 41, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6/mmWave",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, May 02",
+        "status": "Available. Released 2023, May 19",
+        "dimensions": "161.2 x 74 x 8.6 mm (6.35 x 2.91 x 0.34 in)",
+        "weight": "203 g (7.16 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "OLED, 1B colors, 165Hz, HDR10+, Dolby Vision, 1300 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~90.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus",
+        "os": "Android 13, upgradable to Android 14",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740",
+        "memoryslot": "No",
+        "internalmemory": "512GB 8GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/1.55\", 1.0µm, multi-directional PDAF, OIS\n12 MP, f/1.6, (telephoto), 1/2.93\", 1.22µm, PDAF, 2x optical zoom\n50 MP, f/2.2, 114˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "cam1features": "Dual-LED flash, panorama, HDR",
+        "cam1video": "8K@30fps, 4K@30/60fps, 1080p@30/60/120/240/960fps, 10-bit HDR10+, gyro-EIS",
+        "cam2modules": "60 MP, f/2.2, (wide), 1/2.8\", 0.61µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60/120/240fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, DisplayPort 1.4",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Smart Connect (Ready For) support",
+        "batdescription1": "Li-Po 5100 mAh",
+        "colors": "Interstellar Black",
+        "price": "$ 199.94"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 41, 46, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 41, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6/mmWave",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, May 02",
+        "status": "Available. Released 2023, May 19"
+      },
+      "body": {
+        "dimensions": "161.2 x 74 x 8.6 mm (6.35 x 2.91 x 0.34 in)",
+        "weight": "203 g (7.16 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "OLED, 1B colors, 165Hz, HDR10+, Dolby Vision, 1300 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~90.0% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 13, upgradable to Android 14",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 8GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, (wide), 1/1.55\", 1.0µm, multi-directional PDAF, OIS\n12 MP, f/1.6, (telephoto), 1/2.93\", 1.22µm, PDAF, 2x optical zoom\n50 MP, f/2.2, 114˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "features": "Dual-LED flash, panorama, HDR",
+        "video": "8K@30fps, 4K@30/60fps, 1080p@30/60/120/240/960fps, 10-bit HDR10+, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "60 MP, f/2.2, (wide), 1/2.8\", 0.61µm",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60/120/240fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, DisplayPort 1.4"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Smart Connect (Ready For) support"
+      },
+      "battery": {
+        "type": "Li-Po 5100 mAh",
+        "charging": "68W wired\n15W wireless\n5W reverse wired\n5W reverse wireless"
+      },
+      "misc": {
+        "colors": "Interstellar Black",
+        "price": "$ 199.94"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:13.005Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:13.065Z"
+}

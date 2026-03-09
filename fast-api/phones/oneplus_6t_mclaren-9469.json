@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus 6T McLaren",
+    "slug": "oneplus-6t-mclaren",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-6t-mclaren-edition.jpg",
+    "source": "oneplus_6t_mclaren-9469.php",
+    "price": {
+      "unofficial_price": 77100,
+      "official_price": 100230
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "10GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus 6T McLaren",
+        "released-hl": "Released 2018, December 13",
+        "body-hl": "185g, 8.2mm thickness",
+        "os-hl": "Android 9.0, up to Android 10, OxygenOS 10",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.41\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "20",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "10",
+        "chipset-hl": "Snapdragon 845",
+        "batsize-hl": "3700",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 12, 13, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 46, 66, 71",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat16 1024/150 Mbps",
+        "year": "2018, December 11. Released 2018, December 13",
+        "status": "Discontinued",
+        "dimensions": "157.5 x 74.8 x 8.2 mm (6.20 x 2.94 x 0.32 in)",
+        "weight": "185 g (6.53 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Optic AMOLED",
+        "displaysize": "6.41 inches, 100.9 cm2 (~85.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 6",
+        "os": "Android 9.0 (Pie), upgradable to Android 10, OxygenOS 10",
+        "chipset": "Qualcomm SDM845 Snapdragon 845 (10 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)",
+        "gpu": "Adreno 630",
+        "memoryslot": "No",
+        "internalmemory": "256GB 10GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "16 MP, f/1.7, 25mm (wide), 1/2.6\", 1.22µm, PDAF, OIS\n20 MP (16 MP effective), f/1.7, 25mm (wide), 1/2.8\", 1.0µm, PDAF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/240fps, 720p@480fps, Auto HDR, gyro-EIS",
+        "cam2modules": "16 MP, f/2.0, 25mm (wide), 1/3.06\", 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps, gyro-EIS",
+        "optionalother": "Dirac HD sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 3700 mAh, non-removable",
+        "colors": "Speed Orange",
+        "price": "About 700 EUR",
+        "tbench": "AnTuTu: 292716 (v7)\nGeekBench: 9005 (v4.4)"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 12, 13, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 46, 66, 71",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat16 1024/150 Mbps"
+      },
+      "launch": {
+        "announced": "2018, December 11. Released 2018, December 13",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "157.5 x 74.8 x 8.2 mm (6.20 x 2.94 x 0.32 in)",
+        "weight": "185 g (6.53 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Optic AMOLED",
+        "size": "6.41 inches, 100.9 cm2 (~85.6% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass 6"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), upgradable to Android 10, OxygenOS 10",
+        "chipset": "Qualcomm SDM845 Snapdragon 845 (10 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)",
+        "gpu": "Adreno 630"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 10GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/1.7, 25mm (wide), 1/2.6\", 1.22µm, PDAF, OIS\n20 MP (16 MP effective), f/1.7, 25mm (wide), 1/2.8\", 1.0µm, PDAF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/240fps, 720p@480fps, Auto HDR, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, 25mm (wide), 1/3.06\", 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No",
+        "extra": "Dirac HD sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3700 mAh, non-removable",
+        "charging": "30W wired, 50% in 20 min"
+      },
+      "misc": {
+        "colors": "Speed Orange",
+        "price": "About 700 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 292716 (v7)\nGeekBench: 9005 (v4.4)"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:51.854Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:52.110Z"
+}

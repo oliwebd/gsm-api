@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Edge (2023)",
+    "slug": "motorola-edge-2023",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-2023.jpg",
+    "source": "motorola_edge_(2023)-12620.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Edge (2023)",
+        "released-hl": "Released 2023, October 11",
+        "body-hl": "168g, 7.6mm thickness",
+        "os-hl": "Android 13, planned upgrade to Android 14",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 7030",
+        "batsize-hl": "4400",
+        "battype-hl": "68W15W",
+        "comment": "Also known as Motorola Edge (gen 4)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, October 11",
+        "status": "Available. Released 2023, October 11",
+        "dimensions": "158.4 x 72 x 7.6 mm (6.24 x 2.83 x 0.30 in)",
+        "weight": "168 g (5.93 oz)",
+        "build": "Glass front, aluminum frame, silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "P-OLED, 1B colors, 144Hz, HDR10+, 1200 nits (peak)",
+        "displaysize": "6.6 inches, 103.6 cm2 (~90.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)",
+        "os": "Android 13, planned upgrade to Android 14",
+        "chipset": "MediaTek Dimensity 7030 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC3",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.4, (wide), 1/1.5\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1.12µm, AF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60fps, HDR, gyro-EIS",
+        "cam2modules": "32 MP, f/2.4, (wide), 0.8µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/k/v/r, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Smart Connect (Ready For) support",
+        "batdescription1": "Li-Po 4400 mAh",
+        "colors": "Eclipse Black",
+        "price": "$ 178.00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, October 11",
+        "status": "Available. Released 2023, October 11"
+      },
+      "body": {
+        "dimensions": "158.4 x 72 x 7.6 mm (6.24 x 2.83 x 0.30 in)",
+        "weight": "168 g (5.93 oz)",
+        "build": "Glass front, aluminum frame, silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 144Hz, HDR10+, 1200 nits (peak)",
+        "size": "6.6 inches, 103.6 cm2 (~90.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, planned upgrade to Android 14",
+        "chipset": "MediaTek Dimensity 7030 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC3"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.4, (wide), 1/1.5\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1.12µm, AF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps, HDR, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide), 0.8µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/k/v/r, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Smart Connect (Ready For) support"
+      },
+      "battery": {
+        "type": "Li-Po 4400 mAh",
+        "charging": "68W wired\n15W wireless"
+      },
+      "misc": {
+        "colors": "Eclipse Black",
+        "price": "$ 178.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.722Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.852Z"
+}

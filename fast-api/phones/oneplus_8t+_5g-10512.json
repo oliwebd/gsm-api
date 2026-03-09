@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus 8T+ 5G",
+    "slug": "oneplus-8t-5g",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8t.jpg",
+    "source": "oneplus_8t+_5g-10512.php",
+    "price": {
+      "unofficial_price": 70500,
+      "official_price": 91650
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus 8T+ 5G",
+        "released-hl": "Released 2020, October 16",
+        "body-hl": "8.4mm thickness",
+        "os-hl": "Android 11, OxygenOS 11",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.55\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Snapdragon 865 5G",
+        "batsize-hl": "4500",
+        "battype-hl": "65W",
+        "comment": "For T‑Mobile",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 29, 30, 34, 38, 39, 40, 41, 46, 48, 66, 71",
+        "net5g": "2, 25, 41, 66, 71 Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat18 1200/200 Mbps, 5G 7.5 Gbps DL",
+        "year": "2020, October 14",
+        "status": "Available. Released 2020, October 16",
+        "dimensions": "160.7 x 74.1 x 8.4 mm (6.33 x 2.92 x 0.33 in)",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (not for use underwater, liquid damage is not covered under warranty)",
+        "displaytype": "Fluid AMOLED, 120Hz, HDR10+",
+        "displaysize": "6.55 inches, 103.6 cm2 (~87.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 11, OxygenOS 11",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "48 MP, f/1.7, 26mm (wide), 1/2.0\", 0.8µm, PDAF, OIS\n16 MP, f/2.2, 14mm, 123˚ (ultrawide), 1/3.6\", 1.0µm\n5 MP (macro)\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/240fps, Auto HDR, gyro-EIS",
+        "cam2modules": "16 MP, f/2.4, (wide), 1/3.06\", 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.1, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS (G1), BDS (B1), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer (market dependant)",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Aquamarine Green, Lunar Silver",
+        "models": "KB2007",
+        "price": "About 640 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1700 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 29, 30, 34, 38, 39, 40, 41, 46, 48, 66, 71",
+        "5g_bands": "2, 25, 41, 66, 71 Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat18 1200/200 Mbps, 5G 7.5 Gbps DL"
+      },
+      "launch": {
+        "announced": "2020, October 14",
+        "status": "Available. Released 2020, October 16"
+      },
+      "body": {
+        "dimensions": "160.7 x 74.1 x 8.4 mm (6.33 x 2.92 x 0.33 in)",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (not for use underwater, liquid damage is not covered under warranty)"
+      },
+      "display": {
+        "type": "Fluid AMOLED, 120Hz, HDR10+",
+        "size": "6.55 inches, 103.6 cm2 (~87.0% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 11, OxygenOS 11",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "quad": "48 MP, f/1.7, 26mm (wide), 1/2.0\", 0.8µm, PDAF, OIS\n16 MP, f/2.2, 14mm, 123˚ (ultrawide), 1/3.6\", 1.0µm\n5 MP (macro)\nAuxiliary lens",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/240fps, Auto HDR, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.4, (wide), 1/3.06\", 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.1, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer (market dependant)"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "65W wired, 100% in 39 min"
+      },
+      "misc": {
+        "colors": "Aquamarine Green, Lunar Silver",
+        "models": "KB2007",
+        "price": "About 640 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:51.239Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:51.520Z"
+}

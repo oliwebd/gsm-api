@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "zte_nubia_neo_5_gt_5g-14524",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-neo-5-gt.jpg",
+        "name": "Zte nubia Neo 5 GT"
+      },
+      {
+        "link": "zte_blade_x1001-14525",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-x1001.jpg",
+        "name": "Zte Blade X1001"
+      },
+      {
+        "link": "zte_blade_v80_max-14449",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-nubia-v80-max-new.jpg",
+        "name": "Zte Blade V80 Max"
+      },
+      {
+        "link": "zte_nubia_redmagic_11_air_5g-14430",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-redmagic-11-air.jpg",
+        "name": "Zte nubia RedMagic 11 Air"
+      },
+      {
+        "link": "zte_pad_5g_x1102n-14354",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-pad-5g-x1102n.jpg",
+        "name": "Zte Pad"
+      },
+      {
+        "link": "zte_nubia_fold_5g-14324",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-fold.jpg",
+        "name": "Zte Nubia Fold"
+      },
+      {
+        "link": "zte_nubia_flip3_5g-14325",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nibia-flip3-.jpg",
+        "name": "Zte nubia Flip3"
+      },
+      {
+        "link": "zte_blade_v80_pro-14305",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-nubia-v80-pro.jpg",
+        "name": "Zte Blade V80 Pro"
+      },
+      {
+        "link": "zte_blade_v80_design-14291",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-nubia-v80-design.jpg",
+        "name": "Zte Blade V80 Design"
+      },
+      {
+        "link": "zte_nubia_redmagic_11_pro_5g_int-14277",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-11-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 11 Pro"
+      },
+      {
+        "link": "zte_nubia_z80_ultra_5g-14247",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z80-ultra.jpg",
+        "name": "Zte nubia Z80 Ultra"
+      },
+      {
+        "link": "zte_nubia_redmagic_11_pro+_5g-14238",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-11-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 11 Pro Plus"
+      },
+      {
+        "link": "zte_nubia_redmagic_11_pro_5g-14239",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-11-pro.jpg",
+        "name": "Zte nubia RedMagic 11 Pro (China)"
+      },
+      {
+        "link": "zte_nubia_air_5g-14123",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-air.jpg",
+        "name": "Zte nubia Air"
+      },
+      {
+        "link": "zte_blade_a36-13966",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-a36.jpg",
+        "name": "Zte Blade A36"
+      },
+      {
+        "link": "zte_blade_a56-13948",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a56-.jpg",
+        "name": "Zte Blade A56"
+      },
+      {
+        "link": "zte_redmagic_tablet_3_pro-13939",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-tablet-3-pro.jpg",
+        "name": "Zte nubia RedMagic Astra"
+      },
+      {
+        "link": "zte_blade_a76-14290",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a76-4g.jpg",
+        "name": "Zte Blade A76 4G"
+      },
+      {
+        "link": "zte_blade_a76_5g-13932",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a76.jpg",
+        "name": "Zte Blade A76"
+      },
+      {
+        "link": "zte_nubia_redmagic_10spro+_5g-13905",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-10s-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 10SPro Plus"
+      },
+      {
+        "link": "zte_nubia_redmagic_10spro_5g-13906",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-10s-pro.jpg",
+        "name": "Zte nubia RedMagic 10S Pro"
+      },
+      {
+        "link": "zte_nubia_z70s_ultra_5g-13819",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z70s-ultra-photographer-edition.jpg",
+        "name": "Zte nubia Z70S Ultra"
+      },
+      {
+        "link": "zte_nubia_tablet_pro-13820",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-tablet-pro.jpg",
+        "name": "Zte nubia Pad Pro"
+      },
+      {
+        "link": "zte_nubia_redmagic_10_air_5g-13797",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-redmagic-10-air.jpg",
+        "name": "Zte nubia RedMagic 10 Air"
+      },
+      {
+        "link": "zte_nubia_focus_2_ultra-13708",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-focus2-ultra-5g.jpg",
+        "name": "Zte nubia Focus 2 Ultra"
+      },
+      {
+        "link": "zte_nubia_focus_2-13709",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-focus2-5g.jpg",
+        "name": "Zte nubia Focus 2"
+      },
+      {
+        "link": "zte_nubia_neo_3_gt-13710",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-neo-3-gt-5g.jpg",
+        "name": "Zte nubia Neo 3 GT"
+      },
+      {
+        "link": "zte_nubia_neo_3-13711",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-neo-3-5g.jpg",
+        "name": "Zte nubia Neo 3"
+      },
+      {
+        "link": "zte_nubia_flip2-13625",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-flip2-.jpg",
+        "name": "Zte nubia Flip2"
+      },
+      {
+        "link": "zte_blade_v70_max-13654",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v70-max.jpg",
+        "name": "Zte Blade V70 Max"
+      },
+      {
+        "link": "zte_nubia_music_2-13611",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-music2-.jpg",
+        "name": "Zte nubia Music 2"
+      },
+      {
+        "link": "zte_blade_v70_design-13513",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-nubia-v70-design.jpg",
+        "name": "Zte Blade V70 Design"
+      },
+      {
+        "link": "zte_nubia_z70_ultra-13508",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z70-ultra.jpg",
+        "name": "Zte nubia Z70 Ultra"
+      },
+      {
+        "link": "zte_blade_v70-13501",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v70.jpg",
+        "name": "Zte Blade V70"
+      },
+      {
+        "link": "zte_nubia_red_magic_10_pro+-13495",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-10-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 10 Pro Plus"
+      },
+      {
+        "link": "zte_nubia_red_magic_10_pro-13496",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-10-pro.jpg",
+        "name": "Zte nubia RedMagic 10 Pro"
+      },
+      {
+        "link": "zte_blade_a55-13500",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a55.jpg",
+        "name": "Zte Blade A55"
+      },
+      {
+        "link": "zte_blade_a35-13468",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a35.jpg",
+        "name": "Zte Blade A35"
+      },
+      {
+        "link": "zte_blade_a75_4g-13378",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a75-4g.jpg",
+        "name": "Zte Blade A75 4G"
+      },
+      {
+        "link": "zte_blade_v60_design-13377",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v60-design.jpg",
+        "name": "Zte Blade V60 Design"
+      },
+      {
+        "link": "zte_blade_a75-13376",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a75-5g.jpg",
+        "name": "Zte Blade A75"
+      },
+      {
+        "link": "zte_nubia_red_magic_nova-13303",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-nova.jpg",
+        "name": "Zte nubia RedMagic Nova"
+      },
+      {
+        "link": "zte_nubia_z60s_pro-13226",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z60s-pro.jpg",
+        "name": "Zte nubia Z60S Pro"
+      },
+      {
+        "link": "zte_nubia_z60_ultra_leading-13198",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z60-ultra-leading-version.jpg",
+        "name": "Zte nubia Z60 Ultra Leading"
+      },
+      {
+        "link": "zte_nubia_red_magic_9s_pro+-13190",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-9s-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 9S Pro Plus"
+      },
+      {
+        "link": "zte_nubia_red_magic_9s_pro-13191",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-9s-pro.jpg",
+        "name": "Zte nubia RedMagic 9S Pro"
+      },
+      {
+        "link": "zte_voyage_3d-13178",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-voyage-3d-.jpg",
+        "name": "Zte Voyage 3D"
+      },
+      {
+        "link": "zte_axon_60-12988",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-60.jpg",
+        "name": "Zte Axon 60"
+      },
+      {
+        "link": "zte_axon_60_lite-12989",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-60-lite.jpg",
+        "name": "Zte Axon 60 Lite"
+      },
+      {
+        "link": "zte_blade_a34-13549",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a34.jpg",
+        "name": "Zte Blade A34"
+      },
+      {
+        "link": "zte_blade_a33s-13550",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a33s.jpg",
+        "name": "Zte Blade A33s"
+      },
+      {
+        "link": "zte_axon_60_ultra-12929",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-60-ultra.jpg",
+        "name": "Zte Axon 60 Ultra"
+      },
+      {
+        "link": "zte_nubia_focus_pro-12850",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-focus-pro-5g.jpg",
+        "name": "Zte nubia Focus Pro"
+      },
+      {
+        "link": "zte_nubia_focus-12849",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-focus-5g.jpg",
+        "name": "Zte nubia Focus"
+      },
+      {
+        "link": "zte_nubia_neo_2-12852",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-neo2-5g.jpg",
+        "name": "Zte nubia Neo 2"
+      },
+      {
+        "link": "zte_nubia_music-12851",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-music.jpg",
+        "name": "Zte nubia Music"
+      },
+      {
+        "link": "zte_nubia_pad_3d_ii-12853",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-pad-3d-ii.jpg",
+        "name": "Zte nubia Pad 3D II"
+      },
+      {
+        "link": "zte_nubia_flip-12844",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-flip-5g-.jpg",
+        "name": "Zte nubia Flip"
+      },
+      {
+        "link": "zte_nubia_z60_ultra-12751",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z60-ultra.jpg",
+        "name": "Zte nubia Z60 Ultra"
+      },
+      {
+        "link": "zte_nubia_red_magic_9_pro+-12708",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-9-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 9 Pro Plus"
+      },
+      {
+        "link": "zte_nubia_red_magic_9_pro-12709",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-9-pro.jpg",
+        "name": "Zte nubia RedMagic 9 Pro"
+      },
+      {
+        "link": "zte_blade_v50_design_4g-12712",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-design-4g.jpg",
+        "name": "Zte Blade V50 Design 4G"
+      },
+      {
+        "link": "zte_blade_v50_vita-12692",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-vita.jpg",
+        "name": "Zte Blade V50 Vita"
+      },
+      {
+        "link": "zte_blade_v50-12613",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-5g.jpg",
+        "name": "Zte Blade V50"
+      },
+      {
+        "link": "zte_blade_v50_design-12615",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-design-5g.jpg",
+        "name": "Zte Blade V50 Design"
+      },
+      {
+        "link": "zte_blade_a54-12769",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a54.jpg",
+        "name": "Zte Blade A54"
+      },
+      {
+        "link": "zte_blade_a73-12612",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a73-lte-4g.jpg",
+        "name": "Zte Blade A73"
+      },
+      {
+        "link": "zte_blade_a73_5g-12611",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a73-5g.jpg",
+        "name": "Zte Blade A73 5G"
+      },
+      {
+        "link": "zte_nubia_neo-12435",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-5g.jpg",
+        "name": "Zte nubia Neo"
+      },
+      {
+        "link": "zte_nubia_z50s_pro-12428",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z50s-pro.jpg",
+        "name": "Zte nubia Z50S Pro"
+      },
+      {
+        "link": "zte_nubia_red_magic_tablet-12402",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-tablet.jpg",
+        "name": "Zte nubia RedMagic Tablet"
+      },
+      {
+        "link": "zte_nubia_red_magic_8s_pro+-12399",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-8s-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 8S Pro Plus"
+      },
+      {
+        "link": "zte_nubia_red_magic_8s_pro-12398",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nubia-red-magic-8s-pro.jpg",
+        "name": "Zte nubia RedMagic 8S Pro"
+      },
+      {
+        "link": "zte_blade_a53_pro-13552",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a53-pro.jpg",
+        "name": "Zte Blade A53 Pro"
+      },
+      {
+        "link": "zte_blade_a53-13551",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a53.jpg",
+        "name": "Zte Blade A53"
+      },
+      {
+        "link": "zte_blade_a72s-12455",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a72s.jpg",
+        "name": "Zte Blade A72s"
+      },
+      {
+        "link": "zte_v70-12341",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-v70.jpg",
+        "name": "Zte V70"
+      },
+      {
+        "link": "zte_axon_50_ultra-12228",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-50-ultra-.jpg",
+        "name": "Zte Axon 50 Ultra"
+      },
+      {
+        "link": "zte_axon_pad-12229",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-pad-.jpg",
+        "name": "Zte Axon Pad"
+      },
+      {
+        "link": "zte_nubia_z50_ultra-12157",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z50-ultra.jpg",
+        "name": "Zte nubia Z50 Ultra"
+      },
+      {
+        "link": "zte_nubia_pad_3d-12152",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-pad-3d-1.jpg",
+        "name": "Zte nubia Pad 3D"
+      },
+      {
+        "link": "zte_blade_v40-12104",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v40-5g-.jpg",
+        "name": "Zte Blade V40"
+      },
+      {
+        "link": "zte_blade_v40_design-12096",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v40-design.jpg",
+        "name": "Zte Blade V40 Design"
+      },
+      {
+        "link": "zte_nubia_red_magic_8_pro+-12042",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-8-pro-plus.jpg",
+        "name": "Zte nubia RedMagic 8 Pro Plus"
+      },
+      {
+        "link": "zte_nubia_red_magic_8_pro-12015",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-8-pro.jpg",
+        "name": "Zte nubia RedMagic 8 Pro"
+      },
+      {
+        "link": "zte_nubia_z50-12031",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z50.jpg",
+        "name": "Zte nubia Z50"
+      },
+      {
+        "link": "zte_blade_v41_vita-12018",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v41-vita-5g.jpg",
+        "name": "Zte Blade V41 Vita"
+      },
+      {
+        "link": "zte_voyage_40_pro+-12006",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-voyage-40-pro-plus.jpg",
+        "name": "Zte Voyage 40 Pro Plus"
+      },
+      {
+        "link": "zte_axon_40_ultra_space_edition-12005",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-40-ultra-space-edition.jpg",
+        "name": "Zte Axon 40 Ultra Space Edition"
+      },
+      {
+        "link": "zte_axon_40_se-11944",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-40-se-.jpg",
+        "name": "Zte Axon 40 SE"
+      },
+      {
+        "link": "zte_blade_v40s-11917",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-40-se-.jpg",
+        "name": "Zte Blade V40s"
+      },
+      {
+        "link": "zte_axon_30s-11901",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon30s-5g.jpg",
+        "name": "Zte Axon 30S"
+      },
+      {
+        "link": "zte_nubia_z40s_pro-11698",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z40s-pro.jpg",
+        "name": "Zte nubia Z40S Pro"
+      },
+      {
+        "link": "zte_nubia_red_magic_7s_pro-11649",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-7s-pro.jpg",
+        "name": "Zte nubia RedMagic 7S Pro"
+      },
+      {
+        "link": "zte_nubia_red_magic_7s-11664",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-7s.jpg",
+        "name": "Zte nubia RedMagic 7S"
+      },
+      {
+        "link": "zte_blade_v40_pro-11660",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-v40-pro.jpg",
+        "name": "Zte Blade V40 Pro"
+      },
+      {
+        "link": "zte_blade_a72_5g-11958",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a72-5g.jpg",
+        "name": "Zte Blade A72 5G"
+      },
+      {
+        "link": "zte_blade_a72-11612",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a72.jpg",
+        "name": "Zte Blade A72"
+      },
+      {
+        "link": "zte_blade_a52_lite-11927",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a52-lite.jpg",
+        "name": "Zte Blade A52 Lite"
+      },
+      {
+        "link": "zte_blade_a52-11611",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a52.jpg",
+        "name": "Zte Blade A52"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.535Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:07.196Z"
+}

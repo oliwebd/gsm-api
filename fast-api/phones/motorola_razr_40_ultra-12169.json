@@ -1,0 +1,177 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Razr 40 Ultra",
+    "slug": "motorola-razr-40-ultra",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-40-ultra.jpg",
+    "source": "motorola_razr_40_ultra-12169.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Razr 40 Ultra",
+        "released-hl": "Released 2023, June 05",
+        "body-hl": "184.5g or 188.5g, 7mm thickness",
+        "os-hl": "Android 13, up to 3 major Android upgrades",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "1080x2640 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4-12",
+        "chipset-hl": "Snapdragon 8+ Gen 1",
+        "batsize-hl": "3800",
+        "battype-hl": "30W5W",
+        "comment": "Also known as Motorola razr+ in North America, Motorola Moto Razr 2023 in China; Motorola Razr 4, Motorola Razr4, Motorola Razr gen 4",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66 - International",
+        "net5g": "1, 3, 5, 7, 8, 20, 28, 38, 41, 66, 77, 78, 79 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, June 01",
+        "status": "Available. Released 2023, June 05",
+        "dimensions": "Unfolded: 170.8 x 74 x 7 mmFolded: 88.4 x 74 x 15.1 mm",
+        "weight": "184.5 g or 188.5 g (6.53 oz)",
+        "build": "Plastic front (unfolded), glass front (folded, Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame (7000 series), hinge (stainless steel)",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "bodyother": "Water-repellent coating",
+        "displaytype": "Foldable LTPO AMOLED, 1B colors, 165Hz, HDR10+, 1400 nits (peak)",
+        "displaysize": "6.9 inches, 107.6 cm2 (~85.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2640 pixels (~413 ppi density)",
+        "displayother": "Second external AMOLED, 1B colors, 144Hz, HDR10+, 1100 nits (peak)\n3.6 inches, 1056 x 1066 pixels, 413 ppi, Gorilla Glass Victus",
+        "os": "Android 13, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730",
+        "memoryslot": "No",
+        "internalmemory": "256GB 4GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "12 MP, f/1.5, (wide), 1/2.55\", 1.4µm, PDAF, OIS\n13 MP, f/2.2, 108˚ (ultrawide), 1/3.0\", 1.12µm, AF",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120fps, HDR10+, gyro-EIS",
+        "cam2modules": "32 MP, f/2.4, (wide), 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band or tri-band (region dependent)",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer (USA only)",
+        "batdescription1": "Li-Po 3800 mAh",
+        "colors": "Infinite Black, Glacier Blue, Viva Magenta, Peach Fuzz",
+        "models": "XT2321-3, XT2321-1, XT2321-2",
+        "price": "€ 499.90 / $ 207.00 / £ 885.00",
+        "tbench": "AnTuTu: 975461 (v9)\nGeekBench: 3645 (v5.1), 4045 (v6)\nGFXBench: 65fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 83h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "extra": "2, 5, 7, 12, 13, 14, 25, 26, 29, 30, 38, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6 - North America",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66 - International",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 41, 66, 77, 78, 79 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, June 01",
+        "status": "Available. Released 2023, June 05"
+      },
+      "body": {
+        "dimensions": "Unfolded: 170.8 x 74 x 7 mmFolded: 88.4 x 74 x 15.1 mm",
+        "weight": "184.5 g or 188.5 g (6.53 oz)",
+        "build": "Plastic front (unfolded), glass front (folded, Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame (7000 series), hinge (stainless steel)",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "extra": "Water-repellent coating"
+      },
+      "display": {
+        "type": "Foldable LTPO AMOLED, 1B colors, 165Hz, HDR10+, 1400 nits (peak)",
+        "size": "6.9 inches, 107.6 cm2 (~85.1% screen-to-body ratio)",
+        "resolution": "1080 x 2640 pixels (~413 ppi density)",
+        "extra": "Second external AMOLED, 1B colors, 144Hz, HDR10+, 1100 nits (peak)\n3.6 inches, 1056 x 1066 pixels, 413 ppi, Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 13, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 4GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.5, (wide), 1/2.55\", 1.4µm, PDAF, OIS\n13 MP, f/2.2, 108˚ (ultrawide), 1/3.0\", 1.12µm, AF",
+        "features": "LED flash, panorama, HDR",
+        "video": "4K@30/60fps, 1080p@30/60/120fps, HDR10+, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide), 0.7µm",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band or tri-band (region dependent)",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer (USA only)"
+      },
+      "battery": {
+        "type": "Li-Po 3800 mAh",
+        "charging": "30W wired\n5W wireless"
+      },
+      "misc": {
+        "colors": "Infinite Black, Glacier Blue, Viva Magenta, Peach Fuzz",
+        "models": "XT2321-3, XT2321-1, XT2321-2",
+        "price": "€ 499.90 / $ 207.00 / £ 885.00"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 975461 (v9)\nGeekBench: 3645 (v5.1), 4045 (v6)\nGFXBench: 65fps (ES 3.1 onscreen)",
+        "display": "1050 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-25.4 LUFS (Very good)",
+        "battery_(old)": "Endurance rating 83h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.889Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:13.044Z"
+}

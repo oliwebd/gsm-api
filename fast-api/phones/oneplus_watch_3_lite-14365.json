@@ -1,0 +1,117 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus Watch 3 Lite",
+    "slug": "oneplus-watch-3-lite",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch-3-lite.jpg",
+    "source": "oneplus_watch_3_lite-14365.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus Watch 3 Lite",
+        "released-hl": "Released 2025, December 24",
+        "body-hl": "35g, 8.9mm thickness",
+        "os-hl": "OxygenOS Watch 7.1",
+        "storage-hl": "4GB storage, no card slot",
+        "displaysize-hl": "1.46\"",
+        "displayres-hl": "464x464 pixels",
+        "batsize-hl": "339",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, December 17",
+        "status": "Available. Released 2025, December 24",
+        "dimensions": "45 x 45 x 8.9 mm (1.77 x 1.77 x 0.35 in)",
+        "weight": "35 g (1.23 oz)",
+        "build": "Glass front, stainless steel frame, plastic back",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n5ATM waterproof",
+        "displaytype": "AMOLED, 1500 nits (HBM), 3000 nits (peak)",
+        "displaysize": "1.46 inches",
+        "displayresolution": "464 x 464 pixels (~317 ppi density)",
+        "os": "OxygenOS Watch 7.1",
+        "memoryslot": "No",
+        "internalmemory": "4GB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO",
+        "nfc": "Yes (not for payments)",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (skin temperature)",
+        "batdescription1": "Li-Ion 339 mAh",
+        "colors": "Black Steel, Silver Steel",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, December 17",
+        "status": "Available. Released 2025, December 24"
+      },
+      "body": {
+        "dimensions": "45 x 45 x 8.9 mm (1.77 x 1.77 x 0.35 in)",
+        "weight": "35 g (1.23 oz)",
+        "build": "Glass front, stainless steel frame, plastic back",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n5ATM waterproof"
+      },
+      "display": {
+        "type": "AMOLED, 1500 nits (HBM), 3000 nits (peak)",
+        "size": "1.46 inches",
+        "resolution": "464 x 464 pixels (~317 ppi density)"
+      },
+      "platform": {
+        "os": "OxygenOS Watch 7.1"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO",
+        "nfc": "Yes (not for payments)",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (skin temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 339 mAh"
+      },
+      "misc": {
+        "colors": "Black Steel, Silver Steel",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:49.088Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:49.319Z"
+}

@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Watch 5 Ultra",
+    "slug": "honor-watch-5-ultra",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-watch-5-ultra.jpg",
+    "source": "honor_watch_5_ultra-13685.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Watch 5 Ultra",
+        "released-hl": "Released 2025, June 18",
+        "body-hl": "51.8g, 11.4mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "8GB storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "480",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, March 02",
+        "status": "Available. Released 2025, June 18",
+        "dimensions": "46.3 x 46.3 x 11.4 mm (1.82 x 1.82 x 0.45 in)",
+        "weight": "51.8 g (1.83 oz)",
+        "build": "Glass front, titanium alloy frame (grade 5), fiber-reinforced plastic back",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant\n5 ATM/40m\nECG certified",
+        "displaytype": "LTPO AMOLED",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~310 ppi density)",
+        "displayprotection": "Sapphire Glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "8GB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2",
+        "batdescription1": "480 mAh",
+        "colors": "Black, Brown",
+        "price": "$ 338.56"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, March 02",
+        "status": "Available. Released 2025, June 18"
+      },
+      "body": {
+        "dimensions": "46.3 x 46.3 x 11.4 mm (1.82 x 1.82 x 0.45 in)",
+        "weight": "51.8 g (1.83 oz)",
+        "build": "Glass front, titanium alloy frame (grade 5), fiber-reinforced plastic back",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant\n5 ATM/40m\nECG certified"
+      },
+      "display": {
+        "type": "LTPO AMOLED",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~310 ppi density)",
+        "protection": "Sapphire Glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "8GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2"
+      },
+      "battery": {
+        "type": "480 mAh"
+      },
+      "misc": {
+        "colors": "Black, Brown",
+        "price": "$ 338.56"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:35.974Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:36.108Z"
+}

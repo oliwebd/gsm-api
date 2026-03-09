@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Play 60A",
+    "slug": "honor-play-60a",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-60a.jpg",
+    "source": "honor_play_60a_5g-14357.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Play 60A",
+        "released-hl": "Released 2025, December",
+        "body-hl": "186g, 7.9mm thickness",
+        "os-hl": "Android 15, MagicOS 9",
+        "storage-hl": "128GB storage, no card slot",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "5300",
+        "battype-hl": "15W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, December 15",
+        "status": "Available. Released 2025, December",
+        "dimensions": "167 x 77 x 7.9 mm (6.57 x 3.03 x 0.31 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "TFT LCD, 90Hz",
+        "displaysize": "6.75 inches, 110.0 cm2 (~85.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM",
+        "cam1modules": "13 MP, f/2.2, (wide)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 5300 mAh",
+        "colors": "Black, Blue, Green",
+        "models": "NLA-AN00",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, December 15",
+        "status": "Available. Released 2025, December"
+      },
+      "body": {
+        "dimensions": "167 x 77 x 7.9 mm (6.57 x 3.03 x 0.31 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD, 90Hz",
+        "size": "6.75 inches, 110.0 cm2 (~85.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, (wide)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5300 mAh",
+        "charging": "15W wired\n2.5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Blue, Green",
+        "models": "NLA-AN00",
+        "price": "About 190 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.994Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.094Z"
+}

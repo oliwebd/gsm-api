@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia C300",
+    "slug": "nokia-c300",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c300.jpg",
+    "source": "nokia_c300-12322.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C300",
+        "released-hl": "Released 2023, June 14",
+        "body-hl": "190g, 8.6mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 662",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 1900",
+        "net3g": "HSDPA 850 / 1700 / 1900",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, June 02",
+        "status": "Available. Released 2023, June 14",
+        "dimensions": "166.7 x 76.6 x 8.6 mm (6.56 x 3.02 x 0.34 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "bodyother": "Splash and dust resistant",
+        "displaytype": "IPS LCD, 400 nits (typ)",
+        "displaysize": "6.52 inches, 102.6 cm2 (~80.4% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 12",
+        "chipset": "Qualcomm SM6115 Snapdragon 662 (11 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Kryo 260 Gold & 4x1.8 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, portrait, night",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, barometer",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Blue",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 1900",
+        "3g_bands": "HSDPA 850 / 1700 / 1900",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, June 02",
+        "status": "Available. Released 2023, June 14"
+      },
+      "body": {
+        "dimensions": "166.7 x 76.6 x 8.6 mm (6.56 x 3.02 x 0.34 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "extra": "Splash and dust resistant"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits (typ)",
+        "size": "6.52 inches, 102.6 cm2 (~80.4% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Qualcomm SM6115 Snapdragon 662 (11 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Kryo 260 Gold & 4x1.8 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "13 MP, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, portrait, night",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Blue",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:34.250Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:34.560Z"
+}

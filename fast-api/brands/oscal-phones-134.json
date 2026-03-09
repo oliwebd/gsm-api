@@ -1,0 +1,168 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "oscal_tank_1_5g-14230",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-tank1.jpg",
+        "name": "Oscal Tank 1"
+      },
+      {
+        "link": "oscal_tiger_8_5g-14155",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-tiger8.jpg",
+        "name": "Oscal Tiger 8"
+      },
+      {
+        "link": "oscal_pilot_3-13935",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pilot3.jpg",
+        "name": "Oscal Pilot 3"
+      },
+      {
+        "link": "oscal_pad_100-13859",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pad-100.jpg",
+        "name": "Oscal Pad 100"
+      },
+      {
+        "link": "oscal_marine_2-13851",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-marine2.jpg",
+        "name": "Oscal Marine 2"
+      },
+      {
+        "link": "oscal_marine_1-13850",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-marine1.jpg",
+        "name": "Oscal Marine 1"
+      },
+      {
+        "link": "oscal_pad_90-13645",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pad90.jpg",
+        "name": "Oscal Pad 90"
+      },
+      {
+        "link": "oscal_pad_80_wifi-13644",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pad80-wifi.jpg",
+        "name": "Oscal Pad 80 WiFi"
+      },
+      {
+        "link": "oscal_pad_70_wifi-13643",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pad70-wifi.jpg",
+        "name": "Oscal Pad 70 WiFi"
+      },
+      {
+        "link": "oscal_pilot_1-13642",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pilot1.jpg",
+        "name": "Oscal Pilot 1"
+      },
+      {
+        "link": "oscal_flat_2c-13640",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-flat2c.jpg",
+        "name": "Oscal Flat 2C"
+      },
+      {
+        "link": "oscal_flat_2-13639",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-flat2.jpg",
+        "name": "Oscal Flat 2"
+      },
+      {
+        "link": "oscal_tiger_13-13457",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-tiger13.jpg",
+        "name": "Oscal Tiger 13"
+      },
+      {
+        "link": "oscal_elite_1-13058",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-elite.jpg",
+        "name": "Oscal Elite 1"
+      },
+      {
+        "link": "oscal_pilot_2-13057",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pilot2.jpg",
+        "name": "Oscal Pilot 2"
+      },
+      {
+        "link": "oscal_modern_8-13051",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oscal-modern-8.jpg",
+        "name": "Oscal Modern 8"
+      },
+      {
+        "link": "oscal_pad_16-12793",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-pad16.jpg",
+        "name": "Oscal Pad 16"
+      },
+      {
+        "link": "oscal_pad_18-12739",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-pad-18.jpg",
+        "name": "Oscal Pad 18"
+      },
+      {
+        "link": "oscal_tiger_12-12701",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-tiger12.jpg",
+        "name": "Oscal Tiger 12"
+      },
+      {
+        "link": "oscal_tiger_10-12681",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-tiger10.jpg",
+        "name": "Oscal Tiger 10"
+      },
+      {
+        "link": "oscal_s70_pro-12592",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-s70-pro.jpg",
+        "name": "Oscal S70 Pro"
+      },
+      {
+        "link": "oscal_spider_8-12594",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-spider8.jpg",
+        "name": "Oscal Spider 8"
+      },
+      {
+        "link": "oscal_pad_15-12595",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-pad-15.jpg",
+        "name": "Oscal Pad 15"
+      },
+      {
+        "link": "oscal_c30_pro-12409",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-c30-pro.jpg",
+        "name": "Oscal C30 Pro"
+      },
+      {
+        "link": "oscal_pad_70-12407",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-70.jpg",
+        "name": "Oscal Pad 70"
+      },
+      {
+        "link": "oscal_pad_60-12406",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-pad-60.jpg",
+        "name": "Oscal Pad 60"
+      },
+      {
+        "link": "oscal_c70-12267",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-c70.jpg",
+        "name": "Oscal C70"
+      },
+      {
+        "link": "oscal_pad_13-12241",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-pad-13.jpg",
+        "name": "Oscal Pad 13"
+      },
+      {
+        "link": "oscal_s80-12115",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-s80.jpg",
+        "name": "Oscal S80"
+      },
+      {
+        "link": "oscal_pad_10-12057",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-pad-10.jpg",
+        "name": "Oscal Pad 10"
+      },
+      {
+        "link": "oscal_c80-11872",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-c80.jpg",
+        "name": "Oscal C80"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 31
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.844Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:07.542Z"
+}

@@ -1,0 +1,213 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "google_pixel_10a_5g-14474",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10a.jpg",
+        "name": "Google Pixel 10a"
+      },
+      {
+        "link": "google_pixel_10_pro_fold-14014",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-fold--.jpg",
+        "name": "Google Pixel 10 Pro Fold"
+      },
+      {
+        "link": "google_pixel_10_pro_xl_5g-13988",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-xl-.jpg",
+        "name": "Google Pixel 10 Pro XL"
+      },
+      {
+        "link": "google_pixel_10_pro_5g-13987",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-.jpg",
+        "name": "Google Pixel 10 Pro"
+      },
+      {
+        "link": "google_pixel_10_5g-13979",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-.jpg",
+        "name": "Google Pixel 10"
+      },
+      {
+        "link": "google_pixel_watch_4-14088",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch4.jpg",
+        "name": "Google Pixel Watch 4"
+      },
+      {
+        "link": "google_pixel_9a-13478",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9a.jpg",
+        "name": "Google Pixel 9a"
+      },
+      {
+        "link": "google_pixel_9_pro_xl-13217",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-xl-.jpg",
+        "name": "Google Pixel 9 Pro XL"
+      },
+      {
+        "link": "google_pixel_9_pro-13218",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-.jpg",
+        "name": "Google Pixel 9 Pro"
+      },
+      {
+        "link": "google_pixel_9-13219",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-.jpg",
+        "name": "Google Pixel 9"
+      },
+      {
+        "link": "google_pixel_9_pro_fold-13220",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-fold-.jpg",
+        "name": "Google Pixel 9 Pro Fold"
+      },
+      {
+        "link": "google_pixel_watch_3-13253",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch3-.jpg",
+        "name": "Google Pixel Watch 3"
+      },
+      {
+        "link": "google_pixel_8a-12937",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8a.jpg",
+        "name": "Google Pixel 8a"
+      },
+      {
+        "link": "google_pixel_8_pro-12545",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8-pro.jpg",
+        "name": "Google Pixel 8 Pro"
+      },
+      {
+        "link": "google_pixel_8-12546",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8.jpg",
+        "name": "Google Pixel 8"
+      },
+      {
+        "link": "google_pixel_watch_2-12547",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch-2.jpg",
+        "name": "Google Pixel Watch 2"
+      },
+      {
+        "link": "google_pixel_fold-12265",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-fold.jpg",
+        "name": "Google Pixel Fold"
+      },
+      {
+        "link": "google_pixel_tablet-11905",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-tablet-1.jpg",
+        "name": "Google Pixel Tablet"
+      },
+      {
+        "link": "google_pixel_7a-12170",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-7a.jpg",
+        "name": "Google Pixel 7a"
+      },
+      {
+        "link": "google_pixel_7_pro-11908",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel7-pro-new.jpg",
+        "name": "Google Pixel 7 Pro"
+      },
+      {
+        "link": "google_pixel_7-11903",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel7-new.jpg",
+        "name": "Google Pixel 7"
+      },
+      {
+        "link": "google_pixel_watch-11546",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch-.jpg",
+        "name": "Google Pixel Watch"
+      },
+      {
+        "link": "google_pixel_6a-11229",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6a.jpg",
+        "name": "Google Pixel 6a"
+      },
+      {
+        "link": "google_pixel_6_pro-10918",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6-pro.jpg",
+        "name": "Google Pixel 6 Pro"
+      },
+      {
+        "link": "google_pixel_6-11037",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6.jpg",
+        "name": "Google Pixel 6"
+      },
+      {
+        "link": "google_pixel_5a_5g-11059",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-5a-5g.jpg",
+        "name": "Google Pixel 5a 5G"
+      },
+      {
+        "link": "google_pixel_5-10386",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-5-5g.jpg",
+        "name": "Google Pixel 5"
+      },
+      {
+        "link": "google_pixel_4a_5g-10385",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4a-5g.jpg",
+        "name": "Google Pixel 4a 5G"
+      },
+      {
+        "link": "google_pixel_4a-10123",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4a.jpg",
+        "name": "Google Pixel 4a"
+      },
+      {
+        "link": "google_pixel_4_xl-9895",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4-r1.jpg",
+        "name": "Google Pixel 4 XL"
+      },
+      {
+        "link": "google_pixel_4-9896",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4-r1.jpg",
+        "name": "Google Pixel 4"
+      },
+      {
+        "link": "google_pixel_3a_xl-9690",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3a-xl-.jpg",
+        "name": "Google Pixel 3a XL"
+      },
+      {
+        "link": "google_pixel_3a-9408",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3a.jpg",
+        "name": "Google Pixel 3a"
+      },
+      {
+        "link": "google_pixel_3_xl-9257",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3xl-.jpg",
+        "name": "Google Pixel 3 XL"
+      },
+      {
+        "link": "google_pixel_3-9256",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3-.jpg",
+        "name": "Google Pixel 3"
+      },
+      {
+        "link": "google_pixel_2-8733",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-2.jpg",
+        "name": "Google Pixel 2"
+      },
+      {
+        "link": "google_pixel_2_xl-8720",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-xl2-.jpg",
+        "name": "Google Pixel 2 XL"
+      },
+      {
+        "link": "google_pixel_xl-8345",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-xl.jpg",
+        "name": "Google Pixel XL"
+      },
+      {
+        "link": "google_pixel-8346",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel.jpg",
+        "name": "Google Pixel"
+      },
+      {
+        "link": "google_pixel_c-7826",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-c--.jpg",
+        "name": "Google Pixel C"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 40
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:05.394Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:05.533Z"
+}

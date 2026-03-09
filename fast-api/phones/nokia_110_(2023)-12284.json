@@ -1,0 +1,117 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 110 (2023)",
+    "slug": "nokia-110-2023",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-2023.jpg",
+    "source": "nokia_110_(2023)-12284.php",
+    "price": {
+      "unofficial_price": 5600,
+      "official_price": 7280
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 110 (2023)",
+        "released-hl": "Released 2023, June 01",
+        "body-hl": "79.6g, 14.5mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "Unspecified storage, microSDHC slot",
+        "displaysize-hl": "1.8\"",
+        "displayres-hl": "120x160 pixels",
+        "camerapixels-hl": "0.1",
+        "batsize-hl": "1000",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2023, May 18",
+        "status": "Available. Released 2023, June 01",
+        "dimensions": "115.1 x 49.4 x 14.5 mm (4.53 x 1.94 x 0.57 in)",
+        "weight": "79.6 g (2.82 oz)",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)",
+        "bodyother": "Flashlight\nSplash resistant",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "1.8 inches, 10.0 cm2 (~17.6% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "Unspecified",
+        "cam1modules": "QVGA",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 1.1",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1000 mAh",
+        "colors": "Charcoal, Cloudy Blue",
+        "price": "About 50 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2023, May 18",
+        "status": "Available. Released 2023, June 01"
+      },
+      "body": {
+        "dimensions": "115.1 x 49.4 x 14.5 mm (4.53 x 1.94 x 0.57 in)",
+        "weight": "79.6 g (2.82 oz)",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)",
+        "extra": "Flashlight\nSplash resistant"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "1.8 inches, 10.0 cm2 (~17.6% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "Unspecified"
+      },
+      "main_camera": {
+        "single": "QVGA"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 1.1"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1000 mAh"
+      },
+      "misc": {
+        "colors": "Charcoal, Cloudy Blue",
+        "price": "About 50 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:35.513Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:36.341Z"
+}

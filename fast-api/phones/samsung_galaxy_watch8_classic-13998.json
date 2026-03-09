@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Samsung Galaxy Watch8 Classic",
+    "slug": "samsung-galaxy-watch8-classic",
+    "brand": "Samsung",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch8-classic.jpg",
+    "source": "samsung_galaxy_watch8_classic-13998.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Samsung Galaxy Watch8 Classic",
+        "released-hl": "Released 2025, July 25",
+        "body-hl": "63.5g, 10.6mm thickness",
+        "os-hl": "Android Wear OS 6, One UI 8 Watch",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "1.34\"",
+        "displayres-hl": "438x438 pixels",
+        "ramsize-hl": "2",
+        "chipset-hl": "Exynos W1000",
+        "batsize-hl": "445",
+        "battype-hl": "10W",
+        "comment": "Versions: Bluetooth only; LTE\nAlso known as Samsung Galaxy Watch8 Classic 46mm",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 40, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2025, July 09",
+        "status": "Available. Released 2025, July 25",
+        "dimensions": "46.4 x 46 x 10.6 mm (1.83 x 1.81 x 0.42 in)",
+        "weight": "63.5 g (2.26 oz)",
+        "build": "Glass front (Sapphire crystal), stainless steel frame",
+        "sim": "eSIM",
+        "bodyother": "Rotating bezel\nMIL-STD-810H compliant*\nIP68 dust tight and water resistant (immersible up to 50m/5ATM)\nECG certified\nBlood pressure monitor\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "Super AMOLED, 3000 nits (peak)",
+        "displaysize": "1.34 inches",
+        "displayresolution": "438 x 438 pixels (~327 ppi density)",
+        "displayprotection": "Sapphire crystal",
+        "os": "Android Wear OS 6, One UI 8 Watch",
+        "chipset": "Exynos W1000 (3 nm)",
+        "cpu": "Penta-core",
+        "gpu": "Mali-G68",
+        "memoryslot": "No",
+        "internalmemory": "64GB 2GB RAM",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index",
+        "batdescription1": "Li-Ion 445 mAh",
+        "colors": "Black, White",
+        "models": "SM-L500, SM-L505U",
+        "sar-us": "1.04 W/kg (head)     0.41 W/kg (body)",
+        "sar-eu": "0.03 W/kg (head)     0.67 W/kg (body)",
+        "price": "$ 549.99 / € 242.90"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 40, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, July 09",
+        "status": "Available. Released 2025, July 25"
+      },
+      "body": {
+        "dimensions": "46.4 x 46 x 10.6 mm (1.83 x 1.81 x 0.42 in)",
+        "weight": "63.5 g (2.26 oz)",
+        "build": "Glass front (Sapphire crystal), stainless steel frame",
+        "sim": "eSIM",
+        "extra": "Rotating bezel\nMIL-STD-810H compliant*\nIP68 dust tight and water resistant (immersible up to 50m/5ATM)\nECG certified\nBlood pressure monitor\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "Super AMOLED, 3000 nits (peak)",
+        "size": "1.34 inches",
+        "resolution": "438 x 438 pixels (~327 ppi density)",
+        "protection": "Sapphire crystal"
+      },
+      "platform": {
+        "os": "Android Wear OS 6, One UI 8 Watch",
+        "chipset": "Exynos W1000 (3 nm)",
+        "cpu": "Penta-core",
+        "gpu": "Mali-G68"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 2GB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index"
+      },
+      "battery": {
+        "type": "Li-Ion 445 mAh",
+        "charging": "10W wireless"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "SM-L500, SM-L505U",
+        "sar": "1.04 W/kg (head)     0.41 W/kg (body)",
+        "sar_eu": "0.03 W/kg (head)     0.67 W/kg (body)",
+        "price": "$ 549.99 / € 242.90"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:11.978Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:12.803Z"
+}

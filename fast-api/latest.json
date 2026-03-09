@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "data": [
+    {
+      "link": "samsung_galaxy_m17e_5g-14534",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m17e-.jpg",
+      "name": "Samsung Galaxy M17e"
+    },
+    {
+      "link": "vivo_v70_fe_5g-14504",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v70-fe.jpg",
+      "name": "vivo V70 FE"
+    },
+    {
+      "link": "nothing_phone_(4a)_pro_5g-14529",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-4a-pro.jpg",
+      "name": "Nothing Phone (4a) Pro"
+    },
+    {
+      "link": "infinix_note_60_ultra_5g-14528",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/infinix-note60-ultra--.jpg",
+      "name": "Infinix Note 60 Ultra"
+    },
+    {
+      "link": "apple_iphone_17e-14487",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17e.jpg",
+      "name": "Apple iPhone 17e"
+    },
+    {
+      "link": "nothing_phone_(4a)_5g-14503",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-4a.jpg",
+      "name": "Nothing Phone (4a)"
+    },
+    {
+      "link": "honor_600_lite_5g-14522",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/honor-600-lite.jpg",
+      "name": "Honor 600 Lite"
+    },
+    {
+      "link": "realme_c83_5g-14532",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/realme-c83.jpg",
+      "name": "Realme C83"
+    },
+    {
+      "link": "vivo_iqoo_z11x_5g-14531",
+      "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y31d.jpg",
+      "name": "vivo iQOO Z11x"
+    }
+  ],
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:04.046Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:04.107Z"
+}

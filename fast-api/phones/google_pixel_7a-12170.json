@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 7a",
+    "slug": "google-pixel-7a",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-7a.jpg",
+    "source": "google_pixel_7a-12170.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 7a",
+        "released-hl": "Released 2023, May 10",
+        "body-hl": "193.5g, 9mm thickness",
+        "os-hl": "Android 13, up to 16",
+        "storage-hl": "128GB storage, no card slot",
+        "displaysize-hl": "6.1\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Google Tensor G2",
+        "batsize-hl": "4385",
+        "battype-hl": "20W8W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 71 - GWKK3, G0DZQ",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 28, 30, 38, 41, 48, 66, 71, 77, 78 SA/NSA/Sub6 - GWKK3",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, May 10",
+        "status": "Available. Released 2023, May 10",
+        "dimensions": "152 x 72.9 x 9 mm (5.98 x 2.87 x 0.35 in)",
+        "weight": "193.5 g (6.84 oz)",
+        "build": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP67 dust/water resistant (up to 1m for 30 min)",
+        "displaytype": "OLED, HDR, 90Hz",
+        "displaysize": "6.1 inches, 90.7 cm2 (~81.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~429 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 13, upgradable to Android 16, up to 5 major Android upgrades",
+        "chipset": "Google Tensor G2 (5 nm)",
+        "cpu": "Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Mali-G710 MP7",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "64 MP, f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual pixel PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1.12µm",
+        "cam1features": "Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120/240fps, OIS",
+        "cam2modules": "13 MP, f/2.2, 20mm (ultrawide), 1.12µm",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 4385 mAh",
+        "colors": "Charcoal, Snow, Sea, Coral",
+        "models": "GWKK3, GHL1X, G0DZQ, G82U8",
+        "price": "€ 175.00 / $ 150.00 / £ 119.99 / ₹ 25,999",
+        "tbench": "AnTuTu: 765281 (v9)\nGeekBench: 3191 (v5.1), 3631 (v6)\nGFXBench: 62fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 76h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 71 - GWKK3, G0DZQ",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 38, 40, 41, 66, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GHL1X, G82U8",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 28, 30, 38, 41, 48, 66, 71, 77, 78 SA/NSA/Sub6 - GWKK3",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, May 10",
+        "status": "Available. Released 2023, May 10"
+      },
+      "body": {
+        "dimensions": "152 x 72.9 x 9 mm (5.98 x 2.87 x 0.35 in)",
+        "weight": "193.5 g (6.84 oz)",
+        "build": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP67 dust/water resistant (up to 1m for 30 min)"
+      },
+      "display": {
+        "type": "OLED, HDR, 90Hz",
+        "size": "6.1 inches, 90.7 cm2 (~81.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~429 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 13, upgradable to Android 16, up to 5 major Android upgrades",
+        "chipset": "Google Tensor G2 (5 nm)",
+        "cpu": "Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Mali-G710 MP7"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "64 MP, f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual pixel PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1.12µm",
+        "features": "Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120/240fps, OIS"
+      },
+      "selfie_camera": {
+        "single": "13 MP, f/2.2, 20mm (ultrawide), 1.12µm",
+        "features": "HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 4385 mAh",
+        "charging": "18W wired, PD3.0\n7.5W wireless"
+      },
+      "misc": {
+        "colors": "Charcoal, Snow, Sea, Coral",
+        "models": "GWKK3, GHL1X, G0DZQ, G82U8",
+        "price": "€ 175.00 / $ 150.00 / £ 119.99 / ₹ 25,999"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 765281 (v9)\nGeekBench: 3191 (v5.1), 3631 (v6)\nGFXBench: 62fps (ES 3.1 onscreen)",
+        "display": "1070 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-26.5 LUFS (Good)",
+        "battery_(old)": "Endurance rating 76h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.237Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.372Z"
+}

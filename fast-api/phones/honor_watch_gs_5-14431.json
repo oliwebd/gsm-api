@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Watch GS 5",
+    "slug": "honor-watch-gs-5",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-watch-gs5.jpg",
+    "source": "honor_watch_gs_5-14431.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "32MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Watch GS 5",
+        "released-hl": "Released 2026, January 23",
+        "body-hl": "26g, 9.9mm thickness",
+        "os-hl": "MagicOS 9",
+        "storage-hl": "4GB 32MB RAM storage, no card slot",
+        "displaysize-hl": "1.32\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "495",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2026, January 19",
+        "status": "Available. Released 2026, January 23",
+        "dimensions": "44 x 44 x 9.9 mm (1.73 x 1.73 x 0.39 in)",
+        "weight": "26 g (0.92 oz)",
+        "build": "Glass front, polymer fiber frame, polymer fiber back, aluminum alloy bezel",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n5 ATM water resistant\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED, 1500 nits (peak)",
+        "displaysize": "1.32 inches",
+        "displayresolution": "466 x 466 pixels (~352 ppi density)",
+        "os": "MagicOS 9",
+        "memoryslot": "No",
+        "internalmemory": "4GB 32MB RAM",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.4, LE, EDR",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (China only)",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2",
+        "batdescription1": "Li-Po 495 mAh",
+        "colors": "Khaki, Black",
+        "models": "IVY-B39",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2026, January 19",
+        "status": "Available. Released 2026, January 23"
+      },
+      "body": {
+        "dimensions": "44 x 44 x 9.9 mm (1.73 x 1.73 x 0.39 in)",
+        "weight": "26 g (0.92 oz)",
+        "build": "Glass front, polymer fiber frame, polymer fiber back, aluminum alloy bezel",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n5 ATM water resistant\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED, 1500 nits (peak)",
+        "size": "1.32 inches",
+        "resolution": "466 x 466 pixels (~352 ppi density)"
+      },
+      "platform": {
+        "os": "MagicOS 9"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 32MB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.4, LE, EDR",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (China only)",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2"
+      },
+      "battery": {
+        "type": "Li-Po 495 mAh"
+      },
+      "misc": {
+        "colors": "Khaki, Black",
+        "models": "IVY-B39",
+        "price": "About 90 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.996Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.140Z"
+}

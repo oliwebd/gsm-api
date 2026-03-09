@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto S50",
+    "slug": "motorola-moto-s50",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-50-neo.jpg",
+    "source": "motorola_moto_s50-13293.php",
+    "price": {
+      "unofficial_price": 30900,
+      "official_price": 40170
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto S50",
+        "released-hl": "Released 2024, September 05",
+        "body-hl": "170g, 8.1mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.36\"",
+        "displayres-hl": "1272x2670 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 7300",
+        "batsize-hl": "4310",
+        "battype-hl": "68W15W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, September 05",
+        "status": "Available. Released 2024, September 05",
+        "dimensions": "154.1 x 71.2 x 8.1 mm (6.07 x 2.80 x 0.32 in)",
+        "weight": "170 g (6.00 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, plastic back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO P-OLED, 1B colors, 120Hz, HDR10+, 3000 nits (peak)",
+        "displaysize": "6.36 inches, 103.5 cm2 (~94.4% screen-to-body ratio)",
+        "displayresolution": "1272 x 2670 pixels, 19:9 ratio (~460 ppi density)",
+        "os": "Android 14",
+        "chipset": "Mediatek Dimensity 7300 (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "50 MP, f/1.9, (wide), 1/1.5\", 1.0µm, multi-directional PDAF, OIS\n10 MP, f/2.0, 73mm (telephoto), 1.0µm, PDAF, OIS, 3x optical zoom\n13 MP, f/2.2, 13mm, 123˚ (ultrawide), 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120/240fps, gyro-EIS",
+        "cam2modules": "32 MP, f/2.4, (wide), 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30/60/120fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "4310 mAh",
+        "colors": "Nautical Blue, Latte, Poinciana",
+        "models": "XT2309-5",
+        "price": "About 280 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, September 05",
+        "status": "Available. Released 2024, September 05"
+      },
+      "body": {
+        "dimensions": "154.1 x 71.2 x 8.1 mm (6.07 x 2.80 x 0.32 in)",
+        "weight": "170 g (6.00 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, plastic back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO P-OLED, 1B colors, 120Hz, HDR10+, 3000 nits (peak)",
+        "size": "6.36 inches, 103.5 cm2 (~94.4% screen-to-body ratio)",
+        "resolution": "1272 x 2670 pixels, 19:9 ratio (~460 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek Dimensity 7300 (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.9, (wide), 1/1.5\", 1.0µm, multi-directional PDAF, OIS\n10 MP, f/2.0, 73mm (telephoto), 1.0µm, PDAF, OIS, 3x optical zoom\n13 MP, f/2.2, 13mm, 123˚ (ultrawide), 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120/240fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide), 0.7µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30/60/120fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "4310 mAh",
+        "charging": "68W wired, 50% in 13 min\n15W wireless"
+      },
+      "misc": {
+        "colors": "Nautical Blue, Latte, Poinciana",
+        "models": "XT2309-5",
+        "price": "About 280 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.056Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.157Z"
+}

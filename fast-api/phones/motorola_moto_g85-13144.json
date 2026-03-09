@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G85",
+    "slug": "motorola-moto-g85",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g85.jpg",
+    "source": "motorola_moto_g85-13144.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G85",
+        "released-hl": "Released 2024, June 25",
+        "body-hl": "171g or 173g, 7.6mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB/256GB/512GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 6s Gen 3",
+        "batsize-hl": "5000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42",
+        "net5g": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, June 25",
+        "status": "Available. Released 2024, June 25",
+        "dimensions": "161.9 x 73.1 x 7.6 mm (6.37 x 2.88 x 0.30 in)",
+        "weight": "171 g or 173 g (6.03 oz)",
+        "build": "Glass front (Gorilla Glass 5), plastic frame, plastic back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Water repellent design",
+        "displaytype": "P-OLED, 1B colors, 120Hz, 1600 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~90.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 14",
+        "chipset": "Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm)",
+        "cpu": "Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Adreno 619",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8 (wide), 1/1.95\", 0.8µm, PDAF, OIS\n8 MP, f/2.2, 118˚ (ultrawide), 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30/60fps",
+        "cam2modules": "32 MP, f/2.4, (wide), 0.7µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Olive Green, Cobalt Blue, Urban Grey, Magenta",
+        "models": "XT2427-3",
+        "price": "€ 155.39 / $ 190.00 / £ 182.00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, June 25",
+        "status": "Available. Released 2024, June 25"
+      },
+      "body": {
+        "dimensions": "161.9 x 73.1 x 7.6 mm (6.37 x 2.88 x 0.30 in)",
+        "weight": "171 g or 173 g (6.03 oz)",
+        "build": "Glass front (Gorilla Glass 5), plastic frame, plastic back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Water repellent design"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 120Hz, 1600 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~90.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm)",
+        "cpu": "Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Adreno 619"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8 (wide), 1/1.95\", 0.8µm, PDAF, OIS\n8 MP, f/2.2, 118˚ (ultrawide), 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide), 0.7µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "30W wired - International\n33W wired - India"
+      },
+      "misc": {
+        "colors": "Olive Green, Cobalt Blue, Urban Grey, Magenta",
+        "models": "XT2427-3",
+        "price": "€ 155.39 / $ 190.00 / £ 182.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.337Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.501Z"
+}

@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus Watch 3",
+    "slug": "oneplus-watch-3",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch3.jpg",
+    "source": "oneplus_watch_3-13668.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus Watch 3",
+        "released-hl": "Released 2025, March 03",
+        "body-hl": "49.7g, 11.8mm thickness",
+        "os-hl": "ColorOS Watch 7.0 + Wear OS 5.0",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon W5 Gen 1",
+        "batsize-hl": "648",
+        "battype-hl": "8W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, February 18",
+        "status": "Available. Released 2025, March 03",
+        "dimensions": "47.6 x 46.6 x 11.8 mm (1.87 x 1.83 x 0.46 in)",
+        "weight": "49.7 g (1.76 oz)",
+        "build": "Sapphire crystal front, stainless steel frame, plastic back",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM/50m)\nCompatible with standard 22mm straps\nECG certified",
+        "displaytype": "LTPO AMOLED, 2200 nits (peak)",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~310 ppi density)",
+        "displayprotection": "Sapphire crystal glass",
+        "os": "ColorOS Watch 7.0 + Wear OS 5.0",
+        "chipset": "Qualcomm Snapdragon W5 Gen 1 (4 nm)",
+        "memoryslot": "No",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2, thermometer (skin temperature)",
+        "batdescription1": "Li-Ion 648 mAh",
+        "colors": "Black titanium, Silver titanium",
+        "models": "OPWWE251",
+        "price": "€ 128.95"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, February 18",
+        "status": "Available. Released 2025, March 03"
+      },
+      "body": {
+        "dimensions": "47.6 x 46.6 x 11.8 mm (1.87 x 1.83 x 0.46 in)",
+        "weight": "49.7 g (1.76 oz)",
+        "build": "Sapphire crystal front, stainless steel frame, plastic back",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM/50m)\nCompatible with standard 22mm straps\nECG certified"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 2200 nits (peak)",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~310 ppi density)",
+        "protection": "Sapphire crystal glass"
+      },
+      "platform": {
+        "os": "ColorOS Watch 7.0 + Wear OS 5.0",
+        "chipset": "Qualcomm Snapdragon W5 Gen 1 (4 nm)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 2GB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2, thermometer (skin temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 648 mAh",
+        "charging": "7.5W wired"
+      },
+      "misc": {
+        "colors": "Black titanium, Silver titanium",
+        "models": "OPWWE251",
+        "price": "€ 128.95"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:49.620Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:49.782Z"
+}

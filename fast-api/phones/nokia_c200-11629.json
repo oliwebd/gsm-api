@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia C200",
+    "slug": "nokia-c200",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c200.jpg",
+    "source": "nokia_c200-11629.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C200",
+        "released-hl": "Released 2022, Q2",
+        "body-hl": "172.5g, 8.8mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.09\"",
+        "displayres-hl": "720x1560 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 13, 41, 66, 71",
+        "speed": "HSPA, LTE (2CA)",
+        "year": "2022, January 05",
+        "status": "Available. Released 2022, Q2",
+        "dimensions": "156.5 x 73.1 x 8.8 mm (6.16 x 2.88 x 0.35 in)",
+        "weight": "172.5 g (6.10 oz)",
+        "sim": "Nano-SIM",
+        "bodyother": "Splash protection",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.09 inches, 91.0 cm2 (~79.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1560 pixels, 19.5:9 ratio (~282 ppi density)",
+        "os": "Android 12",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity, barometer",
+        "batdescription1": "Li-Ion 4000 mAh",
+        "colors": "Meteor Black",
+        "models": "TA-1437, TA-1510",
+        "sar-us": "1.11 W/kg (head)     1.33 W/kg (body)",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 13, 41, 66, 71",
+        "speed": "HSPA, LTE (2CA)"
+      },
+      "launch": {
+        "announced": "2022, January 05",
+        "status": "Available. Released 2022, Q2"
+      },
+      "body": {
+        "dimensions": "156.5 x 73.1 x 8.8 mm (6.16 x 2.88 x 0.35 in)",
+        "weight": "172.5 g (6.10 oz)",
+        "sim": "Nano-SIM",
+        "extra": "Splash protection"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.09 inches, 91.0 cm2 (~79.6% screen-to-body ratio)",
+        "resolution": "720 x 1560 pixels, 19.5:9 ratio (~282 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 4000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Meteor Black",
+        "models": "TA-1437, TA-1510",
+        "sar": "1.11 W/kg (head)     1.33 W/kg (body)",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:42.368Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:45.108Z"
+}

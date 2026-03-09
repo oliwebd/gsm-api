@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme C63 5G",
+    "slug": "realme-c63-5g",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v60.jpg",
+    "source": "realme_c63_5g-13260.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme C63 5G",
+        "released-hl": "Released 2024, August 19",
+        "body-hl": "192g, 7.9mm thickness",
+        "os-hl": "Android 14, Realme UI 5.0",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "32",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "5000",
+        "battype-hl": "15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 28, 40, 41",
+        "net5g": "1, 3, 5, 8, 28, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, August 12",
+        "status": "Available. Released 2024, August 19",
+        "dimensions": "165.6 x 76.1 x 7.9 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "192 g (6.77 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 120Hz, 500 nits (typ), 625 nits (HBM)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~85.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "os": "Android 14, Realme UI 5.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "32 MP, f/1.9, 27mm (wide), 1/3.1\", 0.7µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 25mm (wide), 1/4.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, DLNA",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Forest Green, Starry Gold",
+        "models": "RMX3950",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 28, 40, 41",
+        "5g_bands": "1, 3, 5, 8, 28, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, August 12",
+        "status": "Available. Released 2024, August 19"
+      },
+      "body": {
+        "dimensions": "165.6 x 76.1 x 7.9 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "192 g (6.77 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 500 nits (typ), 625 nits (HBM)",
+        "size": "6.67 inches, 107.2 cm2 (~85.1% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, Realme UI 5.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "single": "32 MP, f/1.9, 27mm (wide), 1/3.1\", 0.7µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 25mm (wide), 1/4.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, DLNA",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Forest Green, Starry Gold",
+        "models": "RMX3950",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:42.331Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:45.497Z"
+}

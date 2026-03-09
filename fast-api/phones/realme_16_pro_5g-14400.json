@@ -1,0 +1,172 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme 16 Pro",
+    "slug": "realme-16-pro",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-16-pro.jpg",
+    "source": "realme_16_pro_5g-14400.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme 16 Pro",
+        "released-hl": "Released 2026, January 08",
+        "body-hl": "192g, 7.8mm thickness",
+        "os-hl": "Android 16, up to 5 / 3 major upgrades",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1272x2772 pixels",
+        "camerapixels-hl": "200",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 7300 Max",
+        "batsize-hl": "7000",
+        "battype-hl": "80W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42, 43, 48, 66 - International",
+        "net5g": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA - International",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, January 06",
+        "status": "Available. Released 2026, January 08",
+        "dimensions": "162.6 x 77.6 x 7.8 mm (6.40 x 3.06 x 0.31 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front, plastic frame, plastic back or silicone polymer back (eco leather)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 144Hz, HDR10+, PWM, 1000 nits (typ), 1400 nits (HBM), 6500 nits (peak)",
+        "displaysize": "6.78 inches, 112.4 cm2 (~89.1% screen-to-body ratio)",
+        "displayresolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+        "displayprotection": "AGC DT star D+, Mohs level 6",
+        "os": "Android 16, up to 5 (EU) / 3 (IN) major Android upgrades, Realme UI 7.0",
+        "chipset": "Mediatek Dimensity 7300 Max (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "200 MP, f/1.9, 23mm (wide), 1/1.56\", 0.5µm, dual-pixel PDAF, OIS\n8 MP, 112˚, (ultrawide), 1/4.0\", 1.12µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps, HDR, gyro-EIS, OIS",
+        "cam2modules": "50 MP, f/2.4, 23mm (wide), 1/2.88\", 0.61µm",
+        "cam2features": "Panorama",
+        "cam2video": "4K@30fps, 1080p@30/60fps, HDR",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 7000 mAh - version 16500 mAh - version 2",
+        "colors": "Gold, Pebble Grey, Orchid Purple",
+        "models": "RMX5121, RMX5120",
+        "price": "£ 500.00 / ₹ 36,999"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42, 43, 48, 66 - International",
+        "extra": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 71, 77, 78 SA/NSA - India",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA - International",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, January 06",
+        "status": "Available. Released 2026, January 08"
+      },
+      "body": {
+        "dimensions": "162.6 x 77.6 x 7.8 mm (6.40 x 3.06 x 0.31 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front, plastic frame, plastic back or silicone polymer back (eco leather)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 144Hz, HDR10+, PWM, 1000 nits (typ), 1400 nits (HBM), 6500 nits (peak)",
+        "size": "6.78 inches, 112.4 cm2 (~89.1% screen-to-body ratio)",
+        "resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+        "protection": "AGC DT star D+, Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 16, up to 5 (EU) / 3 (IN) major Android upgrades, Realme UI 7.0",
+        "chipset": "Mediatek Dimensity 7300 Max (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "200 MP, f/1.9, 23mm (wide), 1/1.56\", 0.5µm, dual-pixel PDAF, OIS\n8 MP, 112˚, (ultrawide), 1/4.0\", 1.12µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps, HDR, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.4, 23mm (wide), 1/2.88\", 0.61µm",
+        "features": "Panorama",
+        "video": "4K@30fps, 1080p@30/60fps, HDR"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 7000 mAh - version 16500 mAh - version 2",
+        "charging": "80W wired, 55W PPS，13.5W PD2.0 - version 1\n45W wired, 45W PPS，13.5W PD2.0 - version 2\nReverse wired\nBypass Charging"
+      },
+      "misc": {
+        "colors": "Gold, Pebble Grey, Orchid Purple",
+        "models": "RMX5121, RMX5120",
+        "price": "£ 500.00 / ₹ 36,999"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "70:44h endurance, 1600 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:39.894Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:39.983Z"
+}

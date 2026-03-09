@@ -1,0 +1,168 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi 17 Ultra",
+    "slug": "xiaomi-17-ultra",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17-ultra-global.jpg",
+    "source": "xiaomi_17_ultra_5g-14380.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi 17 Ultra",
+        "released-hl": "Exp. release 2026, March",
+        "body-hl": "218.4g or 223.4g, 8.3mm thickness",
+        "os-hl": "Android 16, HyperOS 3",
+        "storage-hl": "512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "1200x2608 pixels",
+        "camerapixels-hl": "200",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Snapdragon 8 Elite Gen 5",
+        "batsize-hl": "6000",
+        "battype-hl": "90W50W",
+        "comment": "Versions:\nXiaomi 17 Ultra with no zoom ring\nLeica Leitzphone powered by Xiaomi with mechanical zoom ring\nNot to be confused with Xiaomi 17 Ultra for China",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 39, 40, 41, 42, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, February 28",
+        "status": "Coming soon. Exp. release 2026, March",
+        "dimensions": "162.9 x 77.6 x 8.3 mm (6.41 x 3.06 x 0.33 in)",
+        "weight": "218.4 g or 223.4 g (7.69 oz)",
+        "build": "Glass front, fiber-reinforced plastic back / silicone polymer back (eco leather), aluminum alloy frame",
+        "sim": "Nano-SIM + Nano-SIM + eSIM + eSIM + eSIM (max 2 at a time)",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 6m for 30 min)\nAerospace-grade glass fiber",
+        "displaytype": "LTPO AMOLED, 68B colors, 120Hz, 2160Hz PWM, Dolby Vision, HDR10+, 3500 nits (peak)",
+        "displaysize": "6.9 inches, 116.6 cm2 (~92.3% screen-to-body ratio)",
+        "displayresolution": "1200 x 2608 pixels, 19.5:9 ratio (~416 ppi density)",
+        "displayprotection": "Xiaomi Shield Glass 3.0",
+        "os": "Android 16, HyperOS 3",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840",
+        "memoryslot": "No",
+        "internalmemory": "512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "50 MP, f/1.7, 23mm (wide), 1.0\"-type, 1.6µm, dual pixel PDAF, OIS\n200 MP, f/2.4-3.0, 75-100mm (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF (30cm - ∞), OIS, 3.2-4.3x continuous optical zoom, zoom ring\n50 MP, f/2.2, 14mm, 115˚ (ultrawide), 1/2.76\", 0.64µm, dual pixel PDAF\nTOF 3D, (depth)",
+        "cam1features": "Laser AF, color spectrum sensor, Leica lenses, Dual-LED flash, HDR, panorama",
+        "cam1video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240/480/960/1920fps, gyro-EIS, Dolby Vision HDR 10-bit rec. (4K@60fps, 1080p)",
+        "cam2modules": "50 MP, f/2.2, 21mm (wide), 1/2.7\", 0.61µm, AF",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2 Gen 2, DisplayPort, OTG",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer",
+        "batdescription1": "Si/C Li-Ion 6000 mAh",
+        "colors": "Black, White, Starlit Green",
+        "models": "25128PNA1G, 2512BPNDAG",
+        "price": "£ 1,299.00 / € 1,499.90",
+        "tbench": "AnTuTu: 2777490 (v10), 3863387 (v11)\nGeekBench: 10896 (v6)\n3DMark: 6948 (Wild Life Extreme)",
+        "batlife2": "Active use score 19:09h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 39, 40, 41, 42, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, February 28",
+        "status": "Coming soon. Exp. release 2026, March"
+      },
+      "body": {
+        "dimensions": "162.9 x 77.6 x 8.3 mm (6.41 x 3.06 x 0.33 in)",
+        "weight": "218.4 g or 223.4 g (7.69 oz)",
+        "build": "Glass front, fiber-reinforced plastic back / silicone polymer back (eco leather), aluminum alloy frame",
+        "sim": "Nano-SIM + Nano-SIM + eSIM + eSIM + eSIM (max 2 at a time)",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 6m for 30 min)\nAerospace-grade glass fiber"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 68B colors, 120Hz, 2160Hz PWM, Dolby Vision, HDR10+, 3500 nits (peak)",
+        "size": "6.9 inches, 116.6 cm2 (~92.3% screen-to-body ratio)",
+        "resolution": "1200 x 2608 pixels, 19.5:9 ratio (~416 ppi density)",
+        "protection": "Xiaomi Shield Glass 3.0"
+      },
+      "platform": {
+        "os": "Android 16, HyperOS 3",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.7, 23mm (wide), 1.0\"-type, 1.6µm, dual pixel PDAF, OIS\n200 MP, f/2.4-3.0, 75-100mm (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF (30cm - ∞), OIS, 3.2-4.3x continuous optical zoom, zoom ring\n50 MP, f/2.2, 14mm, 115˚ (ultrawide), 1/2.76\", 0.64µm, dual pixel PDAF\nTOF 3D, (depth)",
+        "features": "Laser AF, color spectrum sensor, Leica lenses, Dual-LED flash, HDR, panorama",
+        "video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240/480/960/1920fps, gyro-EIS, Dolby Vision HDR 10-bit rec. (4K@60fps, 1080p)"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.2, 21mm (wide), 1/2.7\", 0.61µm, AF",
+        "features": "HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2 Gen 2, DisplayPort, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6000 mAh",
+        "charging": "90W wired, 90W PPS, PD3.0, QC3+\n50W wireless\n22.5W reverse wired\n10W reverse wireless"
+      },
+      "misc": {
+        "colors": "Black, White, Starlit Green",
+        "models": "25128PNA1G, 2512BPNDAG",
+        "price": "£ 1,299.00 / € 1,499.90"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 2777490 (v10), 3863387 (v11)\nGeekBench: 10896 (v6)\n3DMark: 6948 (Wild Life Extreme)",
+        "display": "1132 nits max brightness (measured)",
+        "loudspeaker": "-24.1 LUFS (Very good)",
+        "battery": "Active use score 19:09h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:30.668Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:30.965Z"
+}

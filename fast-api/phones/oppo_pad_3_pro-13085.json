@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo Pad 3 Pro",
+    "slug": "oppo-pad-3-pro",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-pad-3-pro.jpg",
+    "source": "oppo_pad_3_pro-13085.php",
+    "price": {
+      "unofficial_price": 66100,
+      "official_price": 85930
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo Pad 3 Pro",
+        "released-hl": "Released 2024, October 30",
+        "body-hl": "586g, 6.5mm thickness",
+        "os-hl": "Android 14, ColorOS 14.1",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "12.1\"",
+        "displayres-hl": "2120x3000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8 Gen 3",
+        "batsize-hl": "9510",
+        "battype-hl": "67W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, October 24",
+        "status": "Available. Released 2024, October 30",
+        "dimensions": "268.7 x 195.1 x 6.5 mm (10.58 x 7.68 x 0.26 in)",
+        "weight": "586 g (1.29 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "Stylus support, 2.0ms latency",
+        "displaytype": "IPS LCD, 68B colors, Dolby Vision, 144Hz, 900 nits (HBM)",
+        "displaysize": "12.1 inches, 445.2 cm2 (~84.9% screen-to-body ratio)",
+        "displayresolution": "2120 x 3000 pixels (~304 ppi density)",
+        "os": "Android 14, ColorOS 14.1",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "13 MP, f/2.2, (wide), AF",
+        "cam1features": "Color spectrum sensor, LED flash",
+        "cam1video": "4K@30fps, 1080p@30ps, gyro-EIS",
+        "cam2modules": "8 MP, f/2.3, 103˚ (ultrawide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, accessory connector",
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass",
+        "batdescription1": "9510 mAh",
+        "colors": "Blue, Gold",
+        "models": "OPD2401",
+        "price": "About 600 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, October 24",
+        "status": "Available. Released 2024, October 30"
+      },
+      "body": {
+        "dimensions": "268.7 x 195.1 x 6.5 mm (10.58 x 7.68 x 0.26 in)",
+        "weight": "586 g (1.29 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "Stylus support, 2.0ms latency"
+      },
+      "display": {
+        "type": "IPS LCD, 68B colors, Dolby Vision, 144Hz, 900 nits (HBM)",
+        "size": "12.1 inches, 445.2 cm2 (~84.9% screen-to-body ratio)",
+        "resolution": "2120 x 3000 pixels (~304 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, ColorOS 14.1",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, (wide), AF",
+        "features": "Color spectrum sensor, LED flash",
+        "video": "4K@30fps, 1080p@30ps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.3, 103˚ (ultrawide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, accessory connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass"
+      },
+      "battery": {
+        "type": "9510 mAh",
+        "charging": "67W wired, PD, QC, UFCS"
+      },
+      "misc": {
+        "colors": "Blue, Gold",
+        "models": "OPD2401",
+        "price": "About 600 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:38.852Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:39.016Z"
+}

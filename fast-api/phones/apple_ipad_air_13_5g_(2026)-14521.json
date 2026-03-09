@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad Air 13 (2026)",
+    "slug": "apple-ipad-air-13-2026",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-air-13-2025.jpg",
+    "source": "apple_ipad_air_13_5g_(2026)-14521.php",
+    "price": {
+      "unofficial_price": 93600,
+      "official_price": 121680
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad Air 13 (2026)",
+        "released-hl": "Exp. release 2026, March 11",
+        "body-hl": "616g (Wi-Fi) / 617g (5G), 6.1mm thickness",
+        "os-hl": "iPadOS 26.3",
+        "storage-hl": "128GB/256GB/1TB storage, no card slot",
+        "displaysize-hl": "13.0\"",
+        "displayres-hl": "2048x2732 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Apple M4",
+        "batsize-hl": "9705",
+        "comment": "Also known as Apple iPad Air 13‑inch (M4)\nWi-Fi + Cellular & GPS: A3462 (Global); A3464 (Global, China)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G - cellular model only",
+        "year": "2026, March 02",
+        "status": "Coming soon. Exp. release 2026, March 11",
+        "dimensions": "280.6 x 214.9 x 6.1 mm (11.05 x 8.46 x 0.24 in)",
+        "weight": "616 g (Wi-Fi) / 617 g (5G) (1.36 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM (cellular model only)",
+        "bodyother": "Stylus support",
+        "displaytype": "Liquid Retina IPS LCD, 600 nits (typ)",
+        "displaysize": "13.0 inches, 519.3 cm2 (~86.1% screen-to-body ratio)",
+        "displayresolution": "2048 x 2732 pixels, 4:3 ratio (~264 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "displayother": "Anti-reflective coating",
+        "os": "iPadOS 26.3",
+        "chipset": "Apple M4",
+        "cpu": "Octa-core (4 performance cores and 4 efficiency cores)",
+        "gpu": "Apple GPU (9-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "cam1modules": "12 MP, f/1.8, (wide), 1/3.0\", 1.22µm, dual pixel PDAF",
+        "cam1features": "HDR",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS",
+        "cam2modules": "12 MP, f/2.0, 122˚ (ultrawide)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@25/30/60fps; gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE",
+        "gps": "GPS, GLONASS (5G model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, DisplayPort, magnetic connector",
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, compass, barometer",
+        "batdescription1": "Li-Po 9705 mAh (36.59 Wh)",
+        "colors": "Space Gray, Starlight, Purple, Blue",
+        "models": "A3462, A3464",
+        "price": "About 850 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G - cellular model only"
+      },
+      "launch": {
+        "announced": "2026, March 02",
+        "status": "Coming soon. Exp. release 2026, March 11"
+      },
+      "body": {
+        "dimensions": "280.6 x 214.9 x 6.1 mm (11.05 x 8.46 x 0.24 in)",
+        "weight": "616 g (Wi-Fi) / 617 g (5G) (1.36 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM (cellular model only)",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "Liquid Retina IPS LCD, 600 nits (typ)",
+        "size": "13.0 inches, 519.3 cm2 (~86.1% screen-to-body ratio)",
+        "resolution": "2048 x 2732 pixels, 4:3 ratio (~264 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating",
+        "extra": "Anti-reflective coating"
+      },
+      "platform": {
+        "os": "iPadOS 26.3",
+        "chipset": "Apple M4",
+        "cpu": "Octa-core (4 performance cores and 4 efficiency cores)",
+        "gpu": "Apple GPU (9-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, (wide), 1/3.0\", 1.22µm, dual pixel PDAF",
+        "features": "HDR",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.0, 122˚ (ultrawide)",
+        "features": "HDR",
+        "video": "1080p@25/30/60fps; gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE",
+        "positioning": "GPS, GLONASS (5G model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, DisplayPort, magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 9705 mAh (36.59 Wh)"
+      },
+      "misc": {
+        "colors": "Space Gray, Starlight, Purple, Blue",
+        "models": "A3462, A3464",
+        "price": "About 850 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:18.534Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:18.722Z"
+}

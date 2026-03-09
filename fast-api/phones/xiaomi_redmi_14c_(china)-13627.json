@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Redmi 14C (China)",
+    "slug": "xiaomi-redmi-14c-china",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-14c-cn.jpg",
+    "source": "xiaomi_redmi_14c_(china)-13627.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Redmi 14C (China)",
+        "released-hl": "Released 2025, January 29",
+        "body-hl": "204g, 8.2mm thickness",
+        "os-hl": "Android 14, HyperOS",
+        "storage-hl": "64GB/128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.88\"",
+        "displayres-hl": "720x1640 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Helio G81 Ultra",
+        "batsize-hl": "5160",
+        "battype-hl": "18W",
+        "comment": "Not to be confused with Xiaomi Redmi 14C and Xiaomi Redmi 14C 5G for the Global market",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, December 30",
+        "status": "Available. Released 2025, January 29",
+        "dimensions": "171.9 x 77.8 x 8.2 mm (6.77 x 3.06 x 0.32 in)",
+        "weight": "204 g (7.20 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz, 450 nits (typ), 600 nits (HBM)",
+        "displaysize": "6.88 inches, 112.4 cm2 (~84.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1640 pixels (~260 ppi density)",
+        "os": "Android 14, HyperOS",
+        "chipset": "Mediatek Helio G81 Ultra (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 256GB 8GB RAM",
+        "cam1modules": "13 MP, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "featuresother": "Virtual proximity sensing",
+        "batdescription1": "5160 mAh",
+        "colors": "Black, Green, Silver",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, December 30",
+        "status": "Available. Released 2025, January 29"
+      },
+      "body": {
+        "dimensions": "171.9 x 77.8 x 8.2 mm (6.77 x 3.06 x 0.32 in)",
+        "weight": "204 g (7.20 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 450 nits (typ), 600 nits (HBM)",
+        "size": "6.88 inches, 112.4 cm2 (~84.0% screen-to-body ratio)",
+        "resolution": "720 x 1640 pixels (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, HyperOS",
+        "chipset": "Mediatek Helio G81 Ultra (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "extra": "Virtual proximity sensing"
+      },
+      "battery": {
+        "type": "5160 mAh",
+        "charging": "18W wired, PD"
+      },
+      "misc": {
+        "colors": "Black, Green, Silver",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:32.865Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:32.976Z"
+}

@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto E15",
+    "slug": "motorola-moto-e15",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/mototola-moto-e15.jpg",
+    "source": "motorola_moto_e15-13574.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto E15",
+        "released-hl": "Released 2025, January 22",
+        "body-hl": "188.8g, 8.2mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "32",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Helio G81 Extreme",
+        "batsize-hl": "5200",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, December 17",
+        "status": "Available. Released 2025, January 22",
+        "dimensions": "165.7 x 76 x 8.2 mm (6.52 x 2.99 x 0.32 in)",
+        "weight": "188.8 g (6.67 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3, Mohs level 6",
+        "os": "Android 14 (Go edition)",
+        "chipset": "Mediatek Helio G81 Extreme (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 2GB RAM",
+        "cam1modules": "32 MP, f/2.2, (wide), 0.64µm, PDAF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.1, (wide), 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio (no radio in FR, IT)",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5200 mAh",
+        "colors": "Fresh Lavender, Misty Blue, Denim Blue",
+        "models": "XT2523-6, XT2523-8",
+        "price": "€ 78.20 / $ 89.50 / £ 59.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, December 17",
+        "status": "Available. Released 2025, January 22"
+      },
+      "body": {
+        "dimensions": "165.7 x 76 x 8.2 mm (6.52 x 2.99 x 0.32 in)",
+        "weight": "188.8 g (6.67 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Corning Gorilla Glass 3, Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 14 (Go edition)",
+        "chipset": "Mediatek Helio G81 Extreme (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "32 MP, f/2.2, (wide), 0.64µm, PDAF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.1, (wide), 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio (no radio in FR, IT)",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5200 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Fresh Lavender, Misty Blue, Denim Blue",
+        "models": "XT2523-6, XT2523-8",
+        "price": "€ 78.20 / $ 89.50 / £ 59.99"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "68:26h endurance, 1000 cycles",
+        "free_fall": "Class B (180 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.198Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.440Z"
+}

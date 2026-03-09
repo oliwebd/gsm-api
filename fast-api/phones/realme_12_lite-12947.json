@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme 12 Lite",
+    "slug": "realme-12-lite",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c67-lte.jpg",
+    "source": "realme_12_lite-12947.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme 12 Lite",
+        "released-hl": "Released 2024, April 22",
+        "body-hl": "185g, 7.6mm thickness",
+        "os-hl": "Android 14, Realme UI",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.72\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Snapdragon 685",
+        "batsize-hl": "5000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, April 22",
+        "status": "Available. Released 2024, April 22",
+        "dimensions": "164.6 x 75.4 x 7.6 mm (6.48 x 2.97 x 0.30 in)",
+        "weight": "185 g (6.53 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 90Hz, 800 nits (typ), 950 nits (HBM)",
+        "displaysize": "6.72 inches, 109.0 cm2 (~87.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+        "os": "Android 14, Realme UI",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 6GB RAM, 256GB 8GB RAM",
+        "cam1modules": "108 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps, gyro-EIS",
+        "cam2modules": "8 MP, f/2.1, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Sunny Oasis, Black Rock",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, April 22",
+        "status": "Available. Released 2024, April 22"
+      },
+      "body": {
+        "dimensions": "164.6 x 75.4 x 7.6 mm (6.48 x 2.97 x 0.30 in)",
+        "weight": "185 g (6.53 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 800 nits (typ), 950 nits (HBM)",
+        "size": "6.72 inches, 109.0 cm2 (~87.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, Realme UI",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 6GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "108 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.1, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Sunny Oasis, Black Rock",
+        "price": "About 300 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:48.216Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:48.669Z"
+}

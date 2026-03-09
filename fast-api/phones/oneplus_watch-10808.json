@@ -1,0 +1,125 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus Watch",
+    "slug": "oneplus-watch",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-watch.jpg",
+    "source": "oneplus_watch-10808.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus Watch",
+        "released-hl": "Released 2021, April 14",
+        "body-hl": "45g, 10.9mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "4GB 1GB RAM storage, no card slot",
+        "displaysize-hl": "1.39\"",
+        "displayres-hl": "454x454 pixels",
+        "ramsize-hl": "1",
+        "batsize-hl": "402",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2021, March 23",
+        "status": "Available. Released 2021, April 14",
+        "dimensions": "46.4 x 46.4 x 10.9 mm (1.83 x 1.83 x 0.43 in)",
+        "weight": "45 g (1.59 oz)",
+        "build": "Glass front, stainless steel frame, plastic back",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED",
+        "displaysize": "1.39 inches",
+        "displayresolution": "454 x 454 pixels (~326 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "4GB 1GB RAM",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2",
+        "batdescription1": "Li-Ion 402 mAh",
+        "colors": "Midnight Black, Moonlight Silver, Cobalt, Harry Potter Edition",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2021, March 23",
+        "status": "Available. Released 2021, April 14"
+      },
+      "body": {
+        "dimensions": "46.4 x 46.4 x 10.9 mm (1.83 x 1.83 x 0.43 in)",
+        "weight": "45 g (1.59 oz)",
+        "build": "Glass front, stainless steel frame, plastic back",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.39 inches",
+        "resolution": "454 x 454 pixels (~326 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 1GB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "Li-Ion 402 mAh"
+      },
+      "misc": {
+        "colors": "Midnight Black, Moonlight Silver, Cobalt, Harry Potter Edition",
+        "price": "About 190 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:51.232Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:51.526Z"
+}

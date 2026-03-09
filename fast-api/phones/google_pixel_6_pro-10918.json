@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 6 Pro",
+    "slug": "google-pixel-6-pro",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6-pro.jpg",
+    "source": "google_pixel_6_pro-10918.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 6 Pro",
+        "released-hl": "Released 2021, October 28",
+        "body-hl": "210g, 8.9mm thickness",
+        "os-hl": "Android 12, up to 16",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1440x3120 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Google Tensor",
+        "batsize-hl": "5003",
+        "battype-hl": "30W23W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 46, 48, 66, 71 - GLUOG, G8VOU",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 28, 30, 38, 40, 41, 48, 66, 71, 77, 78, 257, 258, 260, 261 SA/NSA/Sub6/mmWave - G8VOU",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2021, October 19",
+        "status": "Available. Released 2021, October 28",
+        "dimensions": "163.9 x 75.9 x 8.9 mm (6.45 x 2.99 x 0.35 in)",
+        "weight": "210 g (7.41 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO AMOLED, 120Hz, HDR10+",
+        "displaysize": "6.7 inches, 110.6 cm2 (~88.9% screen-to-body ratio)",
+        "displayresolution": "1440 x 3120 pixels, 19.5:9 ratio (~512 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus",
+        "os": "Android 12, upgradable to Android 16, up to 5 major Android upgrades",
+        "chipset": "Google Tensor (5 nm)",
+        "cpu": "Octa-core (2x2.80 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Mali-G78 MP20",
+        "memoryslot": "No",
+        "internalmemory": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/3.5, 104mm (periscope telephoto), 1/2.0\", 0.8µm, PDAF, OIS, 4x optical zoom\n12 MP, f/2.2, 17mm, 114˚ (ultrawide), 1.25µm",
+        "cam1features": "Laser AF, Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS",
+        "cam2modules": "11.1 MP, f/2.2, 20mm (ultrawide), 1.22µm",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Ultra Wideband (UWB) support",
+        "batdescription1": "Li-Ion 5003 mAh",
+        "colors": "Cloudy White, Sorta Sunny, Stormy Black",
+        "models": "GLUOG, G8VOU, GF5KQ",
+        "price": "€ 162.99 / $ 174.95 / £ 179.99",
+        "tbench": "AnTuTu:  585485 (v8),  719815 (v9)\nGeekBench: 2831 (v5.1)\nGFXBench: 39 fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 84h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 28, 30, 38, 40, 41, 48, 66, 71, 77, 78 SA/NSA/Sub6 - GLUOG",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 46, 48, 66, 71 - GLUOG, G8VOU",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 28, 30, 38, 40, 41, 48, 66, 71, 77, 78, 257, 258, 260, 261 SA/NSA/Sub6/mmWave - G8VOU",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2021, October 19",
+        "status": "Available. Released 2021, October 28"
+      },
+      "body": {
+        "dimensions": "163.9 x 75.9 x 8.9 mm (6.45 x 2.99 x 0.35 in)",
+        "weight": "210 g (7.41 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 120Hz, HDR10+",
+        "size": "6.7 inches, 110.6 cm2 (~88.9% screen-to-body ratio)",
+        "resolution": "1440 x 3120 pixels, 19.5:9 ratio (~512 ppi density)",
+        "protection": "Corning Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 12, upgradable to Android 16, up to 5 major Android upgrades",
+        "chipset": "Google Tensor (5 nm)",
+        "cpu": "Octa-core (2x2.80 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Mali-G78 MP20"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/3.5, 104mm (periscope telephoto), 1/2.0\", 0.8µm, PDAF, OIS, 4x optical zoom\n12 MP, f/2.2, 17mm, 114˚ (ultrawide), 1.25µm",
+        "features": "Laser AF, Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "11.1 MP, f/2.2, 20mm (ultrawide), 1.22µm",
+        "features": "HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Ultra Wideband (UWB) support"
+      },
+      "battery": {
+        "type": "Li-Ion 5003 mAh",
+        "charging": "23W wired, PD3.0, 50% in 30 min\n23W wireless\nReverse wireless"
+      },
+      "misc": {
+        "colors": "Cloudy White, Sorta Sunny, Stormy Black",
+        "models": "GLUOG, G8VOU, GF5KQ",
+        "price": "€ 162.99 / $ 174.95 / £ 179.99"
+      },
+      "our_tests": {
+        "performance": "AnTuTu:  585485 (v8),  719815 (v9)\nGeekBench: 2831 (v5.1)\nGFXBench: 39 fps (ES 3.1 onscreen)",
+        "display": "846 nits max brightness (measured)",
+        "battery_(old)": "Endurance rating 84h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.307Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.435Z"
+}

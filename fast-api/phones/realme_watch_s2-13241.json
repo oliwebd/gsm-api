@@ -1,0 +1,118 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme Watch S2",
+    "slug": "realme-watch-s2",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-watch-s2.jpg",
+    "source": "realme_watch_s2-13241.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "specifications": {
+      "hl": {
+        "modelname": "Realme Watch S2",
+        "released-hl": "Released 2024, August 06",
+        "body-hl": "41g, 11mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "380",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, July 30",
+        "status": "Available. Released 2024, August 06",
+        "dimensions": "46.5 x 46.5 x 11 mm (1.83 x 1.83 x 0.43 in)",
+        "weight": "41 g (1.45 oz)",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED, 600 nits (typ)",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "displayother": "7H screen hardness",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2",
+        "batdescription1": "380 mAh",
+        "colors": "Gray, Silver",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, July 30",
+        "status": "Available. Released 2024, August 06"
+      },
+      "body": {
+        "dimensions": "46.5 x 46.5 x 11 mm (1.83 x 1.83 x 0.43 in)",
+        "weight": "41 g (1.45 oz)",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED, 600 nits (typ)",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)",
+        "protection": "Scratch-resistant glass",
+        "extra": "7H screen hardness"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "No",
+        "call_records": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2",
+        "messaging": "Email, IM",
+        "games": "No",
+        "java": "No"
+      },
+      "battery": {
+        "type": "380 mAh",
+        "charging": "Wired"
+      },
+      "misc": {
+        "colors": "Gray, Silver",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:44.707Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:47.172Z"
+}

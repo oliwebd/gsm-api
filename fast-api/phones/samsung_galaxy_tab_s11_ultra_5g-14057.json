@@ -1,0 +1,180 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Samsung Galaxy Tab S11 Ultra",
+    "slug": "samsung-galaxy-tab-s11-ultra",
+    "brand": "Samsung",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s11-ultra.jpg",
+    "source": "samsung_galaxy_tab_s11_ultra_5g-14057.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Samsung Galaxy Tab S11 Ultra",
+        "released-hl": "Released 2025, September 04",
+        "body-hl": "692g or 695g, 5.1mm thickness",
+        "os-hl": "Android 16, One UI 8",
+        "storage-hl": "128GB/512GB/1TB storage, microSDXC",
+        "displaysize-hl": "14.6\"",
+        "displayres-hl": "1848x2960 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Dimensity 9400+",
+        "batsize-hl": "11600",
+        "battype-hl": "45W",
+        "comment": "Versions: Galaxy Tab S11 Ultra Wi-Fi SM-X930; Galaxy Tab S11 Ultra 5G SM-X936B\nAlso known as Samsung Galaxy Tab S11 Ultra (14.6-inch)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G - cellular model only",
+        "year": "2025, September 04",
+        "status": "Available. Released 2025, September 04",
+        "dimensions": "326.3 x 208.5 x 5.1 mm (12.85 x 8.21 x 0.20 in)",
+        "weight": "692 g or 695 g (1.53 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM (cellular model only)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nStylus support\nEnhanced Armor aluminum",
+        "displaytype": "Dynamic AMOLED 2X, 120Hz, HDR10+, 1000 nits (typ), 1600 nits (peak)",
+        "displaysize": "14.6 inches, 617.8 cm2 (~90.8% screen-to-body ratio)",
+        "displayresolution": "1848 x 2960 pixels, 16:10 ratio (~239 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 16, One UI 8",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.63 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "13 MP, f/2.0, 26mm (wide), 1/3.4\", 1.0µm, AF\n8 MP, f/2.2, (ultrawide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "12 MP, f/2.4, 120˚ (ultrawide)",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, magnetic connector",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "featuresother": "Wireless Samsung DeX (desktop experience support)",
+        "batdescription1": "Li-Po 11600 mAh",
+        "colors": "Moonstone Gray, Platinum Silver",
+        "models": "SM-X930, SM-X936B, SM-X936N, SM-X930N",
+        "sar-eu": "0.80 W/kg (body)",
+        "price": "$ 979.00",
+        "batlife2": "Active use score 13:25h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, September 04",
+        "status": "Available. Released 2025, September 04"
+      },
+      "body": {
+        "dimensions": "326.3 x 208.5 x 5.1 mm (12.85 x 8.21 x 0.20 in)",
+        "weight": "692 g or 695 g (1.53 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM (cellular model only)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nStylus support\nEnhanced Armor aluminum"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X, 120Hz, HDR10+, 1000 nits (typ), 1600 nits (peak)",
+        "size": "14.6 inches, 617.8 cm2 (~90.8% screen-to-body ratio)",
+        "resolution": "1848 x 2960 pixels, 16:10 ratio (~239 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 16, One UI 8",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.63 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 12GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.0, 26mm (wide), 1/3.4\", 1.0µm, AF\n8 MP, f/2.2, (ultrawide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.4, 120˚ (ultrawide)",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "extra": "Wireless Samsung DeX (desktop experience support)"
+      },
+      "battery": {
+        "type": "Li-Po 11600 mAh",
+        "charging": "45W wired"
+      },
+      "misc": {
+        "colors": "Moonstone Gray, Platinum Silver",
+        "models": "SM-X930, SM-X936B, SM-X936N, SM-X930N",
+        "sar_eu": "0.80 W/kg (body)",
+        "price": "$ 979.00"
+      },
+      "our_tests": {
+        "loudspeaker": "-20.9 LUFS (Excellent)",
+        "battery": "Active use score 13:25h"
+      },
+      "eu_label": {
+        "energy": "Class G",
+        "battery": "94:51h endurance, 1200 cycles",
+        "free_fall": "Class E (0 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:10.666Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:10.830Z"
+}

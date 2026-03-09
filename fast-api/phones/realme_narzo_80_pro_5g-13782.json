@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme Narzo 80 Pro",
+    "slug": "realme-narzo-80-pro",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-80-pro-5g.jpg",
+    "source": "realme_narzo_80_pro_5g-13782.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme Narzo 80 Pro",
+        "released-hl": "Released 2025, April 09",
+        "body-hl": "179g, 7.6mm thickness",
+        "os-hl": "Android 15, Realme UI 6.0",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.72\"",
+        "displayres-hl": "1080x2392 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 7400",
+        "batsize-hl": "6000",
+        "battype-hl": "80W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 28, 40, 41",
+        "net5g": "1, 3, 5, 8, 28, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 09",
+        "status": "Available. Released 2025, April 09",
+        "dimensions": "162.8 x 74.9 x 7.6 mm (6.41 x 2.95 x 0.30 in)",
+        "weight": "179 g (6.31 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nManufacturer-rated water-resistant (up to 2m for 48 h)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "OLED, 1B colors, 120Hz, HDR, 600 nits (typ), 1400 nits (HBM), 4500 nits (peak)",
+        "displaysize": "6.72 inches, 109.3 cm2 (~89.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2392 pixels (~391 ppi density)",
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 7400 (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, PDAF, OIS\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS",
+        "cam2modules": "16 MP, f/2.4, (wide)",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 6000 mAh",
+        "colors": "Racing Green, Speed Silver",
+        "price": "₹ 17,999"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 28, 40, 41",
+        "5g_bands": "1, 3, 5, 8, 28, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 09",
+        "status": "Available. Released 2025, April 09"
+      },
+      "body": {
+        "dimensions": "162.8 x 74.9 x 7.6 mm (6.41 x 2.95 x 0.30 in)",
+        "weight": "179 g (6.31 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nManufacturer-rated water-resistant (up to 2m for 48 h)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "OLED, 1B colors, 120Hz, HDR, 600 nits (typ), 1400 nits (HBM), 4500 nits (peak)",
+        "size": "6.72 inches, 109.3 cm2 (~89.6% screen-to-body ratio)",
+        "resolution": "1080 x 2392 pixels (~391 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 7400 (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, PDAF, OIS\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.4, (wide)",
+        "features": "Panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6000 mAh",
+        "charging": "80W wired, 50% in 21 min\nReverse wired\nBypass charging"
+      },
+      "misc": {
+        "colors": "Racing Green, Speed Silver",
+        "price": "₹ 17,999"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:40.843Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:41.276Z"
+}

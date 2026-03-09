@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G Power (2024)",
+    "slug": "motorola-moto-g-power-2024",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-power-2024.jpg",
+    "source": "motorola_moto_g_power_(2024)-12867.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G Power (2024)",
+        "released-hl": "Released 2024, March 22",
+        "body-hl": "201g, 8.5mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 7020",
+        "batsize-hl": "5000",
+        "battype-hl": "30W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "net5g": "2, 5, 7, 12, 14, 25, 26, 29, 30, 41, 48, 66, 70, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, March 12",
+        "status": "Available. Released 2024, March 22",
+        "dimensions": "167.2 x 76.4 x 8.5 mm (6.58 x 3.01 x 0.33 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, silicone polymer back (eco leather), plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Water-repellent design",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.7 inches, 108.4 cm2 (~84.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~393 ppi density)",
+        "os": "Android 14",
+        "chipset": "Mediatek Dimensity 7020 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "IMG BXM-8-256",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), 0.64µm, PDAF, OIS\n8 MP, f/2.2, 118˚ (ultrawide), 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps, gyro-EIS",
+        "cam2modules": "16 MP, f/2.4, (wide), 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "5000 mAh",
+        "colors": "Midnight Blue, Pale Lilac",
+        "models": "XT2415-3, XT2415V",
+        "price": "$ 75.00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "5g_bands": "2, 5, 7, 12, 14, 25, 26, 29, 30, 41, 48, 66, 70, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, March 12",
+        "status": "Available. Released 2024, March 22"
+      },
+      "body": {
+        "dimensions": "167.2 x 76.4 x 8.5 mm (6.58 x 3.01 x 0.33 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, silicone polymer back (eco leather), plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Water-repellent design"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.7 inches, 108.4 cm2 (~84.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~393 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek Dimensity 7020 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "IMG BXM-8-256"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), 0.64µm, PDAF, OIS\n8 MP, f/2.2, 118˚ (ultrawide), 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.4, (wide), 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "30W wired\n15W wireless"
+      },
+      "misc": {
+        "colors": "Midnight Blue, Pale Lilac",
+        "models": "XT2415-3, XT2415V",
+        "price": "$ 75.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.549Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.682Z"
+}

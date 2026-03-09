@@ -1,0 +1,189 @@
+{
+  "success": true,
+  "data": [
+    {
+      "link": "samsung-phones-9",
+      "img": "",
+      "name": "Samsung"
+    },
+    {
+      "link": "apple-phones-48",
+      "img": "",
+      "name": "Apple"
+    },
+    {
+      "link": "huawei-phones-58",
+      "img": "",
+      "name": "Huawei"
+    },
+    {
+      "link": "nokia-phones-1",
+      "img": "",
+      "name": "Nokia"
+    },
+    {
+      "link": "sony-phones-7",
+      "img": "",
+      "name": "Sony"
+    },
+    {
+      "link": "lg-phones-20",
+      "img": "",
+      "name": "LG"
+    },
+    {
+      "link": "htc-phones-45",
+      "img": "",
+      "name": "HTC"
+    },
+    {
+      "link": "motorola-phones-4",
+      "img": "",
+      "name": "Motorola"
+    },
+    {
+      "link": "lenovo-phones-73",
+      "img": "",
+      "name": "Lenovo"
+    },
+    {
+      "link": "xiaomi-phones-80",
+      "img": "",
+      "name": "Xiaomi"
+    },
+    {
+      "link": "google-phones-107",
+      "img": "",
+      "name": "Google"
+    },
+    {
+      "link": "honor-phones-121",
+      "img": "",
+      "name": "Honor"
+    },
+    {
+      "link": "oppo-phones-82",
+      "img": "",
+      "name": "Oppo"
+    },
+    {
+      "link": "realme-phones-118",
+      "img": "",
+      "name": "Realme"
+    },
+    {
+      "link": "oneplus-phones-95",
+      "img": "",
+      "name": "OnePlus"
+    },
+    {
+      "link": "nothing-phones-128",
+      "img": "",
+      "name": "Nothing"
+    },
+    {
+      "link": "vivo-phones-98",
+      "img": "",
+      "name": "vivo"
+    },
+    {
+      "link": "meizu-phones-74",
+      "img": "",
+      "name": "Meizu"
+    },
+    {
+      "link": "asus-phones-46",
+      "img": "",
+      "name": "Asus"
+    },
+    {
+      "link": "alcatel-phones-5",
+      "img": "",
+      "name": "Alcatel"
+    },
+    {
+      "link": "zte-phones-62",
+      "img": "",
+      "name": "ZTE"
+    },
+    {
+      "link": "rugone-phones-136",
+      "img": "",
+      "name": "RugOne"
+    },
+    {
+      "link": "umidigi-phones-135",
+      "img": "",
+      "name": "Umidigi"
+    },
+    {
+      "link": "coolpad-phones-105",
+      "img": "",
+      "name": "Coolpad"
+    },
+    {
+      "link": "oscal-phones-134",
+      "img": "",
+      "name": "Oscal"
+    },
+    {
+      "link": "sharp-phones-23",
+      "img": "",
+      "name": "Sharp"
+    },
+    {
+      "link": "micromax-phones-66",
+      "img": "",
+      "name": "Micromax"
+    },
+    {
+      "link": "infinix-phones-119",
+      "img": "",
+      "name": "Infinix"
+    },
+    {
+      "link": "ulefone_-phones-124",
+      "img": "",
+      "name": "Ulefone"
+    },
+    {
+      "link": "tecno-phones-120",
+      "img": "",
+      "name": "Tecno"
+    },
+    {
+      "link": "doogee-phones-129",
+      "img": "",
+      "name": "Doogee"
+    },
+    {
+      "link": "blackview-phones-116",
+      "img": "",
+      "name": "Blackview"
+    },
+    {
+      "link": "cubot-phones-130",
+      "img": "",
+      "name": "Cubot"
+    },
+    {
+      "link": "oukitel-phones-132",
+      "img": "",
+      "name": "Oukitel"
+    },
+    {
+      "link": "itel-phones-131",
+      "img": "",
+      "name": "Itel"
+    },
+    {
+      "link": "tcl-phones-123",
+      "img": "",
+      "name": "TCL"
+    }
+  ],
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:03.888Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:03.993Z"
+}

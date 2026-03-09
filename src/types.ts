@@ -6,6 +6,7 @@ export interface Env {
   PRICE_MARKUP: string;      // e.g., "0.3" for 30%
   CACHE_TTL_SECONDS: string; // e.g., "259200" for 3 days
   ADMIN_KEY: string;         // Secret key for cache deletion endpoints
+  ASSETS: Fetcher;           // Static assets binding for /fast/api/* routes
 }
 
 export interface PhoneData {

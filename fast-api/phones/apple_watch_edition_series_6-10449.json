@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch Edition Series 6",
+    "slug": "apple-watch-edition-series-6",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch-s6-titanium.jpg",
+    "source": "apple_watch_edition_series_6-10449.php",
+    "price": {
+      "unofficial_price": 89200,
+      "official_price": 115960
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch Edition Series 6",
+        "released-hl": "Released 2020, September 18",
+        "body-hl": "41.3g, 10.7mm thickness",
+        "os-hl": "watchOS 7.0, up to watchOS 26.3",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.78\"",
+        "displayres-hl": "448x368 pixels",
+        "ramsize-hl": "1",
+        "chipset-hl": "Apple S6",
+        "batsize-hl": "304",
+        "battype-hl": "5W",
+        "comment": "GPS + Cellular versions: A2375 40mm, A2376 44mm (Global); A2293 40mm, A2294 44mm (USA, LATAM, Canada)\nGPS versions: N/A",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 / 2100 - USA, LATAM, Canada",
+        "net4g": "1, 2, 3, 4, 5, 7, 12, 13, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "speed": "HSPA, LTE",
+        "year": "2020, September 15",
+        "status": "Available. Released 2020, September 18",
+        "dimensions": "44 x 38 x 10.7 mm (1.73 x 1.50 x 0.42 in)",
+        "weight": "41.3 g (1.45 oz)",
+        "build": "Glass front (Sapphire crystal), ceramic/sapphire crystal back, titanium frame",
+        "sim": "eSIM",
+        "bodyother": "50m water resistant\nECG certified (region dependent SW application; HW available on all models)",
+        "displaytype": "Retina LTPO OLED, 1000 nits (peak)",
+        "displaysize": "1.78 inches",
+        "displayresolution": "448 x 368 pixels (~326 ppi density)",
+        "displayprotection": "Sapphire crystal glass",
+        "os": "watchOS 7.0, upgradable to watchOS 26.3",
+        "chipset": "Apple S6",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR",
+        "memoryslot": "No",
+        "internalmemory": "32GB 1GB RAM",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max",
+        "featuresother": "Ultra Wideband (UWB) support",
+        "batdescription1": "Li-Ion 303.8 mAh",
+        "colors": "Titanium, Space Black",
+        "models": "A2293, A2294, A2375, A2376",
+        "price": "About 810 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100 - USA, LATAM, Canada",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - Global",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 12, 13, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2020, September 15",
+        "status": "Available. Released 2020, September 18"
+      },
+      "body": {
+        "dimensions": "44 x 38 x 10.7 mm (1.73 x 1.50 x 0.42 in)",
+        "weight": "41.3 g (1.45 oz)",
+        "build": "Glass front (Sapphire crystal), ceramic/sapphire crystal back, titanium frame",
+        "sim": "eSIM",
+        "extra": "50m water resistant\nECG certified (region dependent SW application; HW available on all models)"
+      },
+      "display": {
+        "type": "Retina LTPO OLED, 1000 nits (peak)",
+        "size": "1.78 inches",
+        "resolution": "448 x 368 pixels (~326 ppi density)",
+        "protection": "Sapphire crystal glass"
+      },
+      "platform": {
+        "os": "watchOS 7.0, upgradable to watchOS 26.3",
+        "chipset": "Apple S6",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 1GB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max",
+        "extra": "Ultra Wideband (UWB) support"
+      },
+      "battery": {
+        "type": "Li-Ion 303.8 mAh",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Titanium, Space Black",
+        "models": "A2293, A2294, A2375, A2376",
+        "price": "About 810 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:25.030Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:25.269Z"
+}

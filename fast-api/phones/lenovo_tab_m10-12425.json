@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo Tab M10",
+    "slug": "lenovo-tab-m10",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m10-5g-10.jpg",
+    "source": "lenovo_tab_m10-12425.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab M10",
+        "released-hl": "Released 2023, July 15",
+        "body-hl": "490g, 8.3mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.6\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Snapdragon 695 5G",
+        "batsize-hl": "7700",
+        "battype-hl": "20W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, July 14",
+        "status": "Available. Released 2023, July 15",
+        "dimensions": "160.3 x 252.7 x 8.3 mm (6.31 x 9.95 x 0.33 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 400 nits",
+        "displaysize": "10.6 inches, 319.8 cm2 (~79.0% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~220 ppi density)",
+        "os": "Android 13",
+        "chipset": "Qualcomm SM6375 Snapdragon 695 5G (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver)",
+        "gpu": "Adreno 619",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM",
+        "memoryother": "uMCP",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Unspecified",
+        "batdescription1": "Li-Po 7700 mAh",
+        "colors": "Abyss Blue",
+        "price": "About 400 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, July 14",
+        "status": "Available. Released 2023, July 15"
+      },
+      "body": {
+        "dimensions": "160.3 x 252.7 x 8.3 mm (6.31 x 9.95 x 0.33 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 400 nits",
+        "size": "10.6 inches, 319.8 cm2 (~79.0% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~220 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Qualcomm SM6375 Snapdragon 695 5G (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver)",
+        "gpu": "Adreno 619"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM",
+        "extra": "uMCP"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Unspecified"
+      },
+      "battery": {
+        "type": "Li-Po 7700 mAh",
+        "charging": "20W, PD3.0, QC3"
+      },
+      "misc": {
+        "colors": "Abyss Blue",
+        "price": "About 400 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:16.616Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:16.780Z"
+}

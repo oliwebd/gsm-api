@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "nokia_110_power-14481",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-power.jpg",
+        "name": "Nokia 110 Power"
+      },
+      {
+        "link": "nokia_150_music-13688",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-150-music-2025.jpg",
+        "name": "Nokia 150 Music"
+      },
+      {
+        "link": "nokia_130_music-13686",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-130-music-2025.jpg",
+        "name": "Nokia 130 Music"
+      },
+      {
+        "link": "nokia_110_4g_2nd_edition-13584",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g-2nd-edition.jpg",
+        "name": "Nokia 110 4G 2nd Edition"
+      },
+      {
+        "link": "nokia_105_4g_2nd_edition-13583",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-4g-2nd-edition.jpg",
+        "name": "Nokia 105 4G 2nd Edition"
+      },
+      {
+        "link": "nokia_108_4g_(2024)-13482",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-108-4g-2024.jpg",
+        "name": "Nokia 108 4G (2024)"
+      },
+      {
+        "link": "nokia_110_4g_(2024)-13471",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g-2024.jpg",
+        "name": "Nokia 110 4G (2024)"
+      },
+      {
+        "link": "nokia_105_(2024)-13188",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-2024.jpg",
+        "name": "Nokia 105 (2024)"
+      },
+      {
+        "link": "nokia_220_4g_(2024)-13167",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-220-4g-2024-new.jpg",
+        "name": "Nokia 220 4G (2024)"
+      },
+      {
+        "link": "nokia_3210-12990",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-3210.jpg",
+        "name": "Nokia 3210"
+      },
+      {
+        "link": "nokia_235_4g_(2024)-12967",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-235-4g-2024.jpg",
+        "name": "Nokia 235 4G (2024)"
+      },
+      {
+        "link": "nokia_225_4g_(2024)-12968",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-225-4g-2024.jpg",
+        "name": "Nokia 225 4G (2024)"
+      },
+      {
+        "link": "nokia_215_4g_(2024)-12969",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-215-4g-2024.jpg",
+        "name": "Nokia 215 4G (2024)"
+      },
+      {
+        "link": "nokia_6310_(2024)-12926",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-6310-2024-new.jpg",
+        "name": "Nokia 6310 (2024)"
+      },
+      {
+        "link": "nokia_5310_(2024)-12927",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-5310-2024.jpg",
+        "name": "Nokia 5310 (2024)"
+      },
+      {
+        "link": "nokia_230_(2024)-12928",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-230-2024.jpg",
+        "name": "Nokia 230 (2024)"
+      },
+      {
+        "link": "nokia_c210-12472",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c210.jpg",
+        "name": "Nokia C210"
+      },
+      {
+        "link": "nokia_g310-12471",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g310-5g.jpg",
+        "name": "Nokia G310"
+      },
+      {
+        "link": "nokia_150_(2023)-12465",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-150-2023.jpg",
+        "name": "Nokia 150 (2023)"
+      },
+      {
+        "link": "nokia_130_(2023)-12464",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-130-music.jpg",
+        "name": "Nokia 130 (2023)"
+      },
+      {
+        "link": "nokia_g42-12381",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g42-5g.jpg",
+        "name": "Nokia G42"
+      },
+      {
+        "link": "nokia_c300-12322",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c300.jpg",
+        "name": "Nokia C300"
+      },
+      {
+        "link": "nokia_c110-12321",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c110.jpg",
+        "name": "Nokia C110"
+      },
+      {
+        "link": "nokia_110_4g_(2023)-12285",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g-2023.jpg",
+        "name": "Nokia 110 4G (2023)"
+      },
+      {
+        "link": "nokia_110_(2023)-12284",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-2023.jpg",
+        "name": "Nokia 110 (2023)"
+      },
+      {
+        "link": "nokia_106_4g_(2023)-12286",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-4g-2023.jpg",
+        "name": "Nokia 106 4G (2023)"
+      },
+      {
+        "link": "nokia_106_(2023)-12283",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-106-2023.jpg",
+        "name": "Nokia 106 (2023)"
+      },
+      {
+        "link": "nokia_105_4g_(2023)-12282",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-4g-2023.jpg",
+        "name": "Nokia 105 4G (2023)"
+      },
+      {
+        "link": "nokia_105_(2023)-12281",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-2023.jpg",
+        "name": "Nokia 105 (2023)"
+      },
+      {
+        "link": "nokia_xr21-12244",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-xr21.jpg",
+        "name": "Nokia XR21"
+      },
+      {
+        "link": "nokia_c12_plus-12210",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c12.jpg",
+        "name": "Nokia C12 Plus"
+      },
+      {
+        "link": "nokia_c12_pro-12184",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c12.jpg",
+        "name": "Nokia C12 Pro"
+      },
+      {
+        "link": "nokia_c32-12139",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c32-2023.jpg",
+        "name": "Nokia C32"
+      },
+      {
+        "link": "nokia_c22-12138",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c22-2023.jpg",
+        "name": "Nokia C22"
+      },
+      {
+        "link": "nokia_g22-12137",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g22-2023.jpg",
+        "name": "Nokia G22"
+      },
+      {
+        "link": "nokia_c02-12136",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c02.jpg",
+        "name": "Nokia C02"
+      },
+      {
+        "link": "nokia_c12-12085",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c12.jpg",
+        "name": "Nokia C12"
+      },
+      {
+        "link": "nokia_2780_flip-11973",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-2780-flip.jpg",
+        "name": "Nokia 2780 Flip"
+      },
+      {
+        "link": "nokia_x30-11831",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-x30-5g.jpg",
+        "name": "Nokia X30"
+      },
+      {
+        "link": "nokia_g100-12373",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g100.jpg",
+        "name": "Nokia G100"
+      },
+      {
+        "link": "nokia_g60-11826",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g60-5g.jpg",
+        "name": "Nokia G60"
+      },
+      {
+        "link": "nokia_c31-11825",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c31.jpg",
+        "name": "Nokia C31"
+      },
+      {
+        "link": "nokia_t21-11823",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-t21.jpg",
+        "name": "Nokia T21"
+      },
+      {
+        "link": "nokia_g400-11818",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g400-5g.jpg",
+        "name": "Nokia G400"
+      },
+      {
+        "link": "nokia_110_(2022)-11741",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-2022.jpg",
+        "name": "Nokia 110 (2022)"
+      },
+      {
+        "link": "nokia_8210_4g-11666",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-8210-4g.jpg",
+        "name": "Nokia 8210 4G"
+      },
+      {
+        "link": "nokia_5710_xpressaudio-11667",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-5710-xpressaudio.jpg",
+        "name": "Nokia 5710 XpressAudio"
+      },
+      {
+        "link": "nokia_2760_flip-11670",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-2660-flip.jpg",
+        "name": "Nokia 2760 Flip"
+      },
+      {
+        "link": "nokia_2660_flip-11668",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-2660-flip.jpg",
+        "name": "Nokia 2660 Flip"
+      },
+      {
+        "link": "nokia_t10-11669",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-t10.jpg",
+        "name": "Nokia T10"
+      },
+      {
+        "link": "nokia_g11_plus-11644",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g11-plus.jpg",
+        "name": "Nokia G11 Plus"
+      },
+      {
+        "link": "nokia_c200-11629",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c200.jpg",
+        "name": "Nokia C200"
+      },
+      {
+        "link": "nokia_c100-11628",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c100.jpg",
+        "name": "Nokia C100"
+      },
+      {
+        "link": "nokia_c21_plus-11381",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c21-plus-gray.jpg",
+        "name": "Nokia C21 Plus"
+      },
+      {
+        "link": "nokia_c21-11380",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c21-gray.jpg",
+        "name": "Nokia C21"
+      },
+      {
+        "link": "nokia_105+_(2022)-11740",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-plus-2022.jpg",
+        "name": "Nokia 105 Plus (2022)"
+      },
+      {
+        "link": "nokia_105_(2022)-11739",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-2022.jpg",
+        "name": "Nokia 105 (2022)"
+      },
+      {
+        "link": "nokia_c2_2nd_edition-11382",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c2-2nd-edition-blue.jpg",
+        "name": "Nokia C2 2nd Edition"
+      },
+      {
+        "link": "nokia_g11-11358",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g11.jpg",
+        "name": "Nokia G11"
+      },
+      {
+        "link": "nokia_g21-11356",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g21-dusk.jpg",
+        "name": "Nokia G21"
+      },
+      {
+        "link": "nokia_x100-11207",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-x100.jpg",
+        "name": "Nokia X100"
+      },
+      {
+        "link": "nokia_g300-11135",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g300-5g.jpg",
+        "name": "Nokia G300"
+      },
+      {
+        "link": "nokia_t20-11142",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-t20-.jpg",
+        "name": "Nokia T20"
+      },
+      {
+        "link": "nokia_g50-11077",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g50.jpg",
+        "name": "Nokia G50"
+      },
+      {
+        "link": "nokia_xr20-11013",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-xr20-ultra-blue.jpg",
+        "name": "Nokia XR20"
+      },
+      {
+        "link": "nokia_c30-10967",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c30.jpg",
+        "name": "Nokia C30"
+      },
+      {
+        "link": "nokia_6310_(2021)-11025",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-6310-2021.jpg",
+        "name": "Nokia 6310 (2021)"
+      },
+      {
+        "link": "nokia_c1_2nd_edition-11019",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c1-2nd-edition.jpg",
+        "name": "Nokia C1 2nd Edition"
+      },
+      {
+        "link": "nokia_110_4g-10965",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g.jpg",
+        "name": "Nokia 110 4G"
+      },
+      {
+        "link": "nokia_105_4g-10966",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-4g.jpg",
+        "name": "Nokia 105 4G"
+      },
+      {
+        "link": "nokia_c20_plus-10959",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c20-plus.jpg",
+        "name": "Nokia C20 Plus"
+      },
+      {
+        "link": "nokia_c01_plus-10955",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c01-plus.jpg",
+        "name": "Nokia C01 Plus"
+      },
+      {
+        "link": "nokia_x20-10838",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-x20.jpg",
+        "name": "Nokia X20"
+      },
+      {
+        "link": "nokia_x10-10840",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-x10.jpg",
+        "name": "Nokia X10"
+      },
+      {
+        "link": "nokia_g20-10841",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g20.jpg",
+        "name": "Nokia G20"
+      },
+      {
+        "link": "nokia_g10-10842",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-g10.jpg",
+        "name": "Nokia G10"
+      },
+      {
+        "link": "nokia_c20-10843",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c20.jpg",
+        "name": "Nokia C20"
+      },
+      {
+        "link": "nokia_c10-10844",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c10.jpg",
+        "name": "Nokia C10"
+      },
+      {
+        "link": "nokia_1_4-10700",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-14.jpg",
+        "name": "Nokia 1.4"
+      },
+      {
+        "link": "nokia_5_4-10624",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-54-2020.jpg",
+        "name": "Nokia 5.4"
+      },
+      {
+        "link": "nokia_c1_plus-10584",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c1-plus.jpg",
+        "name": "Nokia C1 Plus"
+      },
+      {
+        "link": "nokia_8000_4g-10575",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-8800-4g.jpg",
+        "name": "Nokia 8000 4G"
+      },
+      {
+        "link": "nokia_6300_4g-10576",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-6300-4g.jpg",
+        "name": "Nokia 6300 4G"
+      },
+      {
+        "link": "nokia_8_v_5g_uw-10588",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-8-v-5g-uw.jpg",
+        "name": "Nokia 8 V 5G UW"
+      },
+      {
+        "link": "nokia_2_v_tella-10547",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-2-v-tella.jpg",
+        "name": "Nokia 2 V Tella"
+      },
+      {
+        "link": "nokia_225_4g-10532",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-225-4g.jpg",
+        "name": "Nokia 225 4G"
+      },
+      {
+        "link": "nokia_215_4g-10533",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-215-4g.jpg",
+        "name": "Nokia 215 4G"
+      },
+      {
+        "link": "nokia_3_4-10404",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-34.jpg",
+        "name": "Nokia 3.4"
+      },
+      {
+        "link": "nokia_2_4-10460",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-24.jpg",
+        "name": "Nokia 2.4"
+      },
+      {
+        "link": "nokia_c3-10351",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c3-2020.jpg",
+        "name": "Nokia C3"
+      },
+      {
+        "link": "nokia_c5_endi-10273",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c5-endi.jpg",
+        "name": "Nokia C5 Endi"
+      },
+      {
+        "link": "nokia_c2_tennen-10275",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c2-tennen.jpg",
+        "name": "Nokia C2 Tennen"
+      },
+      {
+        "link": "nokia_c2_tava-10274",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c2-tava.jpg",
+        "name": "Nokia C2 Tava"
+      },
+      {
+        "link": "nokia_150_(2020)-10241",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-150-2020.jpg",
+        "name": "Nokia 150 (2020)"
+      },
+      {
+        "link": "nokia_125-10240",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-125-2020.jpg",
+        "name": "Nokia 125"
+      },
+      {
+        "link": "nokia_8_3_5g-10142",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-83-5g.jpg",
+        "name": "Nokia 8.3 5G"
+      },
+      {
+        "link": "nokia_5_3-10117",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-53.jpg",
+        "name": "Nokia 5.3"
+      },
+      {
+        "link": "nokia_1_3-10143",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-13.jpg",
+        "name": "Nokia 1.3"
+      },
+      {
+        "link": "nokia_5310_(2020)-10144",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-5310.jpg",
+        "name": "Nokia 5310 (2020)"
+      },
+      {
+        "link": "nokia_c2-10131",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c2-.jpg",
+        "name": "Nokia C2"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:05.469Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.011Z"
+}

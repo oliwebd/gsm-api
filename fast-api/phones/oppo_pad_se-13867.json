@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo Pad SE",
+    "slug": "oppo-pad-se",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-pad-se.jpg",
+    "source": "oppo_pad_se-13867.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo Pad SE",
+        "released-hl": "Released 2025, May 23",
+        "body-hl": "527g or 530g, 7.4mm thickness",
+        "os-hl": "Android 15, ColorOS 15",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Helio G100",
+        "batsize-hl": "9340",
+        "battype-hl": "33W",
+        "comment": "Versions: Wi-Fi/LTE or Wi-Fi only",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "net3g": "HSDPA 2100 - cellular model only",
+        "net4g": "LTE - cellular model only",
+        "speed": "LTE - cellular model only",
+        "year": "2025, May 15",
+        "status": "Available. Released 2025, May 23",
+        "dimensions": "254.9 x 166.5 x 7.4 mm (10.04 x 6.56 x 0.29 in)",
+        "weight": "527 g or 530 g (1.16 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM - cellular model only",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 90Hz, 500 nits (peak)",
+        "displaysize": "11.0 inches, 350.9 cm2 (~82.7% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)",
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "5 MP, f/2.2, (wide), AF",
+        "cam1features": "Panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide)",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS (cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer, proximity (accessories only), compass (LTE model only)",
+        "batdescription1": "9340 mAh",
+        "colors": "Twilight Blue, Starlight Silver",
+        "models": "OPD2417",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "3g_bands": "HSDPA 2100 - cellular model only",
+        "4g_bands": "LTE - cellular model only",
+        "speed": "LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, May 15",
+        "status": "Available. Released 2025, May 23"
+      },
+      "body": {
+        "dimensions": "254.9 x 166.5 x 7.4 mm (10.04 x 6.56 x 0.29 in)",
+        "weight": "527 g or 530 g (1.16 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM - cellular model only",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 90Hz, 500 nits (peak)",
+        "size": "11.0 inches, 350.9 cm2 (~82.7% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "single": "5 MP, f/2.2, (wide), AF",
+        "features": "Panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide)",
+        "features": "Panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS (cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), compass (LTE model only)"
+      },
+      "battery": {
+        "type": "9340 mAh",
+        "charging": "33W wired, 33W UFCS, PD"
+      },
+      "misc": {
+        "colors": "Twilight Blue, Starlight Silver",
+        "models": "OPD2417",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:38.222Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:38.437Z"
+}

@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus 5",
+    "slug": "oneplus-5",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-5.jpg",
+    "source": "oneplus_5-8647.php",
+    "price": {
+      "unofficial_price": 55100,
+      "official_price": 71630
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus 5",
+        "released-hl": "Released 2017, June",
+        "body-hl": "153g, 7.3mm thickness",
+        "os-hl": "Android 7.1.1, up to 10, OxygenOS 10.0.0",
+        "storage-hl": "64GB/128GB storage, no card slot",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Snapdragon 835",
+        "batsize-hl": "3300",
+        "battype-hl": "20W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat12 600/150 Mbps",
+        "year": "2017, June. Released 2017, June",
+        "status": "Discontinued",
+        "dimensions": "154.2 x 74.1 x 7.3 mm (6.07 x 2.92 x 0.29 in)",
+        "weight": "153 g (5.40 oz)",
+        "build": "Glass front (Gorilla Glass 5), aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Optic AMOLED",
+        "displaysize": "5.5 inches, 83.4 cm2 (~73.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 7.1.1 (Nougat), upgradable to Android 10, OxygenOS 10.0.0",
+        "chipset": "Qualcomm MSM8998 Snapdragon 835 (10 nm)",
+        "cpu": "Octa-core (4x2.45 GHz Kryo & 4x1.9 GHz Kryo)",
+        "gpu": "Adreno 540",
+        "memoryslot": "No",
+        "internalmemory": "64GB 6GB RAM, 128GB 8GB RAM",
+        "cam1modules": "16 MP, f/1.7, 24mm (wide), 1/2.8\", 1.12µm, PDAF\n20 MP, f/2.6, 36mm (standard), 1/2.8\", 1.0µm, 1.6x optical zoom, AF",
+        "cam1features": "HDR, panorama, dual-LED flash",
+        "cam1video": "4K@30fps, 1080p@30/60fps, 720p@30/120/480fps, Auto HDR",
+        "cam2modules": "16 MP, f/2.0, 20mm (wide), 1/3.06\", 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p (gyro-EIS)",
+        "optionalother": "Dirac HD sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 3300 mAh, non-removable",
+        "colors": "Midnight Black, Slate Gray",
+        "models": "A5000",
+        "price": "About 500 EUR",
+        "tbench": "GeekBench: 6604 (v4.4)\nGFXBench: 24fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 83h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "extra": "CDMA 800 & TD-SCDMA",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat12 600/150 Mbps"
+      },
+      "launch": {
+        "announced": "2017, June. Released 2017, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "154.2 x 74.1 x 7.3 mm (6.07 x 2.92 x 0.29 in)",
+        "weight": "153 g (5.40 oz)",
+        "build": "Glass front (Gorilla Glass 5), aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Optic AMOLED",
+        "size": "5.5 inches, 83.4 cm2 (~73.0% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 7.1.1 (Nougat), upgradable to Android 10, OxygenOS 10.0.0",
+        "chipset": "Qualcomm MSM8998 Snapdragon 835 (10 nm)",
+        "cpu": "Octa-core (4x2.45 GHz Kryo & 4x1.9 GHz Kryo)",
+        "gpu": "Adreno 540"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 6GB RAM, 128GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/1.7, 24mm (wide), 1/2.8\", 1.12µm, PDAF\n20 MP, f/2.6, 36mm (standard), 1/2.8\", 1.0µm, 1.6x optical zoom, AF",
+        "features": "HDR, panorama, dual-LED flash",
+        "video": "4K@30fps, 1080p@30/60fps, 720p@30/120/480fps, Auto HDR"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, 20mm (wide), 1/3.06\", 1.0µm",
+        "features": "HDR",
+        "video": "1080p (gyro-EIS)"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "Dirac HD sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3300 mAh, non-removable",
+        "charging": "20W wired"
+      },
+      "misc": {
+        "colors": "Midnight Black, Slate Gray",
+        "models": "A5000",
+        "price": "About 500 EUR"
+      },
+      "our_tests": {
+        "performance": "GeekBench: 6604 (v4.4)\nGFXBench: 24fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: Infinite (nominal), 3.914 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 69dB / Noise 72dB / Ring 77dB",
+        "audio_quality": "Noise -94.1dB / Crosstalk -94.2dB",
+        "battery_(old)": "Endurance rating 83h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:51.890Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:52.089Z"
+}

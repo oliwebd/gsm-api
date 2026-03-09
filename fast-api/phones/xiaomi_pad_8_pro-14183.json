@@ -1,0 +1,172 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Pad 8 Pro",
+    "slug": "xiaomi-pad-8-pro",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-pad-8-pro.jpg",
+    "source": "xiaomi_pad_8_pro-14183.php",
+    "price": {
+      "unofficial_price": 37500,
+      "official_price": 48750
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Pad 8 Pro",
+        "released-hl": "Released 2025, September 25",
+        "body-hl": "485g or 494g, 5.8mm thickness",
+        "os-hl": "Android 16, HyperOS 3",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "11.2\"",
+        "displayres-hl": "2136x3200 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8 Elite",
+        "batsize-hl": "9200",
+        "battype-hl": "67W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "gprstext": "N/A",
+        "edge": "N/A",
+        "year": "2025, September 25",
+        "status": "Available. Released 2025, September 25",
+        "dimensions": "251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in)",
+        "weight": "485 g or 494 g (1.07 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "Stylus support (magnetic)",
+        "displaytype": "IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak)",
+        "displaysize": "11.2 inches, 371.5 cm2 (~85.3% screen-to-body ratio)",
+        "displayresolution": "2136 x 3200 pixels, 3:2 ratio (~345 ppi density)",
+        "os": "Android 16, HyperOS 3",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 3.1 - 128GB only\nUFS 4.1",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF",
+        "cam1features": "Color spectrum sensor, LED flash, HDR",
+        "cam1video": "4K@30/60fps, 1080p@30/60fps",
+        "cam2modules": "32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE, LHDC 5",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, accessory connector",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "9200 mAh",
+        "colors": "Pine Green, Blue, Gray",
+        "models": "25097RP43G",
+        "price": "About 340 EUR",
+        "batlife2": "Active use score 13:39h"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "gprs": "N/A",
+        "edge": "N/A"
+      },
+      "launch": {
+        "announced": "2025, September 25",
+        "status": "Available. Released 2025, September 25"
+      },
+      "body": {
+        "dimensions": "251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in)",
+        "weight": "485 g or 494 g (1.07 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "Stylus support (magnetic)"
+      },
+      "display": {
+        "type": "IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak)",
+        "size": "11.2 inches, 371.5 cm2 (~85.3% screen-to-body ratio)",
+        "resolution": "2136 x 3200 pixels, 3:2 ratio (~345 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16, HyperOS 3",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 3.1 - 128GB only\nUFS 4.1"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF",
+        "features": "Color spectrum sensor, LED flash, HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers, Dolby Atmos (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE, LHDC 5",
+        "positioning": "No",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, accessory connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "9200 mAh",
+        "charging": "67W wired, PD3.0, QC3+\n22.5W reverse wired"
+      },
+      "misc": {
+        "colors": "Pine Green, Blue, Gray",
+        "models": "25097RP43G",
+        "price": "About 340 EUR"
+      },
+      "our_tests": {
+        "loudspeaker": "-22.7 LUFS (Excellent)",
+        "battery": "Active use score 13:39h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:30.660Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:30.773Z"
+}

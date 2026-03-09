@@ -1,0 +1,498 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "tcl_k70_se-14526",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-k70-se.jpg",
+        "name": "Tcl K70 SE"
+      },
+      {
+        "link": "tcl_tab_a1_plus-14527",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-a1-plus.jpg",
+        "name": "Tcl Tab A1 Plus"
+      },
+      {
+        "link": "tcl_k70_power-14464",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-k70-power.jpg",
+        "name": "Tcl K70 Power"
+      },
+      {
+        "link": "tcl_k70-14465",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-k70-.jpg",
+        "name": "Tcl K70"
+      },
+      {
+        "link": "tcl_nxtpaper_70_pro_5g-14398",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-70-pro.jpg",
+        "name": "Tcl NxtPaper 70 Pro"
+      },
+      {
+        "link": "tcl_tab_10l_gen_4-14466",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l-gen4.jpg",
+        "name": "Tcl Tab 10L Gen 4"
+      },
+      {
+        "link": "tcl_nxtpaper_11_gen_2-14295",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-11-gen2.jpg",
+        "name": "Tcl NxtPaper 11 Gen 2"
+      },
+      {
+        "link": "tcl_nxtpaper_60_ultra_5g-14085",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-ultra-nxtpaper.jpg",
+        "name": "Tcl NxtPaper 60 Ultra"
+      },
+      {
+        "link": "tcl_60_se-14020",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-se.jpg",
+        "name": "Tcl 60 SE"
+      },
+      {
+        "link": "tcl_605-13970",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-605.jpg",
+        "name": "Tcl 605"
+      },
+      {
+        "link": "tcl_nxtpaper_11_plus-13874",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-11-plus.jpg",
+        "name": "Tcl NxtPaper 11 Plus"
+      },
+      {
+        "link": "tcl_60_xe_nxtpaper-13842",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-xe-nxtpaper.jpg",
+        "name": "Tcl 60 XE NxtPaper"
+      },
+      {
+        "link": "tcl_60_5g-13829",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-5g.jpg",
+        "name": "Tcl 60"
+      },
+      {
+        "link": "tcl_60_se_nxtpaper_5g-13830",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-se-nxtpaper-5g.jpg",
+        "name": "Tcl 60 SE NxtPaper"
+      },
+      {
+        "link": "tcl_60_nxtpaper_4g-13831",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60-nxtpaper.jpg",
+        "name": "Tcl 60 NxtPaper 4G"
+      },
+      {
+        "link": "tcl_60r_5g-13772",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-60r-5g.jpg",
+        "name": "Tcl 60R"
+      },
+      {
+        "link": "tcl_503-13439",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-503.jpg",
+        "name": "Tcl 503"
+      },
+      {
+        "link": "tcl_50_pro_nxtpaper-13300",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-pro-nxtpaper.jpg",
+        "name": "Tcl 50 Pro NxtPaper"
+      },
+      {
+        "link": "tcl_50_nxtpaper-13301",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-nxtpaper.jpg",
+        "name": "Tcl 50 NxtPaper"
+      },
+      {
+        "link": "tcl_50_xe_nxtpaper-13302",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-xe-nxtpaper.jpg",
+        "name": "Tcl 50 XE NxtPaper"
+      },
+      {
+        "link": "tcl_nxtpaper_14-13296",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-14.jpg",
+        "name": "Tcl NxtPaper 14"
+      },
+      {
+        "link": "tcl_tab_10_nxtpaper-13295",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10-nxtpaper-5g.jpg",
+        "name": "Tcl Tab 10 NxtPaper"
+      },
+      {
+        "link": "tcl_tab_10l_gen_3-13299",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l-gen3.jpg",
+        "name": "Tcl Tab 10L Gen 3"
+      },
+      {
+        "link": "tcl_50_xl_nxtpaper-13173",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-xl-nxtpaper-5g.jpg",
+        "name": "Tcl 50 XL NxtPaper"
+      },
+      {
+        "link": "tcl_50_xl-13174",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-xl-5g.jpg",
+        "name": "Tcl 50 XL"
+      },
+      {
+        "link": "tcl_50_xe-13175",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-xe-5g.jpg",
+        "name": "Tcl 50 XE"
+      },
+      {
+        "link": "tcl_50_le-13176",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-le.jpg",
+        "name": "Tcl 50 LE"
+      },
+      {
+        "link": "tcl_flip-13431",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-flip.jpg",
+        "name": "Tcl Flip"
+      },
+      {
+        "link": "tcl_classic-13430",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-classic.jpg",
+        "name": "Tcl Classic"
+      },
+      {
+        "link": "tcl_flip_3-13429",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-flip3.jpg",
+        "name": "Tcl Flip 3"
+      },
+      {
+        "link": "tcl_flip_2-13428",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-flip2.jpg",
+        "name": "Tcl Flip 2"
+      },
+      {
+        "link": "tcl_50_5g-12842",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-5g-.jpg",
+        "name": "Tcl 50 5G"
+      },
+      {
+        "link": "tcl_50_se-12841",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-50-se-.jpg",
+        "name": "Tcl 50 SE"
+      },
+      {
+        "link": "tcl_501-12840",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-501.jpg",
+        "name": "Tcl 501"
+      },
+      {
+        "link": "tcl_502-13943",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-502.jpg",
+        "name": "Tcl 502"
+      },
+      {
+        "link": "tcl_505-12823",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-505.jpg",
+        "name": "Tcl 505"
+      },
+      {
+        "link": "tcl_tab_10l_gen2-12538",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l-gen2.jpg",
+        "name": "Tcl Tab 10L Gen2"
+      },
+      {
+        "link": "tcl_tab_10_gen2-12537",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10-gen2.jpg",
+        "name": "Tcl Tab 10 Gen2"
+      },
+      {
+        "link": "tcl_40_nxtpaper_5g-12536",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-nxtpaper-5g.jpg",
+        "name": "Tcl 40 NxtPaper 5G"
+      },
+      {
+        "link": "tcl_40_nxtpaper-12535",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-nxtpaper.jpg",
+        "name": "Tcl 40 NxtPaper"
+      },
+      {
+        "link": "tcl_40_xl-12142",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-xl-.jpg",
+        "name": "Tcl 40 XL"
+      },
+      {
+        "link": "tcl_40_x-12143",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-x-.jpg",
+        "name": "Tcl 40 X"
+      },
+      {
+        "link": "tcl_40_xe-12144",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-xe-.jpg",
+        "name": "Tcl 40 XE"
+      },
+      {
+        "link": "tcl_tab_11-12146",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-11.jpg",
+        "name": "Tcl Tab 11"
+      },
+      {
+        "link": "tcl_nxtpaper_11-12145",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-11.jpg",
+        "name": "Tcl NxtPaper 11"
+      },
+      {
+        "link": "tcl_406-12147",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-406.jpg",
+        "name": "Tcl 406"
+      },
+      {
+        "link": "tcl_ion_x-12095",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-ion-x.jpg",
+        "name": "Tcl Ion X"
+      },
+      {
+        "link": "tcl_40_se-12058",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40-se.jpg",
+        "name": "Tcl 40 SE"
+      },
+      {
+        "link": "tcl_408-12060",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-408.jpg",
+        "name": "Tcl 408"
+      },
+      {
+        "link": "tcl_403-12061",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-403.jpg",
+        "name": "Tcl 403"
+      },
+      {
+        "link": "tcl_nxtpaper_12_pro-12062",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-12-pro.jpg",
+        "name": "Tcl NxtPaper 12 Pro"
+      },
+      {
+        "link": "tcl_405-11987",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-405.jpg",
+        "name": "Tcl 405"
+      },
+      {
+        "link": "tcl_30_xl-11983",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-xl.jpg",
+        "name": "Tcl 30 XL"
+      },
+      {
+        "link": "tcl_40r-11971",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40r-5g.jpg",
+        "name": "Tcl 40R"
+      },
+      {
+        "link": "tcl_stylus-11604",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-stylus-5g.jpg",
+        "name": "Tcl Stylus"
+      },
+      {
+        "link": "tcl_tab_10s_5g-11392",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10s-5g.jpg",
+        "name": "Tcl Tab 10s 5G"
+      },
+      {
+        "link": "tcl_tab_10_hd_4g-11393",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10-hd-4g.jpg",
+        "name": "Tcl Tab 10 HD 4G"
+      },
+      {
+        "link": "tcl_30_le-12567",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-le.jpg",
+        "name": "Tcl 30 LE"
+      },
+      {
+        "link": "tcl_30_5g-11387",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-5g.jpg",
+        "name": "Tcl 30 5G"
+      },
+      {
+        "link": "tcl_30+-11386",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-plus.jpg",
+        "name": "Tcl 30 Plus"
+      },
+      {
+        "link": "tcl_30-11385",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30.jpg",
+        "name": "Tcl 30"
+      },
+      {
+        "link": "tcl_30_se-11384",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30se.jpg",
+        "name": "Tcl 30 SE"
+      },
+      {
+        "link": "tcl_30e-11383",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30e.jpg",
+        "name": "Tcl 30E"
+      },
+      {
+        "link": "tcl_306-11717",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-306-2022.jpg",
+        "name": "Tcl 306"
+      },
+      {
+        "link": "tcl_305-11341",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-305.jpg",
+        "name": "Tcl 305"
+      },
+      {
+        "link": "tcl_205-12016",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-205.jpg",
+        "name": "Tcl 205"
+      },
+      {
+        "link": "tcl_30_v_5g-11303",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-v-5g.jpg",
+        "name": "Tcl 30 V 5G"
+      },
+      {
+        "link": "tcl_30_xe_5g-11302",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-xe-5g.jpg",
+        "name": "Tcl 30 XE 5G"
+      },
+      {
+        "link": "tcl_nxtpaper_10s-11304",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-10s.jpg",
+        "name": "Tcl NxtPaper 10s"
+      },
+      {
+        "link": "tcl_tab_10l-11305",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l.jpg",
+        "name": "Tcl Tab 10L"
+      },
+      {
+        "link": "tcl_tab_8_4g-11306",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab8-4g.jpg",
+        "name": "Tcl Tab 8 4G"
+      },
+      {
+        "link": "tcl_20_xe-11699",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20xe.jpg",
+        "name": "Tcl 20 XE"
+      },
+      {
+        "link": "tcl_20e-11321",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20e.jpg",
+        "name": "Tcl 20E"
+      },
+      {
+        "link": "tcl_20y-11359",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20e.jpg",
+        "name": "Tcl 20Y"
+      },
+      {
+        "link": "tcl_a30-11360",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-a30.jpg",
+        "name": "Tcl A30"
+      },
+      {
+        "link": "tcl_a3-11361",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-a3.jpg",
+        "name": "Tcl A3"
+      },
+      {
+        "link": "tcl_20b-11261",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20b.jpg",
+        "name": "Tcl 20B"
+      },
+      {
+        "link": "tcl_20_r_5g-11088",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20-r-5g.jpg",
+        "name": "Tcl 20 R 5G"
+      },
+      {
+        "link": "tcl_l10_pro-11081",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-l10-pro.jpg",
+        "name": "Tcl L10 Pro"
+      },
+      {
+        "link": "tcl_20_pro_5g-10855",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20-pro-5g.jpg",
+        "name": "Tcl 20 Pro 5G"
+      },
+      {
+        "link": "tcl_20s-10856",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20l-plus.jpg",
+        "name": "Tcl 20S"
+      },
+      {
+        "link": "tcl_20l+-10854",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20l-plus.jpg",
+        "name": "Tcl 20L Plus"
+      },
+      {
+        "link": "tcl_20l-10853",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20l.jpg",
+        "name": "Tcl 20L"
+      },
+      {
+        "link": "tcl_tab_10s-10677",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10s.jpg",
+        "name": "Tcl Tab 10s"
+      },
+      {
+        "link": "tcl_nxtpaper-10676",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxt-paper.jpg",
+        "name": "Tcl NxtPaper"
+      },
+      {
+        "link": "tcl_20_5g-10612",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20-5g.jpg",
+        "name": "Tcl 20 5G"
+      },
+      {
+        "link": "tcl_20_se-10675",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-20-se.jpg",
+        "name": "Tcl 20 SE"
+      },
+      {
+        "link": "tcl_10_5g_uw-10559",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10-5g-uw.jpg",
+        "name": "Tcl 10 5G UW"
+      },
+      {
+        "link": "tcl_movetime-10488",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-movetime.jpg",
+        "name": "Tcl MoveTime"
+      },
+      {
+        "link": "tcl_10_tabmid-10487",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tabmid10.jpg",
+        "name": "Tcl 10 TabMid"
+      },
+      {
+        "link": "tcl_10_tabmax-10419",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tabmax10.jpg",
+        "name": "Tcl 10 TabMax"
+      },
+      {
+        "link": "tcl_10_se-10321",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10-se.jpg",
+        "name": "Tcl 10 SE"
+      },
+      {
+        "link": "tcl_10_plus-10320",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10-plus.jpg",
+        "name": "Tcl 10 Plus"
+      },
+      {
+        "link": "tcl_10_5g-10178",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10-5g-r.jpg",
+        "name": "Tcl 10 5G"
+      },
+      {
+        "link": "tcl_10_pro-10179",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10-pro.jpg",
+        "name": "Tcl 10 Pro"
+      },
+      {
+        "link": "tcl_10l-10180",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/tcl-10l.jpg",
+        "name": "Tcl 10L"
+      },
+      {
+        "link": "tcl_plex-9841",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-plex-.jpg",
+        "name": "Tcl Plex"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 97
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:07.891Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:08.024Z"
+}

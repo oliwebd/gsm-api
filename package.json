@@ -9,7 +9,8 @@
     "db:create": "wrangler d1 create gsmarena-cache",
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
     "db:migrate:remote": "wrangler d1 execute gsmarena-cache --remote --file=./schema.sql",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "fast-api": "BRAND_PAGES=2 CONCURRENCY=10 BASE_URL=https://gsm-api.oliwebd.workers.dev node scripts/generate-static.mjs"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260301.1",

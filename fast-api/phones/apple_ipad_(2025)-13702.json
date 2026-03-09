@@ -1,0 +1,177 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad (2025)",
+    "slug": "apple-ipad-2025",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-11-inch-2025.jpg",
+    "source": "apple_ipad_(2025)-13702.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad (2025)",
+        "released-hl": "Released 2025, March 12",
+        "body-hl": "477g (Wi-Fi) / 481g (LTE), 7mm thickness",
+        "os-hl": "iPadOS 18.3.2, up to iPadOS 26.3",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1640x2360 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Apple A16 Bionic",
+        "battype-hl": "45W",
+        "comment": "Also known as Apple iPad 11th Gen, Apple iPad (11th generation), Apple iPad 11-inch (A16)\nWi-Fi + Cellular & GPS: A3355 (Global); A3356 (Global, China)\nWi-Fi only, w/o GPS: A3354",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3355",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3355, A3356",
+        "speed": "HSPA, LTE, 5G - cellular model only",
+        "year": "2025, March 04",
+        "status": "Available. Released 2025, March 12",
+        "dimensions": "248.6 x 179.5 x 7 mm (9.79 x 7.07 x 0.28 in)",
+        "weight": "477 g (Wi-Fi) / 481 g (LTE) (1.05 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM (cellular model only)",
+        "bodyother": "Stylus support",
+        "displaytype": "Liquid Retina IPS LCD, 500 nits (typ)",
+        "displaysize": "11.0 inches, 357.6 cm2 (~80.1% screen-to-body ratio)",
+        "displayresolution": "1640 x 2360 pixels (~264 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating, Mohs level 4",
+        "os": "iPadOS 18.3.2, upgradable to iPadOS 26.3",
+        "chipset": "Apple A16 Bionic (4 nm)",
+        "cpu": "5-core",
+        "gpu": "Apple GPU (4-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM",
+        "cam1modules": "12 MP, f/1.8, (wide), PDAF",
+        "cam1features": "HDR, panorama",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, gyro-EIS",
+        "cam2modules": "12 MP, f/2.4, 122˚ (ultrawide)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@25/30/60fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.3, A2DP, EDR, LE",
+        "gps": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, DisplayPort; magnetic connector",
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, compass, barometer",
+        "batdescription1": "Li-Po (28.93 Wh)",
+        "colors": "Silver, Blue, Pink, Yellow",
+        "models": "A3355, A3356, A3354",
+        "sar-us": "1.19 W/kg (body)",
+        "sar-eu": "1.47 W/kg (body)",
+        "price": "About 400 EUR",
+        "tbench": "AnTuTu: 1414489 (v10)\nGeekBench: 6157 (v6)\n3DMark: 2604 (Wild Life Extreme)",
+        "batlife2": "Active use score 9:26h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3355",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - A3356",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - A3355, A3356",
+        "speed": "HSPA, LTE, 5G - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, March 04",
+        "status": "Available. Released 2025, March 12"
+      },
+      "body": {
+        "dimensions": "248.6 x 179.5 x 7 mm (9.79 x 7.07 x 0.28 in)",
+        "weight": "477 g (Wi-Fi) / 481 g (LTE) (1.05 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "eSIM (cellular model only)",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "Liquid Retina IPS LCD, 500 nits (typ)",
+        "size": "11.0 inches, 357.6 cm2 (~80.1% screen-to-body ratio)",
+        "resolution": "1640 x 2360 pixels (~264 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating, Mohs level 4"
+      },
+      "platform": {
+        "os": "iPadOS 18.3.2, upgradable to iPadOS 26.3",
+        "chipset": "Apple A16 Bionic (4 nm)",
+        "cpu": "5-core",
+        "gpu": "Apple GPU (4-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, (wide), PDAF",
+        "features": "HDR, panorama",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.4, 122˚ (ultrawide)",
+        "features": "HDR",
+        "video": "1080p@25/30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.3, A2DP, EDR, LE",
+        "positioning": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, DisplayPort; magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po (28.93 Wh)",
+        "charging": "45W wired, PD"
+      },
+      "misc": {
+        "colors": "Silver, Blue, Pink, Yellow",
+        "models": "A3355, A3356, A3354",
+        "sar": "1.19 W/kg (body)",
+        "sar_eu": "1.47 W/kg (body)",
+        "price": "About 400 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1414489 (v10)\nGeekBench: 6157 (v6)\n3DMark: 2604 (Wild Life Extreme)",
+        "display": "466 nits max brightness (measured)",
+        "loudspeaker": "-28.8 LUFS (Average)",
+        "battery": "Active use score 9:26h"
+      },
+      "eu_label": {
+        "energy": "Class G",
+        "battery": "67:00h endurance, 1000 cycles",
+        "free_fall": "Class E (0 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:19.683Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:19.946Z"
+}

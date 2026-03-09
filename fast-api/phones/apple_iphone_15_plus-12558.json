@@ -1,0 +1,179 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPhone 15 Plus",
+    "slug": "apple-iphone-15-plus",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-15-plus-.jpg",
+    "source": "apple_iphone_15_plus-12558.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPhone 15 Plus",
+        "released-hl": "Released 2023, September 22",
+        "body-hl": "201g, 7.8mm thickness",
+        "os-hl": "iOS 17, up to iOS 26.3",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1290x2796 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Apple A16 Bionic",
+        "batsize-hl": "4383",
+        "battype-hl": "PD2.015W",
+        "comment": "Versions: A3094 (International); A2847 (USA); A3093 (Canada, Japan); A3096 (China, Hong Kong)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 46, 48, 53, 66 - A3094",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 77, 78, 79 SA/NSA/Sub6 - A3094",
+        "speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps",
+        "year": "2023, September 12",
+        "status": "Available. Released 2023, September 22",
+        "dimensions": "160.9 x 77.8 x 7.8 mm (6.33 x 3.06 x 0.31 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, glass back, aluminum frame",
+        "sim": "· Nano-SIM + eSIM + eSIM (max 2 at a time; International)· eSIM + eSIM (8 or more, max 2 at a time; USA)· Nano-SIM + Nano-SIM (China)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)",
+        "displaytype": "Super Retina XDR OLED, HDR10, Dolby Vision, 1000 nits (HBM), 2000 nits (peak)",
+        "displaysize": "6.7 inches, 110.2 cm2 (~88.0% screen-to-body ratio)",
+        "displayresolution": "1290 x 2796 pixels, 19.5:9 ratio (~460 ppi density)",
+        "displayprotection": "Ceramic Shield glass",
+        "os": "iOS 17, upgradable to iOS 26.3",
+        "chipset": "Apple A16 Bionic (4 nm)",
+        "cpu": "Hexa-core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth)",
+        "gpu": "Apple GPU (5-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM",
+        "memoryother": "NVMe",
+        "cam1modules": "48 MP, f/1.6, 26mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, sensor-shift OIS\n12 MP, f/2.4, 13mm, 120˚ (ultrawide), 0.7µm",
+        "cam1features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec.",
+        "cam2modules": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF\nSL 3D, (depth/biometrics sensor)",
+        "cam2features": "HDR, Dolby Vision HDR",
+        "cam2video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, DisplayPort",
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Ultra Wideband (UWB) support (gen2 chip)\nEmergency SOS, Messages and Find My via satellite",
+        "batdescription1": "Li-Ion 4383 mAh",
+        "colors": "Black, Blue, Green, Yellow, Pink",
+        "models": "A3094, A2847, A3093, A3096, iPhone15,5",
+        "sar-us": "1.01 W/kg (head)     1.12 W/kg (body)",
+        "sar-eu": "0.98 W/kg (head)     0.98 W/kg (body)",
+        "price": "€ 490.98 / $ 374.44 / £ 383.00",
+        "tbench": "AnTuTu: 1385649 (v10)\nGeekBench: 6618 (v6)\nGFXBench: 60fps (ES 3.1 onscreen)",
+        "batlife2": "Active use score 16:33h",
+        "batlife": "Endurance rating 111h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 66, 70, 77, 78, 79 SA/NSA/Sub6 - A3096",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 46, 48, 53, 66 - A3094",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 77, 78, 79 SA/NSA/Sub6 - A3094",
+        "speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2023, September 12",
+        "status": "Available. Released 2023, September 22"
+      },
+      "body": {
+        "dimensions": "160.9 x 77.8 x 7.8 mm (6.33 x 3.06 x 0.31 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, glass back, aluminum frame",
+        "sim": "· Nano-SIM + eSIM + eSIM (max 2 at a time; International)· eSIM + eSIM (8 or more, max 2 at a time; USA)· Nano-SIM + Nano-SIM (China)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)"
+      },
+      "display": {
+        "type": "Super Retina XDR OLED, HDR10, Dolby Vision, 1000 nits (HBM), 2000 nits (peak)",
+        "size": "6.7 inches, 110.2 cm2 (~88.0% screen-to-body ratio)",
+        "resolution": "1290 x 2796 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Ceramic Shield glass"
+      },
+      "platform": {
+        "os": "iOS 17, upgradable to iOS 26.3",
+        "chipset": "Apple A16 Bionic (4 nm)",
+        "cpu": "Hexa-core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth)",
+        "gpu": "Apple GPU (5-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM",
+        "extra": "NVMe"
+      },
+      "main_camera": {
+        "dual": "48 MP, f/1.6, 26mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, sensor-shift OIS\n12 MP, f/2.4, 13mm, 120˚ (ultrawide), 0.7µm",
+        "features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/1.9, 23mm (wide), 1/3.6\", 1.0µm, PDAF\nSL 3D, (depth/biometrics sensor)",
+        "features": "HDR, Dolby Vision HDR",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, DisplayPort"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Ultra Wideband (UWB) support (gen2 chip)\nEmergency SOS, Messages and Find My via satellite"
+      },
+      "battery": {
+        "type": "Li-Ion 4383 mAh",
+        "charging": "Wired, PD2.0, 50% in 30 min\n15W wireless (MagSafe)\n15W wireless (Qi2) - requires iOS 17.2 update\n4.5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Blue, Green, Yellow, Pink",
+        "models": "A3094, A2847, A3093, A3096, iPhone15,5",
+        "sar": "1.01 W/kg (head)     1.12 W/kg (body)",
+        "sar_eu": "0.98 W/kg (head)     0.98 W/kg (body)",
+        "price": "€ 490.98 / $ 374.44 / £ 383.00"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1385649 (v10)\nGeekBench: 6618 (v6)\nGFXBench: 60fps (ES 3.1 onscreen)",
+        "display": "1642 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-27.7 LUFS (Good)",
+        "battery": "Active use score 16:33h",
+        "battery_(old)": "Endurance rating 111h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:21.370Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:21.655Z"
+}

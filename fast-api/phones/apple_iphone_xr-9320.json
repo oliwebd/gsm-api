@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPhone XR",
+    "slug": "apple-iphone-xr",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-xr-new.jpg",
+    "source": "apple_iphone_xr-9320.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPhone XR",
+        "released-hl": "Released 2018, October 26",
+        "body-hl": "194g, 8.3mm thickness",
+        "os-hl": "iOS 12, up to iOS 18.7",
+        "storage-hl": "64GB/128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.1\"",
+        "displayres-hl": "828x1792 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Apple A12 Bionic",
+        "batsize-hl": "2942",
+        "battype-hl": "15W5W",
+        "comment": "Versions:\nA2105 (Global market)\nA1984 (USA, Canada, Puerto Rico, U.S. Virgin Islands)\nA2107 (China)\nA2108 (China, Hong Kong, Macau)\nA2106 (Japan)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 32, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE, EV-DO Rev.A 3.1 Mbps",
+        "year": "2018, September 12. Released 2018, October 26",
+        "status": "Discontinued",
+        "dimensions": "150.9 x 75.7 x 8.3 mm (5.94 x 2.98 x 0.33 in)",
+        "weight": "194 g (6.84 oz)",
+        "build": "Glass front (Corning-made glass), glass back (Corning-made glass), aluminum frame (7000 series)",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM (China)",
+        "bodyother": "IP67 dust/water resistant (up to 1m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)",
+        "displaytype": "Liquid Retina IPS LCD, 625 nits (HBM)",
+        "displaysize": "6.1 inches, 90.3 cm2 (~79.0% screen-to-body ratio)",
+        "displayresolution": "828 x 1792 pixels, 19.5:9 ratio (~326 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "iOS 12, upgradable to iOS 18.7",
+        "chipset": "Apple A12 Bionic (7 nm)",
+        "cpu": "Hexa-core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (4-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "64GB 3GB RAM, 128GB 3GB RAM, 256GB 3GB RAM",
+        "memoryother": "NVMe",
+        "cam1modules": "12 MP, f/1.8, 26mm (wide), 1/2.55\", 1.4µm, PDAF, OIS",
+        "cam1features": "Quad-LED dual-tone flash, HDR (photo/panorama)",
+        "cam1video": "4K@24/30/60fps, 1080p@30/60/120/240fps, HDR, stereo sound rec.",
+        "cam2modules": "7 MP, f/2.2, 32mm (standard)\nSL 3D, (depth/biometrics sensor)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "Lightning, USB 2.0",
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Ion 2942 mAh, non-removable (11.16 Wh)",
+        "colors": "Black, Red, Yellow, Blue, Coral, White",
+        "models": "A2105, A1984, A2107, A2108, A2106, iPhone11,8",
+        "sar-us": "1.13 W/kg (head)     1.16 W/kg (body)",
+        "sar-eu": "0.99 W/kg (head)     0.99 W/kg (body)",
+        "price": "About 150 EUR",
+        "tbench": "AnTuTu: 341196 (v7), 422465 (v8)\nGeekBench: 11437 (v4.4), 2690 (v5.1)\nGFXBench: 58fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 78h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 32, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2018, September 12. Released 2018, October 26",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "150.9 x 75.7 x 8.3 mm (5.94 x 2.98 x 0.33 in)",
+        "weight": "194 g (6.84 oz)",
+        "build": "Glass front (Corning-made glass), glass back (Corning-made glass), aluminum frame (7000 series)",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM (China)",
+        "extra": "IP67 dust/water resistant (up to 1m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)"
+      },
+      "display": {
+        "type": "Liquid Retina IPS LCD, 625 nits (HBM)",
+        "size": "6.1 inches, 90.3 cm2 (~79.0% screen-to-body ratio)",
+        "resolution": "828 x 1792 pixels, 19.5:9 ratio (~326 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "iOS 12, upgradable to iOS 18.7",
+        "chipset": "Apple A12 Bionic (7 nm)",
+        "cpu": "Hexa-core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (4-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 3GB RAM, 128GB 3GB RAM, 256GB 3GB RAM",
+        "extra": "NVMe"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, 26mm (wide), 1/2.55\", 1.4µm, PDAF, OIS",
+        "features": "Quad-LED dual-tone flash, HDR (photo/panorama)",
+        "video": "4K@24/30/60fps, 1080p@30/60/120/240fps, HDR, stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "7 MP, f/2.2, 32mm (standard)\nSL 3D, (depth/biometrics sensor)",
+        "features": "HDR",
+        "video": "1080p@60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "Lightning, USB 2.0"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2942 mAh, non-removable (11.16 Wh)",
+        "charging": "15W wired, PD2.0, 50% in 30 min\nWireless (Qi)"
+      },
+      "misc": {
+        "colors": "Black, Red, Yellow, Blue, Coral, White",
+        "models": "A2105, A1984, A2107, A2108, A2106, iPhone11,8",
+        "sar": "1.13 W/kg (head)     1.16 W/kg (body)",
+        "sar_eu": "0.99 W/kg (head)     0.99 W/kg (body)",
+        "price": "About 150 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 341196 (v7), 422465 (v8)\nGeekBench: 11437 (v4.4), 2690 (v5.1)\nGFXBench: 58fps (ES 3.1 onscreen)",
+        "battery_(old)": "Endurance rating 78h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:26.027Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:26.767Z"
+}

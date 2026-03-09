@@ -1,0 +1,168 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo Reno12 Pro",
+    "slug": "oppo-reno12-pro",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno12-pro-cn.jpg",
+    "source": "oppo_reno12_pro-13132.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo Reno12 Pro",
+        "released-hl": "Released 2024, June 18",
+        "body-hl": "180g, 7.4mm thickness",
+        "os-hl": "Android 14, up to 3 major upgrades",
+        "storage-hl": "256GB/512GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1080x2412 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 7300 Energy",
+        "batsize-hl": "5000",
+        "battype-hl": "80W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - version 1",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 66 - version 1",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA - version 1",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, June 18",
+        "status": "Available. Released 2024, June 18",
+        "dimensions": "161.5 x 74.8 x 7.4 mm (6.36 x 2.94 x 0.29 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), plastic frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP65 dust tight and water resistant (low pressure water jets)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, HDR10+, 1200 nits (peak)",
+        "displaysize": "6.7 inches, 108.0 cm2 (~89.4% screen-to-body ratio)",
+        "displayresolution": "1080 x 2412 pixels, 20:9 ratio (~394 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2",
+        "os": "Android 14, up to 3 major Android upgrades, ColorOS 14.1",
+        "chipset": "Mediatek Dimensity 7300 Energy (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, multi-directional PDAF, OIS\n50 MP, f/2.0, 47mm (telephoto), 1/2.75\", PDAF, 2x optical zoom\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120/480fps, 720p@960fps, gyro-EIS, OIS, HDR",
+        "cam2modules": "50 MP, f/2.0, 21mm (wide), 1/2.75\", PDAF",
+        "cam2features": "Panorama, HDR",
+        "cam2video": "4K@30fps, 1080p@30/60fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes, 360˚ (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "featuresother": "BeaconLink calls via bluetooth, up to 200m",
+        "batdescription1": "5000 mAh",
+        "colors": "Space Brown, Sunset Gold, Nebula Silver, Manish Malhotra",
+        "models": "CPH2629",
+        "price": "£ 605.00",
+        "tbench": "AnTuTu: 681677 (v10)\nGeekBench: 2625 (v6)\n3DMark: 854 (Wild Life Extreme)",
+        "batlife2": "Active use score 14:54h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - version 1",
+        "extra": "1, 3, 5, 8, 40 SA/NSA - version 2",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 66 - version 1",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA - version 1",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, June 18",
+        "status": "Available. Released 2024, June 18"
+      },
+      "body": {
+        "dimensions": "161.5 x 74.8 x 7.4 mm (6.36 x 2.94 x 0.29 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), plastic frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP65 dust tight and water resistant (low pressure water jets)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, HDR10+, 1200 nits (peak)",
+        "size": "6.7 inches, 108.0 cm2 (~89.4% screen-to-body ratio)",
+        "resolution": "1080 x 2412 pixels, 20:9 ratio (~394 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "platform": {
+        "os": "Android 14, up to 3 major Android upgrades, ColorOS 14.1",
+        "chipset": "Mediatek Dimensity 7300 Energy (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, multi-directional PDAF, OIS\n50 MP, f/2.0, 47mm (telephoto), 1/2.75\", PDAF, 2x optical zoom\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120/480fps, 720p@960fps, gyro-EIS, OIS, HDR"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, 21mm (wide), 1/2.75\", PDAF",
+        "features": "Panorama, HDR",
+        "video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes, 360˚ (market/region dependent)",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "extra": "BeaconLink calls via bluetooth, up to 200m"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "80W wired, PD2.0, 47% in 18 min, 100% in 46 min,\nReverse wired"
+      },
+      "misc": {
+        "colors": "Space Brown, Sunset Gold, Nebula Silver, Manish Malhotra",
+        "models": "CPH2629",
+        "price": "£ 605.00"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 681677 (v10)\nGeekBench: 2625 (v6)\n3DMark: 854 (Wild Life Extreme)",
+        "display": "1380 nits max brightness (measured)",
+        "loudspeaker": "-24.0 LUFS (Very good)",
+        "battery": "Active use score 14:54h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:39.285Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:39.446Z"
+}

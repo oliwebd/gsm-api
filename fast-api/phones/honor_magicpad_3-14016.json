@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor MagicPad 3",
+    "slug": "honor-magicpad-3",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magicpad3.jpg",
+    "source": "honor_magicpad_3-14016.php",
+    "price": {
+      "unofficial_price": 39700,
+      "official_price": 51610
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor MagicPad 3",
+        "released-hl": "Released 2025, July 02",
+        "body-hl": "595g, 5.8mm thickness",
+        "os-hl": "Android 15, MagicOS 9",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "13.3\"",
+        "displayres-hl": "2136x3200 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8 Gen 3",
+        "batsize-hl": "12450",
+        "battype-hl": "66W",
+        "comment": "Also known as Honor MagicPad3 13.3",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, July 02",
+        "status": "Available. Released 2025, July 02",
+        "dimensions": "293.9 x 201.4 x 5.8 mm (11.57 x 7.93 x 0.23 in)",
+        "weight": "595 g (1.31 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 165Hz, HDR Vivid, 1000 nits (peak)",
+        "displaysize": "13.3 inches, 527.0 cm2 (~89.0% screen-to-body ratio)",
+        "displayresolution": "2136 x 3200 pixels, 3:2 ratio (~289 ppi density)",
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "cam1modules": "13 MP, f/2.0, AF\n2 MP (macro)",
+        "cam1features": "LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "9 MP, f/2.2",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "optionalother": "IMAX Enhanced",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, ASHA",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.2, OTG, accessory connector pins",
+        "sensors": "Accelerometer, proximity (accessories only), gyro",
+        "batdescription1": "Si/C Li-Ion 12450 mAh",
+        "colors": "Gray, White, Gold",
+        "models": "CGA-W00",
+        "price": "About 360 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, July 02",
+        "status": "Available. Released 2025, July 02"
+      },
+      "body": {
+        "dimensions": "293.9 x 201.4 x 5.8 mm (11.57 x 7.93 x 0.23 in)",
+        "weight": "595 g (1.31 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 165Hz, HDR Vivid, 1000 nits (peak)",
+        "size": "13.3 inches, 527.0 cm2 (~89.0% screen-to-body ratio)",
+        "resolution": "2136 x 3200 pixels, 3:2 ratio (~289 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.0, AF\n2 MP (macro)",
+        "features": "LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "9 MP, f/2.2",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (8 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "IMAX Enhanced"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, ASHA",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.2, OTG, accessory connector pins"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 12450 mAh",
+        "charging": "66W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, White, Gold",
+        "models": "CGA-W00",
+        "price": "About 360 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:35.584Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.717Z"
+}

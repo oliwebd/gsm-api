@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G Stylus 5G (2025)",
+    "slug": "motorola-moto-g-stylus-5g-2025",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-stylus-5g-2025.jpg",
+    "source": "motorola_moto_g_stylus_5g_(2025)-13784.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G Stylus 5G (2025)",
+        "released-hl": "Released 2025, April 17",
+        "body-hl": "191g, 8.3mm thickness",
+        "os-hl": "Android 15, up to 2 major Android upgrades",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1220x2712 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 6 Gen 3",
+        "batsize-hl": "5000",
+        "battype-hl": "68W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 42, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 08",
+        "status": "Available. Released 2025, April 17",
+        "dimensions": "162.2 x 74.8 x 8.3 mm (6.39 x 2.94 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front (Gorilla Glass 3), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus\nIP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "AMOLED, 1B colors, 120Hz, HDR, 3000 nits (peak)",
+        "displaysize": "6.7 inches, 108.4 cm2 (~89.3% screen-to-body ratio)",
+        "displayresolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 15, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps",
+        "cam2modules": "32 MP, f/2.2, 25mm (wide), 1/3.14\", 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30/60fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Pantone: Gibraltar sea, Surf the Web",
+        "models": "XT2517-1",
+        "price": "$ 179.99",
+        "tbench": "AnTuTu: 647258 (v10)\nGeekBench: 2842 (v6)\n3DMark: 850 (Wild Life Extreme)",
+        "batlife2": "Active use score 10:09h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 42, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 08",
+        "status": "Available. Released 2025, April 17"
+      },
+      "body": {
+        "dimensions": "162.2 x 74.8 x 8.3 mm (6.39 x 2.94 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front (Gorilla Glass 3), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus\nIP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, HDR, 3000 nits (peak)",
+        "size": "6.7 inches, 108.4 cm2 (~89.3% screen-to-body ratio)",
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 15, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 25mm (wide), 1/3.14\", 0.7µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "68W wired\n15W wireless"
+      },
+      "misc": {
+        "colors": "Pantone: Gibraltar sea, Surf the Web",
+        "models": "XT2517-1",
+        "price": "$ 179.99"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 647258 (v10)\nGeekBench: 2842 (v6)\n3DMark: 850 (Wild Life Extreme)",
+        "display": "1870 nits max brightness (measured)",
+        "loudspeaker": "-21.3 LUFS (Excellent)",
+        "battery": "Active use score 10:09h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:11.836Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:12.041Z"
+}

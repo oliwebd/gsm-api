@@ -14,6 +14,8 @@ EXCHANGE_RATE = "110"
 PRICE_MARKUP = "0.3"
 CACHE_TTL_SECONDS = "259200"
 ADMIN_KEY = "xadmin556677"
+PROXY_USER = "ziebbkcd-rotate"
+PROXY_PASS = "xvx4xx09zonu"
 
 [[rules]]
 type = "Text"

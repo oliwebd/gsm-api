@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Poco C85 4G",
+    "slug": "xiaomi-poco-c85-4g",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-c85.jpg",
+    "source": "xiaomi_poco_c85-14110.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Poco C85 4G",
+        "released-hl": "Released 2025, September 01",
+        "body-hl": "205g, 8mm thickness",
+        "os-hl": "Android 15, HyperOS 2",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Helio G81 Ultra",
+        "batsize-hl": "6000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, September 01",
+        "status": "Available. Released 2025, September 01",
+        "dimensions": "171.6 x 79.5 x 8 mm (6.76 x 3.13 x 0.31 in)",
+        "weight": "205 g (7.23 oz)",
+        "build": "Glass front, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 120Hz, 660 nits (typ), 810 nits (HBM)",
+        "displaysize": "6.9 inches, 114.9 cm2 (~84.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~254 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 15, HyperOS 2",
+        "chipset": "Mediatek Helio G81 Ultra (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, f/1.8, 28mm (wide), 1/2.76\", 0.64µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "featuresother": "Virtual proximity sensing",
+        "batdescription1": "6000 mAh",
+        "colors": "Purple, Black, Green",
+        "models": "25078PC3EE",
+        "price": "$ 121.00 / £ 89.00 / € 103.69"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September 01",
+        "status": "Available. Released 2025, September 01"
+      },
+      "body": {
+        "dimensions": "171.6 x 79.5 x 8 mm (6.76 x 3.13 x 0.31 in)",
+        "weight": "205 g (7.23 oz)",
+        "build": "Glass front, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 660 nits (typ), 810 nits (HBM)",
+        "size": "6.9 inches, 114.9 cm2 (~84.3% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~254 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 15, HyperOS 2",
+        "chipset": "Mediatek Helio G81 Ultra (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 28mm (wide), 1/2.76\", 0.64µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "extra": "Virtual proximity sensing"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "33W wired, PD, 50% in 31 min\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Purple, Black, Green",
+        "models": "25078PC3EE",
+        "price": "$ 121.00 / £ 89.00 / € 103.69"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "77:49h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:32.012Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:32.231Z"
+}

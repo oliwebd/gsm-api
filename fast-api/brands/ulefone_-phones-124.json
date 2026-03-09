@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "ulefone_armor_27t_pro+_5g-14475",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor27t-plus.jpg",
+        "name": "Ulefone_ Armor 27T Pro Plus"
+      },
+      {
+        "link": "ulefone_armor_27t+-14476",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor27t-pro-plus.jpg",
+        "name": "Ulefone_ Armor 27T Plus"
+      },
+      {
+        "link": "ulefone_rugking_pad_pro-14423",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-pad-pro.jpg",
+        "name": "Ulefone_ RugKing Pad Pro"
+      },
+      {
+        "link": "ulefone_rugking_pad_2_pro-14424",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-pad2-pro.jpg",
+        "name": "Ulefone_ RugKing Pad 2 Pro"
+      },
+      {
+        "link": "ulefone_armor_watch_pro-14422",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-watch-pro.jpg",
+        "name": "Ulefone_ Armor Watch Pro"
+      },
+      {
+        "link": "ulefone_armor_34_pro+_5g-14368",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor34-pro.jpg",
+        "name": "Ulefone_ Armor 34 Pro Plus"
+      },
+      {
+        "link": "ulefone_armor_34+_5g-14367",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-34.jpg",
+        "name": "Ulefone_ Armor 34 Plus"
+      },
+      {
+        "link": "ulefone_rugking_4_pro-14340",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-4pro.jpg",
+        "name": "Ulefone_ RugKing 4 Pro"
+      },
+      {
+        "link": "ulefone_rugking_3_pro-14339",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-3pro.jpg",
+        "name": "Ulefone_ RugKing 3 Pro"
+      },
+      {
+        "link": "ulefone_rugking_2_pro-14338",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-2pro.jpg",
+        "name": "Ulefone_ RugKing 2 Pro"
+      },
+      {
+        "link": "ulefone_armor_pad_5_ultra_5g-14269",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-5-ultra.jpg",
+        "name": "Ulefone_ Armor Pad 5 Ultra"
+      },
+      {
+        "link": "ulefone_armor_pad_5_pro_5g-14270",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-5-pro.jpg",
+        "name": "Ulefone_ Armor Pad 5 Pro"
+      },
+      {
+        "link": "ulefone_tab_a9_pro-14160",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a9-pro.jpg",
+        "name": "Ulefone_ Tab A9 Pro"
+      },
+      {
+        "link": "ulefone_armor_29_pro_thermal_5g-14104",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-29-pro-thermal.jpg",
+        "name": "Ulefone_ Armor 29 Pro Thermal"
+      },
+      {
+        "link": "ulefone_armor_29_pro_5g-14103",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-29-pro.jpg",
+        "name": "Ulefone_ Armor 29 Pro"
+      },
+      {
+        "link": "ulefone_rugking-14102",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking.jpg",
+        "name": "Ulefone_ RugKing"
+      },
+      {
+        "link": "ulefone_armor_29_ultra_5g-14056",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-29-ultra.jpg",
+        "name": "Ulefone_ Armor 29 Ultra"
+      },
+      {
+        "link": "ulefone_armor_34_5g-14053",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-34.jpg",
+        "name": "Ulefone_ Armor 34"
+      },
+      {
+        "link": "ulefone_armor_33_pro_5g-13692",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-33-pro.jpg",
+        "name": "Ulefone_ Armor 33 Pro"
+      },
+      {
+        "link": "ulefone_armor_33-14055",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-33.jpg",
+        "name": "Ulefone_ Armor 33"
+      },
+      {
+        "link": "ulefone_armor_30-13999",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-30.jpg",
+        "name": "Ulefone_ Armor 30"
+      },
+      {
+        "link": "ulefone_armor_x16_pro_5g-14000",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x16-pro.jpg",
+        "name": "Ulefone_ Armor X16 Pro"
+      },
+      {
+        "link": "ulefone_armor_x16-14001",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x16.jpg",
+        "name": "Ulefone_ Armor X16"
+      },
+      {
+        "link": "ulefone_armor_34_pro-13691",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor34-pro.jpg",
+        "name": "Ulefone_ Armor 34 Pro"
+      },
+      {
+        "link": "ulefone_armor_28_pro_5g-13864",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor28-pro.jpg",
+        "name": "Ulefone_ Armor 28 Pro"
+      },
+      {
+        "link": "ulefone_armor_x32_pro_5g-13777",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x32-pro.jpg",
+        "name": "Ulefone_ Armor X32 Pro"
+      },
+      {
+        "link": "ulefone_armor_x32_5g-13778",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x32.jpg",
+        "name": "Ulefone_ Armor X32"
+      },
+      {
+        "link": "ulefone_tab_a10-14161",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a10.jpg",
+        "name": "Ulefone_ Tab A10"
+      },
+      {
+        "link": "ulefone_armor_30_pro_5g-13776",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-30-pro.jpg",
+        "name": "Ulefone_ Armor 30 Pro"
+      },
+      {
+        "link": "ulefone_armor_28_ultra_thermal-13297",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-28-ultra.jpg",
+        "name": "Ulefone_ Armor 28 Ultra Thermal"
+      },
+      {
+        "link": "ulefone_armor_mini_4-13693",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-mini4-.jpg",
+        "name": "Ulefone_ Armor Mini 4"
+      },
+      {
+        "link": "ulefone_armor_28_ultra-13674",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor28-ultra.jpg",
+        "name": "Ulefone_ Armor 28 Ultra"
+      },
+      {
+        "link": "ulefone_armor_x31-13854",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x31.jpg",
+        "name": "Ulefone_ Armor X31"
+      },
+      {
+        "link": "ulefone_armor_x31_pro-13589",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x31-pro-.jpg",
+        "name": "Ulefone_ Armor X31 Pro"
+      },
+      {
+        "link": "ulefone_armor_27t-13545",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor27t.jpg",
+        "name": "Ulefone_ Armor 27T"
+      },
+      {
+        "link": "ulefone_armor_27-13544",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor27.jpg",
+        "name": "Ulefone_ Armor 27"
+      },
+      {
+        "link": "ulefone_note_18_pro-13543",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-18-pro.jpg",
+        "name": "Ulefone_ Note 18 Pro"
+      },
+      {
+        "link": "ulefone_tab_a10_pro-13542",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a10-pro.jpg",
+        "name": "Ulefone_ Tab A10 Pro"
+      },
+      {
+        "link": "ulefone_note_20_pro-13451",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-20-pro.jpg",
+        "name": "Ulefone_ Note 20 Pro"
+      },
+      {
+        "link": "ulefone_note_19-13450",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-19.jpg",
+        "name": "Ulefone_ Note 19"
+      },
+      {
+        "link": "ulefone_armor_pad_4_ultra_thermal-13447",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-4-ultra-thermal.jpg",
+        "name": "Ulefone_ Armor Pad 4 Ultra Thermal"
+      },
+      {
+        "link": "ulefone_armor_pad_4_ultra-13446",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-4-ultra.jpg",
+        "name": "Ulefone_ Armor Pad 4 Ultra"
+      },
+      {
+        "link": "ulefone_armor_mini_20-13541",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-mini20.jpg",
+        "name": "Ulefone_ Armor Mini 20"
+      },
+      {
+        "link": "ulefone_armor_mini_20_pro-13445",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-mini-20-pro.jpg",
+        "name": "Ulefone_ Armor Mini 20 Pro"
+      },
+      {
+        "link": "ulefone_armor_mini_20t_pro-13298",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-mini-20t-pro.jpg",
+        "name": "Ulefone_ Armor Mini 20T Pro"
+      },
+      {
+        "link": "ulefone_armor_27_pro-13245",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-27-pro--.jpg",
+        "name": "Ulefone_ Armor 27 Pro"
+      },
+      {
+        "link": "ulefone_armor_27t_pro-13244",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-27t-pro.jpg",
+        "name": "Ulefone_ Armor 27T Pro"
+      },
+      {
+        "link": "ulefone_armor_25t-13211",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-25t.jpg",
+        "name": "Ulefone_ Armor 25T"
+      },
+      {
+        "link": "ulefone_tab_w10-13449",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-w10.jpg",
+        "name": "Ulefone_ Tab W10"
+      },
+      {
+        "link": "ulefone_tab_a11_pro-13195",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a11-pro.jpg",
+        "name": "Ulefone_ Tab A11 Pro"
+      },
+      {
+        "link": "ulefone_tab_a11-13448",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a11.jpg",
+        "name": "Ulefone_ Tab A11"
+      },
+      {
+        "link": "ulefone_armor_25t_pro-13115",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-25t-pro.jpg",
+        "name": "Ulefone_ Armor 25T Pro"
+      },
+      {
+        "link": "ulefone_note_18_ultra-13059",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-18-ultra.jpg",
+        "name": "Ulefone_ Note 18 Ultra"
+      },
+      {
+        "link": "ulefone_armor_26_ultra-12979",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-26-ultra.jpg",
+        "name": "Ulefone_ Armor 26 Ultra"
+      },
+      {
+        "link": "ulefone_armor_26_ultra_walkie_talkie-12980",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-26-ultra-wt.jpg",
+        "name": "Ulefone_ Armor 26 Ultra Walkie-talkie"
+      },
+      {
+        "link": "ulefone_armor_pad_3_pro-12981",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-3-pro.jpg",
+        "name": "Ulefone_ Armor Pad 3 Pro"
+      },
+      {
+        "link": "ulefone_armor_pad_pro-12982",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-pro.jpg",
+        "name": "Ulefone_ Armor Pad Pro"
+      },
+      {
+        "link": "ulefone_power_armor_16s-12870",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-16s.jpg",
+        "name": "Ulefone_ Power Armor 16S"
+      },
+      {
+        "link": "ulefone_note_17_pro-12815",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-17-pro.jpg",
+        "name": "Ulefone_ Note 17 Pro"
+      },
+      {
+        "link": "ulefone_armor_23_ultra-12757",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-23-ultra.jpg",
+        "name": "Ulefone_ Armor 23 Ultra"
+      },
+      {
+        "link": "ulefone_power_armor_18t_ultra-12686",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-18t-ultra.jpg",
+        "name": "Ulefone_ Power Armor 18T Ultra"
+      },
+      {
+        "link": "ulefone_power_armor_18_ultra-12685",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-18-ultra.jpg",
+        "name": "Ulefone_ Power Armor 18 Ultra"
+      },
+      {
+        "link": "ulefone_armor_pad_2-12625",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad2.jpg",
+        "name": "Ulefone_ Armor Pad 2"
+      },
+      {
+        "link": "ulefone_armor_24-12602",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-24.jpg",
+        "name": "Ulefone_ Armor 24"
+      },
+      {
+        "link": "ulefone_armor_x12-12601",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x12.jpg",
+        "name": "Ulefone_ Armor X12"
+      },
+      {
+        "link": "ulefone_armor_pad_lite-12600",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad-lite.jpg",
+        "name": "Ulefone_ Armor Pad Lite"
+      },
+      {
+        "link": "ulefone_armor_22-12556",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor22-.jpg",
+        "name": "Ulefone_ Armor 22"
+      },
+      {
+        "link": "ulefone_armor_x13-12475",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x13.jpg",
+        "name": "Ulefone_ Armor X13"
+      },
+      {
+        "link": "ulefone_armor_x12_pro-12474",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x12-pro.jpg",
+        "name": "Ulefone_ Armor X12 Pro"
+      },
+      {
+        "link": "ulefone_power_armor_x11-12379",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-x11.jpg",
+        "name": "Ulefone_ Power Armor X11"
+      },
+      {
+        "link": "ulefone_note_15-12378",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-15.jpg",
+        "name": "Ulefone_ Note 15"
+      },
+      {
+        "link": "ulefone_note_16_pro-12361",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note16-pro.jpg",
+        "name": "Ulefone_ Note 16 Pro"
+      },
+      {
+        "link": "ulefone_armor_21-12360",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor21.jpg",
+        "name": "Ulefone_ Armor 21"
+      },
+      {
+        "link": "ulefone_armor_pad-12196",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-pad.jpg",
+        "name": "Ulefone_ Armor Pad"
+      },
+      {
+        "link": "ulefone_power_armor_20wt-12195",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-20wt.jpg",
+        "name": "Ulefone_ Power Armor 20WT"
+      },
+      {
+        "link": "ulefone_power_armor_19t-12194",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-19t-.jpg",
+        "name": "Ulefone_ Power Armor 19T"
+      },
+      {
+        "link": "ulefone_power_armor_18-12081",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-18.jpg",
+        "name": "Ulefone_ Power Armor 18"
+      },
+      {
+        "link": "ulefone_note_14-12080",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-14.jpg",
+        "name": "Ulefone_ Note 14"
+      },
+      {
+        "link": "ulefone_power_armor_19-12077",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-19.jpg",
+        "name": "Ulefone_ Power Armor 19"
+      },
+      {
+        "link": "ulefone_tab_a8-12078",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a8-.jpg",
+        "name": "Ulefone_ Tab A8"
+      },
+      {
+        "link": "ulefone_power_armor_18t-11966",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-18t.jpg",
+        "name": "Ulefone_ Power Armor 18T"
+      },
+      {
+        "link": "ulefone_armor_17_pro-11965",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-17-pro.jpg",
+        "name": "Ulefone_ Armor 17 Pro"
+      },
+      {
+        "link": "ulefone_power_armor_16_pro-11897",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-16-pro.jpg",
+        "name": "Ulefone_ Power Armor 16 Pro"
+      },
+      {
+        "link": "ulefone_power_armor_x11_pro-11896",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-x11-pro.jpg",
+        "name": "Ulefone_ Power Armor X11 Pro"
+      },
+      {
+        "link": "ulefone_armor_15-11756",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor15.jpg",
+        "name": "Ulefone_ Armor 15"
+      },
+      {
+        "link": "ulefone_armor_x6_pro-11714",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x6-pro.jpg",
+        "name": "Ulefone_ Armor X6 Pro"
+      },
+      {
+        "link": "ulefone_note_12-11680",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note12.jpg",
+        "name": "Ulefone_ Note 12"
+      },
+      {
+        "link": "ulefone_note_6t-11537",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note6t.jpg",
+        "name": "Ulefone_ Note 6T"
+      },
+      {
+        "link": "ulefone_power_armor_14_pro-11440",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-14-pro-.jpg",
+        "name": "Ulefone_ Power Armor 14 Pro"
+      },
+      {
+        "link": "ulefone_armor_x10_pro-11441",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x10-pro.jpg",
+        "name": "Ulefone_ Armor X10 Pro"
+      },
+      {
+        "link": "ulefone_note_10p-11442",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-10p.jpg",
+        "name": "Ulefone_ Note 10P"
+      },
+      {
+        "link": "ulefone_armor_x10-11291",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x10.jpg",
+        "name": "Ulefone_ Armor X10"
+      },
+      {
+        "link": "ulefone_note_13p-11245",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-13p.jpg",
+        "name": "Ulefone_ Note 13P"
+      },
+      {
+        "link": "ulefone_note_12p-11184",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-12p.jpg",
+        "name": "Ulefone_ Note 12P"
+      },
+      {
+        "link": "ulefone_note_6p-11183",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-6p.jpg",
+        "name": "Ulefone_ Note 6P"
+      },
+      {
+        "link": "ulefone_power_armor_14-11170",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-power-armor-14.jpg",
+        "name": "Ulefone_ Power Armor 14"
+      },
+      {
+        "link": "ulefone_armor_x9_pro-11155",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x9-pro.jpg",
+        "name": "Ulefone_ Armor X9 Pro"
+      },
+      {
+        "link": "ulefone_armor_x9-11154",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x9.jpg",
+        "name": "Ulefone_ Armor X9"
+      },
+      {
+        "link": "ulefone_armor_x8i-11130",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x81.jpg",
+        "name": "Ulefone_ Armor X8i"
+      },
+      {
+        "link": "ulefone_armor_12_5g-11080",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-12.jpg",
+        "name": "Ulefone_ Armor 12 5G"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:07.175Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:07.756Z"
+}

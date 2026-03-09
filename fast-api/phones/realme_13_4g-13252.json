@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme 13 4G",
+    "slug": "realme-13-4g",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-12-4g.jpg",
+    "source": "realme_13_4g-13252.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme 13 4G",
+        "released-hl": "Released 2024, August 08",
+        "body-hl": "187g, 7.9mm thickness",
+        "os-hl": "Android 14, Realme UI 5.0",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 685",
+        "batsize-hl": "5000",
+        "battype-hl": "67W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 5, 8, 40",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 07",
+        "status": "Available. Released 2024, August 08",
+        "dimensions": "163 x 75.5 x 7.9 mm (6.42 x 2.97 x 0.31 in)",
+        "weight": "187 g (6.60 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)",
+        "displaytype": "AMOLED, 120Hz, 600 nits (typ), 2000 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~87.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "os": "Android 14, Realme UI 5.0",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.9, 26mm (wide), 1/1.95\", PDAF, OIS\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps, gyro-EIS",
+        "cam2modules": "16 MP, f/2.5, (wide)",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes, 360˚",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Skyline Blue, Pioneer Green",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 07",
+        "status": "Available. Released 2024, August 08"
+      },
+      "body": {
+        "dimensions": "163 x 75.5 x 7.9 mm (6.42 x 2.97 x 0.31 in)",
+        "weight": "187 g (6.60 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz, 600 nits (typ), 2000 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~87.3% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, Realme UI 5.0",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 26mm (wide), 1/1.95\", PDAF, OIS\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, (wide)",
+        "features": "Panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes, 360˚",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "67W wired, 50% in 19 min, 100% in 47 min"
+      },
+      "misc": {
+        "colors": "Skyline Blue, Pioneer Green",
+        "price": "About 170 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:42.323Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:45.767Z"
+}

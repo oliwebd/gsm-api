@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo M10 Plus",
+    "slug": "lenovo-m10-plus",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-m10-plus.jpg",
+    "source": "lenovo_m10_plus-10360.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo M10 Plus",
+        "released-hl": "Released 2020, March 27",
+        "body-hl": "460g, 8.2mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "32GB/64GB/128GB storage, microSDXC",
+        "displaysize-hl": "10.3\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/4",
+        "chipset-hl": "Helio P22T",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "comment": "Versions: Wi-Fi; LTE\nAlso known as Lenovo Smart Tab M10 FHD Plus, Lenovo M10 Plus (2nd Gen), Tab M10 FHD Plus (2nd Gen)",
+        "nettech": "LTE",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "LTE",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps - cellular model only",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2020, March 27. Released 2020, March 27",
+        "status": "Discontinued",
+        "dimensions": "244.2 x 153.3 x 8.2 mm (9.61 x 6.04 x 0.32 in)",
+        "weight": "460 g (1.01 lb)",
+        "sim": "Nano-SIM (cellular model only)",
+        "displaytype": "IPS LCD, 330 nits (typ)",
+        "displaysize": "10.3 inches, 307.6 cm2 (~82.2% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~220 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6762 Helio P22T (12 nm)",
+        "cpu": "Octa-core (4x2.3 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, LE",
+        "gps": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Iron Grey",
+        "models": "TB-X606, TB-X606F, TB-X606X, TB-X606V",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "LTE",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "LTE",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps - cellular model only",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2020, March 27. Released 2020, March 27",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "244.2 x 153.3 x 8.2 mm (9.61 x 6.04 x 0.32 in)",
+        "weight": "460 g (1.01 lb)",
+        "sim": "Nano-SIM (cellular model only)"
+      },
+      "display": {
+        "type": "IPS LCD, 330 nits (typ)",
+        "size": "10.3 inches, 307.6 cm2 (~82.2% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~220 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6762 Helio P22T (12 nm)",
+        "cpu": "Octa-core (4x2.3 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, LE",
+        "positioning": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Iron Grey",
+        "models": "TB-X606, TB-X606F, TB-X606X, TB-X606V",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:23.467Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:23.562Z"
+}

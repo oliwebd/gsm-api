@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus Nord Watch",
+    "slug": "oneplus-nord-watch",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-watch.jpg",
+    "source": "oneplus_nord_watch-11899.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "OnePlus Nord Watch",
+        "released-hl": "Released 2022, October",
+        "body-hl": "52.4g, 10.4mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "256MB storage, no card slot",
+        "displaysize-hl": "1.78\"",
+        "displayres-hl": "368x448 pixels",
+        "batsize-hl": "230",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2022, Octoder",
+        "status": "Available. Released 2022, October",
+        "dimensions": "45.2 x 37.2 x 10.4 mm (1.78 x 1.46 x 0.41 in)",
+        "weight": "52.4 g (1.87 oz)",
+        "build": "Glass front, zinc frame",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 500 nits (typ)",
+        "displaysize": "1.78 inches",
+        "displayresolution": "368 x 448 pixels (~326 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "256MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "batdescription1": "Li-Ion 230 mAh",
+        "colors": "Midnight Black, Deep Blue",
+        "models": "OPBBE221",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2022, Octoder",
+        "status": "Available. Released 2022, October"
+      },
+      "body": {
+        "dimensions": "45.2 x 37.2 x 10.4 mm (1.78 x 1.46 x 0.41 in)",
+        "weight": "52.4 g (1.87 oz)",
+        "build": "Glass front, zinc frame",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 500 nits (typ)",
+        "size": "1.78 inches",
+        "resolution": "368 x 448 pixels (~326 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "Li-Ion 230 mAh"
+      },
+      "misc": {
+        "colors": "Midnight Black, Deep Blue",
+        "models": "OPBBE221",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:50.675Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:50.875Z"
+}

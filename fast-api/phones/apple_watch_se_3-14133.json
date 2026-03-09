@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch SE 3",
+    "slug": "apple-watch-se-3",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch-se3.jpg",
+    "source": "apple_watch_se_3-14133.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch SE 3",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "26.4g or 33g, 10.7mm thickness",
+        "os-hl": "watchOS 26, up to watchOS 26.3",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "1.78\"",
+        "displayres-hl": "448x368 pixels",
+        "chipset-hl": "Apple S10",
+        "battype-hl": "5W",
+        "comment": "Also known as Apple Watch SE (3rd Gen.)\nVersions: A3324, A3325, A3326, A3328 (North America, Europe, Asia Pacific); A3327, A3329, A3391, A3392 (China mainland)\nApple Watch SE 3 GPS + Cellular 40mm Case (A3326, A3327)\nApple Watch SE 3 GPS + Cellular 44mm Case (A3328, A3329)\nApple Watch SE 3 GPS 40mm Case (A3324, A3391)\nApple Watch SE 3 GPS 44mm Case (A3325, A3392)",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, September 09",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "44 x 38 x 10.7 mm (1.73 x 1.50 x 0.42 in)",
+        "weight": "26.4 g or 33 g (1.16 oz)",
+        "build": "Glass front, plastic/sapphire crystal back, aluminum frame",
+        "sim": "eSIM",
+        "bodyother": "50m water resistant",
+        "displaytype": "Retina LTPO OLED, 1000 nits (peak)",
+        "displaysize": "1.78 inches",
+        "displayresolution": "448 x 368 pixels (~326 ppi density)",
+        "displayprotection": "Ion-X strengthened glass (2025 gen)",
+        "os": "watchOS 26, upgradable to watchOS 26.3",
+        "chipset": "Apple S10",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR",
+        "memoryslot": "No",
+        "internalmemory": "64GB",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate (2nd gen), barometer, always-on altimeter, compass, temperature (body)",
+        "featuresother": "Media playback",
+        "batdescription1": "Li-Ion",
+        "colors": "Midnight, Starlight",
+        "models": "A3325, A3324, A3328, A3326, A3327, A3329, A3391, A3392",
+        "sar-us": "1.18 W/kg (head)",
+        "sar-eu": "0.42 W/kg (head)",
+        "price": "€ 229.00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "extra": "1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, September 09",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "44 x 38 x 10.7 mm (1.73 x 1.50 x 0.42 in)",
+        "weight": "26.4 g or 33 g (1.16 oz)",
+        "build": "Glass front, plastic/sapphire crystal back, aluminum frame",
+        "sim": "eSIM",
+        "extra": "50m water resistant"
+      },
+      "display": {
+        "type": "Retina LTPO OLED, 1000 nits (peak)",
+        "size": "1.78 inches",
+        "resolution": "448 x 368 pixels (~326 ppi density)",
+        "protection": "Ion-X strengthened glass (2025 gen)"
+      },
+      "platform": {
+        "os": "watchOS 26, upgradable to watchOS 26.3",
+        "chipset": "Apple S10",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate (2nd gen), barometer, always-on altimeter, compass, temperature (body)",
+        "extra": "Media playback"
+      },
+      "battery": {
+        "type": "Li-Ion",
+        "charging": "Wireless, 80% in 45 min"
+      },
+      "misc": {
+        "colors": "Midnight, Starlight",
+        "models": "A3325, A3324, A3328, A3326, A3327, A3329, A3391, A3392",
+        "sar": "1.18 W/kg (head)",
+        "sar_eu": "0.42 W/kg (head)",
+        "price": "€ 229.00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:19.793Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:20.074Z"
+}

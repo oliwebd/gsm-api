@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme C71",
+    "slug": "realme-c71",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c75-5g.jpg",
+    "source": "realme_c71-13931.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme C71",
+        "released-hl": "Released 2025, June 02",
+        "body-hl": "196g, 7.8mm thickness",
+        "os-hl": "Android 15, Realme UI 6.0",
+        "storage-hl": "64GB/128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Unisoc T7250",
+        "batsize-hl": "6300",
+        "battype-hl": "45W",
+        "comment": "Also known as Realme C73 4G",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100 - Asia",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41 - Asia",
+        "speed": "HSPA, LTE",
+        "year": "2025, June 02",
+        "status": "Available. Released 2025, June 02",
+        "dimensions": "165.8 x 75.9 x 7.8 mm (6.53 x 2.99 x 0.31 in)",
+        "weight": "196 g (6.91 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Dust tight and water resistant (water splashes)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 120Hz, 725 nits (peak)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, 27mm (wide), 1/2.88\", PDAF",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, 27mm (wide), 1/5.0\"",
+        "cam2video": "720p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Market-dependent versions:· 6000 mAh - Europe· 6300 mAh - Asia",
+        "colors": "Midnight Lily (Forest Owl), Lily White (White Swan), Green, White",
+        "models": "RMX5303",
+        "price": "$ 114.91 / £ 108.00 / € 133.99 / ₹ 8,989"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - Asia",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 13, 20, 26, 28, 38, 40, 41, 66 - International",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41 - Asia",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, June 02",
+        "status": "Available. Released 2025, June 02"
+      },
+      "body": {
+        "dimensions": "165.8 x 75.9 x 7.8 mm (6.53 x 2.99 x 0.31 in)",
+        "weight": "196 g (6.91 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Dust tight and water resistant (water splashes)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 725 nits (peak)",
+        "size": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, 27mm (wide), 1/2.88\", PDAF",
+        "features": "LED flash, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, 27mm (wide), 1/5.0\"",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Market-dependent versions:· 6000 mAh - Europe· 6300 mAh - Asia",
+        "charging": "45W wired, 50% in 36 min\n6W reverse wired"
+      },
+      "misc": {
+        "colors": "Midnight Lily (Forest Owl), Lily White (White Swan), Green, White",
+        "models": "RMX5303",
+        "price": "$ 114.91 / £ 108.00 / € 133.99 / ₹ 8,989"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "65:46h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:40.567Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:40.685Z"
+}

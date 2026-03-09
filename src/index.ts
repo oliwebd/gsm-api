@@ -16,6 +16,52 @@ export default {
     // ── CORS preflight ───────────────────────────────────────────────────────
     if (request.method === 'OPTIONS') return corsHeaders();
 
+    // ── /fast/api — Static asset router (no DB, no scraping) ─────────────────
+    // Maps /fast/api/* → /fast-api/*.json served from Cloudflare Assets.
+    // Add new static files to /fast-api/ and they're instantly available here.
+    if (pathname.startsWith('/fast/api')) {
+      if (request.method !== 'GET') {
+        return json<ApiResponse>({ success: false, error: 'Static API is read-only', timestamp: new Date().toISOString() }, 405);
+      }
+
+      // /fast/api  →  /fast-api/index.json  (route listing)
+      // /fast/api/phones  →  /fast-api/phones.json
+      // /fast/api/brands/samsung-phones-9  →  /fast-api/brands/samsung-phones-9.json
+      // /fast/api/phones/samsung_galaxy_s25-13610  →  /fast-api/phones/samsung_galaxy_s25-13610.json
+      const sub = pathname.replace(/^\/fast\/api\/?/, '') || 'index';  // e.g. "brands/samsung-phones-9"
+      const assetPath = `/fast-api/${sub}.json`;
+
+      try {
+        const assetRes = await env.ASSETS.fetch(
+          new Request(new URL(assetPath, url.origin).toString())
+        );
+
+        if (!assetRes.ok) {
+          return json<ApiResponse>({
+            success: false,
+            error: `Static snapshot not found: ${assetPath}`,
+            hint: 'Run: node scripts/generate-static.mjs  to generate static files',
+            timestamp: new Date().toISOString(),
+          }, 404);
+        }
+
+        const body = await assetRes.text();
+        return new Response(body, {
+          status: 200,
+          headers: {
+            'Content-Type': 'application/json',
+            'Access-Control-Allow-Origin': '*',
+            'Access-Control-Allow-Methods': 'GET, OPTIONS',
+            'Access-Control-Allow-Headers': '*',
+            'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
+            'X-Static-Api': 'true',
+          },
+        });
+      } catch {
+        return json<ApiResponse>({ success: false, error: 'Failed to serve static asset', timestamp: new Date().toISOString() }, 500);
+      }
+    }
+
     // ── Dashboard UI ─────────────────────────────────────────────────────────
     if (pathname === '/') {
       return new Response(getDashboardHTML(), {

@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 9 Pro XL",
+    "slug": "google-pixel-9-pro-xl",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-xl-.jpg",
+    "source": "google_pixel_9_pro_xl-13217.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 9 Pro XL",
+        "released-hl": "Released 2024, August 22",
+        "body-hl": "221g, 8.5mm thickness",
+        "os-hl": "Android 14, up to 16",
+        "storage-hl": "128GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1344x2992 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Google Tensor G4",
+        "batsize-hl": "5060",
+        "battype-hl": "37W23W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 71 - GGX8B",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78, 258, 260, 261 SA/NSA/Sub6/mmWave - GGX8B",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, August 13",
+        "status": "Available. Released 2024, August 22",
+        "dimensions": "162.8 x 76.6 x 8.5 mm (6.41 x 3.02 x 0.33 in)",
+        "weight": "221 g (7.80 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+        "displaysize": "6.8 inches, 109.7 cm2 (~88.0% screen-to-body ratio)",
+        "displayresolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2, Mohs level 4",
+        "os": "Android 14, upgradable to Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G4 (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520)",
+        "gpu": "Mali-G715 MC7",
+        "memoryslot": "No",
+        "internalmemory": "128GB 16GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom\n48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+        "cam1features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+        "cam1video": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+        "cam2modules": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer, thermometer (skin temperature)",
+        "featuresother": "Ultra Wideband (UWB) support\nSatellite SOS service",
+        "batdescription1": "Li-Ion 5060 mAh",
+        "colors": "Porcelain, Rose Quartz, Hazel, Obsidian",
+        "models": "GGX8B, GZC4K, GQ57S",
+        "sar-eu": "0.99 W/kg (head)     1.40 W/kg (body)",
+        "price": "€ 422.06 / $ 439.95 / £ 419.95 / ₹ 124,999",
+        "tbench": "AnTuTu: 1380138 (v10)\nGeekBench: 4854 (v6)\n3DMark: 2540 (Wild Life Extreme)",
+        "batlife2": "Active use score 12:32h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 71 - GGX8B",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GZC4K",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78, 258, 260, 261 SA/NSA/Sub6/mmWave - GGX8B",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, August 13",
+        "status": "Available. Released 2024, August 22"
+      },
+      "body": {
+        "dimensions": "162.8 x 76.6 x 8.5 mm (6.41 x 3.02 x 0.33 in)",
+        "weight": "221 g (7.80 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+        "size": "6.8 inches, 109.7 cm2 (~88.0% screen-to-body ratio)",
+        "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 14, upgradable to Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G4 (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520)",
+        "gpu": "Mali-G715 MC7"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 16GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom\n48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+        "features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+        "video": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+      },
+      "selfie_camera": {
+        "single": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+        "features": "HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer, thermometer (skin temperature)",
+        "extra": "Ultra Wideband (UWB) support\nSatellite SOS service"
+      },
+      "battery": {
+        "type": "Li-Ion 5060 mAh",
+        "charging": "37W wired, PD3.0, PPS, 70% in 30 min\n23W wireless (w/ Pixel Stand)\n12W wireless (w/ Qi compatible charger)\nReverse wireless\nBypass charging"
+      },
+      "misc": {
+        "colors": "Porcelain, Rose Quartz, Hazel, Obsidian",
+        "models": "GGX8B, GZC4K, GQ57S",
+        "sar_eu": "0.99 W/kg (head)     1.40 W/kg (body)",
+        "price": "€ 422.06 / $ 439.95 / £ 419.95 / ₹ 124,999"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1380138 (v10)\nGeekBench: 4854 (v6)\n3DMark: 2540 (Wild Life Extreme)",
+        "display": "2365 nits max brightness (measured)",
+        "loudspeaker": "-25.5 LUFS (Very good)",
+        "battery": "Active use score 12:32h"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "49:30h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.002Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.085Z"
+}

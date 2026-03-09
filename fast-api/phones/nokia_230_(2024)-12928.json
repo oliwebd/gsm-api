@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 230 (2024)",
+    "slug": "nokia-230-2024",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-230-2024.jpg",
+    "source": "nokia_230_(2024)-12928.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "16MB",
+        "ram": "8MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 230 (2024)",
+        "released-hl": "Released 2024, April 26",
+        "body-hl": "10.9mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "16MB 8MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.8\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "2",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc 6531F",
+        "batsize-hl": "1450",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "Yes",
+        "edge": "No",
+        "year": "2024, April 11",
+        "status": "Available. Released 2024, April 26",
+        "dimensions": "124.6 x 53.4 x 10.9 mm (4.91 x 2.10 x 0.43 in)",
+        "weight": "-",
+        "build": "Aluminum back cover",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Flashlight",
+        "displaytype": "TFT LCD",
+        "displaysize": "2.8 inches, 24.3 cm2 (~36.5% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)",
+        "chipset": "Unisoc 6531F",
+        "memoryslot": "microSDHC",
+        "internalmemory": "16MB 8MB RAM",
+        "cam1modules": "2 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "2 MP",
+        "cam2features": "LED flash",
+        "cam2video": "Yes",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C",
+        "sensors": "No",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Black, White",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "Yes",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, April 11",
+        "status": "Available. Released 2024, April 26"
+      },
+      "body": {
+        "dimensions": "124.6 x 53.4 x 10.9 mm (4.91 x 2.10 x 0.43 in)",
+        "weight": "-",
+        "build": "Aluminum back cover",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Flashlight"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "2.8 inches, 24.3 cm2 (~36.5% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+      },
+      "platform": {
+        "chipset": "Unisoc 6531F"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "16MB 8MB RAM"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "No",
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:33.404Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:33.688Z"
+}

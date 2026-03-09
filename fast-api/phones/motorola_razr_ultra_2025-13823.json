@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Razr Ultra 2025",
+    "slug": "motorola-razr-ultra-2025",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-60-ultra-5g.jpg",
+    "source": "motorola_razr_ultra_2025-13823.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Razr Ultra 2025",
+        "released-hl": "Released 2025, May 15",
+        "body-hl": "199g, 7.2mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "512GB/1TB storage, no card slot",
+        "displaysize-hl": "7.0\"",
+        "displayres-hl": "1224x2912 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Snapdragon 8 Elite",
+        "batsize-hl": "4700",
+        "battype-hl": "68W30W",
+        "comment": "Also available as Motorola Razr 60 Ultra outside of North America",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 24",
+        "status": "Available. Released 2025, May 15",
+        "dimensions": "Unfolded: 171.5 x 74 x 7.2 mmFolded: 88.1 x 74 x 15.7 mm",
+        "weight": "199 g (7.02 oz)",
+        "build": "Plastic front (unfolded), glass front (folded, Gorilla Glass Ceramic), silicone polymer back (eco leather), aluminum frame (6000 series), hinge (stainless steel)",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP48 dust and water resistant (dust > 1mm; immersible up to 1.5m for 30 min)",
+        "displaytype": "Foldable LTPO AMOLED, 1B colors, 165Hz, Dolby Vision, HDR10+, 4500 nits (peak)",
+        "displaysize": "7.0 inches, 106.7 cm2 (~84.1% screen-to-body ratio)",
+        "displayresolution": "1224 x 2912 pixels (~464 ppi density)",
+        "displayother": "Second external LTPO AMOLED, 1B colors, Dolby Vision, 165Hz, HDR10+, 3000 nits (peak)\n4 inches, 1272 x 1080 pixels, 417 ppi, Gorilla Glass Ceramic",
+        "os": "Android 15",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830",
+        "memoryslot": "No",
+        "internalmemory": "512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n50 MP, f/2.0, 12mm, 122˚ (ultrawide), 0.6µm, PDAF",
+        "cam1features": "LED flash, panorama, HDR, Pantone Validated Colour and Skin Tones",
+        "cam1video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, Dolby Vision HDR, gyro-EIS",
+        "cam2modules": "50 MP, f/2.0, (wide), 0.64µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band (region dependent)",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "4700 mAh",
+        "colors": "Pantone: Rio Red, Scarab, Mountain Trail, Cabaret",
+        "price": "$ 544.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 75, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 24",
+        "status": "Available. Released 2025, May 15"
+      },
+      "body": {
+        "dimensions": "Unfolded: 171.5 x 74 x 7.2 mmFolded: 88.1 x 74 x 15.7 mm",
+        "weight": "199 g (7.02 oz)",
+        "build": "Plastic front (unfolded), glass front (folded, Gorilla Glass Ceramic), silicone polymer back (eco leather), aluminum frame (6000 series), hinge (stainless steel)",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP48 dust and water resistant (dust > 1mm; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "Foldable LTPO AMOLED, 1B colors, 165Hz, Dolby Vision, HDR10+, 4500 nits (peak)",
+        "size": "7.0 inches, 106.7 cm2 (~84.1% screen-to-body ratio)",
+        "resolution": "1224 x 2912 pixels (~464 ppi density)",
+        "extra": "Second external LTPO AMOLED, 1B colors, Dolby Vision, 165Hz, HDR10+, 3000 nits (peak)\n4 inches, 1272 x 1080 pixels, 417 ppi, Gorilla Glass Ceramic"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n50 MP, f/2.0, 12mm, 122˚ (ultrawide), 0.6µm, PDAF",
+        "features": "LED flash, panorama, HDR, Pantone Validated Colour and Skin Tones",
+        "video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, Dolby Vision HDR, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, (wide), 0.64µm",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band (region dependent)",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "4700 mAh",
+        "charging": "68W wired\n30W wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Pantone: Rio Red, Scarab, Mountain Trail, Cabaret",
+        "price": "$ 544.99"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:11.609Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:11.795Z"
+}

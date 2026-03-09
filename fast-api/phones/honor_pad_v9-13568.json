@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Pad V9",
+    "slug": "honor-pad-v9",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-pad-v9.jpg",
+    "source": "honor_pad_v9-13568.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Pad V9",
+        "released-hl": "Released 2024, December 23",
+        "body-hl": "475g, 6.1mm thickness",
+        "os-hl": "Android 15, MagicOS 9",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "11.5\"",
+        "displayres-hl": "2800x1840 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 8350",
+        "batsize-hl": "10100",
+        "battype-hl": "66W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "N/A",
+        "edge": "N/A",
+        "year": "2024, December 17",
+        "status": "Available. Released 2024, December 23",
+        "dimensions": "259.1 x 176.1 x 6.1 mm (10.20 x 6.93 x 0.24 in)",
+        "weight": "475 g (1.05 lb)",
+        "sim": "No",
+        "bodyother": "Honor Pencil 3 (15ms latency)",
+        "displaytype": "IPS LCD, 1B colors, 144Hz, HDR, 500 nits (typ)",
+        "displaysize": "11.5 inches, 391.6 cm2 (~85.8% screen-to-body ratio)",
+        "displayresolution": "2800 x 1840 pixels, 3:2 ratio (~291 ppi density)",
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Mediatek Dimensity 8350 (4 nm)",
+        "cpu": "Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510)",
+        "gpu": "Mali G615-MC6",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "cam1modules": "13 MP, f/2.0, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio\nIMAX Enhanced",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, magnetic connector",
+        "sensors": "Accelerometer, proximity (accessories only), gyro",
+        "batdescription1": "Si/C Li-Ion 10100 mAh",
+        "colors": "Violet, Gray, White",
+        "models": "ROL-W00",
+        "price": "About 350 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "N/A",
+        "edge": "N/A"
+      },
+      "launch": {
+        "announced": "2024, December 17",
+        "status": "Available. Released 2024, December 23"
+      },
+      "body": {
+        "dimensions": "259.1 x 176.1 x 6.1 mm (10.20 x 6.93 x 0.24 in)",
+        "weight": "475 g (1.05 lb)",
+        "sim": "No",
+        "extra": "Honor Pencil 3 (15ms latency)"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz, HDR, 500 nits (typ)",
+        "size": "11.5 inches, 391.6 cm2 (~85.8% screen-to-body ratio)",
+        "resolution": "2800 x 1840 pixels, 3:2 ratio (~291 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, MagicOS 9",
+        "chipset": "Mediatek Dimensity 8350 (4 nm)",
+        "cpu": "Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510)",
+        "gpu": "Mali G615-MC6"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, (wide), AF",
+        "features": "LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (8 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio\nIMAX Enhanced"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 10100 mAh",
+        "charging": "35W wired - Global\n66W wired - China"
+      },
+      "misc": {
+        "colors": "Violet, Gray, White",
+        "models": "ROL-W00",
+        "price": "About 350 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:36.141Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:36.240Z"
+}

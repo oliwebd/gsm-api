@@ -1,0 +1,177 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 10",
+    "slug": "google-pixel-10",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-.jpg",
+    "source": "google_pixel_10_5g-13979.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 10",
+        "released-hl": "Released 2025, August 28",
+        "body-hl": "204g, 8.6mm thickness",
+        "os-hl": "Android 16, up to 7 major Android upgrades",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "1080x2424 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Google Tensor G5",
+        "batsize-hl": "4970",
+        "battype-hl": "30W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 30, 32, 38, 39, 40 , 41, 42, 48, 66, 71, 75 - GK2MP",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 46, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GK2MP",
+        "speed": "HSPA, LTE (CA), 5G",
+        "year": "2025, August 20",
+        "status": "Available. Released 2025, August 28",
+        "dimensions": "152.8 x 72 x 8.6 mm (6.02 x 2.83 x 0.34 in)",
+        "weight": "204 g (7.20 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· eSIM + eSIM (8 or more, max 2 at a time; USA)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+        "displaysize": "6.3 inches, 94.7 cm2 (~86.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2, Mohs level 4",
+        "os": "Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G5 (3 nm)",
+        "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+        "gpu": "PowerVR DXT-48-1536",
+        "memoryslot": "No",
+        "internalmemory": "128GB 12GB RAM, 256GB 12GB RAM",
+        "memoryother": "UFS 3.1 - 128GB\nUFS 4.0 - 256GB",
+        "cam1modules": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS\n10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom\n13 MP, f/2.2, 120˚ (ultrawide), 1/3.1\", PDAF",
+        "cam1features": "Single-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take",
+        "cam1video": "4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+        "cam2modules": "10.5 MP, f/2.2, 95˚, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Satellite SOS service\nCircle to Search",
+        "batdescription1": "Li-Ion 4970 mAh",
+        "colors": "Indigo, Frost, Lemongrass, Obsidian",
+        "models": "GK2MP, GLBW0, GL066",
+        "sar-us": "1.18 W/kg (head)     0.99 W/kg (body)",
+        "sar-eu": "0.99 W/kg (head)     1.39 W/kg (body)",
+        "price": "€ 551.93 / $ 419.95 / £ 459.00 / ₹ 60,990",
+        "tbench": "AnTuTu: 1173841 (v10), 1411380 (v11)\nGeekBench: 5857 (v6)\n3DMark: 3232 (Wild Life Extreme)",
+        "batlife2": "Active use score 12:08h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 30, 32, 38, 39, 40 , 41, 42, 48, 66, 71, 75 - GK2MP",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 78, 258, 260, 261 SA/NSA/Sub6/mmWave - GLBW0",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 46, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GK2MP",
+        "speed": "HSPA, LTE (CA), 5G"
+      },
+      "launch": {
+        "announced": "2025, August 20",
+        "status": "Available. Released 2025, August 28"
+      },
+      "body": {
+        "dimensions": "152.8 x 72 x 8.6 mm (6.02 x 2.83 x 0.34 in)",
+        "weight": "204 g (7.20 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· eSIM + eSIM (8 or more, max 2 at a time; USA)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+        "size": "6.3 inches, 94.7 cm2 (~86.1% screen-to-body ratio)",
+        "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G5 (3 nm)",
+        "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+        "gpu": "PowerVR DXT-48-1536"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 12GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 3.1 - 128GB\nUFS 4.0 - 256GB"
+      },
+      "main_camera": {
+        "triple": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS\n10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom\n13 MP, f/2.2, 120˚ (ultrawide), 1/3.1\", PDAF",
+        "features": "Single-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take",
+        "video": "4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+      },
+      "selfie_camera": {
+        "single": "10.5 MP, f/2.2, 95˚, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+        "features": "HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Satellite SOS service\nCircle to Search"
+      },
+      "battery": {
+        "type": "Li-Ion 4970 mAh",
+        "charging": "30W wired, PD3.0, PPS, 55% in 30 minutes\n15W wireless (magnetic), Qi2\nReverse wired\nBypass charging"
+      },
+      "misc": {
+        "colors": "Indigo, Frost, Lemongrass, Obsidian",
+        "models": "GK2MP, GLBW0, GL066",
+        "sar": "1.18 W/kg (head)     0.99 W/kg (body)",
+        "sar_eu": "0.99 W/kg (head)     1.39 W/kg (body)",
+        "price": "€ 551.93 / $ 419.95 / £ 459.00 / ₹ 60,990"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1173841 (v10), 1411380 (v11)\nGeekBench: 5857 (v6)\n3DMark: 3232 (Wild Life Extreme)",
+        "display": "2030 nits max brightness (measured)",
+        "loudspeaker": "-25.7 LUFS (Very good)",
+        "battery": "Active use score 12:08h"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "49:23h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:33.839Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:33.937Z"
+}

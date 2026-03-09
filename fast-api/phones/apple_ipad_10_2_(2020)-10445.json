@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad 10.2 (2020)",
+    "slug": "apple-ipad-10-2-2020",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad8-102-inches-2020.jpg",
+    "source": "apple_ipad_10_2_(2020)-10445.php",
+    "price": {
+      "unofficial_price": 40800,
+      "official_price": 53040
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad 10.2 (2020)",
+        "released-hl": "Released 2020, September 18",
+        "body-hl": "490g (Wi-Fi) / 495g (LTE), 7.5mm thickness",
+        "os-hl": "iPadOS 14, up to iPadOS 26.3",
+        "storage-hl": "32GB/128GB storage, no card slot",
+        "displaysize-hl": "10.2\"",
+        "displayres-hl": "1620x2160 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Apple A12 Bionic",
+        "batsize-hl": "8827",
+        "comment": "Also known as Apple iPad 8th Gen, Apple iPad (8th generation)\nWi-Fi + Cellular & GPS: A2428, A2429 (Global), A2430 (China)\nWi-Fi only, w/o GPS: A2270 (Global)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 34, 38, 39, 40, 41, 66, 71 - A2428",
+        "speed": "HSPA, LTE",
+        "year": "2020, September 15",
+        "status": "Available. Released 2020, September 18",
+        "dimensions": "250.6 x 174.1 x 7.5 mm (9.87 x 6.85 x 0.30 in)",
+        "weight": "490 g (Wi-Fi) / 495 g (LTE) (1.08 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus support",
+        "displaytype": "Retina IPS LCD, 500 nits (typ)",
+        "displaysize": "10.2 inches, 324.6 cm2 (~74.4% screen-to-body ratio)",
+        "displayresolution": "1620 x 2160 pixels, 4:3 ratio (~264 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "os": "iPadOS 14, upgradable to iPadOS 26.3",
+        "chipset": "Apple A12 Bionic (7 nm)",
+        "cpu": "Hexa-core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (4-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "32GB 3GB RAM, 128GB 3GB RAM",
+        "cam1modules": "8 MP, f/2.4, 31mm (standard), 1.12µm, AF",
+        "cam1features": "HDR, panorama",
+        "cam1video": "1080p@30fps, 720p@120fps, HDR",
+        "cam2modules": "1.2 MP, f/2.2, 31mm (standard)",
+        "cam2features": "HDR",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "4.2, A2DP, EDR, LE",
+        "gps": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "Lightning, USB 2.0; magnetic connector",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, compass, barometer",
+        "batdescription1": "Li-Ion 8827 mAh (32.4 Wh)",
+        "colors": "Silver, Gold, Space Gray",
+        "models": "A2428, A2429, A2270, A2430, iPad11,6, iPad11,7",
+        "price": "About 370 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 34, 38, 39, 40, 41, 66, 71 - A2428",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 66 - A2429",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2020, September 15",
+        "status": "Available. Released 2020, September 18"
+      },
+      "body": {
+        "dimensions": "250.6 x 174.1 x 7.5 mm (9.87 x 6.85 x 0.30 in)",
+        "weight": "490 g (Wi-Fi) / 495 g (LTE) (1.08 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "Retina IPS LCD, 500 nits (typ)",
+        "size": "10.2 inches, 324.6 cm2 (~74.4% screen-to-body ratio)",
+        "resolution": "1620 x 2160 pixels, 4:3 ratio (~264 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating"
+      },
+      "platform": {
+        "os": "iPadOS 14, upgradable to iPadOS 26.3",
+        "chipset": "Apple A12 Bionic (7 nm)",
+        "cpu": "Hexa-core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (4-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 3GB RAM, 128GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.4, 31mm (standard), 1.12µm, AF",
+        "features": "HDR, panorama",
+        "video": "1080p@30fps, 720p@120fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "1.2 MP, f/2.2, 31mm (standard)",
+        "features": "HDR",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "4.2, A2DP, EDR, LE",
+        "positioning": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "Lightning, USB 2.0; magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 8827 mAh (32.4 Wh)"
+      },
+      "misc": {
+        "colors": "Silver, Gold, Space Gray",
+        "models": "A2428, A2429, A2270, A2430, iPad11,6, iPad11,7",
+        "price": "About 370 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:24.750Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:25.207Z"
+}

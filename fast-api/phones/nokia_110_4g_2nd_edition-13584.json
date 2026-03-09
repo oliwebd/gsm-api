@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 110 4G 2nd Edition",
+    "slug": "nokia-110-4g-2nd-edition",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g-2nd-edition.jpg",
+    "source": "nokia_110_4g_2nd_edition-13584.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "48MB",
+        "ram": "128MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 110 4G 2nd Edition",
+        "released-hl": "Released 2024, December",
+        "body-hl": "94.5g, 14.4mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "48MB 128MB RAM storage, microSDHC slot",
+        "displaysize-hl": "1.8\"",
+        "displayres-hl": "120x160 pixels",
+        "camerapixels-hl": "0.1",
+        "ramsize-hl": "128",
+        "batsize-hl": "1450",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, December",
+        "status": "Available. Released 2024, December",
+        "dimensions": "121.5 x 50 x 14.4 mm (4.78 x 1.97 x 0.57 in)",
+        "weight": "94.5 g (3.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "Flashlight\nIP54 dust protected and water resistant (water splashes)",
+        "displaytype": "IPS LCD",
+        "displaysize": "1.8 inches, 10.0 cm2 (~16.5% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "48MB 128MB RAM",
+        "cam1modules": "QVGA",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Midnight Blue, Arctic Purple",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "extra": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, December",
+        "status": "Available. Released 2024, December"
+      },
+      "body": {
+        "dimensions": "121.5 x 50 x 14.4 mm (4.78 x 1.97 x 0.57 in)",
+        "weight": "94.5 g (3.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "Flashlight\nIP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "1.8 inches, 10.0 cm2 (~16.5% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "48MB 128MB RAM"
+      },
+      "main_camera": {
+        "single": "QVGA",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Midnight Blue, Arctic Purple",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:30.270Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:30.572Z"
+}

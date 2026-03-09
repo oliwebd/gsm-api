@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo Pad 5",
+    "slug": "oppo-pad-5",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-pad5.jpg",
+    "source": "oppo_pad_5-14236.php",
+    "price": {
+      "unofficial_price": 34200,
+      "official_price": 44460
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo Pad 5",
+        "released-hl": "Released 2025, October 22",
+        "body-hl": "577g or 579g, 6mm thickness",
+        "os-hl": "Android 16, ColorOS 16",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "12.1\"",
+        "displayres-hl": "2120x3000 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Dimensity 9400+",
+        "batsize-hl": "10420",
+        "battype-hl": "67W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, October 16",
+        "status": "Available. Released 2025, October 22",
+        "dimensions": "266.9 x 193.4 x 6 mm (10.51 x 7.61 x 0.24 in)",
+        "weight": "577 g or 579 g (1.27 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 144Hz, 600 nits (typ), 900 nits (HBM)",
+        "displaysize": "12.1 inches, 445.2 cm2 (~86.2% screen-to-body ratio)",
+        "displayresolution": "2120 x 3000 pixels (~304 ppi density)",
+        "os": "Android 16, ColorOS 16",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.63 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "128GB UFS 3.1\n256/512GB UFS 4.1",
+        "cam1modules": "8 MP",
+        "cam1features": "Color spectrum sensor, LED flash",
+        "cam1video": "4K@30fps, 1080p@30ps, gyro-EIS",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, accessory connector",
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass",
+        "batdescription1": "10420 mAh",
+        "colors": "Silver, Gray, Purple",
+        "models": "OPD2506",
+        "price": "About 310 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, October 16",
+        "status": "Available. Released 2025, October 22"
+      },
+      "body": {
+        "dimensions": "266.9 x 193.4 x 6 mm (10.51 x 7.61 x 0.24 in)",
+        "weight": "577 g or 579 g (1.27 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz, 600 nits (typ), 900 nits (HBM)",
+        "size": "12.1 inches, 445.2 cm2 (~86.2% screen-to-body ratio)",
+        "resolution": "2120 x 3000 pixels (~304 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16, ColorOS 16",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.63 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "128GB UFS 3.1\n256/512GB UFS 4.1"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "Color spectrum sensor, LED flash",
+        "video": "4K@30fps, 1080p@30ps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, accessory connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass"
+      },
+      "battery": {
+        "type": "10420 mAh",
+        "charging": "67W wired, 67W UFCS, 55W PPS, 18W PD"
+      },
+      "misc": {
+        "colors": "Silver, Gray, Purple",
+        "models": "OPD2506",
+        "price": "About 310 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:37.782Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:37.919Z"
+}

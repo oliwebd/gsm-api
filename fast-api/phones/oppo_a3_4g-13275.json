@@ -1,0 +1,168 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo A3 4G",
+    "slug": "oppo-a3-4g",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a3-4g-int.jpg",
+    "source": "oppo_a3_4g-13275.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo A3 4G",
+        "released-hl": "Released 2024, August 20",
+        "body-hl": "186g, 7.7mm thickness",
+        "os-hl": "Android 14, ColorOS 14",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Snapdragon 6s 4G Gen1",
+        "batsize-hl": "5100",
+        "battype-hl": "45W",
+        "comment": "Also known as Oppo A40, Oppo A40m, Oppo A60 (LATAM)\nNot to be confused with Oppo A3 for China market, Oppo A3 with 5G",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - version 1",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 26, 28, 38, 40, 41, 66 - version 1",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 20",
+        "status": "Available. Released 2024, August 20",
+        "dimensions": "165.8 x 76.1 x 7.7 mm (6.53 x 3.00 x 0.30 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 90Hz, 1000 nits (HBM)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~85.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Panda glass",
+        "os": "Android 14, ColorOS 14",
+        "chipset": "Qualcomm SM-6115 Snapdragon 6s 4G Gen1 (11 nm)",
+        "cpu": "Octa-core (4x2.1 GHz Cortex-A73 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30/60fps",
+        "cam2modules": "5 MP, f/2.2, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes, 360˚ (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "5100 mAh",
+        "colors": "Sparkle Black, Starry Purple, Starlight White",
+        "models": "CPH2669, CPH3669",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - version 1",
+        "extra": "1, 3, 5, 8, 40 - version 4",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 26, 28, 38, 40, 41, 66 - version 1",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 20",
+        "status": "Available. Released 2024, August 20"
+      },
+      "body": {
+        "dimensions": "165.8 x 76.1 x 7.7 mm (6.53 x 3.00 x 0.30 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 1000 nits (HBM)",
+        "size": "6.67 inches, 107.2 cm2 (~85.0% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Panda glass"
+      },
+      "platform": {
+        "os": "Android 14, ColorOS 14",
+        "chipset": "Qualcomm SM-6115 Snapdragon 6s 4G Gen1 (11 nm)",
+        "cpu": "Octa-core (4x2.1 GHz Cortex-A73 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes, 360˚ (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "5100 mAh",
+        "charging": "45W wired, PD2.0, PPS, 50% in 30 min"
+      },
+      "misc": {
+        "colors": "Sparkle Black, Starry Purple, Starlight White",
+        "models": "CPH2669, CPH3669",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:39.011Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:39.125Z"
+}

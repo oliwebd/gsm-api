@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G Stylus 5G (2023)",
+    "slug": "motorola-moto-g-stylus-5g-2023",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-stylus-5g-2023.jpg",
+    "source": "motorola_moto_g_stylus_5g_(2023)-12301.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G Stylus 5G (2023)",
+        "released-hl": "Released 2023, June 02",
+        "body-hl": "202g, 9.2mm thickness",
+        "os-hl": "Android 13, planned upgrade to Android 14",
+        "storage-hl": "64GB/128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Snapdragon 6 Gen 1",
+        "batsize-hl": "5000",
+        "battype-hl": "20W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 12, 13, 14, 25, 26, 29, 30, 38, 41, 48, 66, 70, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, May 30",
+        "status": "Available. Released 2023, June 02",
+        "dimensions": "162.8 x 73.8 x 9.2 mm (6.41 x 2.91 x 0.36 in)",
+        "weight": "202 g (7.13 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM",
+        "bodyother": "Stylus\nWater-repellent design",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.6 inches, 105.2 cm2 (~87.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~399 ppi density)",
+        "os": "Android 13, planned upgrade to Android 14",
+        "chipset": "Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM",
+        "cam1modules": "50 MP, f/1.9, (wide), 1.0µm, PDAF\n8 MP, f/2.2, (ultrawide), 1/4.0\", 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60fps",
+        "cam2modules": "16 MP, f/2.5, (wide), 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS (L1+L5), GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Cosmic Black, Rose Champagne",
+        "models": "XT2315-1, XT2315-4",
+        "price": "$ 54.95"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 12, 13, 14, 25, 26, 29, 30, 38, 41, 48, 66, 70, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, May 30",
+        "status": "Available. Released 2023, June 02"
+      },
+      "body": {
+        "dimensions": "162.8 x 73.8 x 9.2 mm (6.41 x 2.91 x 0.36 in)",
+        "weight": "202 g (7.13 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM",
+        "extra": "Stylus\nWater-repellent design"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.6 inches, 105.2 cm2 (~87.5% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~399 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, planned upgrade to Android 14",
+        "chipset": "Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, (wide), 1.0µm, PDAF\n8 MP, f/2.2, (ultrawide), 1/4.0\", 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, (wide), 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS (L1+L5), GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "20W wired"
+      },
+      "misc": {
+        "colors": "Cosmic Black, Rose Champagne",
+        "models": "XT2315-1, XT2315-4",
+        "price": "$ 54.95"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.955Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:13.129Z"
+}

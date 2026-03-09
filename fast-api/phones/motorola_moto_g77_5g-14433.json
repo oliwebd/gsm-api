@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G77",
+    "slug": "motorola-moto-g77",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g77.jpg",
+    "source": "motorola_moto_g77_5g-14433.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G77",
+        "released-hl": "Released 2026, January 29",
+        "body-hl": "182g, 7.3mm thickness",
+        "os-hl": "Android 16",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1272x2772 pixels*",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 6400",
+        "batsize-hl": "5200",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 26, 28, 32, 38, 40, 41, 42, 71",
+        "net5g": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 71, 75, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, January 29",
+        "status": "Available. Released 2026, January 29",
+        "dimensions": "164.2 x 77.4 x 7.3 mm (6.46 x 3.05 x 0.29 in)",
+        "weight": "182 g (6.42 oz)",
+        "build": "Glass front (Gorilla Glass 7i), silicone polymer (eco leather) back, plastic frame",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "AMOLED, 1B colors, 120Hz, HDR, 5000 nits (peak)",
+        "displaysize": "6.78 inches, 112.4 cm2 (~88.5% screen-to-body ratio)",
+        "displayresolution": "1272 x 2772 pixels*, 19.5:9 ratio (~450 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "displayother": "*Display resolution is not officially revealed",
+        "os": "Android 16",
+        "chipset": "Mediatek Dimensity 6400 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "108 MP, f/1.7, (wide), 0.64µm, PDAF, OIS\n8 MP, f/2.2, 119˚ (ultrawide), 1.12µm, AF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30/60fps, gyro-EIS",
+        "cam2modules": "32 MP, f/2.2, (wide), 0.64µm",
+        "cam2video": "1440p@30fps, 1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5200 mAh",
+        "colors": "Pantone: Black Olive, Shaded Spruce",
+        "price": "€ 284.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 32, 38, 40, 41, 42, 71",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 71, 75, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, January 29",
+        "status": "Available. Released 2026, January 29"
+      },
+      "body": {
+        "dimensions": "164.2 x 77.4 x 7.3 mm (6.46 x 3.05 x 0.29 in)",
+        "weight": "182 g (6.42 oz)",
+        "build": "Glass front (Gorilla Glass 7i), silicone polymer (eco leather) back, plastic frame",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, HDR, 5000 nits (peak)",
+        "size": "6.78 inches, 112.4 cm2 (~88.5% screen-to-body ratio)",
+        "resolution": "1272 x 2772 pixels*, 19.5:9 ratio (~450 ppi density)",
+        "protection": "Corning Gorilla Glass 7i",
+        "extra": "*Display resolution is not officially revealed"
+      },
+      "platform": {
+        "os": "Android 16",
+        "chipset": "Mediatek Dimensity 6400 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "108 MP, f/1.7, (wide), 0.64µm, PDAF, OIS\n8 MP, f/2.2, 119˚ (ultrawide), 1.12µm, AF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, (wide), 0.64µm",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5200 mAh",
+        "charging": "30W wired"
+      },
+      "misc": {
+        "colors": "Pantone: Black Olive, Shaded Spruce",
+        "price": "€ 284.99"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:10.447Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:10.650Z"
+}

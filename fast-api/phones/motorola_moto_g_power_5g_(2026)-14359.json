@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Moto G Power (2026)",
+    "slug": "motorola-moto-g-power-2026",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-power-2026.jpg",
+    "source": "motorola_moto_g_power_5g_(2026)-14359.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Moto G Power (2026)",
+        "released-hl": "Released 2026, January 08",
+        "body-hl": "208g, 8.7mm thickness",
+        "os-hl": "Android 16",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1080x2388 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "5200",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "net5g": "2, 5, 7, 12, 14, 25, 26, 29, 30, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, December 16",
+        "status": "Available. Released 2026, January 08",
+        "dimensions": "166.6 x 77.1 x 8.7 mm (6.56 x 3.04 x 0.34 in)",
+        "weight": "208 g (7.34 oz)",
+        "build": "Glass front (Gorilla Glass 7i), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 120Hz, 1000 nits (HBM)",
+        "displaysize": "6.8 inches, 110.9 cm2 (~86.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2388 pixels (~387 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "os": "Android 16",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/2.88\", 0.61µm, PDAF, OIS\n8 MP, f/2.2, 119˚ 13mm (ultrawide), 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30/60fps",
+        "cam2modules": "32 MP, f/2.2, (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "5200 mAh",
+        "colors": "Pantone: Evening Blue, Pure Cashmere",
+        "models": "XT2617-1",
+        "price": "$ 299.99",
+        "tbench": "AnTuTu: 424581 (v10)\nGeekBench: 2114 (v6)\n3DMark: 382 (Wild Life Extreme)",
+        "batlife2": "Active use score 13:20h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71",
+        "5g_bands": "2, 5, 7, 12, 14, 25, 26, 29, 30, 41, 48, 66, 70, 71, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, December 16",
+        "status": "Available. Released 2026, January 08"
+      },
+      "body": {
+        "dimensions": "166.6 x 77.1 x 8.7 mm (6.56 x 3.04 x 0.34 in)",
+        "weight": "208 g (7.34 oz)",
+        "build": "Glass front (Gorilla Glass 7i), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 1000 nits (HBM)",
+        "size": "6.8 inches, 110.9 cm2 (~86.3% screen-to-body ratio)",
+        "resolution": "1080 x 2388 pixels (~387 ppi density)",
+        "protection": "Corning Gorilla Glass 7i"
+      },
+      "platform": {
+        "os": "Android 16",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), 1/2.88\", 0.61µm, PDAF, OIS\n8 MP, f/2.2, 119˚ 13mm (ultrawide), 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "5200 mAh",
+        "charging": "30W wired"
+      },
+      "misc": {
+        "colors": "Pantone: Evening Blue, Pure Cashmere",
+        "models": "XT2617-1",
+        "price": "$ 299.99"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 424581 (v10)\nGeekBench: 2114 (v6)\n3DMark: 382 (Wild Life Extreme)",
+        "display": "940 nits max brightness (measured)",
+        "loudspeaker": "-19.4 LUFS (Excellent)",
+        "battery": "Active use score 13:20h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:10.828Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:10.895Z"
+}

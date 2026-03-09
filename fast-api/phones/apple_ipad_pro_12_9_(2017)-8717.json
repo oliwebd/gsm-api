@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad Pro 12.9 (2017)",
+    "slug": "apple-ipad-pro-12-9-2017",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-129-2017.jpg",
+    "source": "apple_ipad_pro_12_9_(2017)-8717.php",
+    "price": {
+      "unofficial_price": 99100,
+      "official_price": 128830
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad Pro 12.9 (2017)",
+        "released-hl": "Released 2017, June",
+        "body-hl": "677g (Wi-Fi) / 692g (LTE), 6.9mm thickness",
+        "os-hl": "iOS 10.3.2, up to iPadOS 17.7.10",
+        "storage-hl": "64GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "12.9\"",
+        "displayres-hl": "2732x2048 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Apple A10X Fusion",
+        "batsize-hl": "10891",
+        "comment": "Also known as Apple iPad Pro 12.9-inch (2nd generation)\nWi-Fi + Cellular & GPS: A1671 (Global); A1821 (China)\nWi-Fi only, w/o GPS: A1670 (Global)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 17, 18, 19, 20, 21, 25, 26, 27, 28, 29, 30, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps, EV-DO Rev.A 3.1 Mbps",
+        "year": "2017, June. Released 2017, June",
+        "status": "Discontinued",
+        "dimensions": "305.7 x 220.6 x 6.9 mm (12.04 x 8.69 x 0.27 in)",
+        "weight": "677 g (Wi-Fi) / 692 g (LTE) (1.49 lb)",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "12.9 inches, 515.3 cm2 (~76.4% screen-to-body ratio)",
+        "displayresolution": "2732 x 2048 pixels, 4:3 ratio (~265 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "displayother": "True-tone",
+        "os": "iOS 10.3.2, upgradable to iPadOS 17.7.10",
+        "chipset": "Apple A10X Fusion (10 nm)",
+        "cpu": "Hexa-core 2.38 GHz (3x Hurricane & 3x Zephyr)",
+        "gpu": "PowerVR Series 7 (12-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "64GB 4GB RAM, 256GB 4GB RAM, 512GB 4GB RAM",
+        "cam1modules": "12 MP, f/1.8, 1/3.0\", PDAF, OIS",
+        "cam1features": "Quad-LED dual-tone flash, HDR",
+        "cam1video": "4K@30fps, 1080p@30/60fps, 1080p@120fps, 720p@240fps",
+        "cam2modules": "7 MP, f/2.2, 32mm (standard)",
+        "cam2features": "Face detection, HDR, panorama",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "4.2, A2DP, EDR",
+        "gps": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "Lightning, USB 3.0; magnetic connector",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, compass, barometer",
+        "batdescription1": "Li-Ion 10,891 mAh, non-removable (41 Wh)",
+        "battalktime1": "Up to 10 h (multimedia)",
+        "colors": "Space Gray, Gold, Silver",
+        "models": "A1670, A1671, A1821, iPad7,1, iPad7,2",
+        "sar-us": "1.19 W/kg (body)",
+        "sar-eu": "0.97 W/kg (body)",
+        "price": "About 900 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 17, 18, 19, 20, 21, 25, 26, 27, 28, 29, 30, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2017, June. Released 2017, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "305.7 x 220.6 x 6.9 mm (12.04 x 8.69 x 0.27 in)",
+        "weight": "677 g (Wi-Fi) / 692 g (LTE) (1.49 lb)",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "12.9 inches, 515.3 cm2 (~76.4% screen-to-body ratio)",
+        "resolution": "2732 x 2048 pixels, 4:3 ratio (~265 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating",
+        "extra": "True-tone"
+      },
+      "platform": {
+        "os": "iOS 10.3.2, upgradable to iPadOS 17.7.10",
+        "chipset": "Apple A10X Fusion (10 nm)",
+        "cpu": "Hexa-core 2.38 GHz (3x Hurricane & 3x Zephyr)",
+        "gpu": "PowerVR Series 7 (12-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 4GB RAM, 256GB 4GB RAM, 512GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, 1/3.0\", PDAF, OIS",
+        "features": "Quad-LED dual-tone flash, HDR",
+        "video": "4K@30fps, 1080p@30/60fps, 1080p@120fps, 720p@240fps"
+      },
+      "selfie_camera": {
+        "single": "7 MP, f/2.2, 32mm (standard)",
+        "features": "Face detection, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "4.2, A2DP, EDR",
+        "positioning": "GPS, GLONASS (Wi‑Fi + Cellular model only)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "Lightning, USB 3.0; magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 10,891 mAh, non-removable (41 Wh)",
+        "talk_time": "Up to 10 h (multimedia)"
+      },
+      "misc": {
+        "colors": "Space Gray, Gold, Silver",
+        "models": "A1670, A1671, A1821, iPad7,1, iPad7,2",
+        "sar": "1.19 W/kg (body)",
+        "sar_eu": "0.97 W/kg (body)",
+        "price": "About 900 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:27.279Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:28.828Z"
+}

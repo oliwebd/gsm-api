@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch Edition Series 2 38mm",
+    "slug": "apple-watch-edition-series-2-38mm",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch2-s2-edition-38mm.jpg",
+    "source": "apple_watch_edition_series_2_38mm-8332.php",
+    "price": {
+      "unofficial_price": 159600,
+      "official_price": 207480
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch Edition Series 2 38mm",
+        "released-hl": "Released 2016, December",
+        "body-hl": "39.6g body, 11.8mm thickness",
+        "os-hl": "watchOS 3.0, up to watchOS 6.2.8",
+        "storage-hl": "8GB storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "340x272 pixels",
+        "videopixels-hl": "No video recorder",
+        "ramsize-hl": "512",
+        "chipset-hl": "Apple S2",
+        "batsize-hl": "273",
+        "battype-hl": "5W",
+        "comment": "Version: A1816",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2016, September. Released 2016, December",
+        "status": "Discontinued",
+        "dimensions": "39.2 x 34 x 11.8 mm (1.54 x 1.34 x 0.46 in)",
+        "weight": "39.6 g body (1.41 oz)",
+        "build": "Glass front (Sapphire crystal), ceramic back, ceramic frame",
+        "sim": "No",
+        "bodyother": "50m water resistant",
+        "displaytype": "Retina OLED, 1000 nits (peak)",
+        "displaysize": "1.5 inches",
+        "displayresolution": "340 x 272 pixels (~290 ppi density)",
+        "displayprotection": "Sapphire crystal glass",
+        "displayother": "3D Touch display",
+        "os": "watchOS 3.0, upgradable to watchOS 6.2.8",
+        "chipset": "Apple S2 (16 nm)",
+        "cpu": "Dual-core 780 MHz Cortex-A7",
+        "gpu": "PowerVR G6200",
+        "memoryslot": "No",
+        "internalmemory": "8GB 512MB RAM",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate",
+        "featuresother": "Natural language commands and dictation",
+        "batdescription1": "Li-Ion 273 mAh (1.03 Wh), non-removable",
+        "colors": "Sport Band/White",
+        "models": "A1816",
+        "price": "About 1450 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2016, September. Released 2016, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "39.2 x 34 x 11.8 mm (1.54 x 1.34 x 0.46 in)",
+        "weight": "39.6 g body (1.41 oz)",
+        "build": "Glass front (Sapphire crystal), ceramic back, ceramic frame",
+        "sim": "No",
+        "extra": "50m water resistant"
+      },
+      "display": {
+        "type": "Retina OLED, 1000 nits (peak)",
+        "size": "1.5 inches",
+        "resolution": "340 x 272 pixels (~290 ppi density)",
+        "protection": "Sapphire crystal glass",
+        "extra": "3D Touch display"
+      },
+      "platform": {
+        "os": "watchOS 3.0, upgradable to watchOS 6.2.8",
+        "chipset": "Apple S2 (16 nm)",
+        "cpu": "Dual-core 780 MHz Cortex-A7",
+        "gpu": "PowerVR G6200"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "8GB 512MB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate",
+        "extra": "Natural language commands and dictation"
+      },
+      "battery": {
+        "type": "Li-Ion 273 mAh (1.03 Wh), non-removable",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Sport Band/White",
+        "models": "A1816",
+        "price": "About 1450 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:27.246Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:28.137Z"
+}

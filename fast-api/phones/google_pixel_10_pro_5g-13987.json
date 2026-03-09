@@ -1,0 +1,184 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 10 Pro",
+    "slug": "google-pixel-10-pro",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-pro-.jpg",
+    "source": "google_pixel_10_pro_5g-13987.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 10 Pro",
+        "released-hl": "Released 2025, August 28",
+        "body-hl": "207g, 8.5mm thickness",
+        "os-hl": "Android 16, up to 7 major Android upgrades",
+        "storage-hl": "128GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "1280x2856 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Google Tensor G5",
+        "batsize-hl": "4870",
+        "battype-hl": "30W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - GEHN3",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 30, 38, 40, 46, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GEHN3",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, August 20",
+        "status": "Available. Released 2025, August 28",
+        "dimensions": "152.8 x 72 x 8.5 mm (6.02 x 2.83 x 0.33 in)",
+        "weight": "207 g (7.30 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· eSIM + eSIM (8 or more, max 2 at a time; USA)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO OLED, 120Hz, HDR10+, 2200 nits (HBM), 3300 nits (peak)",
+        "displaysize": "6.3 inches, 96.3 cm2 (~87.6% screen-to-body ratio)",
+        "displayresolution": "1280 x 2856 pixels, 20:9 ratio (~495 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2, Mohs level 4",
+        "os": "Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G5 (3 nm)",
+        "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+        "gpu": "PowerVR DXT-48-1536",
+        "memoryslot": "No",
+        "internalmemory": "128GB 16GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 3.1 - 128GB only\nUFS 4.0",
+        "cam1modules": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom\n48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF",
+        "cam1features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+        "cam1video": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+        "cam2modules": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer, thermometer (skin temperature)",
+        "featuresother": "Ultra Wideband (UWB) support\nSatellite SOS service",
+        "batdescription1": "Li-Ion 4870 mAh",
+        "colors": "Moonstone, Jade, Porcelain, Obsidian",
+        "models": "GEHN3, G4QUR, GN4F5",
+        "sar-us": "0.99 W/kg (head)     0.99 W/kg (body)",
+        "sar-eu": "0.99 W/kg (head)     1.39 W/kg (body)",
+        "price": "€ 802.00 / $ 522.49 / £ 635.00 / ₹ 103,735",
+        "tbench": "AnTuTu: 1107978 (v10), 1470445 (v11)\nGeekBench: 6195 (v6)\n3DMark: 3400 (Wild Life Extreme)",
+        "batlife2": "Active use score 12:06h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - GEHN3",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 71, 77, 258, 260, 261 SA/NSA/Sub6/mmWave - G4QUR",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 30, 38, 40, 46, 71, 75, 76, 77, 78, 79 SA/NSA/Sub6 - GEHN3",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, August 20",
+        "status": "Available. Released 2025, August 28"
+      },
+      "body": {
+        "dimensions": "152.8 x 72 x 8.5 mm (6.02 x 2.83 x 0.33 in)",
+        "weight": "207 g (7.30 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM· eSIM + eSIM (8 or more, max 2 at a time; USA)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO OLED, 120Hz, HDR10+, 2200 nits (HBM), 3300 nits (peak)",
+        "size": "6.3 inches, 96.3 cm2 (~87.6% screen-to-body ratio)",
+        "resolution": "1280 x 2856 pixels, 20:9 ratio (~495 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 16, up to 7 major Android upgrades",
+        "chipset": "Google Tensor G5 (3 nm)",
+        "cpu": "Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520)",
+        "gpu": "PowerVR DXT-48-1536"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 16GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 3.1 - 128GB only\nUFS 4.0"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom\n48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF",
+        "features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+        "video": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+      },
+      "selfie_camera": {
+        "single": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+        "features": "HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "6.0, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer, thermometer (skin temperature)",
+        "extra": "Ultra Wideband (UWB) support\nSatellite SOS service"
+      },
+      "battery": {
+        "type": "Li-Ion 4870 mAh",
+        "charging": "30W wired, PD3.0, PPS, 55% in 30 min\n15W wireless (magnetic), Qi2\nReverse wired\nBypass charging"
+      },
+      "misc": {
+        "colors": "Moonstone, Jade, Porcelain, Obsidian",
+        "models": "GEHN3, G4QUR, GN4F5",
+        "sar": "0.99 W/kg (head)     0.99 W/kg (body)",
+        "sar_eu": "0.99 W/kg (head)     1.39 W/kg (body)",
+        "price": "€ 802.00 / $ 522.49 / £ 635.00 / ₹ 103,735"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1107978 (v10), 1470445 (v11)\nGeekBench: 6195 (v6)\n3DMark: 3400 (Wild Life Extreme)",
+        "loudspeaker": "-25.7 LUFS (Very good)",
+        "battery": "Active use score 12:06h"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "51:09h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:33.998Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.260Z"
+}

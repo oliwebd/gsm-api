@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel 3a XL",
+    "slug": "google-pixel-3a-xl",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3a-xl-.jpg",
+    "source": "google_pixel_3a_xl-9690.php",
+    "price": {
+      "unofficial_price": 32000,
+      "official_price": 41600
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel 3a XL",
+        "released-hl": "Released 2019, May 15",
+        "body-hl": "167g, 8.2mm thickness",
+        "os-hl": "Android 9.0, up to Android 12",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 670",
+        "batsize-hl": "3700",
+        "battype-hl": "18W",
+        "comment": "Versions: G020C, G020G, G020F",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 20, 25, 26, 28, 29, 30, 38, 40, 41, 66, 71",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat11 600/75 Mbps",
+        "year": "2019, May 07. Released 2019, May 15",
+        "status": "Discontinued",
+        "dimensions": "160.1 x 76.1 x 8.2 mm (6.30 x 3.00 x 0.32 in)",
+        "weight": "167 g (5.89 oz)",
+        "build": "Glass front (Asahi Dragontrail), plastic back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "displaytype": "OLED",
+        "displaysize": "6.0 inches, 92.9 cm2 (~76.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass",
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SDM670 Snapdragon 670 (10 nm)",
+        "cpu": "Octa-core (2x2.0 GHz 360 Gold & 6x1.7 GHz Kryo 360 Silver)",
+        "gpu": "Adreno 615",
+        "memoryslot": "No",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12.2 MP, f/1.8, 28mm (wide), 1/2.55\", 1.4µm, dual pixel PDAF, OIS",
+        "cam1features": "Dual-LED flash, Pixel Shift, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps",
+        "cam2modules": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 3700 mAh, non-removable",
+        "colors": "Just Black, Clearly White, Purple-ish",
+        "models": "G020C, G020G, G020F, G020A, G020B, G020D",
+        "price": "About 290 EUR",
+        "tbench": "AnTuTu: 159110 (v7), 176612 (v8)\nGeekBench: 5176 (v4.4), 1307 (v5.1)\nGFXBench: 11fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 98h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 20, 25, 26, 28, 29, 30, 38, 40, 41, 66, 71",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat11 600/75 Mbps"
+      },
+      "launch": {
+        "announced": "2019, May 07. Released 2019, May 15",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "160.1 x 76.1 x 8.2 mm (6.30 x 3.00 x 0.32 in)",
+        "weight": "167 g (5.89 oz)",
+        "build": "Glass front (Asahi Dragontrail), plastic back, plastic frame",
+        "sim": "Nano-SIM + eSIM"
+      },
+      "display": {
+        "type": "OLED",
+        "size": "6.0 inches, 92.9 cm2 (~76.3% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "protection": "Asahi Dragontrail Glass"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SDM670 Snapdragon 670 (10 nm)",
+        "cpu": "Octa-core (2x2.0 GHz 360 Gold & 6x1.7 GHz Kryo 360 Silver)",
+        "gpu": "Adreno 615"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "12.2 MP, f/1.8, 28mm (wide), 1/2.55\", 1.4µm, dual pixel PDAF, OIS",
+        "features": "Dual-LED flash, Pixel Shift, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 3700 mAh, non-removable",
+        "charging": "18W wired, PD2.0"
+      },
+      "misc": {
+        "colors": "Just Black, Clearly White, Purple-ish",
+        "models": "G020C, G020G, G020F, G020A, G020B, G020D",
+        "price": "About 290 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 159110 (v7), 176612 (v8)\nGeekBench: 5176 (v4.4), 1307 (v5.1)\nGFXBench: 11fps (ES 3.1 onscreen)",
+        "display": "451 nits max brightness (measured)",
+        "loudspeaker": "Voice 79dB / Noise 77dB / Ring 91dB",
+        "audio_quality": "Noise -90.8dB / Crosstalk -94.8dB",
+        "battery_(old)": "Endurance rating 98h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.540Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.780Z"
+}

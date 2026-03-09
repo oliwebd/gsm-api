@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme 14x",
+    "slug": "realme-14x",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14x-5g-glo.jpg",
+    "source": "realme_14x-13646.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme 14x",
+        "released-hl": "Released 2025, January 24",
+        "body-hl": "190g, 7.9mm thickness",
+        "os-hl": "Android 15, Realme UI 6.0",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "5000",
+        "battype-hl": "15W",
+        "comment": "Not to be confused with Realme 14x for India",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "net5g": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, January 24",
+        "status": "Available. Released 2025, January 24",
+        "dimensions": "165.7 x 76.2 x 7.9 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "190 g (6.70 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 120Hz, 625 nits",
+        "displaysize": "6.67 inches, 107.2 cm2 (~84.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, 27mm (wide), 1/2.88\", 0.61µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Peridot Green, Carbon Black",
+        "models": "RMX5020, RMX3943",
+        "price": "$ 145.00 / £ 145.00 / € 107.41"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, January 24",
+        "status": "Available. Released 2025, January 24"
+      },
+      "body": {
+        "dimensions": "165.7 x 76.2 x 7.9 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "190 g (6.70 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 625 nits",
+        "size": "6.67 inches, 107.2 cm2 (~84.9% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, 27mm (wide), 1/2.88\", 0.61µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Peridot Green, Carbon Black",
+        "models": "RMX5020, RMX3943",
+        "price": "$ 145.00 / £ 145.00 / € 107.41"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "65:33h endurance, 1000 cycles",
+        "free_fall": "Class B (180 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:41.175Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:41.650Z"
+}

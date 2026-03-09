@@ -1,0 +1,448 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "meizu_22_5g-14150",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-22.jpg",
+        "name": "Meizu 22"
+      },
+      {
+        "link": "meizu_note_22_pro_5g-13884",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note16-pro.jpg",
+        "name": "Meizu Note 22 Pro"
+      },
+      {
+        "link": "meizu_note_22_5g-13883",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note16.jpg",
+        "name": "Meizu Note 22"
+      },
+      {
+        "link": "meizu_mblu_22_pro-13700",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mblu-22-pro.jpg",
+        "name": "Meizu Mblu 22 Pro"
+      },
+      {
+        "link": "meizu_mblu_22-13699",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mblu-22.jpg",
+        "name": "Meizu Mblu 22"
+      },
+      {
+        "link": "meizu_note_22-13698",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-22.jpg",
+        "name": "Meizu Note 22 4G"
+      },
+      {
+        "link": "meizu_note_16_5g-13862",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note16.jpg",
+        "name": "Meizu Note 16"
+      },
+      {
+        "link": "meizu_note_16_pro_5g-13861",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note16-pro.jpg",
+        "name": "Meizu Note 16 Pro"
+      },
+      {
+        "link": "meizu_mblu_21-13530",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mblu-21.jpg",
+        "name": "Meizu mblu 21"
+      },
+      {
+        "link": "meizu_lucky_08-13365",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-lucky-08.jpg",
+        "name": "Meizu Lucky 08"
+      },
+      {
+        "link": "meizu_note_21_pro-13341",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-21-pro.jpg",
+        "name": "Meizu Note 21 Pro"
+      },
+      {
+        "link": "meizu_note_21-13342",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-21.jpg",
+        "name": "Meizu Note 21"
+      },
+      {
+        "link": "meizu_blue_20-13212",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-blue-20.jpg",
+        "name": "Meizu Blue 20"
+      },
+      {
+        "link": "meizu_21_note-13007",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-21-note.jpg",
+        "name": "Meizu 21 Note"
+      },
+      {
+        "link": "meizu_21_pro-12805",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-21-pro.jpg",
+        "name": "Meizu 21 Pro"
+      },
+      {
+        "link": "meizu_21-12719",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-21.jpg",
+        "name": "Meizu 21"
+      },
+      {
+        "link": "meizu_20_classic-12630",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-20classic.jpg",
+        "name": "Meizu 20 Classic"
+      },
+      {
+        "link": "meizu_20_infinity-12207",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-20-infinity.jpg",
+        "name": "Meizu 20 Infinity"
+      },
+      {
+        "link": "meizu_20_pro-12161",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-20-pro.jpg",
+        "name": "Meizu 20 Pro"
+      },
+      {
+        "link": "meizu_20-12206",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-20.jpg",
+        "name": "Meizu 20"
+      },
+      {
+        "link": "meizu_18s_pro-11075",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-18s-pro.jpg",
+        "name": "Meizu 18s Pro"
+      },
+      {
+        "link": "meizu_18s-11115",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-18s.jpg",
+        "name": "Meizu 18s"
+      },
+      {
+        "link": "meizu_18x-11116",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-18x.jpg",
+        "name": "Meizu 18x"
+      },
+      {
+        "link": "meizu_watch-10939",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-watch.jpg",
+        "name": "Meizu Watch"
+      },
+      {
+        "link": "meizu_18_pro-10751",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-18-pro.jpg",
+        "name": "Meizu 18 Pro"
+      },
+      {
+        "link": "meizu_18-10766",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-18-.jpg",
+        "name": "Meizu 18"
+      },
+      {
+        "link": "meizu_17_pro-10232",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m17-pro1.jpg",
+        "name": "Meizu 17 Pro"
+      },
+      {
+        "link": "meizu_17-10129",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m17.jpg",
+        "name": "Meizu 17"
+      },
+      {
+        "link": "meizu_16t-9926",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16t.jpg",
+        "name": "Meizu 16T"
+      },
+      {
+        "link": "meizu_m10-9953",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m10.jpg",
+        "name": "Meizu M10"
+      },
+      {
+        "link": "meizu_16s_pro-9792",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16s-pro.jpg",
+        "name": "Meizu 16s Pro"
+      },
+      {
+        "link": "meizu_16xs-9724",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16xs.jpg",
+        "name": "Meizu 16Xs"
+      },
+      {
+        "link": "meizu_16s-9424",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16s.jpg",
+        "name": "Meizu 16s"
+      },
+      {
+        "link": "meizu_note_9-9555",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-9.jpg",
+        "name": "Meizu Note 9"
+      },
+      {
+        "link": "meizu_zero-9528",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-zero-.jpg",
+        "name": "Meizu Zero"
+      },
+      {
+        "link": "meizu_c9_pro-9453",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-c9-pro.jpg",
+        "name": "Meizu C9 Pro"
+      },
+      {
+        "link": "meizu_c9-9454",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-c9.jpg",
+        "name": "Meizu C9"
+      },
+      {
+        "link": "meizu_note_8-9384",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-8-.jpg",
+        "name": "Meizu Note 8"
+      },
+      {
+        "link": "meizu_x8-9341",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-x8.jpg",
+        "name": "Meizu X8"
+      },
+      {
+        "link": "meizu_v8_pro-9338",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-v8-pro.jpg",
+        "name": "Meizu V8 Pro"
+      },
+      {
+        "link": "meizu_v8-9339",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-v8.jpg",
+        "name": "Meizu V8"
+      },
+      {
+        "link": "meizu_16x-9337",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m16x-.jpg",
+        "name": "Meizu 16X"
+      },
+      {
+        "link": "meizu_16-9280",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16.jpg",
+        "name": "Meizu 16"
+      },
+      {
+        "link": "meizu_16_plus-9279",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-16-plus.jpg",
+        "name": "Meizu 16 Plus"
+      },
+      {
+        "link": "meizu_m6t-9213",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m6t.jpg",
+        "name": "Meizu M6T"
+      },
+      {
+        "link": "meizu_m8c-9210",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m8c.jpg",
+        "name": "Meizu M8c"
+      },
+      {
+        "link": "meizu_15_plus-9160",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-15-plus-.jpg",
+        "name": "Meizu 15 Plus"
+      },
+      {
+        "link": "meizu_15-9159",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-15.jpg",
+        "name": "Meizu 15"
+      },
+      {
+        "link": "meizu_15_lite-9158",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m15.jpg",
+        "name": "Meizu 15 Lite"
+      },
+      {
+        "link": "meizu_e3-9066",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-e3.jpg",
+        "name": "Meizu E3"
+      },
+      {
+        "link": "meizu_m6s-8998",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m6s.jpg",
+        "name": "Meizu M6s"
+      },
+      {
+        "link": "meizu_m6-8868",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m6--.jpg",
+        "name": "Meizu M6"
+      },
+      {
+        "link": "meizu_m6_note-8802",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m6-note.jpg",
+        "name": "Meizu M6 Note"
+      },
+      {
+        "link": "meizu_pro_7_plus-8791",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-7-plus.jpg",
+        "name": "Meizu Pro 7 Plus"
+      },
+      {
+        "link": "meizu_pro_7-8445",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-7.jpg",
+        "name": "Meizu Pro 7"
+      },
+      {
+        "link": "meizu_m5c-8697",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5c-.jpg",
+        "name": "Meizu M5c"
+      },
+      {
+        "link": "meizu_e2-8659",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-e2.jpg",
+        "name": "Meizu E2"
+      },
+      {
+        "link": "meizu_m5s-8500",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5s.jpg",
+        "name": "Meizu M5s"
+      },
+      {
+        "link": "meizu_m5_note-8450",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5-note.jpg",
+        "name": "Meizu M5 Note"
+      },
+      {
+        "link": "meizu_m3x-8452",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3x.jpg",
+        "name": "Meizu M3x"
+      },
+      {
+        "link": "meizu_pro_6_plus-8451",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-6-plus.jpg",
+        "name": "Meizu Pro 6 Plus"
+      },
+      {
+        "link": "meizu_mx5e-8446",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx5.jpg",
+        "name": "Meizu MX5e"
+      },
+      {
+        "link": "meizu_u10-8441",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-u10.jpg",
+        "name": "Meizu U10"
+      },
+      {
+        "link": "meizu_u20-8440",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-u20.jpg",
+        "name": "Meizu U20"
+      },
+      {
+        "link": "meizu_pro_6s-8389",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-6s.jpg",
+        "name": "Meizu Pro 6s"
+      },
+      {
+        "link": "meizu_m5-8408",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5.jpg",
+        "name": "Meizu M5"
+      },
+      {
+        "link": "meizu_m3_max-8321",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3m.jpg",
+        "name": "Meizu M3 Max"
+      },
+      {
+        "link": "meizu_m3e-8264",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3e.jpg",
+        "name": "Meizu M3e"
+      },
+      {
+        "link": "meizu_mx6-8078",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx6.jpg",
+        "name": "Meizu MX6"
+      },
+      {
+        "link": "meizu_m3s-8148",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3s.jpg",
+        "name": "Meizu M3s"
+      },
+      {
+        "link": "meizu_m3-8062",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3.jpg",
+        "name": "Meizu M3"
+      },
+      {
+        "link": "meizu_pro_6-7971",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-6.jpg",
+        "name": "Meizu Pro 6"
+      },
+      {
+        "link": "meizu_m3_note-8005",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3-note.jpg",
+        "name": "Meizu M3 Note"
+      },
+      {
+        "link": "meizu_m1_metal-7674",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-metal1.jpg",
+        "name": "Meizu M1 Metal"
+      },
+      {
+        "link": "meizu_pro_5-7573",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-5.jpg",
+        "name": "Meizu PRO 5"
+      },
+      {
+        "link": "meizu_m2-7455",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m2.jpg",
+        "name": "Meizu M2"
+      },
+      {
+        "link": "meizu_mx5-7240",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx5.jpg",
+        "name": "Meizu MX5"
+      },
+      {
+        "link": "meizu_m2_note-7266",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m1-note2.jpg",
+        "name": "Meizu M2 Note"
+      },
+      {
+        "link": "meizu_m1-6978",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m1-note-mini.jpg",
+        "name": "Meizu M1"
+      },
+      {
+        "link": "meizu_m1_note-6890",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m1-note-1.jpg",
+        "name": "Meizu M1 Note"
+      },
+      {
+        "link": "meizu_mx4_pro-6815",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx4-pro1.jpg",
+        "name": "Meizu MX4 Pro"
+      },
+      {
+        "link": "meizu_mx4-6627",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx4-new.jpg",
+        "name": "Meizu MX4"
+      },
+      {
+        "link": "meizu_mx3-5679",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx3.jpg",
+        "name": "Meizu MX3"
+      },
+      {
+        "link": "meizu_mx2-5142",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx2.jpg",
+        "name": "Meizu MX2"
+      },
+      {
+        "link": "meizu_mx_4_core-4697",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx-quad-core.jpg",
+        "name": "Meizu MX 4-core"
+      },
+      {
+        "link": "meizu_mx-4373",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx.jpg",
+        "name": "Meizu MX"
+      },
+      {
+        "link": "meizu_pro_5_mini-7741",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/smartphone.jpg",
+        "name": "Meizu PRO 5 mini"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 87
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.315Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.967Z"
+}

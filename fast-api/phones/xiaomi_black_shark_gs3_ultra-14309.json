@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Black Shark GS3 Ultra",
+    "slug": "xiaomi-black-shark-gs3-ultra",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-gs3-ultra.jpg",
+    "source": "xiaomi_black_shark_gs3_ultra-14309.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Black Shark GS3 Ultra",
+        "released-hl": "Released 2025, December",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, November 21",
+        "status": "Available. Released 2025, December",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass), aluminum frame",
+        "sim": "No",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM)",
+        "displaytype": "AMOLED, 1000 nits",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "displayprotection": "Corning Gorilla Glass",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Unspecified",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2",
+        "colors": "Black, Silver"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, November 21",
+        "status": "Available. Released 2025, December"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass), aluminum frame",
+        "sim": "No",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM)"
+      },
+      "display": {
+        "type": "AMOLED, 1000 nits",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)",
+        "protection": "Corning Gorilla Glass"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "No",
+        "call_records": "Yes"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Unspecified",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2",
+        "messaging": "SMS(threaded view), Email, IM",
+        "games": "No",
+        "java": "No"
+      },
+      "battery": {},
+      "misc": {
+        "colors": "Black, Silver"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:31.619Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:31.797Z"
+}

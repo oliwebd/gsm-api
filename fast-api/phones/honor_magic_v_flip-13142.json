@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Magic V Flip",
+    "slug": "honor-magic-v-flip",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-v-flip.jpg",
+    "source": "honor_magic_v_flip-13142.php",
+    "price": {
+      "unofficial_price": 70500,
+      "official_price": 91650
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Magic V Flip",
+        "released-hl": "Released 2024, June 19",
+        "body-hl": "193g, 7.2mm thickness",
+        "os-hl": "Android 14, MagicOS 8",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1080x2520 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8+ Gen 1",
+        "batsize-hl": "4800",
+        "battype-hl": "66W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, June 13",
+        "status": "Available. Released 2024, June 19",
+        "dimensions": "Unfolded: 167.3 x 75.6 x 7.2 mm Folded: 86.5 x 75.6 x 14.9 mm",
+        "weight": "193 g (6.81 oz)",
+        "build": "Aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Foldable LTPO OLED, 1B colors, 120Hz, HDR, Dolby Vision, BT.2020, 3000 nits (peak)",
+        "displaysize": "6.8 inches, 108.0 cm2 (~85.4% screen-to-body ratio)",
+        "displayresolution": "1080 x 2520 pixels, 21:9 ratio (~403 ppi density)",
+        "displayother": "Cover display:\nLTPO OLED, 4 inch, 1200 x 1092 pixels, 405 ppi, 120Hz, HDR, Dolby Vision, 1600 nits (HBM)",
+        "os": "Android 14, MagicOS 8",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.0 GHz Cortex-X2 & 3x2.5 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n12 MP, f/2.2, 112˚ (ultrawide), AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K, 1080p, gyro-EIS",
+        "cam2modules": "50 MP, f/2.0, (wide), AF",
+        "cam2video": "4K, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), gyro, accelerometer, proximity (ultrasonic), compass",
+        "batdescription1": "Si/C Li-Ion 4800 mAh",
+        "colors": "Black, White, Champagne, Green",
+        "models": "LRA-AN00",
+        "price": "About 640 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, June 13",
+        "status": "Available. Released 2024, June 19"
+      },
+      "body": {
+        "dimensions": "Unfolded: 167.3 x 75.6 x 7.2 mm Folded: 86.5 x 75.6 x 14.9 mm",
+        "weight": "193 g (6.81 oz)",
+        "build": "Aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Foldable LTPO OLED, 1B colors, 120Hz, HDR, Dolby Vision, BT.2020, 3000 nits (peak)",
+        "size": "6.8 inches, 108.0 cm2 (~85.4% screen-to-body ratio)",
+        "resolution": "1080 x 2520 pixels, 21:9 ratio (~403 ppi density)",
+        "extra": "Cover display:\nLTPO OLED, 4 inch, 1200 x 1092 pixels, 405 ppi, 120Hz, HDR, Dolby Vision, 1600 nits (HBM)"
+      },
+      "platform": {
+        "os": "Android 14, MagicOS 8",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.0 GHz Cortex-X2 & 3x2.5 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n12 MP, f/2.2, 112˚ (ultrawide), AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K, 1080p, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, (wide), AF",
+        "video": "4K, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), gyro, accelerometer, proximity (ultrasonic), compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 4800 mAh",
+        "charging": "66W wired, 45% in 15 min\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Champagne, Green",
+        "models": "LRA-AN00",
+        "price": "About 640 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:36.825Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:36.954Z"
+}

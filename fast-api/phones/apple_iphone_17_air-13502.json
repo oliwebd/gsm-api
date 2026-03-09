@@ -1,0 +1,182 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPhone Air",
+    "slug": "apple-iphone-air",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-air.jpg",
+    "source": "apple_iphone_17_air-13502.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPhone Air",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "165g, 5.6mm thickness",
+        "os-hl": "iOS 26, up to iOS 26.3",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "1260x2736 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Apple A19 Pro",
+        "batsize-hl": "3149",
+        "battype-hl": "PD2.020W",
+        "comment": "Versions: A3517 (International); A3260 (USA, Middle East, Canada, Mexico); A3518 (China)\nPreviously rumored as Apple iPhone 17 Slim, iPhone 17 Air",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66 - A3517",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 75, 77, 78, 79 SA/NSA/Sub6 - A3517",
+        "speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps",
+        "year": "2025, September 09",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "156.2 x 74.7 x 5.6 mm (6.15 x 2.94 x 0.22 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Ceramic Shield 2), titanium frame (grade 5), glass back (Ceramic Shield)",
+        "sim": "eSIM + eSIM (8 or more, max 2 at a time)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)",
+        "displaytype": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak)",
+        "displaysize": "6.5 inches, 104.9 cm2 (~89.9% screen-to-body ratio)",
+        "displayresolution": "1260 x 2736 pixels, 19.5:9 ratio (~460 ppi density)",
+        "displayprotection": "Ceramic Shield 2, Mohs level 5",
+        "displayother": "Anti-reflective coating",
+        "os": "iOS 26, upgradable to iOS 26.3",
+        "chipset": "Apple A19 Pro (3 nm)",
+        "cpu": "Hexa-core (2x4.26 GHz + 4xX.X GHz)",
+        "gpu": "Apple GPU (5-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "memoryother": "NVMe",
+        "cam1modules": "48 MP, f/1.6, 26mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, sensor-shift OIS",
+        "cam1features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec.",
+        "cam2modules": "18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF\nSL 3D, (depth/biometrics sensor)",
+        "cam2features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec.",
+        "cam2video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Ultra Wideband (UWB) support (gen2 chip)\nEmergency SOS, Messages and Find My via satellite",
+        "batdescription1": "Li-Ion 3149 mAh",
+        "colors": "Space Black, Cloud White, Light Gold, Sky Blue",
+        "models": "iPhone18,4, A3517, A3260, A3518, A3516",
+        "sar-us": "1.19 W/kg (head)     1.19 W/kg (body)",
+        "sar-eu": "1.49 W/kg (head)     1.49 W/kg (body)",
+        "price": "€ 767.49 / $ 793.62 / £ 665.00",
+        "batlife2": "Active use score 12:44h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 66, 70, 75, 77, 78, 79 SA/NSA/Sub6 - A3518",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66 - A3517",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 75, 77, 78, 79 SA/NSA/Sub6 - A3517",
+        "speed": "HSPA, LTE, 5G, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2025, September 09",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "156.2 x 74.7 x 5.6 mm (6.15 x 2.94 x 0.22 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Ceramic Shield 2), titanium frame (grade 5), glass back (Ceramic Shield)",
+        "sim": "eSIM + eSIM (8 or more, max 2 at a time)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)\nApple Pay (Visa, MasterCard, AMEX certified)"
+      },
+      "display": {
+        "type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak)",
+        "size": "6.5 inches, 104.9 cm2 (~89.9% screen-to-body ratio)",
+        "resolution": "1260 x 2736 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Ceramic Shield 2, Mohs level 5",
+        "extra": "Anti-reflective coating"
+      },
+      "platform": {
+        "os": "iOS 26, upgradable to iOS 26.3",
+        "chipset": "Apple A19 Pro (3 nm)",
+        "cpu": "Hexa-core (2x4.26 GHz + 4xX.X GHz)",
+        "gpu": "Apple GPU (5-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "extra": "NVMe"
+      },
+      "main_camera": {
+        "single": "48 MP, f/1.6, 26mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, sensor-shift OIS",
+        "features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF\nSL 3D, (depth/biometrics sensor)",
+        "features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec.",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot",
+        "bluetooth": "6.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Ultra Wideband (UWB) support (gen2 chip)\nEmergency SOS, Messages and Find My via satellite"
+      },
+      "battery": {
+        "type": "Li-Ion 3149 mAh",
+        "charging": "Wired, PD2.0, 50% in 30 min\n20 wireless MagSafe/Qi2, 50% in 30 min (15W - China)\n4.5W reverse wired"
+      },
+      "misc": {
+        "colors": "Space Black, Cloud White, Light Gold, Sky Blue",
+        "models": "iPhone18,4, A3517, A3260, A3518, A3516",
+        "sar": "1.19 W/kg (head)     1.19 W/kg (body)",
+        "sar_eu": "1.49 W/kg (head)     1.49 W/kg (body)",
+        "price": "€ 767.49 / $ 793.62 / £ 665.00"
+      },
+      "our_tests": {
+        "display": "998 nits max brightness (measured)",
+        "loudspeaker": "-29.8 LUFS (Average)",
+        "battery": "Active use score 12:44h"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "40:00h endurance, 1000 cycles",
+        "free_fall": "Class B (180 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:18.894Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:19.594Z"
+}

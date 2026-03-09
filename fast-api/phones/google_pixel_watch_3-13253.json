@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel Watch 3",
+    "slug": "google-pixel-watch-3",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch3-.jpg",
+    "source": "google_pixel_watch_3-13253.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel Watch 3",
+        "released-hl": "Released 2024, September 10",
+        "body-hl": "37g, 12.3mm thickness",
+        "os-hl": "Android Wear OS 5, up to 3 major upgrades",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.4\"",
+        "displayres-hl": "456x456 pixels",
+        "ramsize-hl": "2",
+        "chipset-hl": "SW5100",
+        "batsize-hl": "420",
+        "comment": "Versions: Bluetooth/Wi-Fi; LTE + Bluetooth/Wi-Fi",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 13",
+        "status": "Available. Released 2024, September 10",
+        "dimensions": "45 x 45 x 12.3 mm (1.77 x 1.77 x 0.48 in)",
+        "weight": "37 g (1.31 oz)",
+        "build": "Glass front (Gorilla Glass 5), aluminum frame",
+        "sim": "eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 50m/5ATM)\nECG certified",
+        "displaytype": "LTPO AMOLED, 2000 nits (peak)",
+        "displaysize": "1.4 inches",
+        "displayresolution": "456 x 456 pixels (~320 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android Wear OS 5, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SW5100",
+        "memoryslot": "No",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, altimeter, compass, SpO2, thermometer (skin temperature), skin conductance",
+        "featuresother": "Ultra Wideband (UWB) support",
+        "batdescription1": "Li-Ion 420 mAh",
+        "colors": "Matte Black, Polished Silver, Champagne Gold, Matte Hazel",
+        "price": "€ 191.49"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 13",
+        "status": "Available. Released 2024, September 10"
+      },
+      "body": {
+        "dimensions": "45 x 45 x 12.3 mm (1.77 x 1.77 x 0.48 in)",
+        "weight": "37 g (1.31 oz)",
+        "build": "Glass front (Gorilla Glass 5), aluminum frame",
+        "sim": "eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 50m/5ATM)\nECG certified"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 2000 nits (peak)",
+        "size": "1.4 inches",
+        "resolution": "456 x 456 pixels (~320 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android Wear OS 5, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SW5100"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, altimeter, compass, SpO2, thermometer (skin temperature), skin conductance",
+        "extra": "Ultra Wideband (UWB) support"
+      },
+      "battery": {
+        "type": "Li-Ion 420 mAh",
+        "charging": "Wired, 50% in 28 min, 80% in 50 min - 45mm model\nWired, 50% in 24 min, 80% in 35 min - 41mm model"
+      },
+      "misc": {
+        "colors": "Matte Black, Polished Silver, Champagne Gold, Matte Hazel",
+        "price": "€ 191.49"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.114Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.249Z"
+}

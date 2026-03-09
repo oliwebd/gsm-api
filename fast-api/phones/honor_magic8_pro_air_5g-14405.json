@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Magic8 Pro Air",
+    "slug": "honor-magic8-pro-air",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic8-pro-air.jpg",
+    "source": "honor_magic8_pro_air_5g-14405.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Magic8 Pro Air",
+        "released-hl": "Released 2026, January 23",
+        "body-hl": "155g, 6.1mm thickness",
+        "os-hl": "Android 16, MagicOS 10",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.31\"",
+        "displayres-hl": "1216x2640 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Dimensity 9500",
+        "batsize-hl": "5500",
+        "battype-hl": "80W50W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, January 19",
+        "status": "Available. Released 2026, January 23",
+        "dimensions": "150.5 x 71.9 x 6.1 mm (5.93 x 2.83 x 0.24 in)",
+        "weight": "155 g (5.47 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 1800 nits (HBM), 6000 nits (peak)",
+        "displaysize": "6.31 inches, 97.6 cm2 (~90.2% screen-to-body ratio)",
+        "displayresolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Mediatek Dimensity 9500 (3 nm)",
+        "cpu": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+        "gpu": "Arm G1-Ultra",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "50 MP, f/1.6, 23mm (wide), 1/1.3\", 1.2µm, multi-directional PDAF, OIS\n64 MP, f/2.6, 74mm (periscope telephoto), 1/2\", PDAF, OIS, 3.2x optical zoom\n50 MP, f/2.2, 16mm, 112˚ (ultrawide)",
+        "cam1features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS, HDR, 10-bit video",
+        "cam2modules": "50 MP, f/2.0, 21mm (wide), 1/2.93\", 0.6µm",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, LHDC 5.0",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Po 5500 mAh",
+        "colors": "Black, White, Purple, Orange",
+        "models": "LDY-AN00"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, January 19",
+        "status": "Available. Released 2026, January 23"
+      },
+      "body": {
+        "dimensions": "150.5 x 71.9 x 6.1 mm (5.93 x 2.83 x 0.24 in)",
+        "weight": "155 g (5.47 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 1800 nits (HBM), 6000 nits (peak)",
+        "size": "6.31 inches, 97.6 cm2 (~90.2% screen-to-body ratio)",
+        "resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Mediatek Dimensity 9500 (3 nm)",
+        "cpu": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+        "gpu": "Arm G1-Ultra"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.6, 23mm (wide), 1/1.3\", 1.2µm, multi-directional PDAF, OIS\n64 MP, f/2.6, 74mm (periscope telephoto), 1/2\", PDAF, OIS, 3.2x optical zoom\n50 MP, f/2.2, 16mm, 112˚ (ultrawide)",
+        "features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS, HDR, 10-bit video"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, 21mm (wide), 1/2.93\", 0.6µm",
+        "video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, LHDC 5.0",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Po 5500 mAh",
+        "charging": "80W wired\n50W wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Purple, Orange",
+        "models": "LDY-AN00"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:35.005Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.226Z"
+}

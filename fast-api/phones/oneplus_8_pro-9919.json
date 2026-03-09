@@ -1,0 +1,164 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "OnePlus 8 Pro",
+    "slug": "oneplus-8-pro",
+    "brand": "Oneplus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8-pro.jpg",
+    "source": "oneplus_8_pro-9919.php",
+    "price": {
+      "unofficial_price": 34200,
+      "official_price": 44460
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1440x3168 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 865 5G",
+        "batsize-hl": "4510",
+        "battype-hl": "30W30W",
+        "released-hl": "Released 2020, April 21",
+        "body-hl": "199g, 8.5mm thickness",
+        "os-hl": "Android 10, up to Android 13, OxygenOS 13",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 46, 66 - EU",
+        "net5g": "1, 3, 7, 28, 78 SA/NSA - EU",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat18 1200/150 Mbps, 5G 7.5 Gbps DL",
+        "year": "2020, April 14",
+        "status": "Available. Released 2020, April 21",
+        "dimensions": "165.3 x 74.4 x 8.5 mm (6.51 x 2.93 x 0.33 in)",
+        "weight": "199 g (7.02 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant",
+        "displaytype": "Fluid AMOLED, 1B colors, 120Hz, HDR10+",
+        "displaysize": "6.78 inches, 111.7 cm2 (~90.8% screen-to-body ratio)",
+        "displayresolution": "1440 x 3168 pixels (~513 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 10, upgradable to Android 13, OxygenOS 13",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 12GB RAM",
+        "cam1modules": "48 MP, f/1.8, 25mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS\n8 MP, f/2.4, (telephoto), 1/1.0µm, PDAF, OIS, 3x optical zoom\n48 MP, f/2.2, 14mm, 116˚ (ultrawide), 1/2.0\", 0.8µm, PDAF\n5 MP, f/2.4, (Color filter camera)",
+        "cam1features": "Laser AF, Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/240fps, Auto HDR, gyro-EIS",
+        "cam2modules": "16 MP, f/2.5, (wide), 1/3.06\", 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.1, A2DP, LE, aptX HD",
+        "gps": "GPS (L1+L5), GLONASS (G1), BDS (B1), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4510 mAh, non-removable",
+        "colors": "Glacial Green, Ultramarine Blue, Onyx Black",
+        "models": "IN2023, IN2020, IN2021, IN2025",
+        "price": "About 310 EUR",
+        "tbench": "AnTuTu: 573276 (v8)\nGeekBench: 3374 (v5.1)\nGFXBench: 24fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 103h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "78 SA/NSA - IN",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 46, 66 - EU",
+        "5g_bands": "1, 3, 7, 28, 78 SA/NSA - EU",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat18 1200/150 Mbps, 5G 7.5 Gbps DL"
+      },
+      "launch": {
+        "announced": "2020, April 14",
+        "status": "Available. Released 2020, April 21"
+      },
+      "body": {
+        "dimensions": "165.3 x 74.4 x 8.5 mm (6.51 x 2.93 x 0.33 in)",
+        "weight": "199 g (7.02 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant"
+      },
+      "display": {
+        "type": "Fluid AMOLED, 1B colors, 120Hz, HDR10+",
+        "size": "6.78 inches, 111.7 cm2 (~90.8% screen-to-body ratio)",
+        "resolution": "1440 x 3168 pixels (~513 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 10, upgradable to Android 13, OxygenOS 13",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 3.0"
+      },
+      "main_camera": {
+        "quad": "48 MP, f/1.8, 25mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS\n8 MP, f/2.4, (telephoto), 1/1.0µm, PDAF, OIS, 3x optical zoom\n48 MP, f/2.2, 14mm, 116˚ (ultrawide), 1/2.0\", 0.8µm, PDAF\n5 MP, f/2.4, (Color filter camera)",
+        "features": "Laser AF, Dual-LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/240fps, Auto HDR, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, (wide), 1/3.06\", 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.1, A2DP, LE, aptX HD",
+        "positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1), GALILEO (E1+E5a)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4510 mAh, non-removable",
+        "charging": "30W wired, 50% in 23 min\n30W wireless, 50% in 30 min\n3W reverse wireless"
+      },
+      "misc": {
+        "colors": "Glacial Green, Ultramarine Blue, Onyx Black",
+        "models": "IN2023, IN2020, IN2021, IN2025",
+        "price": "About 310 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 573276 (v8)\nGeekBench: 3374 (v5.1)\nGFXBench: 24fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: Infinite (nominal)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-23.5 LUFS (Very good)",
+        "battery_(old)": "Endurance rating 103h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:51.246Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:51.549Z"
+}

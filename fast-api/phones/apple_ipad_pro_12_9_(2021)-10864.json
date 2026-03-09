@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple iPad Pro 12.9 (2021)",
+    "slug": "apple-ipad-pro-12-9-2021",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-129-2021.jpg",
+    "source": "apple_ipad_pro_12_9_(2021)-10864.php",
+    "price": {
+      "unofficial_price": 132100,
+      "official_price": 171730
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "2TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad Pro 12.9 (2021)",
+        "released-hl": "Released 2021, May 21",
+        "body-hl": "682g (Wi-Fi), 685g (5G), 6.4mm thickness",
+        "os-hl": "iPadOS 14.5.1, up to iPadOS 26.3",
+        "storage-hl": "128GB/256GB/2TB storage, no card slot",
+        "displaysize-hl": "12.9\"",
+        "displayres-hl": "2048x2732 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/16",
+        "chipset-hl": "Apple M1",
+        "batsize-hl": "10758",
+        "comment": "Also known as Apple iPad Pro (12.9-inch, 5th generation)\nWi-Fi + Cellular & GPS: A2379, A2461 (Global); A2462 (China)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 46, 48, 66, 71 - A2379, A2461, A2462",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79, 260, 261 SA/NSA/Sub6/mmWave - A2379",
+        "speed": "HSPA, LTE, EV-DO Rev.A 3.1 Mbps, 5G",
+        "year": "2021, April 20",
+        "status": "Available. Released 2021, May 21",
+        "dimensions": "280.6 x 214.9 x 6.4 mm (11.05 x 8.46 x 0.25 in)",
+        "weight": "682 g (Wi-Fi), 685 g (5G) (1.50 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus support",
+        "displaytype": "Liquid Retina XDR mini-LED LCD, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (peak)",
+        "displaysize": "12.9 inches, 515.3 cm2 (~85.4% screen-to-body ratio)",
+        "displayresolution": "2048 x 2732 pixels, 4:3 ratio (~265 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "os": "iPadOS 14.5.1, upgradable to iPadOS 26.3",
+        "chipset": "Apple M1",
+        "cpu": "Octa-core (4x3.2 GHz & 4xX.X GHz)",
+        "gpu": "Apple GPU (8-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM, 1TB 16GB RAM, 2TB 16GB RAM",
+        "cam1modules": "12 MP, f/1.8, (wide), 1/3.0\", 1.22µm, dual pixel PDAF\n10 MP, f/2.4, 125˚ (ultrawide)\nTOF 3D LiDAR scanner (depth)",
+        "cam1features": "Quad-LED dual-tone flash, HDR",
+        "cam1video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS",
+        "cam2modules": "12 MP, f/2.4, 122˚ (ultrawide)",
+        "cam2features": "Face detection, HDR, panorama",
+        "cam2video": "1080p@25/30/60fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE, EDR",
+        "gps": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 4 (Thunderbolt 4), DisplayPort, magnetic connector",
+        "sensors": "Face ID, accelerometer, gyro, barometer",
+        "batdescription1": "Li-Po 10758 mAh (40.88 Wh)",
+        "colors": "Silver, Space Gray",
+        "models": "A2379, A2461, A2462, iPad13,8, iPad13,9, iPad13,10, iPad13,11",
+        "price": "About 1200 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79 SA/NSA/Sub6 - A2461, A2462",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 46, 48, 66, 71 - A2379, A2461, A2462",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79, 260, 261 SA/NSA/Sub6/mmWave - A2379",
+        "speed": "HSPA, LTE, EV-DO Rev.A 3.1 Mbps, 5G"
+      },
+      "launch": {
+        "announced": "2021, April 20",
+        "status": "Available. Released 2021, May 21"
+      },
+      "body": {
+        "dimensions": "280.6 x 214.9 x 6.4 mm (11.05 x 8.46 x 0.25 in)",
+        "weight": "682 g (Wi-Fi), 685 g (5G) (1.50 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "Liquid Retina XDR mini-LED LCD, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (peak)",
+        "size": "12.9 inches, 515.3 cm2 (~85.4% screen-to-body ratio)",
+        "resolution": "2048 x 2732 pixels, 4:3 ratio (~265 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating"
+      },
+      "platform": {
+        "os": "iPadOS 14.5.1, upgradable to iPadOS 26.3",
+        "chipset": "Apple M1",
+        "cpu": "Octa-core (4x3.2 GHz & 4xX.X GHz)",
+        "gpu": "Apple GPU (8-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM, 1TB 16GB RAM, 2TB 16GB RAM"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, (wide), 1/3.0\", 1.22µm, dual pixel PDAF\n10 MP, f/2.4, 125˚ (ultrawide)\nTOF 3D LiDAR scanner (depth)",
+        "features": "Quad-LED dual-tone flash, HDR",
+        "video": "4K@24/25/30/60fps, 1080p@25/30/60/120/240fps; gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.4, 122˚ (ultrawide)",
+        "features": "Face detection, HDR, panorama",
+        "video": "1080p@25/30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE, EDR",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 4 (Thunderbolt 4), DisplayPort, magnetic connector"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 10758 mAh (40.88 Wh)"
+      },
+      "misc": {
+        "colors": "Silver, Space Gray",
+        "models": "A2379, A2461, A2462, iPad13,8, iPad13,9, iPad13,10, iPad13,11",
+        "price": "About 1200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:24.067Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:24.172Z"
+}

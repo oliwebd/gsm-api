@@ -1,0 +1,167 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Xiaomi Redmi 15 4G",
+    "slug": "xiaomi-redmi-15-4g",
+    "brand": "Xiaomi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-15-4g.jpg",
+    "source": "xiaomi_redmi_15-14037.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Xiaomi Redmi 15 4G",
+        "released-hl": "Released 2025, August 01",
+        "body-hl": "224g, 8.6mm thickness",
+        "os-hl": "Android 15, HyperOS 2",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Snapdragon 685",
+        "batsize-hl": "7000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, August 01",
+        "status": "Available. Released 2025, August 01",
+        "dimensions": "171.1 x 82.1 x 8.6 mm (6.74 x 3.23 x 0.34 in)",
+        "weight": "224 g (7.90 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 144Hz",
+        "displaysize": "6.9 inches, 116.9 cm2 (~83.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 15, HyperOS 2",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "featuresother": "Virtual proximity sensing",
+        "batdescription1": "Si/C Li-Ion 7000 mAh",
+        "colors": "Midnight Black, Titan Gray, Sandy Purple",
+        "models": "24129PN74G, 25062RN2DE, 25062RN2DA",
+        "price": "$ 139.50 / £ 122.00 / € 138.89"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, August 01",
+        "status": "Available. Released 2025, August 01"
+      },
+      "body": {
+        "dimensions": "171.1 x 82.1 x 8.6 mm (6.74 x 3.23 x 0.34 in)",
+        "weight": "224 g (7.90 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 144Hz",
+        "size": "6.9 inches, 116.9 cm2 (~83.2% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 15, HyperOS 2",
+        "chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, compass",
+        "extra": "Virtual proximity sensing"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 7000 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Midnight Black, Titan Gray, Sandy Purple",
+        "models": "24129PN74G, 25062RN2DE, 25062RN2DA",
+        "price": "$ 139.50 / £ 122.00 / € 138.89"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "62:06h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:32.080Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:32.221Z"
+}

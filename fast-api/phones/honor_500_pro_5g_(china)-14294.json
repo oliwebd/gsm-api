@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor 500 Pro (China)",
+    "slug": "honor-500-pro-china",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-500-pro-cn.jpg",
+    "source": "honor_500_pro_5g_(china)-14294.php",
+    "price": {
+      "unofficial_price": 48500,
+      "official_price": 63050
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor 500 Pro (China)",
+        "released-hl": "Released 2025, November 27",
+        "body-hl": "201g, 7.8mm thickness",
+        "os-hl": "Android 16, MagicOS 10",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.55\"",
+        "displayres-hl": "1264x2736 pixels",
+        "camerapixels-hl": "200",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Elite",
+        "batsize-hl": "8000",
+        "battype-hl": "80W50W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, November 24",
+        "status": "Available. Released 2025, November 27",
+        "dimensions": "155.8 x 74.2 x 7.8 mm (6.13 x 2.92 x 0.31 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 6000 nits (peak)",
+        "displaysize": "6.55 inches, 105.4 cm2 (~91.2% screen-to-body ratio)",
+        "displayresolution": "1264 x 2736 pixels, 19.5:9 ratio (~460 ppi density)",
+        "displayprotection": "Aluminosilicate glass",
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "cam1modules": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS\n50 MP, f/2.4, 68mm (periscope telephoto), 1/2.51\", 0.7µm, PDAF, OIS, 3x optical zoom\n12 MP, f/2.2, 117˚ (ultrawide), AF",
+        "cam1features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "4K, 1080p, gyro-EIS, OIS",
+        "cam2modules": "50 MP, f/2.0, (wide)",
+        "cam2features": "HDR",
+        "cam2video": "4K, 1080p, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+        "gps": "GPS (L1+L5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display), accelerometer, gyro, compass, proximity (ultrasound)",
+        "batdescription1": "Si/C Li-Ion 8000 mAh",
+        "colors": "Black, Silver, Blue, Pink",
+        "models": "MEP-AN00",
+        "price": "About 440 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, November 24",
+        "status": "Available. Released 2025, November 27"
+      },
+      "body": {
+        "dimensions": "155.8 x 74.2 x 7.8 mm (6.13 x 2.92 x 0.31 in)",
+        "weight": "201 g (7.09 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 6000 nits (peak)",
+        "size": "6.55 inches, 105.4 cm2 (~91.2% screen-to-body ratio)",
+        "resolution": "1264 x 2736 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Aluminosilicate glass"
+      },
+      "platform": {
+        "os": "Android 16, MagicOS 10",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "triple": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS\n50 MP, f/2.4, 68mm (periscope telephoto), 1/2.51\", 0.7µm, PDAF, OIS, 3x optical zoom\n12 MP, f/2.2, 117˚ (ultrawide), AF",
+        "features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "video": "4K, 1080p, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, (wide)",
+        "features": "HDR",
+        "video": "4K, 1080p, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display), accelerometer, gyro, compass, proximity (ultrasound)"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 8000 mAh",
+        "charging": "80W wired\n50W wireless, 28% in 15 min\n5W reverse wired\nReverse wireless"
+      },
+      "misc": {
+        "colors": "Black, Silver, Blue, Pink",
+        "models": "MEP-AN00",
+        "price": "About 440 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:35.072Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:35.152Z"
+}

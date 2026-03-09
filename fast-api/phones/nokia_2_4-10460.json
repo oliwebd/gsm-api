@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 2.4",
+    "slug": "nokia-2-4",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-24.jpg",
+    "source": "nokia_2_4-10460.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 2.4",
+        "released-hl": "Released 2020, September 30",
+        "body-hl": "195g, 8.7mm thickness",
+        "os-hl": "Android 10, up to Android 11",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Helio P22",
+        "batsize-hl": "4500",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2020, September 22. Released 2020, September 30",
+        "status": "Discontinued",
+        "dimensions": "165.9 x 76.3 x 8.7 mm (6.53 x 3.00 x 0.34 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.5 inches, 102.0 cm2 (~80.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)",
+        "os": "Android 10, upgradable to Android 11",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM, 64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.4",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Fjord, Dusk, Charcoal",
+        "models": "TA-1277, TA-1275, TA-1274, TA-1270",
+        "sar-us": "0.77 W/kg (head)     1.32 W/kg (body)",
+        "sar-eu": "0.27 W/kg (head)     1.54 W/kg (body)",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2020, September 22. Released 2020, September 30",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "165.9 x 76.3 x 8.7 mm (6.53 x 3.00 x 0.34 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.5 inches, 102.0 cm2 (~80.6% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)"
+      },
+      "platform": {
+        "os": "Android 10, upgradable to Android 11",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM, 64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, AF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.4"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Fjord, Dusk, Charcoal",
+        "models": "TA-1277, TA-1275, TA-1274, TA-1270",
+        "sar": "0.77 W/kg (head)     1.32 W/kg (body)",
+        "sar_eu": "0.27 W/kg (head)     1.54 W/kg (body)",
+        "price": "About 240 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:51.617Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:52.588Z"
+}

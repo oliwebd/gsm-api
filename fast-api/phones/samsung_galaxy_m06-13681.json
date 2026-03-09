@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Samsung Galaxy M06",
+    "slug": "samsung-galaxy-m06",
+    "brand": "Samsung",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m06-5g.jpg",
+    "source": "samsung_galaxy_m06-13681.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Samsung Galaxy M06",
+        "released-hl": "Released 2025, March 07",
+        "body-hl": "191g, 8mm thickness",
+        "os-hl": "Android 15, up to 4 major upgrades",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.74\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "5000",
+        "battype-hl": "25W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 40, 41, 66",
+        "net5g": "1, 3, 5, 7, 8, 26, 28, 40, 41, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, February 27",
+        "status": "Available. Released 2025, March 07",
+        "dimensions": "167.4 x 77.4 x 8 mm (6.59 x 3.05 x 0.31 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "PLS LCD, 90Hz, 800 nits (HBM)",
+        "displaysize": "6.74 inches, 109.7 cm2 (~84.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 15, up to 4 major Android upgrades, One UI Core 7.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Blazing Black, Sage Green",
+        "models": "SM-M066B, SM-M066B/DS",
+        "sar-us": "1.05 W/kg (head)",
+        "sar-eu": "1.30 W/kg (head)     1.30 W/kg (body)",
+        "price": "₹ 9,499"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 40, 41, 66",
+        "5g_bands": "1, 3, 5, 7, 8, 26, 28, 40, 41, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, February 27",
+        "status": "Available. Released 2025, March 07"
+      },
+      "body": {
+        "dimensions": "167.4 x 77.4 x 8 mm (6.59 x 3.05 x 0.31 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "PLS LCD, 90Hz, 800 nits (HBM)",
+        "size": "6.74 inches, 109.7 cm2 (~84.6% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, up to 4 major Android upgrades, One UI Core 7.0",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh",
+        "charging": "25W wired"
+      },
+      "misc": {
+        "colors": "Blazing Black, Sage Green",
+        "models": "SM-M066B, SM-M066B/DS",
+        "sar": "1.05 W/kg (head)",
+        "sar_eu": "1.30 W/kg (head)     1.30 W/kg (body)",
+        "price": "₹ 9,499"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:12.507Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:15.905Z"
+}

@@ -1,0 +1,129 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "LG Watch W7",
+    "slug": "lg-watch-w7",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-watch-w7-.jpg",
+    "source": "lg_watch_w7-9355.php",
+    "price": {
+      "unofficial_price": 28700,
+      "official_price": 37310
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "768MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG Watch W7",
+        "released-hl": "Released 2018, October",
+        "body-hl": "79g, 13mm thickness",
+        "os-hl": "Android Wear OS 2.0",
+        "storage-hl": "4GB 768MB RAM storage, no card slot",
+        "displaysize-hl": "1.2\"",
+        "displayres-hl": "360x360 pixels",
+        "videopixels-hl": "No video recorder",
+        "ramsize-hl": "768",
+        "chipset-hl": "Snapdragon Wear 2100",
+        "batsize-hl": "240",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2018, October. Released 2018, October",
+        "status": "Discontinued",
+        "dimensions": "45.5 x 44.5 x 13 mm (1.79 x 1.75 x 0.51 in)",
+        "weight": "79 g (2.79 oz)",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nCompatible with standard 22mm straps",
+        "displaytype": "P-OLED",
+        "displaysize": "1.2 inches",
+        "displayresolution": "360 x 360 pixels (~300 ppi density)",
+        "displayother": "Standard watch mechanism and hands",
+        "os": "Android Wear OS 2.0",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2100",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Adreno 304",
+        "memoryslot": "No",
+        "internalmemory": "4GB 768MB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, proximity, compass, barometer, altimeter",
+        "batdescription1": "Li-Ion 240 mAh, non-removable",
+        "colors": "Silver",
+        "price": "About 260 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2018, October. Released 2018, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "45.5 x 44.5 x 13 mm (1.79 x 1.75 x 0.51 in)",
+        "weight": "79 g (2.79 oz)",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "P-OLED",
+        "size": "1.2 inches",
+        "resolution": "360 x 360 pixels (~300 ppi density)",
+        "extra": "Standard watch mechanism and hands"
+      },
+      "platform": {
+        "os": "Android Wear OS 2.0",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2100",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Adreno 304"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 768MB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass, barometer, altimeter"
+      },
+      "battery": {
+        "type": "Li-Ion 240 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Silver",
+        "price": "About 260 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:03.604Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:03.863Z"
+}

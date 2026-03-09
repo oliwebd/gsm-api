@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 2780 Flip",
+    "slug": "nokia-2780-flip",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-2780-flip.jpg",
+    "source": "nokia_2780_flip-11973.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 2780 Flip",
+        "released-hl": "Released 2022, November 15",
+        "body-hl": "131.2g, 11.5mm thickness",
+        "os-hl": "KaiOS 3.1",
+        "storage-hl": "4GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.7\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "5",
+        "ramsize-hl": "512",
+        "chipset-hl": "Snapdragon 215",
+        "batsize-hl": "1450",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 7, 12, 13, 17, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps",
+        "year": "2022, November 03",
+        "status": "Available. Released 2022, November 15",
+        "dimensions": "202.1 x 58 x 11.5 mm (7.96 x 2.28 x 0.45 in)",
+        "weight": "131.2 g (4.62 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "TFT LCD",
+        "displaysize": "2.7 inches, 22.6 cm2 (~19.3% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~148 ppi density)",
+        "displayother": "Secondary external 1.77\" display",
+        "os": "KaiOS 3.1",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "4GB 512MB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Unspecified",
+        "cam2modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Red, Blue",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 7, 12, 13, 17, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2022, November 03",
+        "status": "Available. Released 2022, November 15"
+      },
+      "body": {
+        "dimensions": "202.1 x 58 x 11.5 mm (7.96 x 2.28 x 0.45 in)",
+        "weight": "131.2 g (4.62 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "2.7 inches, 22.6 cm2 (~19.3% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~148 ppi density)",
+        "extra": "Secondary external 1.77\" display"
+      },
+      "platform": {
+        "os": "KaiOS 3.1",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "4GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "Unspecified"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {},
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Red, Blue",
+        "price": "About 90 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:38.999Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:39.532Z"
+}

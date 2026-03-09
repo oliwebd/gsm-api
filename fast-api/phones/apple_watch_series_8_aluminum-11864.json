@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Apple Watch Series 8 Aluminum",
+    "slug": "apple-watch-series-8-aluminum",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-watch-8-aluminum.jpg",
+    "source": "apple_watch_series_8_aluminum-11864.php",
+    "price": {
+      "unofficial_price": 37500,
+      "official_price": 48750
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple Watch Series 8 Aluminum",
+        "released-hl": "Released 2022, September 16",
+        "body-hl": "32g (41mm), 38.8g (45mm), 10.7mm thickness",
+        "os-hl": "watchOS 9.0, up to watchOS 26.3",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.9\"",
+        "displayres-hl": "484x396 pixels",
+        "ramsize-hl": "1",
+        "chipset-hl": "Apple S8",
+        "batsize-hl": "308",
+        "battype-hl": "5W",
+        "comment": "GPS + Cellular versions: A2773 41mm, A2775 45mm (International); A2772 41mm, A2774 45mm (USA, LATAM, Canada); A2857 41mm, A2858 45mm (China, Hong Kong)\nGPS versions: A2770 41mm, A2771 45mm",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "speed": "HSPA, LTE",
+        "year": "2022, September 07",
+        "status": "Available. Released 2022, September 16",
+        "dimensions": "45 x 38 x 10.7 mm (1.77 x 1.50 x 0.42 in)",
+        "weight": "32 g (41mm), 38.8 g (45mm) (1.13 oz)",
+        "build": "Glass front, ceramic/sapphire crystal back, aluminum frame",
+        "sim": "eSIM",
+        "bodyother": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)",
+        "displaytype": "Retina LTPO OLED, 1000 nits (peak)",
+        "displaysize": "1.9 inches",
+        "displayresolution": "484 x 396 pixels (~326 ppi density)",
+        "displayprotection": "Ion-X strengthened glass",
+        "os": "watchOS 9.0, upgradable to watchOS 26.3",
+        "chipset": "Apple S8",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR",
+        "memoryslot": "No",
+        "internalmemory": "32GB 1GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body)",
+        "featuresother": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support",
+        "batdescription1": "Li-Ion 308 mAh",
+        "colors": "Midnight, Starlight, Silver, Red",
+        "models": "A2773, A2775, A2772, A2774, A2857, A2858, A2770, A2771, watch6,14, watch6,15, watch6,16, watch6,17",
+        "sar-us": "0.31 W/kg (head)     0.55 W/kg (body)",
+        "sar-eu": "0.31 W/kg (head)     0.55 W/kg (body)",
+        "price": "About 340 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International, China, HK",
+        "extra": "1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 17, 18, 19, 25, 26, 39, 40, 41, 66 - USA, LATAM, Canada",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 18, 19, 20, 25, 26, 28, 39, 40, 41, 66 - International, China, HK",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, September 07",
+        "status": "Available. Released 2022, September 16"
+      },
+      "body": {
+        "dimensions": "45 x 38 x 10.7 mm (1.77 x 1.50 x 0.42 in)",
+        "weight": "32 g (41mm), 38.8 g (45mm) (1.13 oz)",
+        "build": "Glass front, ceramic/sapphire crystal back, aluminum frame",
+        "sim": "eSIM",
+        "extra": "IP6X certified\n50m water resistant\nECG certified (region dependent SW application; HW available on all models)"
+      },
+      "display": {
+        "type": "Retina LTPO OLED, 1000 nits (peak)",
+        "size": "1.9 inches",
+        "resolution": "484 x 396 pixels (~326 ppi density)",
+        "protection": "Ion-X strengthened glass"
+      },
+      "platform": {
+        "os": "watchOS 9.0, upgradable to watchOS 26.3",
+        "chipset": "Apple S8",
+        "cpu": "Dual-core",
+        "gpu": "PowerVR"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 1GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body)",
+        "extra": "Temperature sensing (0.01˚ accuracy)\nUltra Wideband (UWB) support"
+      },
+      "battery": {
+        "type": "Li-Ion 308 mAh",
+        "charging": "Wireless, 0-80% in 45 min"
+      },
+      "misc": {
+        "colors": "Midnight, Starlight, Silver, Red",
+        "models": "A2773, A2775, A2772, A2774, A2857, A2858, A2770, A2771, watch6,14, watch6,15, watch6,16, watch6,17",
+        "sar": "0.31 W/kg (head)     0.55 W/kg (body)",
+        "sar_eu": "0.31 W/kg (head)     0.55 W/kg (body)",
+        "price": "About 340 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:22.965Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:23.468Z"
+}

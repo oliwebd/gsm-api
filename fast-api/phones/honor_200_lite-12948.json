@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor 200 Lite",
+    "slug": "honor-200-lite",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-200-lite.jpg",
+    "source": "honor_200_lite-12948.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor 200 Lite",
+        "released-hl": "Released 2024, May 03",
+        "body-hl": "166g, 6.8mm thickness",
+        "os-hl": "Android 14, MagicOS 8",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1080x2412 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 6080",
+        "batsize-hl": "4500",
+        "battype-hl": "35W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, April 25",
+        "status": "Available. Released 2024, May 03",
+        "dimensions": "161.1 x 74.6 x 6.8 mm (6.34 x 2.94 x 0.27 in)",
+        "weight": "166 g (5.86 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 90Hz, 3240Hz PWM",
+        "displaysize": "6.7 inches, 108.0 cm2 (~89.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2412 pixels, 20:9 ratio (~394 ppi density)",
+        "os": "Android 14, MagicOS 8",
+        "chipset": "Mediatek Dimensity 6080 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM",
+        "cam1modules": "108 MP, f/1.8, (wide), PDAF\n5 MP, f/2.2, (ultrawide)\n2 MP (macro)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "50 MP, f/2.1, (wide)",
+        "cam2features": "LED flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Starry Blue, Cyan Lake, Black",
+        "models": "LLY-NX1",
+        "sar-eu": "0.84 W/kg (head)     1.25 W/kg (body)",
+        "price": "€ 158.00 / $ 193.51 / £ 144.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, April 25",
+        "status": "Available. Released 2024, May 03"
+      },
+      "body": {
+        "dimensions": "161.1 x 74.6 x 6.8 mm (6.34 x 2.94 x 0.27 in)",
+        "weight": "166 g (5.86 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 90Hz, 3240Hz PWM",
+        "size": "6.7 inches, 108.0 cm2 (~89.9% screen-to-body ratio)",
+        "resolution": "1080 x 2412 pixels, 20:9 ratio (~394 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, MagicOS 8",
+        "chipset": "Mediatek Dimensity 6080 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM"
+      },
+      "main_camera": {
+        "triple": "108 MP, f/1.8, (wide), PDAF\n5 MP, f/2.2, (ultrawide)\n2 MP (macro)",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.1, (wide)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "35W wired"
+      },
+      "misc": {
+        "colors": "Starry Blue, Cyan Lake, Black",
+        "models": "LLY-NX1",
+        "sar_eu": "0.84 W/kg (head)     1.25 W/kg (body)",
+        "price": "€ 158.00 / $ 193.51 / £ 144.99"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:36.811Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:36.945Z"
+}

@@ -1,0 +1,175 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Samsung Galaxy Z Flip7 FE",
+    "slug": "samsung-galaxy-z-flip7-fe",
+    "brand": "Samsung",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip7-fe-.jpg",
+    "source": "samsung_galaxy_z_flip7_fe_5g-13844.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Samsung Galaxy Z Flip7 FE",
+        "released-hl": "Released 2025, July 25",
+        "body-hl": "187g, 6.9mm thickness",
+        "os-hl": "Android 16, up to 7 major upgrades, One UI 8",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1080x2640 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Exynos 2400",
+        "batsize-hl": "4000",
+        "battype-hl": "25W15W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66 - International",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71, 77, 78 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, July 09",
+        "status": "Available. Released 2025, July 25",
+        "dimensions": "Unfolded: 165.1 x 71.9 x 6.9 mmFolded: 85.1 x 71.9 x 14.9 mm",
+        "weight": "187 g (6.60 oz)",
+        "build": "Plastic front (unfolded), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM + eSIM (max 2 at a time)· Nano-SIM + multiple eSIM (max 2 at a time)",
+        "bodyother": "IP48 dust and water resistant (dust > 1mm; immersible up to 1.5m for 30 min)\nArmor aluminum frame",
+        "displaytype": "Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+        "displaysize": "6.7 inches, 101.5 cm2 (~85.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2640 pixels (~426 ppi density)",
+        "displayprotection": "Mohs level 1",
+        "displayother": "Cover display:\nSuper AMOLED, 60Hz, 2600 nits (peak), 3.4 inches, 720 x 748 pixels (Gorilla Glass Victus 2), 306 ppi",
+        "os": "Android 16, up to 7 major Android upgrades, One UI 8",
+        "chipset": "Exynos 2400 (4 nm)",
+        "cpu": "10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520)",
+        "gpu": "Xclipse 940",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, 23mm (wide), 1/1.57\", 1.0µm, dual pixel PDAF, OIS\n12 MP, f/2.2, 13mm, 123˚ (ultrawide), 1/3.2\", 1.12µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@60/120/240fps, HDR10+",
+        "cam2modules": "10 MP, f/2.2, 23mm (wide), 1/3.0\", 1.22µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "4000 mAh",
+        "colors": "Black, White",
+        "models": "SM-F761B, SM-F761B/DS, SM-F761U1, SM-F761U",
+        "sar-us": "0.84 W/kg (head)     1.10 W/kg (body)",
+        "sar-eu": "0.84 W/kg (head)     1.54 W/kg (body)",
+        "price": "$ 470.52 / £ 700.00 / € 923.67 / ₹ 95,999",
+        "tbench": "AnTuTu: 1355845 (v10)\nGeekBench: 6108 (v6)\n3DMark: 4036 (Wild Life Extreme)",
+        "batlife2": "Active use score 10:09h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 38, 41, 66, 71, 78 SA/NSA/Sub6 - USA",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66 - International",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71, 77, 78 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, July 09",
+        "status": "Available. Released 2025, July 25"
+      },
+      "body": {
+        "dimensions": "Unfolded: 165.1 x 71.9 x 6.9 mmFolded: 85.1 x 71.9 x 14.9 mm",
+        "weight": "187 g (6.60 oz)",
+        "build": "Plastic front (unfolded), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "· Nano-SIM + eSIM + eSIM (max 2 at a time)· Nano-SIM + multiple eSIM (max 2 at a time)",
+        "extra": "IP48 dust and water resistant (dust > 1mm; immersible up to 1.5m for 30 min)\nArmor aluminum frame"
+      },
+      "display": {
+        "type": "Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+        "size": "6.7 inches, 101.5 cm2 (~85.5% screen-to-body ratio)",
+        "resolution": "1080 x 2640 pixels (~426 ppi density)",
+        "protection": "Mohs level 1",
+        "extra": "Cover display:\nSuper AMOLED, 60Hz, 2600 nits (peak), 3.4 inches, 720 x 748 pixels (Gorilla Glass Victus 2), 306 ppi"
+      },
+      "platform": {
+        "os": "Android 16, up to 7 major Android upgrades, One UI 8",
+        "chipset": "Exynos 2400 (4 nm)",
+        "cpu": "10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520)",
+        "gpu": "Xclipse 940"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 23mm (wide), 1/1.57\", 1.0µm, dual pixel PDAF, OIS\n12 MP, f/2.2, 13mm, 123˚ (ultrawide), 1/3.2\", 1.12µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@60/120/240fps, HDR10+"
+      },
+      "selfie_camera": {
+        "single": "10 MP, f/2.2, 23mm (wide), 1/3.0\", 1.22µm",
+        "features": "HDR",
+        "video": "4K@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "4000 mAh",
+        "charging": "25W wired, QC2.0, 50% in 30 min\n15W wireless\n4.5W reverse wireless"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "SM-F761B, SM-F761B/DS, SM-F761U1, SM-F761U",
+        "sar": "0.84 W/kg (head)     1.10 W/kg (body)",
+        "sar_eu": "0.84 W/kg (head)     1.54 W/kg (body)",
+        "price": "$ 470.52 / £ 700.00 / € 923.67 / ₹ 95,999"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1355845 (v10)\nGeekBench: 6108 (v6)\n3DMark: 4036 (Wild Life Extreme)",
+        "display": "1444 nits max brightness (measured)",
+        "loudspeaker": "-26.9 LUFS (Good)",
+        "battery": "Active use score 10:09h"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "37:03h endurance, 1700 cycles",
+        "free_fall": "Class A (210 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:11.457Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:11.636Z"
+}

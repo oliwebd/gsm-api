@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo A5",
+    "slug": "oppo-a5",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a5-5g-1.jpg",
+    "source": "oppo_a5_5g-13872.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo A5",
+        "released-hl": "Released 2025, May 15",
+        "body-hl": "194g, 8mm thickness",
+        "os-hl": "Android 15, ColorOS 15",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Dimensity 6300",
+        "batsize-hl": "6000",
+        "battype-hl": "45W",
+        "comment": "Also known as Oppo A6i for China\nNot to be confused with Oppo A5 for China, Oppo A5 4G",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - International",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 66 - version 1",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 71, 77, 78 SA/NSA - version 1",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, May 15",
+        "status": "Available. Released 2025, May 15",
+        "dimensions": "165.7 x 76.2 x 8 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "194 g (6.84 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP65 dust tight and water resistant (low pressure water jets)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 120Hz, 1000 nits (HBM)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~84.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i, Mohs level 4",
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\n2 MP, f/2.4, (wide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps (6/8GB RAM models only)",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes, (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "6000 mAh",
+        "colors": "Aurora Green, Mist White",
+        "models": "CPH2735, PKW120",
+        "price": "£ 109.00 / € 136.93 / ₹ 17,999"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - International",
+        "extra": "1, 5, 8, 28, 41, 77, 78 - China",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 66 - version 1",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 71, 77, 78 SA/NSA - version 1",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, May 15",
+        "status": "Available. Released 2025, May 15"
+      },
+      "body": {
+        "dimensions": "165.7 x 76.2 x 8 mm (6.52 x 3.00 x 0.31 in)",
+        "weight": "194 g (6.84 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP65 dust tight and water resistant (low pressure water jets)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 1000 nits (HBM)",
+        "size": "6.67 inches, 107.2 cm2 (~84.9% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Corning Gorilla Glass 7i, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 15, ColorOS 15",
+        "chipset": "Mediatek Dimensity 6300 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\n2 MP, f/2.4, (wide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps (6/8GB RAM models only)"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "features": "Panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes, (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "45W wired, 33W PPS, 13.5W PD, 50% in 37 min"
+      },
+      "misc": {
+        "colors": "Aurora Green, Mist White",
+        "models": "CPH2735, PKW120",
+        "price": "£ 109.00 / € 136.93 / ₹ 17,999"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "85:05h endurance, 1600 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:38.293Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:38.447Z"
+}

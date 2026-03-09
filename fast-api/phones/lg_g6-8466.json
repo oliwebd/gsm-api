@@ -1,0 +1,173 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "LG G6",
+    "slug": "lg-g6",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-g6-new.jpg",
+    "source": "lg_g6-8466.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG G6",
+        "released-hl": "Released 2017, April 07",
+        "body-hl": "163g, 7.9mm thickness",
+        "os-hl": "Android 7.0, up to Android 9.0, LG UX 8 UI",
+        "storage-hl": "32GB/64GB/128GB storage, microSDXC",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "1440x2880 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 821",
+        "batsize-hl": "3300",
+        "battype-hl": "18W5W",
+        "comment": "Versions: LG G6+ with 128 GB storage; H870 (Europe); H871 (AT&T); H872 (T-Mobile); H873 (Canada); H870K (Australia);  LS993 (Sprint); US997 (U.S. Cellular); VS988 (Verizon Wireless)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 28, 38, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat12 600/150 Mbps",
+        "year": "2017, February 26. Released 2017, April 07",
+        "status": "Discontinued",
+        "dimensions": "148.9 x 71.9 x 7.9 mm (5.86 x 2.83 x 0.31 in)",
+        "weight": "163 g (5.75 oz)",
+        "build": "Glass front (Gorilla Glass 3), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, HDR10, Dolby Vision",
+        "displaysize": "5.7 inches, 84.1 cm2 (~78.6% screen-to-body ratio)",
+        "displayresolution": "1440 x 2880 pixels, 18:9 ratio (~564 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 7.0 (Nougat), upgradable to Android 9.0 (Pie), LG UX 8 UI",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.35 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530",
+        "memoryslot": "microSDXC (uses shared SIM slot) - dual SIM model only",
+        "internalmemory": "32GB 4GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "13 MP, f/1.8, 30mm (standard), 1/3.1\", 1.12µm, PDAF, 3-axis OIS\n13 MP, f/2.4, 12mm (ultrawide), no AF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60fps, HDR, 24-bit/192kHz stereo sound rec.",
+        "cam2modules": "5 MP, f/2.2, 18mm",
+        "cam2video": "1080p@30fps",
+        "optionalother": "32-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio (market dependent)",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 3300 mAh, non-removable",
+        "colors": "Astro Black, Ice Platinum, Terra Gold, Marine Blue, Mystic White, Raspberry Rose, Moroccan Blue, Lavender Violet",
+        "models": "H870, H870DS, H873, H870S, LGM-G600L, H872, H871, LS993, US997, vs988, VS988, LGM-G600K, LGM-G600S, AS993, LGUS997, H870AR, H872PR, H871S, H870I",
+        "sar-us": "0.65 W/kg (head)     1.23 W/kg (body)",
+        "sar-eu": "0.23 W/kg (head)     0.15 W/kg (body)",
+        "price": "About 240 EUR",
+        "tbench": "AnTuTu: 158785 (v7)\nGeekBench: 4175 (v4.4)\nGFXBench: 8.5fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 72h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 28, 38, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat12 600/150 Mbps"
+      },
+      "launch": {
+        "announced": "2017, February 26. Released 2017, April 07",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.9 x 71.9 x 7.9 mm (5.86 x 2.83 x 0.31 in)",
+        "weight": "163 g (5.75 oz)",
+        "build": "Glass front (Gorilla Glass 3), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, HDR10, Dolby Vision",
+        "size": "5.7 inches, 84.1 cm2 (~78.6% screen-to-body ratio)",
+        "resolution": "1440 x 2880 pixels, 18:9 ratio (~564 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat), upgradable to Android 9.0 (Pie), LG UX 8 UI",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.35 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot) - dual SIM model only",
+        "internal": "32GB 4GB RAM, 64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/1.8, 30mm (standard), 1/3.1\", 1.12µm, PDAF, 3-axis OIS\n13 MP, f/2.4, 12mm (ultrawide), no AF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps, HDR, 24-bit/192kHz stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, 18mm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio (market dependent)",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 3300 mAh, non-removable",
+        "charging": "18W wired, QC3, 50% in 30 min\nWireless (USA)"
+      },
+      "misc": {
+        "colors": "Astro Black, Ice Platinum, Terra Gold, Marine Blue, Mystic White, Raspberry Rose, Moroccan Blue, Lavender Violet",
+        "models": "H870, H870DS, H873, H870S, LGM-G600L, H872, H871, LS993, US997, vs988, VS988, LGM-G600K, LGM-G600S, AS993, LGUS997, H870AR, H872PR, H871S, H870I",
+        "sar": "0.65 W/kg (head)     1.23 W/kg (body)",
+        "sar_eu": "0.23 W/kg (head)     0.15 W/kg (body)",
+        "price": "About 240 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 158785 (v7)\nGeekBench: 4175 (v4.4)\nGFXBench: 8.5fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 2053 (nominal), 3.556 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 66dB / Noise 68dB / Ring 74dB",
+        "audio_quality": "Noise -93.3dB / Crosstalk -94.4dB",
+        "battery_(old)": "Endurance rating 72h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:08.028Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:08.343Z"
+}

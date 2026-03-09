@@ -1,0 +1,172 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Google Pixel XL",
+    "slug": "google-pixel-xl",
+    "brand": "Google",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-xl.jpg",
+    "source": "google_pixel_xl-8345.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Google Pixel XL",
+        "released-hl": "Released 2016, October 20",
+        "body-hl": "168g, 8.5mm thickness",
+        "os-hl": "Android 7.1, up to Android 10",
+        "storage-hl": "32GB/128GB storage, no card slot",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1440x2560 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 821",
+        "batsize-hl": "3450",
+        "battype-hl": "18W",
+        "comment": "Versions: Global, USA, North America",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 21, 26, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps or LTE (3CA) Cat11 600/75 Mbps",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2016, October 04. Released 2016, October 20",
+        "status": "Discontinued",
+        "dimensions": "154.7 x 75.7 x 8.5 mm (6.09 x 2.98 x 0.33 in)",
+        "weight": "168 g (5.93 oz)",
+        "build": "Glass front (Gorilla Glass 4), aluminum/glass back, aluminum frame",
+        "sim": "Nano-SIM",
+        "bodyother": "Water-repellent coating",
+        "displaytype": "AMOLED",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.2% screen-to-body ratio)",
+        "displayresolution": "1440 x 2560 pixels, 16:9 ratio (~534 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 4",
+        "os": "Android 7.1 (Nougat), upgradable to Android 10",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.15 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530",
+        "memoryslot": "No",
+        "internalmemory": "32GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "12.3 MP, f/2.0, 1/2.3\", 1.55µm, PDAF",
+        "cam1features": "Laser AF, Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@60/120fps, 1080p@30fps (gyro-EIS), 720p@240fps",
+        "cam2modules": "8 MP, f/2.4, 1/3.2\", 1.4µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Ion 3450 mAh, non-removable",
+        "batstandby1": "Up to 552 h (3G)",
+        "battalktime1": "Up to 32 h (3G)",
+        "batmusicplayback1": "Up to 130 h",
+        "colors": "Quite Black, Very Silver, Really Blue",
+        "sar-us": "0.89 W/kg (head)     0.56 W/kg (body)",
+        "sar-eu": "0.25 W/kg (head)     0.44 W/kg (body)",
+        "price": "About 400 EUR",
+        "tbench": "Basemark OS II 2.0: 2281Basemark X: 30861",
+        "batlife": "Endurance rating 78h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 21, 26, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps or LTE (3CA) Cat11 600/75 Mbps",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2016, October 04. Released 2016, October 20",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "154.7 x 75.7 x 8.5 mm (6.09 x 2.98 x 0.33 in)",
+        "weight": "168 g (5.93 oz)",
+        "build": "Glass front (Gorilla Glass 4), aluminum/glass back, aluminum frame",
+        "sim": "Nano-SIM",
+        "extra": "Water-repellent coating"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "5.5 inches, 83.4 cm2 (~71.2% screen-to-body ratio)",
+        "resolution": "1440 x 2560 pixels, 16:9 ratio (~534 ppi density)",
+        "protection": "Corning Gorilla Glass 4"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat), upgradable to Android 10",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.15 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "single": "12.3 MP, f/2.0, 1/2.3\", 1.55µm, PDAF",
+        "features": "Laser AF, Dual-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@60/120fps, 1080p@30fps (gyro-EIS), 720p@240fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.4, 1/3.2\", 1.4µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 3450 mAh, non-removable",
+        "charging": "18W wired, PD",
+        "stand-by": "Up to 552 h (3G)",
+        "talk_time": "Up to 32 h (3G)",
+        "music_play": "Up to 130 h"
+      },
+      "misc": {
+        "colors": "Quite Black, Very Silver, Really Blue",
+        "sar": "0.89 W/kg (head)     0.56 W/kg (body)",
+        "sar_eu": "0.25 W/kg (head)     0.44 W/kg (body)",
+        "price": "About 400 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 2281Basemark X: 30861",
+        "display": "Contrast ratio: Infinite (nominal),  4.164 (sunlight)",
+        "camera": "Photo / Video",
+        "battery_(old)": "Endurance rating 78h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:34.646Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:34.787Z"
+}

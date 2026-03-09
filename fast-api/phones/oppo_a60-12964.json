@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oppo A60",
+    "slug": "oppo-a60",
+    "brand": "Oppo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a60.jpg",
+    "source": "oppo_a60-12964.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oppo A60",
+        "released-hl": "Released 2024, April 26",
+        "body-hl": "186g, 7.7mm thickness",
+        "os-hl": "Android 14, up to Android 15, ColorOS 15",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 680 4G",
+        "batsize-hl": "5000",
+        "battype-hl": "45W",
+        "comment": "Not to be confused with Oppo A60 for LATAM",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, April 26",
+        "status": "Available. Released 2024, April 26",
+        "dimensions": "165.7 x 76 x 7.7 mm (6.52 x 2.99 x 0.30 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 90Hz, 950 nits (peak)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "os": "Android 14, upgradable to Android 15, ColorOS 15",
+        "chipset": "Qualcomm SM6225 Snapdragon 680 4G (6 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Kryo 265 Gold & 4x1.9 GHz Kryo 265 Silver)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, 26mm (wide), 1/2.75\", 0.64µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 24mm (wide), 1/3.94\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Unspecified",
+        "radio": "FM radio (market/region dependent)",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Midnight Purple, Ripple Blue",
+        "models": "CPH2631",
+        "price": "£ 128.68 / € 199.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, April 26",
+        "status": "Available. Released 2024, April 26"
+      },
+      "body": {
+        "dimensions": "165.7 x 76 x 7.7 mm (6.52 x 2.99 x 0.30 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 950 nits (peak)",
+        "size": "6.67 inches, 107.2 cm2 (~85.2% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, upgradable to Android 15, ColorOS 15",
+        "chipset": "Qualcomm SM6225 Snapdragon 680 4G (6 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Kryo 265 Gold & 4x1.9 GHz Kryo 265 Silver)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 26mm (wide), 1/2.75\", 0.64µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 24mm (wide), 1/3.94\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Unspecified",
+        "radio": "FM radio (market/region dependent)",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh",
+        "charging": "45W wired, 50% in 30 min"
+      },
+      "misc": {
+        "colors": "Midnight Purple, Ripple Blue",
+        "models": "CPH2631",
+        "price": "£ 128.68 / € 199.99"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:39.398Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:39.511Z"
+}

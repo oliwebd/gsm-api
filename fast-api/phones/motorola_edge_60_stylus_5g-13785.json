@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Edge 60 Stylus",
+    "slug": "motorola-edge-60-stylus",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-stylus-5g-2025.jpg",
+    "source": "motorola_edge_60_stylus_5g-13785.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Edge 60 Stylus",
+        "released-hl": "Released 2025, April 15",
+        "body-hl": "191g, 8.3mm thickness",
+        "os-hl": "Android 15, up to 2 major Android upgrades",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1220x2712 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 7s Gen 2",
+        "batsize-hl": "5000",
+        "battype-hl": "68W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 2, 3, 5, 8, 28, 38, 40, 41, 42, 48",
+        "net5g": "1, 3, 5, 8, 28, 38, 40, 41, 48, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 10",
+        "status": "Available. Released 2025, April 15",
+        "dimensions": "162.2 x 74.8 x 8.3 mm (6.39 x 2.94 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front (Gorilla Glass 3), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus\nIP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "P-OLED, 1B colors, 120Hz, HDR, 1400 nits (HBM), 3000 nits (peak)",
+        "displaysize": "6.7 inches, 108.4 cm2 (~89.3% screen-to-body ratio)",
+        "displayresolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 15, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM7435-AB Snapdragon 7s Gen 2 (4 nm)",
+        "cpu": "Octa-core (4x2.40 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps",
+        "cam2modules": "32 MP, f/2.2, 25mm (wide), 1/3.14\", 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "5000 mAh",
+        "colors": "Pantone: Gibraltar sea, Surf the Web",
+        "models": "PB7S0000IN",
+        "price": "₹ 18,220"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 8, 28, 38, 40, 41, 42, 48",
+        "5g_bands": "1, 3, 5, 8, 28, 38, 40, 41, 48, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 10",
+        "status": "Available. Released 2025, April 15"
+      },
+      "body": {
+        "dimensions": "162.2 x 74.8 x 8.3 mm (6.39 x 2.94 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front (Gorilla Glass 3), silicone polymer (eco leather) back, plastic frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus\nIP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 120Hz, HDR, 1400 nits (HBM), 3000 nits (peak)",
+        "size": "6.7 inches, 108.4 cm2 (~89.3% screen-to-body ratio)",
+        "resolution": "1220 x 2712 pixels, 20:9 ratio (~444 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 15, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM7435-AB Snapdragon 7s Gen 2 (4 nm)",
+        "cpu": "Octa-core (4x2.40 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 25mm (wide), 1/3.14\", 0.7µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "68W wired\n15W wireless"
+      },
+      "misc": {
+        "colors": "Pantone: Gibraltar sea, Surf the Web",
+        "models": "PB7S0000IN",
+        "price": "₹ 18,220"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:11.792Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:11.860Z"
+}

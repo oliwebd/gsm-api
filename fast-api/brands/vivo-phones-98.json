@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "vivo_v70_fe_5g-14504",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v70-fe.jpg",
+        "name": "Vivo V70 FE"
+      },
+      {
+        "link": "vivo_x300_fe_5g-14491",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x300-fe.jpg",
+        "name": "Vivo X300 FE"
+      },
+      {
+        "link": "vivo_iqoo_15r_5g-14483",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-15r.jpg",
+        "name": "Vivo iQOO 15R"
+      },
+      {
+        "link": "vivo_y05-14510",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y05.jpg",
+        "name": "Vivo Y05"
+      },
+      {
+        "link": "vivo_v70_elite_5g-14446",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v70-elite.jpg",
+        "name": "Vivo V70 Elite"
+      },
+      {
+        "link": "vivo_v70_5g-14505",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v70.jpg",
+        "name": "Vivo V70"
+      },
+      {
+        "link": "vivo_iqoo_15_ultra_5g-14445",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-15-ultra.jpg",
+        "name": "Vivo iQOO 15 Ultra"
+      },
+      {
+        "link": "vivo_x200t_5g-14366",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-t.jpg",
+        "name": "Vivo X200T"
+      },
+      {
+        "link": "vivo_iqoo_z11_turbo_5g-14392",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z11-turbo.jpg",
+        "name": "Vivo iQOO Z11 Turbo"
+      },
+      {
+        "link": "vivo_y31d-14450",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y31d.jpg",
+        "name": "Vivo Y31d"
+      },
+      {
+        "link": "vivo_y500i_5g-14407",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y500i.jpg",
+        "name": "Vivo Y500i"
+      },
+      {
+        "link": "vivo_s50_pro_mini_5g-14356",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s50-pro-mini.jpg",
+        "name": "Vivo S50 Pro mini"
+      },
+      {
+        "link": "vivo_s50_5g-14353",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s50.jpg",
+        "name": "Vivo S50"
+      },
+      {
+        "link": "vivo_y500_pro_5g_(china)-14278",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y500-pro.jpg",
+        "name": "Vivo Y500 Pro"
+      },
+      {
+        "link": "vivo_y21d-14508",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y21d.jpg",
+        "name": "Vivo Y21d"
+      },
+      {
+        "link": "vivo_y19s_5g-14276",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y04.jpg",
+        "name": "Vivo Y19s"
+      },
+      {
+        "link": "vivo_iqoo_neo11_5g_(china)-14268",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-neo11-cn.jpg",
+        "name": "Vivo iQOO Neo11 (China)"
+      },
+      {
+        "link": "vivo_iqoo_15_5g-14198",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-15.jpg",
+        "name": "Vivo iQOO 15"
+      },
+      {
+        "link": "vivo_x300_pro_5g-14225",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x300-pro.jpg",
+        "name": "Vivo X300 Pro"
+      },
+      {
+        "link": "vivo_x300_5g-14224",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x300.jpg",
+        "name": "Vivo X300"
+      },
+      {
+        "link": "vivo_pad5e-14226",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-pad5e.jpg",
+        "name": "Vivo Pad5e"
+      },
+      {
+        "link": "vivo_watch_gt_2-14227",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-watch-gt2.jpg",
+        "name": "Vivo Watch GT 2"
+      },
+      {
+        "link": "vivo_v60e_5g-14194",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v60e.jpg",
+        "name": "Vivo V60e"
+      },
+      {
+        "link": "vivo_v60_lite_5g-14180",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v60-lite.jpg",
+        "name": "Vivo V60 Lite"
+      },
+      {
+        "link": "vivo_v60_lite-14172",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v60-lite-4g.jpg",
+        "name": "Vivo V60 Lite 4G"
+      },
+      {
+        "link": "vivo_y31_pro_5g-14144",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y31-pro.jpg",
+        "name": "Vivo Y31 Pro"
+      },
+      {
+        "link": "vivo_y31_5g-14143",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y31-5g.jpg",
+        "name": "Vivo Y31"
+      },
+      {
+        "link": "vivo_y500_5g_(china)-14097",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y500-cn.jpg",
+        "name": "Vivo Y500 (China)"
+      },
+      {
+        "link": "vivo_t4_pro_5g-14095",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4-pro.jpg",
+        "name": "Vivo T4 Pro"
+      },
+      {
+        "link": "vivo_v60_5g-14021",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v60.jpg",
+        "name": "Vivo V60"
+      },
+      {
+        "link": "vivo_iqoo_z10_turbo+_5g-14038",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10-turbo-plus.jpg",
+        "name": "Vivo iQOO Z10 Turbo Plus"
+      },
+      {
+        "link": "vivo_y19s_gt_5g-14045",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y19s-gt-5g.jpg",
+        "name": "Vivo Y19s GT"
+      },
+      {
+        "link": "vivo_y400_5g-14043",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y400-5g.jpg",
+        "name": "Vivo Y400"
+      },
+      {
+        "link": "vivo_y400-14040",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y400-4g.jpg",
+        "name": "Vivo Y400 4G"
+      },
+      {
+        "link": "vivo_t4r_5g-14035",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50e.jpg",
+        "name": "Vivo T4R"
+      },
+      {
+        "link": "vivo_y50_5g_(china)-14004",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y50-cn.jpg",
+        "name": "Vivo Y50 (China)"
+      },
+      {
+        "link": "vivo_iqoo_z10r-14024",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10r-.jpg",
+        "name": "Vivo iQOO Z10R (India)"
+      },
+      {
+        "link": "vivo_x_fold5_5g-13858",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x-fold5-new.jpg",
+        "name": "Vivo X Fold5"
+      },
+      {
+        "link": "vivo_t4_lite_5g-13961",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4-lite.jpg",
+        "name": "Vivo T4 Lite"
+      },
+      {
+        "link": "vivo_x200_fe_5g-13847",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-fe.jpg",
+        "name": "Vivo X200 FE"
+      },
+      {
+        "link": "vivo_y400_pro_5g-13941",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y400-pro.jpg",
+        "name": "Vivo Y400 Pro"
+      },
+      {
+        "link": "vivo_iqoo_z10_lite_5g-13959",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10-lite.jpg",
+        "name": "Vivo iQOO Z10 Lite"
+      },
+      {
+        "link": "vivo_t4_ultra_5g-13927",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t-4-ultra.jpg",
+        "name": "Vivo T4 Ultra"
+      },
+      {
+        "link": "vivo_y19s_pro-13942",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y19s.jpg",
+        "name": "Vivo Y19s Pro"
+      },
+      {
+        "link": "vivo_pad5-13921",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-pad5.jpg",
+        "name": "Vivo Pad5"
+      },
+      {
+        "link": "vivo_s30_pro_mini_5g-13920",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s30-pro-mini.jpg",
+        "name": "Vivo S30 Pro mini"
+      },
+      {
+        "link": "vivo_s30_5g-13919",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s30.jpg",
+        "name": "Vivo S30"
+      },
+      {
+        "link": "vivo_iqoo_neo_10_5g-13904",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-neo-10.jpg",
+        "name": "Vivo iQOO Neo 10"
+      },
+      {
+        "link": "vivo_iqoo_pad5_pro-13887",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-pad5-pro.jpg",
+        "name": "Vivo IQOO Pad5 Pro"
+      },
+      {
+        "link": "vivo_iqoo_pad5-13888",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-pad5.jpg",
+        "name": "Vivo IQOO Pad5"
+      },
+      {
+        "link": "vivo_iqoo_neo10_pro+_(china)-13882",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-neo10-pro-plus-cn.jpg",
+        "name": "Vivo iQOO Neo10 Pro Plus (China)"
+      },
+      {
+        "link": "vivo_y300_gt_5g-13857",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivoiy300-gt.jpg",
+        "name": "Vivo Y300 GT"
+      },
+      {
+        "link": "vivo_y19_5g-13828",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y04.jpg",
+        "name": "Vivo Y19"
+      },
+      {
+        "link": "vivo_iqoo_z10_turbo_pro_5g-13800",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10-turbo-pro.jpg",
+        "name": "Vivo iQOO Z10 Turbo Pro"
+      },
+      {
+        "link": "vivo_iqoo_z10_turbo_5g-13822",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10-turbo.jpg",
+        "name": "Vivo iQOO Z10 Turbo"
+      },
+      {
+        "link": "vivo_t4_5g-13781",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4.jpg",
+        "name": "Vivo T4"
+      },
+      {
+        "link": "vivo_x200_ultra-13762",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-ultra.jpg",
+        "name": "Vivo X200 Ultra"
+      },
+      {
+        "link": "vivo_x200s_5g-13783",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200s.jpg",
+        "name": "Vivo X200s"
+      },
+      {
+        "link": "vivo_pad5_pro-13808",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-pad5-pro.jpg",
+        "name": "Vivo Pad5 Pro"
+      },
+      {
+        "link": "vivo_pad_se-13812",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-pad-se.jpg",
+        "name": "Vivo Pad SE"
+      },
+      {
+        "link": "vivo_watch_5-13813",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-watch5.jpg",
+        "name": "Vivo Watch 5"
+      },
+      {
+        "link": "vivo_iqoo_z10-13755",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10.jpg",
+        "name": "Vivo iQOO Z10"
+      },
+      {
+        "link": "vivo_iqoo_z10x_5g-13773",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z10x.jpg",
+        "name": "Vivo iQOO Z10x"
+      },
+      {
+        "link": "vivo_v50e_5g-13768",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50e.jpg",
+        "name": "Vivo V50e"
+      },
+      {
+        "link": "vivo_y300t_5g-13766",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300t.jpg",
+        "name": "Vivo Y300t"
+      },
+      {
+        "link": "vivo_y300_pro+-13754",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300-pro-plus.jpg",
+        "name": "Vivo Y300 Pro Plus"
+      },
+      {
+        "link": "vivo_y39_5g-13763",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y39-5g.jpg",
+        "name": "Vivo Y39"
+      },
+      {
+        "link": "vivo_v50_lite-13745",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50-lite-5g.jpg",
+        "name": "Vivo V50 Lite"
+      },
+      {
+        "link": "vivo_v50_lite_4g-13718",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50-lite-4g.jpg",
+        "name": "Vivo V50 Lite 4G"
+      },
+      {
+        "link": "vivo_y29s-13717",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y04.jpg",
+        "name": "Vivo Y29s"
+      },
+      {
+        "link": "vivo_iqoo_neo_10r-13682",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-neo-10r.jpg",
+        "name": "Vivo iQOO Neo 10R"
+      },
+      {
+        "link": "vivo_y300i-13713",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300i-cn.jpg",
+        "name": "Vivo Y300i"
+      },
+      {
+        "link": "vivo_t4x-13707",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4x-5g.jpg",
+        "name": "Vivo T4x"
+      },
+      {
+        "link": "vivo_y04-13683",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y04.jpg",
+        "name": "Vivo Y04"
+      },
+      {
+        "link": "vivo_y29_4g-13670",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y29-4g.jpg",
+        "name": "Vivo Y29 4G"
+      },
+      {
+        "link": "vivo_v50-13656",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50.jpg",
+        "name": "Vivo V50"
+      },
+      {
+        "link": "vivo_y200_4g-13655",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300-5g.jpg",
+        "name": "Vivo Y200 4G"
+      },
+      {
+        "link": "vivo_y200_(asia)-13629",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y200-5g-gl.jpg",
+        "name": "Vivo Y200 (Asia)"
+      },
+      {
+        "link": "vivo_y200_(global)-13628",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y200-5g-gl.jpg",
+        "name": "Vivo Y200"
+      },
+      {
+        "link": "vivo_iqoo_z9_turbo_endurance-13599",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z9-turbo-endurance.jpg",
+        "name": "Vivo iQOO Z9 Turbo Endurance"
+      },
+      {
+        "link": "vivo_y200+-13602",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y37-pro.jpg",
+        "name": "Vivo Y200 Plus"
+      },
+      {
+        "link": "vivo_y29-13587",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y19s.jpg",
+        "name": "Vivo Y29"
+      },
+      {
+        "link": "vivo_y300_(china)-13567",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300-5g-cn.jpg",
+        "name": "Vivo Y300 (China)"
+      },
+      {
+        "link": "vivo_iqoo_neo10_pro_(china)-13489",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-neo10-pro-cn.jpg",
+        "name": "Vivo iQOO Neo10 Pro (China)"
+      },
+      {
+        "link": "vivo_iqoo_neo10_(china)-13531",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-neo10-cn.jpg",
+        "name": "Vivo iQOO Neo10 (China)"
+      },
+      {
+        "link": "vivo_s20_pro-13527",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s20-pro-.jpg",
+        "name": "Vivo S20 Pro"
+      },
+      {
+        "link": "vivo_s20-13528",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-s20.jpg",
+        "name": "Vivo S20"
+      },
+      {
+        "link": "vivo_y300-13498",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300-5g.jpg",
+        "name": "Vivo Y300"
+      },
+      {
+        "link": "vivo_y18t-13492",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y03.jpg",
+        "name": "Vivo Y18t"
+      },
+      {
+        "link": "vivo_iqoo_13-13462",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-13.jpg",
+        "name": "Vivo iQOO 13"
+      },
+      {
+        "link": "vivo_y300_plus-13427",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y300-plus-5g-.jpg",
+        "name": "Vivo Y300 Plus"
+      },
+      {
+        "link": "vivo_x200_pro_mini-13434",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-pro-mini.jpg",
+        "name": "Vivo X200 Pro mini"
+      },
+      {
+        "link": "vivo_x200_pro-13410",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-pro.jpg",
+        "name": "Vivo X200 Pro"
+      },
+      {
+        "link": "vivo_x200-13433",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200.jpg",
+        "name": "Vivo X200"
+      },
+      {
+        "link": "vivo_y19s-13436",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y19s.jpg",
+        "name": "Vivo Y19s 4G"
+      },
+      {
+        "link": "vivo_v40_lite_4g_(idn)-13360",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v40-lite-idn.jpg",
+        "name": "Vivo V40 Lite 4G (IDN)"
+      },
+      {
+        "link": "vivo_v40_lite_(idn)-13353",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v40-lite-5g-idn.jpg",
+        "name": "Vivo V40 Lite (IDN)"
+      },
+      {
+        "link": "vivo_v40e-13339",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v40e.jpg",
+        "name": "Vivo V40e"
+      },
+      {
+        "link": "vivo_iqoo_z9_turbo+-13359",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-z9-turbo-plus.jpg",
+        "name": "Vivo iQOO Z9 Turbo Plus"
+      },
+      {
+        "link": "vivo_t3_ultra-13321",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t3-ultra.jpg",
+        "name": "Vivo T3 Ultra"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:06.227Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:06.401Z"
+}

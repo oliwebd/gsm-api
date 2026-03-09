@@ -1,0 +1,164 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme GT7 Pro Racing",
+    "slug": "realme-gt7-pro-racing",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt7-pro-racing.jpg",
+    "source": "realme_gt7_pro_racing-13664.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme GT7 Pro Racing",
+        "released-hl": "Released 2025, February 13",
+        "body-hl": "218g , 8.6mm thickness",
+        "os-hl": "Android 15, Realme UI 6.0",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1264x2780 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Elite",
+        "batsize-hl": "6500",
+        "battype-hl": "120W",
+        "comment": "Also known as Realme GT7 Pro Racing Edition",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 3, 4, 5, 8, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66 - China",
+        "net5g": "1, 3, 5, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA - China",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, February 13",
+        "status": "Available. Released 2025, February 13",
+        "dimensions": "162.5 x 76.9 x 8.6 mm (6.40 x 3.03 x 0.34 in)",
+        "weight": "218 g  (7.69 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)",
+        "displaytype": "LTPO AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1500 nits (HBM), 6000 nits (peak)",
+        "displaysize": "6.78 inches, 111.7 cm2 (~89.4% screen-to-body ratio)",
+        "displayresolution": "1264 x 2780 pixels (~450 ppi density)",
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "cam1features": "Color spectrum sensor, Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS",
+        "cam2modules": "16 MP, f/2.5, 25mm (wide), 1/3.09\", 1.0µm",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30/60fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes, 360˚",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 6500 mAh",
+        "colors": "Titanium, Blue",
+        "price": "About 400 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 3, 4, 5, 8, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66 - China",
+        "5g_bands": "1, 3, 5, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA - China",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, February 13",
+        "status": "Available. Released 2025, February 13"
+      },
+      "body": {
+        "dimensions": "162.5 x 76.9 x 8.6 mm (6.40 x 3.03 x 0.34 in)",
+        "weight": "218 g  (7.69 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1500 nits (HBM), 6000 nits (peak)",
+        "size": "6.78 inches, 111.7 cm2 (~89.4% screen-to-body ratio)",
+        "resolution": "1264 x 2780 pixels (~450 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+        "cpu": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+        "gpu": "Adreno 830"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "features": "Color spectrum sensor, Dual-LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, 25mm (wide), 1/3.09\", 1.0µm",
+        "features": "Panorama",
+        "video": "1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes, 360˚",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6500 mAh",
+        "charging": "120W wired, 13 min to 50%, 38 min to 100%\nBypass charging"
+      },
+      "misc": {
+        "colors": "Titanium, Blue",
+        "price": "About 400 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:41.342Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:41.765Z"
+}

@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola G96",
+    "slug": "motorola-g96",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-g96.jpg",
+    "source": "motorola_g96_5g-13989.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola G96",
+        "released-hl": "Released 2025, July 16",
+        "body-hl": "178g, 7.9mm thickness",
+        "os-hl": "Android 15, up to 1 major Android upgrade",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 7s Gen 2",
+        "batsize-hl": "5500",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42",
+        "net5g": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, July 09",
+        "status": "Available. Released 2025, July 16",
+        "dimensions": "161.9 x 73.3 x 7.9 mm (6.37 x 2.89 x 0.31 in)",
+        "weight": "178 g (6.28 oz)",
+        "build": "Glass front (Gorilla Glass 5), silicone polymer back (eco leather), plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "P-OLED, 1B colors, 144Hz, 1600 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~90.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 15, up to 1 major Android upgrade",
+        "chipset": "Qualcomm SM7435-AB Snapdragon 7s Gen 2 (4 nm)",
+        "cpu": "Octa-core (4x2.40 GHz Cortex-A78 & 4x1.95 GHz Cortex-A55)",
+        "gpu": "Adreno 710",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.9, (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 119˚ (ultrawide), 1/4.0\", 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS",
+        "cam2modules": "32 MP, f/2.2, (wide), 1/3.14\", 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps, gyro-EIS",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "featuresother": "Smart Connect 2.0",
+        "batdescription1": "5500 mAh",
+        "colors": "Pantone (Greener Pastures, Cattleya Orchid, Dresden Blue, Ashleigh Blue)",
+        "price": "₹ 17,810"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, July 09",
+        "status": "Available. Released 2025, July 16"
+      },
+      "body": {
+        "dimensions": "161.9 x 73.3 x 7.9 mm (6.37 x 2.89 x 0.31 in)",
+        "weight": "178 g (6.28 oz)",
+        "build": "Glass front (Gorilla Glass 5), silicone polymer back (eco leather), plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 144Hz, 1600 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~90.5% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 15, up to 1 major Android upgrade",
+        "chipset": "Qualcomm SM7435-AB Snapdragon 7s Gen 2 (4 nm)",
+        "cpu": "Octa-core (4x2.40 GHz Cortex-A78 & 4x1.95 GHz Cortex-A55)",
+        "gpu": "Adreno 710"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS\n8 MP, f/2.2, 119˚ (ultrawide), 1/4.0\", 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, (wide), 1/3.14\", 0.7µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "extra": "Smart Connect 2.0"
+      },
+      "battery": {
+        "type": "5500 mAh",
+        "charging": "30W wired"
+      },
+      "misc": {
+        "colors": "Pantone (Greener Pastures, Cattleya Orchid, Dresden Blue, Ashleigh Blue)",
+        "price": "₹ 17,810"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:11.494Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:11.675Z"
+}

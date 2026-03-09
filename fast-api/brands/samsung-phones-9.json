@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "data": {
+    "phones": [
+      {
+        "link": "samsung_galaxy_s26_ultra_5g-14320",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-ultra-new.jpg",
+        "name": "Samsung Galaxy S26 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_s26+_5g-14457",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-plus.jpg",
+        "name": "Samsung Galaxy S26 Plus"
+      },
+      {
+        "link": "samsung_galaxy_s26_5g-14456",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26.jpg",
+        "name": "Samsung Galaxy S26"
+      },
+      {
+        "link": "samsung_galaxy_f70e_5g-14459",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f70e.jpg",
+        "name": "Samsung Galaxy F70e"
+      },
+      {
+        "link": "samsung_galaxy_a07_5g-14409",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a07-5g.jpg",
+        "name": "Samsung Galaxy A07"
+      },
+      {
+        "link": "samsung_galaxy_z_trifold_5g-14292",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-trifold-.jpg",
+        "name": "Samsung Galaxy Z TriFold"
+      },
+      {
+        "link": "samsung_galaxy_m17_5g-14221",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a17.jpg",
+        "name": "Samsung Galaxy M17"
+      },
+      {
+        "link": "samsung_galaxy_f07-14205",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f07.jpg",
+        "name": "Samsung Galaxy F07"
+      },
+      {
+        "link": "samsung_galaxy_m07-14100",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m07.jpg",
+        "name": "Samsung Galaxy M07"
+      },
+      {
+        "link": "samsung_galaxy_a17-14157",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a17.jpg",
+        "name": "Samsung Galaxy A17 4G"
+      },
+      {
+        "link": "samsung_galaxy_tab_a11+-14192",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a11-plus.jpg",
+        "name": "Samsung Galaxy Tab A11 Plus"
+      },
+      {
+        "link": "samsung_galaxy_tab_a11-14141",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a11.jpg",
+        "name": "Samsung Galaxy Tab A11"
+      },
+      {
+        "link": "samsung_galaxy_f17_5g-14107",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f17-5g-.jpg",
+        "name": "Samsung Galaxy F17"
+      },
+      {
+        "link": "samsung_galaxy_s25_fe_5g-14042",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-fe.jpg",
+        "name": "Samsung Galaxy S25 FE"
+      },
+      {
+        "link": "samsung_galaxy_tab_s11_ultra_5g-14057",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s11-ultra.jpg",
+        "name": "Samsung Galaxy Tab S11 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_tab_s11_5g-14058",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s11.jpg",
+        "name": "Samsung Galaxy Tab S11"
+      },
+      {
+        "link": "samsung_galaxy_tab_s10_lite_5g-14059",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-lite.jpg",
+        "name": "Samsung Galaxy Tab S10 Lite"
+      },
+      {
+        "link": "samsung_galaxy_a07-14066",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a07.jpg",
+        "name": "Samsung Galaxy A07 4G"
+      },
+      {
+        "link": "samsung_galaxy_a17_5g-14041",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a17-5g.jpg",
+        "name": "Samsung Galaxy A17"
+      },
+      {
+        "link": "samsung_galaxy_f36_5g-14009",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f36.jpg",
+        "name": "Samsung Galaxy F36"
+      },
+      {
+        "link": "samsung_galaxy_z_fold7-13826",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-fold7.jpg",
+        "name": "Samsung Galaxy Z Fold7"
+      },
+      {
+        "link": "samsung_galaxy_z_flip7-13712",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip7.jpg",
+        "name": "Samsung Galaxy Z Flip7"
+      },
+      {
+        "link": "samsung_galaxy_z_flip7_fe_5g-13844",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip7-fe-.jpg",
+        "name": "Samsung Galaxy Z Flip7 FE"
+      },
+      {
+        "link": "samsung_galaxy_watch8_classic-13998",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch8-classic.jpg",
+        "name": "Samsung Galaxy Watch8 Classic"
+      },
+      {
+        "link": "samsung_galaxy_watch8-13997",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch8.jpg",
+        "name": "Samsung Galaxy Watch8"
+      },
+      {
+        "link": "samsung_galaxy_m36_5g-13967",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m36.jpg",
+        "name": "Samsung Galaxy M36"
+      },
+      {
+        "link": "samsung_galaxy_s25_edge-13506",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-edge.jpg",
+        "name": "Samsung Galaxy S25 Edge"
+      },
+      {
+        "link": "samsung_galaxy_f56_5g-13855",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f56-5g.jpg",
+        "name": "Samsung Galaxy F56"
+      },
+      {
+        "link": "samsung_galaxy_m56_5g-13801",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m56-5g.jpg",
+        "name": "Samsung Galaxy M56"
+      },
+      {
+        "link": "samsung_galaxy_xcover7_pro-13780",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-xcover7-pro-1.jpg",
+        "name": "Samsung Galaxy XCover7 Pro"
+      },
+      {
+        "link": "samsung_galaxy_tab_active5_pro-13790",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-active5-pro.jpg",
+        "name": "Samsung Galaxy Tab Active5 Pro"
+      },
+      {
+        "link": "samsung_galaxy_tab_s10_fe+-13760",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-fe-plus.jpg",
+        "name": "Samsung Galaxy Tab S10 FE Plus"
+      },
+      {
+        "link": "samsung_galaxy_tab_s10_fe-13761",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-fe.jpg",
+        "name": "Samsung Galaxy Tab S10 FE"
+      },
+      {
+        "link": "samsung_galaxy_f16-13721",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f16-5g.jpg",
+        "name": "Samsung Galaxy F16"
+      },
+      {
+        "link": "samsung_galaxy_a56-13603",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a56-.jpg",
+        "name": "Samsung Galaxy A56"
+      },
+      {
+        "link": "samsung_galaxy_a36-13497",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a36.jpg",
+        "name": "Samsung Galaxy A36"
+      },
+      {
+        "link": "samsung_galaxy_a26-13679",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a26.jpg",
+        "name": "Samsung Galaxy A26"
+      },
+      {
+        "link": "samsung_galaxy_m16-13680",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m16-5g-.jpg",
+        "name": "Samsung Galaxy M16"
+      },
+      {
+        "link": "samsung_galaxy_m06-13681",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m06-5g.jpg",
+        "name": "Samsung Galaxy M06"
+      },
+      {
+        "link": "samsung_galaxy_a06_5g-13662",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a06-5g.jpg",
+        "name": "Samsung Galaxy A06 5G"
+      },
+      {
+        "link": "samsung_galaxy_f06_5g-13663",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f06-5g.jpg",
+        "name": "Samsung Galaxy F06 5G"
+      },
+      {
+        "link": "samsung_galaxy_s25_ultra-13322",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-ultra-sm-s938.jpg",
+        "name": "Samsung Galaxy S25 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_s25+-13609",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-plus-sm-s936.jpg",
+        "name": "Samsung Galaxy S25 Plus"
+      },
+      {
+        "link": "samsung_galaxy_s25-13610",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-sm-s931.jpg",
+        "name": "Samsung Galaxy S25"
+      },
+      {
+        "link": "samsung_galaxy_z_fold_special-13452",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-fold-special-edition.jpg",
+        "name": "Samsung Galaxy Z Fold Special"
+      },
+      {
+        "link": "samsung_galaxy_a16-13383",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a16-lte.jpg",
+        "name": "Samsung Galaxy A16"
+      },
+      {
+        "link": "samsung_galaxy_a16_5g-13346",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a16-5g.jpg",
+        "name": "Samsung Galaxy A16 5G"
+      },
+      {
+        "link": "samsung_galaxy_s24_fe-13262",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-fe-r1.jpg",
+        "name": "Samsung Galaxy S24 FE"
+      },
+      {
+        "link": "samsung_galaxy_tab_s10_ultra-13362",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-ultra.jpg",
+        "name": "Samsung Galaxy Tab S10 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_tab_s10+-13363",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-plus.jpg",
+        "name": "Samsung Galaxy Tab S10 Plus"
+      },
+      {
+        "link": "samsung_galaxy_m55s-13354",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m55s.jpg",
+        "name": "Samsung Galaxy M55s"
+      },
+      {
+        "link": "samsung_galaxy_f05-13345",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f05.jpg",
+        "name": "Samsung Galaxy F05"
+      },
+      {
+        "link": "samsung_galaxy_m05-13327",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m05.jpg",
+        "name": "Samsung Galaxy M05"
+      },
+      {
+        "link": "samsung_galaxy_a06-13265",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a06-1.jpg",
+        "name": "Samsung Galaxy A06"
+      },
+      {
+        "link": "samsung_galaxy_f14_4g-13247",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f14-4g.jpg",
+        "name": "Samsung Galaxy F14 4G"
+      },
+      {
+        "link": "samsung_galaxy_z_fold6-13147",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-fold6.jpg",
+        "name": "Samsung Galaxy Z Fold6"
+      },
+      {
+        "link": "samsung_galaxy_z_flip6-13192",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip6.jpg",
+        "name": "Samsung Galaxy Z Flip6"
+      },
+      {
+        "link": "samsung_galaxy_watch_ultra-13127",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch-ultra.jpg",
+        "name": "Samsung Galaxy Watch Ultra"
+      },
+      {
+        "link": "samsung_galaxy_watch7-13128",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch7.jpg",
+        "name": "Samsung Galaxy Watch7"
+      },
+      {
+        "link": "samsung_galaxy_watch_fe-13112",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch-fe-r.jpg",
+        "name": "Samsung Galaxy Watch FE"
+      },
+      {
+        "link": "samsung_galaxy_m35-13006",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m35-.jpg",
+        "name": "Samsung Galaxy M35"
+      },
+      {
+        "link": "samsung_galaxy_f55-12885",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f55.jpg",
+        "name": "Samsung Galaxy F55"
+      },
+      {
+        "link": "samsung_galaxy_c55-12945",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-c55.jpg",
+        "name": "Samsung Galaxy C55"
+      },
+      {
+        "link": "samsung_galaxy_m55-12896",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m55.jpg",
+        "name": "Samsung Galaxy M55"
+      },
+      {
+        "link": "samsung_galaxy_tab_s6_lite_(2024)-12897",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s6-lite-2024.jpg",
+        "name": "Samsung Galaxy Tab S6 Lite (2024)"
+      },
+      {
+        "link": "samsung_galaxy_a55-12824",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a55.jpg",
+        "name": "Samsung Galaxy A55"
+      },
+      {
+        "link": "samsung_galaxy_a35-12705",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a35.jpg",
+        "name": "Samsung Galaxy A35"
+      },
+      {
+        "link": "samsung_galaxy_m15-12833",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m15.jpg",
+        "name": "Samsung Galaxy M15"
+      },
+      {
+        "link": "samsung_galaxy_m14_4g-12862",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m14-4g.jpg",
+        "name": "Samsung Galaxy M14 4G"
+      },
+      {
+        "link": "samsung_galaxy_f15-12831",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f15-5g.jpg",
+        "name": "Samsung Galaxy F15"
+      },
+      {
+        "link": "samsung_galaxy_s24_ultra-12771",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-ultra-5g-sm-s928-stylus.jpg",
+        "name": "Samsung Galaxy S24 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_s24+-12772",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-plus-5g-sm-s926.jpg",
+        "name": "Samsung Galaxy S24 Plus"
+      },
+      {
+        "link": "samsung_galaxy_s24-12773",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s24-5g-sm-s921.jpg",
+        "name": "Samsung Galaxy S24"
+      },
+      {
+        "link": "samsung_galaxy_xcover7-12784",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-xcover7.jpg",
+        "name": "Samsung Galaxy XCover7"
+      },
+      {
+        "link": "samsung_galaxy_tab_active5-12785",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-active5.jpg",
+        "name": "Samsung Galaxy Tab Active5"
+      },
+      {
+        "link": "samsung_galaxy_a25-12555",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a25.jpg",
+        "name": "Samsung Galaxy A25"
+      },
+      {
+        "link": "samsung_galaxy_a15_5g-12638",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a15-5g-new.jpg",
+        "name": "Samsung Galaxy A15 5G"
+      },
+      {
+        "link": "samsung_galaxy_a15-12637",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a15-lte-.jpg",
+        "name": "Samsung Galaxy A15"
+      },
+      {
+        "link": "samsung_galaxy_tab_a9+-12617",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a9-plus.jpg",
+        "name": "Samsung Galaxy Tab A9 Plus"
+      },
+      {
+        "link": "samsung_galaxy_tab_a9-12616",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a9.jpg",
+        "name": "Samsung Galaxy Tab A9"
+      },
+      {
+        "link": "samsung_galaxy_s23_fe-12520",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s23-fe.jpg",
+        "name": "Samsung Galaxy S23 FE"
+      },
+      {
+        "link": "samsung_galaxy_tab_s9_fe+-12609",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-fe-plus-10-.jpg",
+        "name": "Samsung Galaxy Tab S9 FE Plus"
+      },
+      {
+        "link": "samsung_galaxy_tab_s9_fe-12517",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-fe-10-.jpg",
+        "name": "Samsung Galaxy Tab S9 FE"
+      },
+      {
+        "link": "samsung_galaxy_a05s-12584",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a05s.jpg",
+        "name": "Samsung Galaxy A05s"
+      },
+      {
+        "link": "samsung_galaxy_a05-12583",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a05.jpg",
+        "name": "Samsung Galaxy A05"
+      },
+      {
+        "link": "samsung_galaxy_f34-12453",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f34.jpg",
+        "name": "Samsung Galaxy F34"
+      },
+      {
+        "link": "samsung_galaxy_z_fold5-12418",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-fold5-5g.jpg",
+        "name": "Samsung Galaxy Z Fold5"
+      },
+      {
+        "link": "samsung_galaxy_z_flip5-12252",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-z-flip5-5g.jpg",
+        "name": "Samsung Galaxy Z Flip5"
+      },
+      {
+        "link": "samsung_galaxy_tab_s9_ultra-12217",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-ultra-5g.jpg",
+        "name": "Samsung Galaxy Tab S9 Ultra"
+      },
+      {
+        "link": "samsung_galaxy_tab_s9+-12440",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-plus-5g.jpg",
+        "name": "Samsung Galaxy Tab S9 Plus"
+      },
+      {
+        "link": "samsung_galaxy_tab_s9-12439",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-5g.jpg",
+        "name": "Samsung Galaxy Tab S9"
+      },
+      {
+        "link": "samsung_galaxy_watch6_classic-12438",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch6-classic.jpg",
+        "name": "Samsung Galaxy Watch6 Classic"
+      },
+      {
+        "link": "samsung_galaxy_watch6-12437",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-watch6.jpg",
+        "name": "Samsung Galaxy Watch6"
+      },
+      {
+        "link": "samsung_galaxy_m34_5g-11290",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m34-5g.jpg",
+        "name": "Samsung Galaxy M34 5G"
+      },
+      {
+        "link": "samsung_galaxy_f54-12239",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f54-5g.jpg",
+        "name": "Samsung Galaxy F54"
+      },
+      {
+        "link": "samsung_galaxy_a24_4g-12176",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a24-4g-2.jpg",
+        "name": "Samsung Galaxy A24 4G"
+      },
+      {
+        "link": "samsung_galaxy_f14-12175",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-f14.jpg",
+        "name": "Samsung Galaxy F14"
+      },
+      {
+        "link": "samsung_galaxy_m54-12189",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m54-5g.jpg",
+        "name": "Samsung Galaxy M54"
+      },
+      {
+        "link": "samsung_galaxy_a54-12070",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a54.jpg",
+        "name": "Samsung Galaxy A54"
+      },
+      {
+        "link": "samsung_galaxy_a34-12074",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a34.jpg",
+        "name": "Samsung Galaxy A34"
+      }
+    ],
+    "pages": 2,
+    "totalCount": 100
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:55:05.073Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:55:05.260Z"
+}

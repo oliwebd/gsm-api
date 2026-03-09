@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Realme Neo7 Turbo",
+    "slug": "realme-neo7-turbo",
+    "brand": "Realme",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-neo7-turbo.jpg",
+    "source": "realme_neo7_turbo_5g-13916.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Realme Neo7 Turbo",
+        "released-hl": "Released 2025, May 29",
+        "body-hl": "205g, 8.6mm thickness",
+        "os-hl": "Android 15, Realme UI 6.0",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1280x2800 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Dimensity 9400e",
+        "batsize-hl": "7200",
+        "battype-hl": "100W",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 2100",
+        "net4g": "1, 3, 4, 5, 8, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+        "net5g": "1, 3, 5, 8, 20, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, May 29",
+        "status": "Available. Released 2025, May 29",
+        "dimensions": "162.4 x 76.1 x 8.6 mm (6.39 x 3.00 x 0.34 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, HDR, 1800 nits (HBM), 6500 nits (peak)",
+        "displaysize": "6.8 inches, 112.8 cm2 (~91.3% screen-to-body ratio)",
+        "displayresolution": "1280 x 2800 pixels, 19.5:9 ratio (~453 ppi density)",
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 9400e (4 nm)",
+        "cpu": "Octa-core (1x3.4 GHz Cortex-X4 & 3x2.85 GHz Cortex-X4 & 4x2.0 GHz Cortex-A720)",
+        "gpu": "Immortalis-G720 MC12",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, PDAF, OIS\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "cam1features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS, OIS",
+        "cam2modules": "16 MP, f/2.4, 23mm (wide), 1/3.09\"",
+        "cam2features": "Panorama",
+        "cam2video": "1080p@30/60fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes, 360˚",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 7200 mAh",
+        "colors": "Black, Silver",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 2100",
+        "4g_bands": "1, 3, 4, 5, 8, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+        "5g_bands": "1, 3, 5, 8, 20, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, May 29",
+        "status": "Available. Released 2025, May 29"
+      },
+      "body": {
+        "dimensions": "162.4 x 76.1 x 8.6 mm (6.39 x 3.00 x 0.34 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, HDR, 1800 nits (HBM), 6500 nits (peak)",
+        "size": "6.8 inches, 112.8 cm2 (~91.3% screen-to-body ratio)",
+        "resolution": "1280 x 2800 pixels, 19.5:9 ratio (~453 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, Realme UI 6.0",
+        "chipset": "Mediatek Dimensity 9400e (4 nm)",
+        "cpu": "Octa-core (1x3.4 GHz Cortex-X4 & 3x2.85 GHz Cortex-X4 & 4x2.0 GHz Cortex-A720)",
+        "gpu": "Immortalis-G720 MC12"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, PDAF, OIS\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+        "features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.4, 23mm (wide), 1/3.09\"",
+        "features": "Panorama",
+        "video": "1080p@30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5), GLONASS",
+        "nfc": "Yes, 360˚",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 7200 mAh",
+        "charging": "100W wired, PD, PPS, UFCS, 50% in 18 min, 100% in 47 min"
+      },
+      "misc": {
+        "colors": "Black, Silver",
+        "price": "About 250 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:40.629Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:40.893Z"
+}

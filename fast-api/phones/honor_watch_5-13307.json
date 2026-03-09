@@ -1,0 +1,115 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Honor Watch 5",
+    "slug": "honor-watch-5",
+    "brand": "Honor",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-watch-5.jpg",
+    "source": "honor_watch_5-13307.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Honor Watch 5",
+        "released-hl": "Released 2024, September",
+        "body-hl": "35g, 11mm thickness",
+        "os-hl": "MagicOS 8",
+        "storage-hl": "4GB storage, no card slot",
+        "displaysize-hl": "1.85\"",
+        "displayres-hl": "390x450 pixels",
+        "batsize-hl": "480",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, September 05",
+        "status": "Available. Released 2024, September",
+        "dimensions": "45.6 x 39.4 x 11 mm (1.80 x 1.55 x 0.43 in)",
+        "weight": "35 g (1.23 oz)",
+        "build": "Glass front, plastic back, aluminum frame",
+        "sim": "eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 50m/5ATM)\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED, 1000 nits (peak)",
+        "displaysize": "1.85 inches",
+        "displayresolution": "390 x 450 pixels (~322 ppi density)",
+        "os": "MagicOS 8",
+        "memoryslot": "No",
+        "internalmemory": "4GB",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "batdescription1": "Si/C Li-Ion 480 mAh",
+        "colors": "Black, Gold, Green",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September 05",
+        "status": "Available. Released 2024, September"
+      },
+      "body": {
+        "dimensions": "45.6 x 39.4 x 11 mm (1.80 x 1.55 x 0.43 in)",
+        "weight": "35 g (1.23 oz)",
+        "build": "Glass front, plastic back, aluminum frame",
+        "sim": "eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 50m/5ATM)\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED, 1000 nits (peak)",
+        "size": "1.85 inches",
+        "resolution": "390 x 450 pixels (~322 ppi density)"
+      },
+      "platform": {
+        "os": "MagicOS 8"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 480 mAh"
+      },
+      "misc": {
+        "colors": "Black, Gold, Green",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:36.446Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:36.541Z"
+}

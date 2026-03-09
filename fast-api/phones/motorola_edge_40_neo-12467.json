@@ -1,0 +1,173 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Motorola Edge 40 Neo",
+    "slug": "motorola-edge-40-neo",
+    "brand": "Motorola",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-40-neo.jpg",
+    "source": "motorola_edge_40_neo-12467.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Motorola Edge 40 Neo",
+        "released-hl": "Released 2023, September 14",
+        "body-hl": "170g or 172g, 7.9mm thickness",
+        "os-hl": "Android 13, up to 2 major Android upgrades",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.55\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 7030",
+        "batsize-hl": "5000",
+        "battype-hl": "68W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 38, 39, 40, 41, 42, 43, 48, 66",
+        "net5g": "1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, September 14",
+        "status": "Available. Released 2023, September 14",
+        "dimensions": "159.6 x 72 x 7.9 mm (6.28 x 2.83 x 0.31 in)",
+        "weight": "170 g or 172 g (6.00 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, plastic back",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "P-OLED, 1B colors, 144Hz, HDR10+, 1300 nits (peak)",
+        "displaysize": "6.55 inches, 103.6 cm2 (~90.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 13, up to 2 major Android upgrades",
+        "chipset": "MediaTek Dimensity 7030 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC3",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "memoryother": "uMCP",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/1.55\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120/240fps, gyro-EIS",
+        "cam2modules": "32 MP, f/2.4, (wide), 1/3.0\", 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "featuresother": "Smart Connect (Ready For) support",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Black, Soothing Sea, Caneel Bay, Peach Fuzz",
+        "models": "XT2307-1",
+        "price": "€ 214.99 / $ 289.00 / ₹ 19,990",
+        "tbench": "AnTuTu: 511077 (v9), 524597 (v10)\nGeekBench: 2563 (v5), 2563 (v6)\nGFXBench: 23fps (ES 3.1 onscreen)",
+        "batlife2": "Active use score 10:28h",
+        "batlife": "Endurance rating 80h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 38, 39, 40, 41, 42, 43, 48, 66",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, September 14",
+        "status": "Available. Released 2023, September 14"
+      },
+      "body": {
+        "dimensions": "159.6 x 72 x 7.9 mm (6.28 x 2.83 x 0.31 in)",
+        "weight": "170 g or 172 g (6.00 oz)",
+        "build": "Glass front (Gorilla Glass 3), plastic frame, plastic back",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "P-OLED, 1B colors, 144Hz, HDR10+, 1300 nits (peak)",
+        "size": "6.55 inches, 103.6 cm2 (~90.1% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 13, up to 2 major Android upgrades",
+        "chipset": "MediaTek Dimensity 7030 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC3"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "uMCP"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), 1/1.55\", 1.0µm, multi-directional PDAF, OIS\n13 MP, f/2.2, 120˚ (ultrawide), 1/3.0\", 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120/240fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide), 1/3.0\", 0.7µm",
+        "features": "HDR",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "extra": "Smart Connect (Ready For) support"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "68W wired, 50% in 15 min"
+      },
+      "misc": {
+        "colors": "Black, Soothing Sea, Caneel Bay, Peach Fuzz",
+        "models": "XT2307-1",
+        "price": "€ 214.99 / $ 289.00 / ₹ 19,990"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 511077 (v9), 524597 (v10)\nGeekBench: 2563 (v5), 2563 (v6)\nGFXBench: 23fps (ES 3.1 onscreen)",
+        "display": "1073 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-23.8 LUFS (Very good)",
+        "battery": "Active use score 10:28h",
+        "battery_(old)": "Endurance rating 80h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-09T21:56:12.887Z",
+  "_static": true,
+  "_generated_at": "2026-03-09T21:56:13.017Z"
+}
