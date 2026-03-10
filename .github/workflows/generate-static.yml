@@ -44,8 +44,9 @@ jobs:
         id: check
         env:
           FORCE: ${{ github.event.inputs.force || 'false' }}
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
         run: |
-          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/fast/api/latest.json" || echo "FETCH_FAILED")
+          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=${ADMIN_KEY}" || echo "FETCH_FAILED")
 
           if [ "$LIVE" = "FETCH_FAILED" ]; then
             echo "⚠️  Could not fetch live latest.json — proceeding anyway"
