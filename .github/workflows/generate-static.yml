@@ -1,5 +1,6 @@
 # .github/workflows/generate-static.yml
-# Checks /api/latest first — if unchanged, skips everything and exits early.
+# Compares live /api/latest against .cache/latest.json (committed to repo).
+# Match → skip everything. Differ (or file missing) → full run + save new cache.
 
 name: Generate Static Snapshots
 
@@ -37,38 +38,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # ── Early-exit check ────────────────────────────────────────────────────
-      # Fetch the live /api/latest and compare it to the copy committed in the
-      # repo (public/fast/api/latest.json).  If they match, stop immediately.
+      # ── Compare live /api/latest vs last saved .cache/latest.json ────────────
       - name: Check if latest.json changed
         id: check
         env:
           FORCE: ${{ github.event.inputs.force || 'false' }}
-          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
         run: |
-          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=${ADMIN_KEY}" || echo "FETCH_FAILED")
+          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest" || echo "FETCH_FAILED")
 
           if [ "$LIVE" = "FETCH_FAILED" ]; then
-            echo "⚠️  Could not fetch live latest.json — proceeding anyway"
+            echo "⚠️  Could not fetch live /api/latest — proceeding anyway"
             echo "changed=true" >> "$GITHUB_OUTPUT"
           elif [ "$FORCE" = "true" ]; then
             echo "🔁 Force flag set — skipping diff check"
             echo "changed=true" >> "$GITHUB_OUTPUT"
-          elif [ ! -f "public/fast/api/latest.json" ]; then
-            echo "📄 No local latest.json found — first run"
+          elif [ ! -f ".cache/latest.json" ]; then
+            echo "📄 No cached latest.json — first run"
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
-            LOCAL=$(cat public/fast/api/latest.json)
-            if [ "$LIVE" = "$LOCAL" ]; then
-              echo "✅ latest.json is unchanged — nothing to do"
+            SAVED=$(cat .cache/latest.json)
+            if [ "$LIVE" = "$SAVED" ]; then
+              echo "✅ /api/latest unchanged — nothing to do"
               echo "changed=false" >> "$GITHUB_OUTPUT"
             else
-              echo "🆕 latest.json has changed — regenerating"
+              echo "🆕 /api/latest changed — regenerating"
               echo "changed=true" >> "$GITHUB_OUTPUT"
             fi
           fi
 
-      # ── All steps below are skipped when nothing changed ───────────────────
+      # ── All steps below are skipped when nothing changed ─────────────────────
 
       - name: Install pnpm
         if: steps.check.outputs.changed == 'true'
@@ -114,8 +112,20 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         if: steps.check.outputs.changed == 'true'
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v3.14
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
+
+      # ── Save live /api/latest back to repo so next run can compare ───────────
+      - name: Save latest.json cache & commit
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          mkdir -p .cache
+          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest" > .cache/latest.json
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .cache/latest.json
+          git diff --cached --quiet || git commit -m "chore: update .cache/latest.json [skip ci]"
+          git push
