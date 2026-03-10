@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Cool 30i",
+    "slug": "coolpad-cool-30i",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-cool-30i.jpg",
+    "source": "coolpad_cool_30i-12766.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Cool 30i",
+        "released-hl": "Released 2023, December",
+        "body-hl": "197.6g, 8.3mm thickness",
+        "os-hl": "Android 13, CoolOS",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.56\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Helio G37",
+        "batsize-hl": "4500",
+        "battype-hl": "10W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 34, 38, 40, 41 - International",
+        "speed": "HSPA, LTE",
+        "year": "2023, December",
+        "status": "Available. Released 2023, December",
+        "dimensions": "166.2 x 76.7 x 8.3 mm (6.54 x 3.02 x 0.33 in)",
+        "weight": "197.6 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.56 inches, 103.9 cm2 (~81.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13, CoolOS",
+        "chipset": "Mediatek MT6765 Helio G37 (12 nm)",
+        "cpu": "Octa-core (4x2.3 GHz Cortex-A53 & 4x1.7 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "256GB 6GB RAM",
+        "cam1modules": "50 MP, f/1.6 (wide), PDAF\nDepth camera",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "4500 mAh",
+        "colors": "Cream White, Desert Gold, Lavender Purple, Sky Blue"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "2, 3, 4, 5, 7, 8, 12, 13, 17, 25, 26, 28, 66 - USA",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 34, 38, 40, 41 - International",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, December",
+        "status": "Available. Released 2023, December"
+      },
+      "body": {
+        "dimensions": "166.2 x 76.7 x 8.3 mm (6.54 x 3.02 x 0.33 in)",
+        "weight": "197.6 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.56 inches, 103.9 cm2 (~81.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, CoolOS",
+        "chipset": "Mediatek MT6765 Helio G37 (12 nm)",
+        "cpu": "Octa-core (4x2.3 GHz Cortex-A53 & 4x1.7 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "256GB 6GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.6 (wide), PDAF\nDepth camera",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "4500 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Cream White, Desert Gold, Lavender Purple, Sky Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:00.041Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:00.083Z"
+}

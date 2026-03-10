@@ -1,8 +1,168 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG G7 ThinQ",
+    "slug": "lg-g7-thinq",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-g7-thinq-.jpg",
+    "source": "lg_g7_thinq-9115.php",
+    "price": {
+      "unofficial_price": 40800,
+      "official_price": 53040
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG G7 ThinQ",
+        "released-hl": "Released 2018, June 01",
+        "body-hl": "162g, 7.9mm thickness",
+        "os-hl": "Android 8.0, up to Android 10",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.1\"",
+        "displayres-hl": "1440x3120 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Snapdragon 845",
+        "batsize-hl": "3000",
+        "battype-hl": "18W5W",
+        "comment": "Also known as LG G7+ with 128 GB storage\nVersions: G710EM (Global); G710PM (Sprint), G710VMP (Verizon); G710ULM (USA unlocked); G710EMW (CH, AU, NZL, HKG); G710EAW 128/6 (HKG, SGP, AU, EU); G710AWM (Canada); G710N (South Korea)",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "net4g": "1, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32, 38, 40, 42, 46 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat16 1024/150 Mbps or Cat15 800/150 Mbps (region dependant)",
+        "year": "2018, May 02. Released 2018, June 01",
+        "status": "Discontinued",
+        "dimensions": "153.2 x 71.9 x 7.9 mm (6.03 x 2.83 x 0.31 in)",
+        "weight": "162 g (5.71 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, HDR10",
+        "displaysize": "6.1 inches, 91.0 cm2 (~82.6% screen-to-body ratio)",
+        "displayresolution": "1440 x 3120 pixels, 19.5:9 ratio (~564 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 8.0 (Oreo), upgradable to Android 10",
+        "chipset": "Qualcomm SDM845 Snapdragon 845 (10 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)",
+        "gpu": "Adreno 630",
+        "memoryslot": "microSDXC (dedicated slot) - single-SIM modelmicroSDXC (uses shared SIM slot) - dual-SIM model",
+        "internalmemory": "64GB 4GB RAM, 128GB 6GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "16 MP, f/1.6, 30mm (standard), 1/3.1\", 1.0µm, PDAF, OIS\n16 MP, f/1.9, 16mm (ultrawide), 1/3.1\", no AF",
+        "cam1features": "Laser AF, LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60fps, 720p@240fps, HDR, 24-bit/192kHz stereo sound rec.",
+        "cam2modules": "8 MP, f/1.9, 26mm (wide)",
+        "cam2video": "1080p@60fps",
+        "optionalother": "32-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 3000 mAh, non-removable",
+        "colors": "New Platinum Gray, New Aurora Black, New Moroccan Blue, Raspberry Rose",
+        "models": "LM-G710, LM-G710N, LM-G710VM, G710, SM-G710, LM-G710V",
+        "sar-eu": "0.24 W/kg (head)     1.47 W/kg (body)",
+        "price": "About 370 EUR",
+        "tbench": "AnTuTu: 259393 (v7), 297116 (v8)\nGeekBench: 8865 (v4.4), 2047 (v5.1)\nGFXBench: 18fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 77h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 3, 5, 7, 8, 28, 38, 39, 40, 41 - G710EMW, G710EAW1,2,3,4,5,7,8,12,13,17,20,25,29,30,38,41,46,66 - G710AWM",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "4g_bands": "1, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32, 38, 40, 42, 46 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat16 1024/150 Mbps or Cat15 800/150 Mbps (region dependant)"
+      },
+      "launch": {
+        "announced": "2018, May 02. Released 2018, June 01",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153.2 x 71.9 x 7.9 mm (6.03 x 2.83 x 0.31 in)",
+        "weight": "162 g (5.71 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, HDR10",
+        "size": "6.1 inches, 91.0 cm2 (~82.6% screen-to-body ratio)",
+        "resolution": "1440 x 3120 pixels, 19.5:9 ratio (~564 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), upgradable to Android 10",
+        "chipset": "Qualcomm SDM845 Snapdragon 845 (10 nm)",
+        "cpu": "Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)",
+        "gpu": "Adreno 630"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot) - single-SIM modelmicroSDXC (uses shared SIM slot) - dual-SIM model",
+        "internal": "64GB 4GB RAM, 128GB 6GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/1.6, 30mm (standard), 1/3.1\", 1.0µm, PDAF, OIS\n16 MP, f/1.9, 16mm (ultrawide), 1/3.1\", no AF",
+        "features": "Laser AF, LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60fps, 720p@240fps, HDR, 24-bit/192kHz stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/1.9, 26mm (wide)",
+        "video": "1080p@60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh, non-removable",
+        "charging": "18W wired, QC3\nWireless (USA)"
+      },
+      "misc": {
+        "colors": "New Platinum Gray, New Aurora Black, New Moroccan Blue, Raspberry Rose",
+        "models": "LM-G710, LM-G710N, LM-G710VM, G710, SM-G710, LM-G710V",
+        "sar_eu": "0.24 W/kg (head)     1.47 W/kg (body)",
+        "price": "About 370 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 259393 (v7), 297116 (v8)\nGeekBench: 8865 (v4.4), 2047 (v5.1)\nGFXBench: 18fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 2044:1 (nominal), 3.978 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-24.5 LUFS (Very good)",
+        "audio_quality": "Noise -94.0dB / Crosstalk -93.0dB",
+        "battery_(old)": "Endurance rating 77h"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:08.989Z",
+  "timestamp": "2026-03-10T03:58:48.854Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:09.087Z"
+  "_generated_at": "2026-03-10T03:58:48.888Z"
 }

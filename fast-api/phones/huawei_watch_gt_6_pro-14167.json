@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch GT 6 Pro",
+    "slug": "huawei-watch-gt-6-pro",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt6-pro.jpg",
+    "source": "huawei_watch_gt_6_pro-14167.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch GT 6 Pro",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "54.7g, 11.3mm thickness",
+        "os-hl": "HarmonyOS 6.0",
+        "storage-hl": "64GB storage, no card slot",
+        "displaysize-hl": "1.47\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "867",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, September 19",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "45.6 x 45.6 x 11.3 mm (1.80 x 1.80 x 0.44 in)",
+        "weight": "54.7 g (1.94 oz)",
+        "build": "Glass front, titanium alloy frame, ceramic back",
+        "sim": "No",
+        "bodyother": "40m swimproof/diving (EN13319)\nIP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)\nECG certified",
+        "displaytype": "AMOLED, 3000 nits (peak)",
+        "displaysize": "1.47 inches",
+        "displayresolution": "466 x 466 pixels (~317 ppi density)",
+        "os": "HarmonyOS 6.0",
+        "memoryslot": "No",
+        "internalmemory": "64GB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "6.0, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "batdescription1": "Li-Ion 867 mAh",
+        "colors": "Silver, Brown, Black",
+        "models": "ATM-B29, Atum-B29F, ATM-B29F",
+        "price": "€ 69.99 / $ 266.15"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, September 19",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "45.6 x 45.6 x 11.3 mm (1.80 x 1.80 x 0.44 in)",
+        "weight": "54.7 g (1.94 oz)",
+        "build": "Glass front, titanium alloy frame, ceramic back",
+        "sim": "No",
+        "extra": "40m swimproof/diving (EN13319)\nIP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)\nECG certified"
+      },
+      "display": {
+        "type": "AMOLED, 3000 nits (peak)",
+        "size": "1.47 inches",
+        "resolution": "466 x 466 pixels (~317 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 6.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "6.0, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 867 mAh",
+        "charging": "10W wireless"
+      },
+      "misc": {
+        "colors": "Silver, Brown, Black",
+        "models": "ATM-B29, Atum-B29F, ATM-B29F",
+        "price": "€ 69.99 / $ 266.15"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.575Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.607Z"
+}

@@ -1,8 +1,142 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Tab V7",
+    "slug": "lenovo-tab-v7",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-v7.jpg",
+    "source": "lenovo_tab_v7-9609.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab V7",
+        "released-hl": "Released 2019, April",
+        "body-hl": "195g, 7.9mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.95\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon 450",
+        "batsize-hl": "5180",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1800 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 38, 40",
+        "speed": "HSPA, LTE",
+        "year": "2019, February. Released 2019, April",
+        "status": "Discontinued",
+        "dimensions": "177.9 x 86.5 x 7.9 mm (7.00 x 3.41 x 0.31 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.95 inches, 122.5 cm2 (~79.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~350 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM450 Snapdragon 450 (14 nm)",
+        "cpu": "Octa-core 1.8 GHz Cortex-A53",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 3GB RAM, 64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 5180 mAh, non-removable",
+        "colors": "Black",
+        "models": "PB-6505M, PB-6505MC",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1800 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 38, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2019, February. Released 2019, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "177.9 x 86.5 x 7.9 mm (7.00 x 3.41 x 0.31 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.95 inches, 122.5 cm2 (~79.6% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~350 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM450 Snapdragon 450 (14 nm)",
+        "cpu": "Octa-core 1.8 GHz Cortex-A53",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 3GB RAM, 64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5180 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "PB-6505M, PB-6505MC",
+        "price": "About 250 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:19.963Z",
+  "timestamp": "2026-03-10T03:58:53.231Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:20.048Z"
+  "_generated_at": "2026-03-10T03:58:53.264Z"
 }

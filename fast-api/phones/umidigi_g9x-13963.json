@@ -1,8 +1,144 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Umidigi G9x",
+    "slug": "umidigi-g9x",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g9x.jpg",
+    "source": "umidigi_g9x-13963.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi G9x",
+        "released-hl": "Released 2025, June",
+        "body-hl": "190g, 8.1mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, June",
+        "status": "Available. Released 2025, June",
+        "dimensions": "168.3 x 78 x 8.1 mm (6.63 x 3.07 x 0.32 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.75 inches, 110.0 cm2 (~83.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 14 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "cam1modules": "13 MP, (wide)\n0.3 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Sand Black, Sand Silver, Sand Green",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, June",
+        "status": "Available. Released 2025, June"
+      },
+      "body": {
+        "dimensions": "168.3 x 78 x 8.1 mm (6.63 x 3.07 x 0.32 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.75 inches, 110.0 cm2 (~83.8% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "13 MP, (wide)\n0.3 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Sand Black, Sand Silver, Sand Green",
+        "price": "About 100 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:43.300Z",
+  "timestamp": "2026-03-10T03:58:56.551Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:43.711Z"
+  "_generated_at": "2026-03-10T03:58:56.599Z"
 }

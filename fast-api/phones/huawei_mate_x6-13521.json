@@ -1,0 +1,176 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Mate X6",
+    "slug": "huawei-mate-x6",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x6-.jpg",
+    "source": "huawei_mate_x6-13521.php",
+    "price": {
+      "unofficial_price": 220100,
+      "official_price": 286130
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Mate X6",
+        "released-hl": "Released 2024, November 26",
+        "body-hl": "239g, 4.6mm thickness",
+        "os-hl": "EMUI 15, HarmonyOS 4.3",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "7.93\"",
+        "displayres-hl": "2240x2440 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Kirin 9020",
+        "batsize-hl": "5110",
+        "battype-hl": "66W50W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 66",
+        "net5g": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)",
+        "year": "2024, November 26",
+        "status": "Available. Released 2024, November 26",
+        "dimensions": "Unfolded: 156.6 x 144.1 x 4.6 mmFolded: 156.6 x 73.8 x 9.9 mm",
+        "weight": "239 g (8.43 oz)",
+        "build": "Glass front, nylon fiber or silicone polymer back (eco leather), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IPX8 dust/water resistant (up to 2m for 30 min)\nAerospace-grade aluminum",
+        "displaytype": "Foldable LTPO OLED, 1B colors, 120Hz, HDR Vivid, 1800 nits (peak)",
+        "displaysize": "7.93 inches, 202.1 cm2 (~91.5% screen-to-body ratio)",
+        "displayresolution": "2240 x 2440 pixels (~418 ppi density)",
+        "displayother": "Cover display:\nLTPO OLED, 120Hz, HDR, 2500 nits (peak), 6.45 inches, 1080 x 2440 pixels, Kunlun Glass 2",
+        "os": "EMUI 15 (International), HarmonyOS 4.3 (China)",
+        "chipset": "Kirin 9020 (7 nm)",
+        "cpu": "Octa-core (1x2.5 GHz & 3x2.15 GHz & 4x1.53GHz)",
+        "gpu": "Maleoon 920",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.x",
+        "cam1modules": "50 MP, f/1.4-f/4.0, 24mm (wide), PDAF, OIS\n48 MP, f/3.0, 90mm (periscope telephoto), PDAF, OIS, 4x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p, HDR, gyro-EIS, OIS, HDR Vivid",
+        "cam2modules": "8 MP, f/2.2, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "BDS Satellite and Messaging - China only",
+        "batdescription1": "Si/C Li-Ion 5110 or 5200 mAh",
+        "colors": "Black, White, Gray, Blue, Red",
+        "models": "ICL-AL10, ICL-LX9",
+        "price": "About 2000 EUR",
+        "tbench": "AnTuTu: 1298127 (v10); 1360975 (v11)\nGeekBench: 3821 (v6)\n3DMark: 1840 (Wild Life Extreme)",
+        "batlife2": "Active use score 10:52h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 66",
+        "5g_bands": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)"
+      },
+      "launch": {
+        "announced": "2024, November 26",
+        "status": "Available. Released 2024, November 26"
+      },
+      "body": {
+        "dimensions": "Unfolded: 156.6 x 144.1 x 4.6 mmFolded: 156.6 x 73.8 x 9.9 mm",
+        "weight": "239 g (8.43 oz)",
+        "build": "Glass front, nylon fiber or silicone polymer back (eco leather), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IPX8 dust/water resistant (up to 2m for 30 min)\nAerospace-grade aluminum"
+      },
+      "display": {
+        "type": "Foldable LTPO OLED, 1B colors, 120Hz, HDR Vivid, 1800 nits (peak)",
+        "size": "7.93 inches, 202.1 cm2 (~91.5% screen-to-body ratio)",
+        "resolution": "2240 x 2440 pixels (~418 ppi density)",
+        "extra": "Cover display:\nLTPO OLED, 120Hz, HDR, 2500 nits (peak), 6.45 inches, 1080 x 2440 pixels, Kunlun Glass 2"
+      },
+      "platform": {
+        "os": "EMUI 15 (International), HarmonyOS 4.3 (China)",
+        "chipset": "Kirin 9020 (7 nm)",
+        "cpu": "Octa-core (1x2.5 GHz & 3x2.15 GHz & 4x1.53GHz)",
+        "gpu": "Maleoon 920"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.x"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.4-f/4.0, 24mm (wide), PDAF, OIS\n48 MP, f/3.0, 90mm (periscope telephoto), PDAF, OIS, 4x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p, HDR, gyro-EIS, OIS, HDR Vivid"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "features": "HDR, panorama",
+        "video": "4K, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "BDS Satellite and Messaging - China only"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 5110 or 5200 mAh",
+        "charging": "66W wired\n50W wireless\n7.5W reverse wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Gray, Blue, Red",
+        "models": "ICL-AL10, ICL-LX9",
+        "price": "About 2000 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1298127 (v10); 1360975 (v11)\nGeekBench: 3821 (v6)\n3DMark: 1840 (Wild Life Extreme)",
+        "display": "1173 nits max brightness (measured)",
+        "loudspeaker": "-27.3 LUFS (Good)",
+        "battery": "Active use score 10:52h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.638Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.698Z"
+}

@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Note 3 Plus",
+    "slug": "coolpad-note-3-plus",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-note-3-plus.jpg",
+    "source": "coolpad_note_3_plus-8270.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Note 3 Plus",
+        "released-hl": "Released 2016, July",
+        "body-hl": "168g, 9mm thickness",
+        "os-hl": "Android 5.1, Cool UI 6",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6753",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, May. Released 2016, July",
+        "status": "Discontinued",
+        "dimensions": "152 x 77 x 9 mm (5.98 x 3.03 x 0.35 in)",
+        "weight": "168 g (5.93 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 5.1 (Lollipop), Cool UI 6",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 3GB RAM",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "batstandby1": "Up to 400 h (3G)",
+        "battalktime1": "Up to 15 h (3G)",
+        "colors": "Champagne Gold, White",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, May. Released 2016, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152 x 77 x 9 mm (5.98 x 3.03 x 0.35 in)",
+        "weight": "168 g (5.93 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop), Cool UI 6",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable",
+        "stand-by": "Up to 400 h (3G)",
+        "talk_time": "Up to 15 h (3G)"
+      },
+      "misc": {
+        "colors": "Champagne Gold, White",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:59.472Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:59.588Z"
+}

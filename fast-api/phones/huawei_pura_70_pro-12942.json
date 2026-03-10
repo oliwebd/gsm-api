@@ -1,0 +1,164 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Pura 70 Pro",
+    "slug": "huawei-pura-70-pro",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-pro.jpg",
+    "source": "huawei_pura_70_pro-12942.php",
+    "price": {
+      "unofficial_price": 158500,
+      "official_price": 206050
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Pura 70 Pro",
+        "released-hl": "Released 2024, April 29",
+        "body-hl": "220g, 8.4mm thickness",
+        "os-hl": "EMUI 14.2, HarmonyOS 4.2",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1260x2844 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Kirin 9010",
+        "batsize-hl": "5050",
+        "battype-hl": "100W80W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 66",
+        "net5g": "SA/NSA - China only",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, April 18",
+        "status": "Available. Released 2024, April 29",
+        "dimensions": "162.6 x 75.1 x 8.4 mm (6.40 x 2.96 x 0.33 in)",
+        "weight": "220 g (7.76 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 2m for 30 min)",
+        "displaytype": "LTPO OLED, 1B colors, HDR, 120Hz, 1440Hz PWM, 2500 nits (peak)",
+        "displaysize": "6.8 inches, 109.0 cm2 (~89.3% screen-to-body ratio)",
+        "displayresolution": "1260 x 2844 pixels (~460 ppi density)",
+        "displayprotection": "Kunlun Glass 2",
+        "os": "EMUI 14.2 (International), HarmonyOS 4.2 (China)",
+        "chipset": "Kirin 9010 (7 nm)",
+        "cpu": "Octa-core (1x2.3 GHz Taishan Big & 3x2.18 GHz Taishan Mid & 4x1.55 GHz  Cortex-A510)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 12GB RAM",
+        "cam1modules": "50 MP, f/1.4-4.0, 25mm (wide), 1/1.3\", PDAF, OIS\n48 MP, f/2.1, 93mm (telephoto), PDAF (5cm - ∞), OIS, 3.5x optical zoom\n12.5 MP, f/2.2, 13mm (ultrawide)",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p, HDR, gyro-EIS, OIS",
+        "cam2modules": "13 MP, f/2.4, (ultrawide), AF",
+        "cam2features": "HDR, panorama",
+        "cam2video": "Yes, HDR",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2",
+        "sensors": "Fingerprint (under display, optical), accelerometer, proximity, gyro, compass",
+        "featuresother": "BDS Satellite Messaging - China only",
+        "batdescription1": "Li-Po 5050 mAh",
+        "colors": "Black, White, Purple",
+        "models": "HBN-LX9, HBN-AL00",
+        "price": "About 1440 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 66",
+        "5g_bands": "SA/NSA - China only",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, April 18",
+        "status": "Available. Released 2024, April 29"
+      },
+      "body": {
+        "dimensions": "162.6 x 75.1 x 8.4 mm (6.40 x 2.96 x 0.33 in)",
+        "weight": "220 g (7.76 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "· Nano-SIM + eSIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 2m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO OLED, 1B colors, HDR, 120Hz, 1440Hz PWM, 2500 nits (peak)",
+        "size": "6.8 inches, 109.0 cm2 (~89.3% screen-to-body ratio)",
+        "resolution": "1260 x 2844 pixels (~460 ppi density)",
+        "protection": "Kunlun Glass 2"
+      },
+      "platform": {
+        "os": "EMUI 14.2 (International), HarmonyOS 4.2 (China)",
+        "chipset": "Kirin 9010 (7 nm)",
+        "cpu": "Octa-core (1x2.3 GHz Taishan Big & 3x2.18 GHz Taishan Mid & 4x1.55 GHz  Cortex-A510)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 12GB RAM"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.4-4.0, 25mm (wide), 1/1.3\", PDAF, OIS\n48 MP, f/2.1, 93mm (telephoto), PDAF (5cm - ∞), OIS, 3.5x optical zoom\n12.5 MP, f/2.2, 13mm (ultrawide)",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p, HDR, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "13 MP, f/2.4, (ultrawide), AF",
+        "features": "HDR, panorama",
+        "video": "Yes, HDR"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, proximity, gyro, compass",
+        "extra": "BDS Satellite Messaging - China only"
+      },
+      "battery": {
+        "type": "Li-Po 5050 mAh",
+        "charging": "100W wired\n80W wireless\n20W reverse wireless\n18W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Purple",
+        "models": "HBN-LX9, HBN-AL00",
+        "price": "About 1440 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.725Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.761Z"
+}

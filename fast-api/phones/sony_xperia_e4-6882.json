@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia E4",
+    "slug": "sony-xperia-e4",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-e4.jpg",
+    "source": "sony_xperia_e4-6882.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia E4",
+        "released-hl": "Released 2015, March",
+        "body-hl": "144g, 10.5mm thickness",
+        "os-hl": "Android 4.4.4",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "540x960 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6582",
+        "batsize-hl": "2300",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100 - E2104",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, February. Released 2015, March",
+        "status": "Discontinued",
+        "dimensions": "137 x 74.6 x 10.5 mm (5.39 x 2.94 x 0.41 in)",
+        "weight": "144 g (5.08 oz)",
+        "sim": "Micro-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~67.4% screen-to-body ratio)",
+        "displayresolution": "540 x 960 pixels, 16:9 ratio (~220 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 4.4.4 (KitKat)",
+        "chipset": "Mediatek MT6582 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "5 MP, f/2.6, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP, f/2.8",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2300 mAh, non-removable",
+        "batstandby1": "Up to 696 h (2G) / Up to 653 h (3G)",
+        "battalktime1": "Up to 12 h (2G) / Up to 12 h 40 min (3G)",
+        "batmusicplayback1": "Up to 48 h",
+        "colors": "Black, White",
+        "models": "E2104, E2105",
+        "sar-us": "1.01 W/kg (head)     0.77 W/kg (body)",
+        "sar-eu": "0.62 W/kg (head)     0.58 W/kg (body)",
+        "price": "About 120 EUR",
+        "tbench": "Basemark OS II 2.0: 388Basemark X: 1705",
+        "batlife": "Endurance rating 88h"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100 - E2104",
+        "extra": "HSDPA 900 / 2100 - E2105",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, February. Released 2015, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "137 x 74.6 x 10.5 mm (5.39 x 2.94 x 0.41 in)",
+        "weight": "144 g (5.08 oz)",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~67.4% screen-to-body ratio)",
+        "resolution": "540 x 960 pixels, 16:9 ratio (~220 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 4.4.4 (KitKat)",
+        "chipset": "Mediatek MT6582 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, f/2.6, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP, f/2.8",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2300 mAh, non-removable",
+        "stand-by": "Up to 696 h (2G) / Up to 653 h (3G)",
+        "talk_time": "Up to 12 h (2G) / Up to 12 h 40 min (3G)",
+        "music_play": "Up to 48 h"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "E2104, E2105",
+        "sar": "1.01 W/kg (head)     0.77 W/kg (body)",
+        "sar_eu": "0.62 W/kg (head)     0.58 W/kg (body)",
+        "price": "About 120 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 388Basemark X: 1705",
+        "display": "Contrast ratio: 967 (nominal), 1.467(sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 61dB / Noise 58dB / Ring 64dB",
+        "battery_(old)": "Endurance rating 88h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:48.673Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:48.717Z"
+}

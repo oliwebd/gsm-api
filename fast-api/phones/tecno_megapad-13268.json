@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Megapad",
+    "slug": "tecno-megapad",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pad-r.jpg",
+    "source": "tecno_megapad-13268.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Megapad",
+        "released-hl": "Released 2024, November",
+        "body-hl": "447g, 7.4mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Helio G80",
+        "batsize-hl": "7000",
+        "battype-hl": "18W",
+        "comment": "Versions: Wi-Fi only; Wi-Fi/LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2024, October",
+        "status": "Available. Released 2024, November",
+        "dimensions": "240.7 x 159.5 x 7.4 mm (9.48 x 6.28 x 0.29 in)",
+        "weight": "447 g (15.77 oz)",
+        "sim": "Nano-SIM (cellular model only)",
+        "displaytype": "IPS LCD, 450 nits",
+        "displaysize": "10.1 inches, 295.8 cm2 (~77.0% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G80 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM, 256GB 4GB RAM",
+        "cam1modules": "13 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "7000 mAh",
+        "colors": "Champagne Gold, Space Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2024, October",
+        "status": "Available. Released 2024, November"
+      },
+      "body": {
+        "dimensions": "240.7 x 159.5 x 7.4 mm (9.48 x 6.28 x 0.29 in)",
+        "weight": "447 g (15.77 oz)",
+        "sim": "Nano-SIM (cellular model only)"
+      },
+      "display": {
+        "type": "IPS LCD, 450 nits",
+        "size": "10.1 inches, 295.8 cm2 (~77.0% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G80 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM, 256GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "7000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Champagne Gold, Space Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.492Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.527Z"
+}

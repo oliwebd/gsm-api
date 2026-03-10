@@ -1,8 +1,152 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Doogee S200 Max",
+    "slug": "doogee-s200-max",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s200-max.jpg",
+    "source": "doogee_s200_max_5g-14076.php",
+    "price": {
+      "unofficial_price": 39700,
+      "official_price": 51610
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee S200 Max",
+        "released-hl": "Released 2025, August",
+        "body-hl": "535g, 25.5mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "512GB storage, microSDXC",
+        "displaysize-hl": "6.72\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "100",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Dimensity 7050",
+        "batsize-hl": "22000",
+        "battype-hl": "66W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "net5g": "1, 3, 7, 8, 28, 38, 41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, August",
+        "status": "Available. Released 2025, August",
+        "dimensions": "179.5 x 82.5 x 25.5 mm (7.07 x 3.25 x 1.00 in)",
+        "weight": "535 g (1.18 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.72 inches, 109.0 cm2 (~73.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "displayother": "Secondary screen on the back:\nAMOLED, 1.3 inches, 240 x 240 pixels",
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7050 (6 nm)",
+        "cpu": "Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G68 MC4",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "512GB 16GB RAM",
+        "cam1modules": "100 MP, f/1.9, (wide), 1/1.8\", PDAF\n20 MP, f/1.8, (night vision), infrared night vision light\n2 MP (macro)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps, gyro-EIS",
+        "cam2modules": "32 MP, f/2.3, (wide), 1/2.8\"",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "22000 mAh",
+        "colors": "Gray, Gold",
+        "price": "About 360 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "5g_bands": "1, 3, 7, 8, 28, 38, 41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, August",
+        "status": "Available. Released 2025, August"
+      },
+      "body": {
+        "dimensions": "179.5 x 82.5 x 25.5 mm (7.07 x 3.25 x 1.00 in)",
+        "weight": "535 g (1.18 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.72 inches, 109.0 cm2 (~73.6% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+        "protection": "Mohs level 6",
+        "extra": "Secondary screen on the back:\nAMOLED, 1.3 inches, 240 x 240 pixels"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7050 (6 nm)",
+        "cpu": "Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G68 MC4"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "512GB 16GB RAM"
+      },
+      "main_camera": {
+        "triple": "100 MP, f/1.9, (wide), 1/1.8\", PDAF\n20 MP, f/1.8, (night vision), infrared night vision light\n2 MP (macro)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.3, (wide), 1/2.8\"",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "22000 mAh",
+        "charging": "66W wired\n18W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Gold",
+        "price": "About 360 EUR"
+      },
+      "eu_label": {
+        "energy": "Class E",
+        "battery": "117:35h endurance, 1300 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:34:46.199Z",
+  "timestamp": "2026-03-10T03:59:02.767Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:34:46.395Z"
+  "_generated_at": "2026-03-10T03:59:02.802Z"
 }

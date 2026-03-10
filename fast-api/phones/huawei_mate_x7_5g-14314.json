@@ -1,0 +1,177 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Mate X7",
+    "slug": "huawei-mate-x7",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x7.jpg",
+    "source": "huawei_mate_x7_5g-14314.php",
+    "price": {
+      "unofficial_price": 175000,
+      "official_price": 227500
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "20GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Mate X7",
+        "released-hl": "Released 2025, November 26",
+        "body-hl": "236g, 4.5mm thickness",
+        "os-hl": "EMUI 15, HarmonyOS 6.0",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "8.0\"",
+        "displayres-hl": "2210x2416 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12-20",
+        "chipset-hl": "Kirin 9030 Pro",
+        "batsize-hl": "5600",
+        "battype-hl": "66W50W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+        "net5g": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)",
+        "year": "2025, November 25",
+        "status": "Available. Released 2025, November 26",
+        "dimensions": "Unfolded: 156.8 x 144.2 x 4.5 mmFolded: 156.8 x 73.8 x 9.5 mm",
+        "weight": "236 g (8.32 oz)",
+        "build": "Glass front, nylon fiber or silicone polymer back (eco leather), aluminum frame",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) - International· Nano-SIM + Nano-SIM - China",
+        "bodyother": "IP58/IP59 dust protected and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nAerospace-grade aluminum",
+        "displaytype": "Foldable LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, 2500 nits (peak)",
+        "displaysize": "8.0 inches, 202.7 cm2 (~89.6% screen-to-body ratio)",
+        "displayresolution": "2210 x 2416 pixels (~412 ppi density)",
+        "displayother": "Cover display:\nLTPO OLED, 120Hz, 1440Hz PWM, HDR, 3000 nits (peak), 6.49 inches, 1080 x 2444 pixels, Kunlun Glass 2, 412 ppi",
+        "os": "EMUI 15 (International), HarmonyOS 6.0 (China)",
+        "chipset": "Kirin 9030 Pro (6 nm)",
+        "cpu": "9-core (1x2.75 GHz & 4x2.27 GHz & 4x1.72 GHz)",
+        "gpu": "Maleoon 935",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM, 1TB 20GB RAM",
+        "memoryother": "UFS 4.x",
+        "cam1modules": "50 MP, f/1.5-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS*\n50 MP, f/2.2, 81mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF\n\n*f/1.4-f/4.0 and 1/1.56\" sensor size for 12GB RAM model (China only)",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p, 1080p@960fps, HDR, gyro-EIS, OIS, HDR Vivid",
+        "cam2modules": "8 MP, f/2.2, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "BDS Satellite and Messaging - China only",
+        "batdescription1": "5600 mAh or 5525 mAh (12GB RAM model only)",
+        "colors": "Black, Brocade White, Nebula Red, Purple, Blue",
+        "models": "DEL-AL10, DEL-LX9",
+        "price": "About 1590 EUR",
+        "batlife2": "Active use score 11:51h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+        "5g_bands": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)"
+      },
+      "launch": {
+        "announced": "2025, November 25",
+        "status": "Available. Released 2025, November 26"
+      },
+      "body": {
+        "dimensions": "Unfolded: 156.8 x 144.2 x 4.5 mmFolded: 156.8 x 73.8 x 9.5 mm",
+        "weight": "236 g (8.32 oz)",
+        "build": "Glass front, nylon fiber or silicone polymer back (eco leather), aluminum frame",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) - International· Nano-SIM + Nano-SIM - China",
+        "extra": "IP58/IP59 dust protected and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nAerospace-grade aluminum"
+      },
+      "display": {
+        "type": "Foldable LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, 2500 nits (peak)",
+        "size": "8.0 inches, 202.7 cm2 (~89.6% screen-to-body ratio)",
+        "resolution": "2210 x 2416 pixels (~412 ppi density)",
+        "extra": "Cover display:\nLTPO OLED, 120Hz, 1440Hz PWM, HDR, 3000 nits (peak), 6.49 inches, 1080 x 2444 pixels, Kunlun Glass 2, 412 ppi"
+      },
+      "platform": {
+        "os": "EMUI 15 (International), HarmonyOS 6.0 (China)",
+        "chipset": "Kirin 9030 Pro (6 nm)",
+        "cpu": "9-core (1x2.75 GHz & 4x2.27 GHz & 4x1.72 GHz)",
+        "gpu": "Maleoon 935"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM, 1TB 20GB RAM",
+        "extra": "UFS 4.x"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.5-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS*\n50 MP, f/2.2, 81mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF\n\n*f/1.4-f/4.0 and 1/1.56\" sensor size for 12GB RAM model (China only)",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p, 1080p@960fps, HDR, gyro-EIS, OIS, HDR Vivid"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "features": "HDR, panorama",
+        "video": "4K, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "BDS Satellite and Messaging - China only"
+      },
+      "battery": {
+        "type": "5600 mAh or 5525 mAh (12GB RAM model only)",
+        "charging": "66W wired\n50W wireless\n7.5W reverse wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Brocade White, Nebula Red, Purple, Blue",
+        "models": "DEL-AL10, DEL-LX9",
+        "price": "About 1590 EUR"
+      },
+      "our_tests": {
+        "loudspeaker": "-25.1 LUFS (Very good)",
+        "battery": "Active use score 11:51h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.563Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.602Z"
+}

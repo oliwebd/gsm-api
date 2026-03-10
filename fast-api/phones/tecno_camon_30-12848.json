@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Camon 30",
+    "slug": "tecno-camon-30",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-camon30.jpg",
+    "source": "tecno_camon_30-12848.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Camon 30",
+        "released-hl": "Released 2024, April 02",
+        "body-hl": "7.7mm thickness",
+        "os-hl": "Android 14, up to 2 major upgrades, HIOS 14",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2436 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Helio G99 Ultimate",
+        "batsize-hl": "5000",
+        "battype-hl": "70W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, February 27",
+        "status": "Available. Released 2024, April 02",
+        "dimensions": "165.3 x 75.3 x 7.7 mm (6.51 x 2.96 x 0.30 in)",
+        "weight": "-",
+        "build": "Glass front, glass back or silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 120Hz",
+        "displaysize": "6.78 inches, 109.9 cm2 (~88.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2436 pixels (~393 ppi density)",
+        "os": "Android 14, up to 2 major Android upgrades, HIOS 14",
+        "chipset": "Mediatek Helio G99 Ultimate",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "256GB 8GB, 256GB 12GB",
+        "cam1modules": "50 MP, f/1.9, (wide), 1/1.57\", PDAF, OIS\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30/60fps",
+        "cam2modules": "50 MP, (wide), AF",
+        "cam2features": "Dual-LED dual-tone",
+        "cam2video": "1440p@30fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Iceland Basaltic Dark, Uyuni Salt White, Sahara Sand Brown",
+        "models": "CL6, CL6k"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, February 27",
+        "status": "Available. Released 2024, April 02"
+      },
+      "body": {
+        "dimensions": "165.3 x 75.3 x 7.7 mm (6.51 x 2.96 x 0.30 in)",
+        "weight": "-",
+        "build": "Glass front, glass back or silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz",
+        "size": "6.78 inches, 109.9 cm2 (~88.3% screen-to-body ratio)",
+        "resolution": "1080 x 2436 pixels (~393 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, up to 2 major Android upgrades, HIOS 14",
+        "chipset": "Mediatek Helio G99 Ultimate",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "256GB 8GB, 256GB 12GB"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, (wide), 1/1.57\", PDAF, OIS\nAuxiliary lens",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "50 MP, (wide), AF",
+        "features": "Dual-LED dual-tone",
+        "video": "1440p@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "70W wired, 0-100% in 45 min"
+      },
+      "misc": {
+        "colors": "Iceland Basaltic Dark, Uyuni Salt White, Sahara Sand Brown",
+        "models": "CL6, CL6k"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.546Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.581Z"
+}

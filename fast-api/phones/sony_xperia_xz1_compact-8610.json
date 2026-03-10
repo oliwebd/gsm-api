@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia XZ1 Compact",
+    "slug": "sony-xperia-xz1-compact",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-xz1-compact.jpg",
+    "source": "sony_xperia_xz1_compact-8610.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia XZ1 Compact",
+        "released-hl": "Released 2017, October",
+        "body-hl": "140g, 9.3mm thickness",
+        "os-hl": "Android 8.0, up to Android 9.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "4.6\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "19",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 835",
+        "batsize-hl": "2700",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 19, 20, 25, 26, 28, 29, 32, 38, 39, 40, 41, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat15 800/75 Mbps",
+        "year": "2017, August. Released 2017, October",
+        "status": "Discontinued",
+        "dimensions": "129 x 65 x 9.3 mm (5.08 x 2.56 x 0.37 in)",
+        "weight": "140 g (4.94 oz)",
+        "build": "Glass front (Gorilla Glass 4), plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.6 inches, 58.3 cm2 (~69.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~319 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "displayother": "Triluminos display\nX-Reality Engine",
+        "os": "Android 8.0 (Oreo), upgradable to Android 9.0 (Pie)",
+        "chipset": "Qualcomm MSM8998 Snapdragon 835 (10 nm)",
+        "cpu": "Octa-core (4x2.45 GHz Kryo & 4x1.9 GHz Kryo)",
+        "gpu": "Adreno 540",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 4GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "19 MP, f/2.0, 25mm (wide), 1/2.3\", 1.22µm, predictive PDAF",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K@30fps, 1080p@60fps, 1080p@30fps (gyro-EIS), 720p@960fps",
+        "cam2modules": "8 MP, f/2.4, 18mm, 1/4.0\"",
+        "cam2video": "1080p@30fps (gyro-EIS)",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, barometer, compass",
+        "batdescription1": "Li-Ion 2700 mAh, non-removable",
+        "colors": "Black, White Silver, Horizon Blue, Twilight Pink",
+        "models": "G8441, SO-02K",
+        "price": "About 300 EUR",
+        "tbench": "AnTuTu: 204581 (v7), 255140 (v8)\nGeekBench: 5596 (v4.4), 1681 (v5.1)\nGFXBench: 50fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 108h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 19, 20, 25, 26, 28, 29, 32, 38, 39, 40, 41, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat15 800/75 Mbps"
+      },
+      "launch": {
+        "announced": "2017, August. Released 2017, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "129 x 65 x 9.3 mm (5.08 x 2.56 x 0.37 in)",
+        "weight": "140 g (4.94 oz)",
+        "build": "Glass front (Gorilla Glass 4), plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.6 inches, 58.3 cm2 (~69.6% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~319 ppi density)",
+        "protection": "Corning Gorilla Glass 5",
+        "extra": "Triluminos display\nX-Reality Engine"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), upgradable to Android 9.0 (Pie)",
+        "chipset": "Qualcomm MSM8998 Snapdragon 835 (10 nm)",
+        "cpu": "Octa-core (4x2.45 GHz Kryo & 4x1.9 GHz Kryo)",
+        "gpu": "Adreno 540"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 4GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "single": "19 MP, f/2.0, 25mm (wide), 1/2.3\", 1.22µm, predictive PDAF",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K@30fps, 1080p@60fps, 1080p@30fps (gyro-EIS), 720p@960fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.4, 18mm, 1/4.0\"",
+        "video": "1080p@30fps (gyro-EIS)"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, barometer, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2700 mAh, non-removable",
+        "charging": "18W wired, QC3"
+      },
+      "misc": {
+        "colors": "Black, White Silver, Horizon Blue, Twilight Pink",
+        "models": "G8441, SO-02K",
+        "price": "About 300 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 204581 (v7), 255140 (v8)\nGeekBench: 5596 (v4.4), 1681 (v5.1)\nGFXBench: 50fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 1243:1 (nominal), 3.729 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 65dB / Noise 70dB / Ring 76dB",
+        "audio_quality": "Noise -93.7dB / Crosstalk -85.5dB",
+        "battery_(old)": "Endurance rating 108h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:48.833Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:48.995Z"
+}

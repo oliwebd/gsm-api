@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Blaze 4G+ Q414",
+    "slug": "micromax-canvas-blaze-4g-q414",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-canvas-blaze-4g-plus-q414.jpg",
+    "source": "micromax_canvas_blaze_4g+_q414-7782.php",
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Blaze 4G+ Q414",
+        "released-hl": "Released 2015, November",
+        "body-hl": "119g, 8.2mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6735M",
+        "batsize-hl": "1750",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 5, 40",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, November. Released 2015, November",
+        "status": "Discontinued",
+        "dimensions": "131 x 65.5 x 8.2 mm (5.16 x 2.58 x 0.32 in)",
+        "weight": "119 g (4.20 oz)",
+        "sim": "Dual SIM (Mini-SIM/ Micro-SIM)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.5 inches, 55.8 cm2 (~65.0% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6735M (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 1750 mAh, removable",
+        "batstandby1": "Up to 200 h",
+        "battalktime1": "Up to 5 h",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 5, 40",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, November. Released 2015, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "131 x 65.5 x 8.2 mm (5.16 x 2.58 x 0.32 in)",
+        "weight": "119 g (4.20 oz)",
+        "sim": "Dual SIM (Mini-SIM/ Micro-SIM)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.5 inches, 55.8 cm2 (~65.0% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6735M (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 1750 mAh, removable",
+        "stand-by": "Up to 200 h",
+        "talk_time": "Up to 5 h"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:01.620Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:01.662Z"
+}

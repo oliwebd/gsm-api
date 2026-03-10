@@ -1,8 +1,146 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Cubot Tab 70",
+    "slug": "cubot-tab-70",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-tab70.jpg",
+    "source": "cubot_tab_70-13630.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot Tab 70",
+        "released-hl": "Released 2025, January 09",
+        "body-hl": "555g, 8.1mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.95\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "8200",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, December 26",
+        "status": "Available. Released 2025, January 09",
+        "dimensions": "257.6 x 169 x 8.1 mm (10.14 x 6.65 x 0.32 in)",
+        "weight": "555 g (1.22 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.95 inches, 347.7 cm2 (~79.9% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~138 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 14",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 6GB RAM",
+        "cam1modules": "16 MP, AF\n2 MP (macro)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer, gyro, compass",
+        "batdescription1": "8200 mAh",
+        "colors": "Gray",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, December 26",
+        "status": "Available. Released 2025, January 09"
+      },
+      "body": {
+        "dimensions": "257.6 x 169 x 8.1 mm (10.14 x 6.65 x 0.32 in)",
+        "weight": "555 g (1.22 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.95 inches, 347.7 cm2 (~79.9% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~138 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "16 MP, AF\n2 MP (macro)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass"
+      },
+      "battery": {
+        "type": "8200 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Gray",
+        "price": "About 180 EUR"
+      },
+      "eu_label": {
+        "energy": "Class E",
+        "battery": "112:07h endurance, 1500 cycles",
+        "free_fall": "Class B (156 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:35:28.274Z",
+  "timestamp": "2026-03-10T03:59:03.362Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:35:28.379Z"
+  "_generated_at": "2026-03-10T03:59:03.398Z"
 }

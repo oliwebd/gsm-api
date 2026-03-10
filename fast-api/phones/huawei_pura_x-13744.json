@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Pura X",
+    "slug": "huawei-pura-x",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura-x.jpg",
+    "source": "huawei_pura_x-13744.php",
+    "price": {
+      "unofficial_price": 105700,
+      "official_price": 137410
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Pura X",
+        "released-hl": "Released 2025, March 20",
+        "body-hl": "193.7g or 195.9g, 7.2mm thickness",
+        "os-hl": "HarmonyOS 5.0",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "1320x2120 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Kirin 9020",
+        "batsize-hl": "4720",
+        "battype-hl": "66W50W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, March 20",
+        "status": "Available. Released 2025, March 20",
+        "dimensions": "Unfolded: 143.2 x 91.7 x 7.2 mmFolded: 91.7 x 74.3 x 15.1 mm",
+        "weight": "193.7 g or 195.9 g (6.84 oz)",
+        "build": "Glass front, glass back or eco leather back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IPX8 dust/water resistant (up to 2m for 30 min)",
+        "displaytype": "Foldable LTPO2 OLED, 1B colors, HDR Vivid, 120Hz, 2500 nits (peak)",
+        "displaysize": "6.3 inches, 114.9 cm2 (~87.5% screen-to-body ratio)",
+        "displayresolution": "1320 x 2120 pixels, 16:10 ratio (~396 ppi density)",
+        "displayother": "Cover display:\nLTPO2 OLED, 1B colors, 120Hz, 3.5 inches, 980 x 980 pixels",
+        "os": "HarmonyOS 5.0",
+        "chipset": "Kirin 9020 (7 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.53GHz Cortex-A510)",
+        "gpu": "Maleoon 920",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "cam1modules": "50 MP, f/1.6, 23mm (wide), PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom\n40 MP, f/2.2, 13mm (ultrawide), AF\n1.5 MP multi-spectral channel red maple primary color camera",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p, gyro-EIS, HDR Vivid",
+        "cam2modules": "10.7 MP, f/2.2, (wide)",
+        "cam2video": "1080p, HDR Vivid",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "4720 mAh",
+        "colors": "Red, Green, Gray, White, Black",
+        "models": "VDE-AL00",
+        "price": "About 960 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, March 20",
+        "status": "Available. Released 2025, March 20"
+      },
+      "body": {
+        "dimensions": "Unfolded: 143.2 x 91.7 x 7.2 mmFolded: 91.7 x 74.3 x 15.1 mm",
+        "weight": "193.7 g or 195.9 g (6.84 oz)",
+        "build": "Glass front, glass back or eco leather back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IPX8 dust/water resistant (up to 2m for 30 min)"
+      },
+      "display": {
+        "type": "Foldable LTPO2 OLED, 1B colors, HDR Vivid, 120Hz, 2500 nits (peak)",
+        "size": "6.3 inches, 114.9 cm2 (~87.5% screen-to-body ratio)",
+        "resolution": "1320 x 2120 pixels, 16:10 ratio (~396 ppi density)",
+        "extra": "Cover display:\nLTPO2 OLED, 1B colors, 120Hz, 3.5 inches, 980 x 980 pixels"
+      },
+      "platform": {
+        "os": "HarmonyOS 5.0",
+        "chipset": "Kirin 9020 (7 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.53GHz Cortex-A510)",
+        "gpu": "Maleoon 920"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.6, 23mm (wide), PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom\n40 MP, f/2.2, 13mm (ultrawide), AF\n1.5 MP multi-spectral channel red maple primary color camera",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p, gyro-EIS, HDR Vivid"
+      },
+      "selfie_camera": {
+        "single": "10.7 MP, f/2.2, (wide)",
+        "video": "1080p, HDR Vivid"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "4720 mAh",
+        "charging": "66W wired\n40W wireless\n7.5W reverse wireless\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Red, Green, Gray, White, Black",
+        "models": "VDE-AL00",
+        "price": "About 960 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.631Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.703Z"
+}

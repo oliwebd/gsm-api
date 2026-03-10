@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Bolt S300",
+    "slug": "micromax-bolt-s300",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-bolt-s300.jpg",
+    "source": "micromax_bolt_s300-7162.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Bolt S300",
+        "released-hl": "Released 2015, March",
+        "body-hl": "123g, 11.2mm thickness",
+        "os-hl": "Android 4.4.3",
+        "storage-hl": "4GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.0\"",
+        "displayres-hl": "480x800 pixels",
+        "camerapixels-hl": "0.3",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "512",
+        "chipset-hl": "Spreadtrum 7715",
+        "batsize-hl": "1200",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA",
+        "year": "2015, March. Released 2015, March",
+        "status": "Discontinued",
+        "dimensions": "124 x 65.8 x 11.2 mm (4.88 x 2.59 x 0.44 in)",
+        "weight": "123 g (4.34 oz)",
+        "sim": "Dual SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "4.0 inches, 45.5 cm2 (~55.8% screen-to-body ratio)",
+        "displayresolution": "480 x 800 pixels, 5:3 ratio (~233 ppi density)",
+        "os": "Android 4.4.3 (KitKat)",
+        "chipset": "Spreadtrum 7715",
+        "cpu": "1.0 GHz",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4GB 512MB RAM",
+        "cam1modules": "VGA",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "gps": "A-GPS only",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 1200 mAh, removable",
+        "batstandby1": "Up to 155 h",
+        "battalktime1": "Up to 4 h 30 min",
+        "colors": "Black",
+        "sar-us": "0.53 W/kg (head)     0.67 W/kg (body)",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA"
+      },
+      "launch": {
+        "announced": "2015, March. Released 2015, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "124 x 65.8 x 11.2 mm (4.88 x 2.59 x 0.44 in)",
+        "weight": "123 g (4.34 oz)",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "4.0 inches, 45.5 cm2 (~55.8% screen-to-body ratio)",
+        "resolution": "480 x 800 pixels, 5:3 ratio (~233 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.3 (KitKat)",
+        "chipset": "Spreadtrum 7715",
+        "cpu": "1.0 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "4GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "positioning": "A-GPS only",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 1200 mAh, removable",
+        "stand-by": "Up to 155 h",
+        "talk_time": "Up to 4 h 30 min"
+      },
+      "misc": {
+        "colors": "Black",
+        "sar": "0.53 W/kg (head)     0.67 W/kg (body)",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:12.031Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:12.190Z"
+}

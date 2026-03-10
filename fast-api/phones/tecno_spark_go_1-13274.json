@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Spark Go 1",
+    "slug": "tecno-spark-go-1",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-spark-go1.jpg",
+    "source": "tecno_spark_go_1-13274.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Spark Go 1",
+        "released-hl": "Released 2024, August",
+        "body-hl": "8.4mm thickness",
+        "os-hl": "Android 14, HIOS 14",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Unisoc T615",
+        "batsize-hl": "5000",
+        "battype-hl": "15W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 19",
+        "status": "Available. Released 2024, August",
+        "dimensions": "165.6 x 77 x 8.4 mm (6.52 x 3.03 x 0.33 in)",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.67 inches, 107.4 cm2 (~84.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~263 ppi density)",
+        "os": "Android 14 (Go edition), HIOS 14",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 3GB RAM, 64GB 4GB RAM, 128GB 3GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/1.8, 27mm (wide), PDAF",
+        "cam1features": "Dual-LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2features": "Dual-LED flash",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "5000 mAh",
+        "colors": "Startrail Black, Glittery White",
+        "price": "$ 163.43"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 19",
+        "status": "Available. Released 2024, August"
+      },
+      "body": {
+        "dimensions": "165.6 x 77 x 8.4 mm (6.52 x 3.03 x 0.33 in)",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.67 inches, 107.4 cm2 (~84.2% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~263 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14 (Go edition), HIOS 14",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 3GB RAM, 64GB 4GB RAM, 128GB 3GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/1.8, 27mm (wide), PDAF",
+        "features": "Dual-LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "features": "Dual-LED flash",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Startrail Black, Glittery White",
+        "price": "$ 163.43"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.550Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.585Z"
+}

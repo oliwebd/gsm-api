@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Evok Note E453",
+    "slug": "micromax-canvas-evok-note-e453",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-canvas-evok-note-e453.jpg",
+    "source": "micromax_canvas_evok_note_e453-8651.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Evok Note E453",
+        "released-hl": "Released 2017, April",
+        "body-hl": "162g, 8.5mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "32GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6753",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 5, 40",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, April. Released 2017, April",
+        "status": "Discontinued",
+        "dimensions": "153 x 75 x 8.5 mm (6.02 x 2.95 x 0.33 in)",
+        "weight": "162 g (5.71 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~72.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3",
+        "memoryslot": "microSDHC (uses shared SIM slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "Dual-LED dual-tone flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, recording",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "colors": "Champagne Gold",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 5, 40",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, April. Released 2017, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153 x 75 x 8.5 mm (6.02 x 2.95 x 0.33 in)",
+        "weight": "162 g (5.71 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~72.7% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3"
+      },
+      "memory": {
+        "card_slot": "microSDHC (uses shared SIM slot)",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, recording",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Champagne Gold",
+        "price": "About 140 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:00.834Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:00.872Z"
+}

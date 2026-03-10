@@ -1,8 +1,146 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG X power 3",
+    "slug": "lg-x-power-3",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-x-power3.jpg",
+    "source": "lg_x_power_3-10072.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG X power 3",
+        "released-hl": "Released 2018, July 16",
+        "body-hl": "171g, 8.9mm thickness",
+        "os-hl": "Android 8.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "4500",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "net4g": "2, 4, 5, 7, 12, 13, 17, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, July. Released 2018, July 16",
+        "status": "Discontinued",
+        "dimensions": "154.7 x 78.1 x 8.9 mm (6.09 x 3.07 x 0.35 in)",
+        "weight": "171 g (6.03 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~69.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Moroccan Blue",
+        "models": "LMX510WM, LM-X510WM",
+        "sar-us": "1.22 W/kg (head)     1.00 W/kg (body)",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "2, 4, 5, 7, 12, 13, 17, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, July. Released 2018, July 16",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "154.7 x 78.1 x 8.9 mm (6.09 x 3.07 x 0.35 in)",
+        "weight": "171 g (6.03 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~69.0% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "10W wired, 50% in 60 min"
+      },
+      "misc": {
+        "colors": "Moroccan Blue",
+        "models": "LMX510WM, LM-X510WM",
+        "sar": "1.22 W/kg (head)     1.00 W/kg (body)",
+        "price": "About 180 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:09.379Z",
+  "timestamp": "2026-03-10T03:58:50.976Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:09.477Z"
+  "_generated_at": "2026-03-10T03:58:51.040Z"
 }

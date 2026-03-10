@@ -1,8 +1,135 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "alcatel Smart Tab 7",
+    "slug": "alcatel-smart-tab-7",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-smart-tab-7-2019.jpg",
+    "source": "alcatel_smart_tab_7-9837.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1.5GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Smart Tab 7",
+        "released-hl": "Released 2019, Q4",
+        "body-hl": "268g, 12mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "7.0\"",
+        "displayres-hl": "600x1024 pixels",
+        "camerapixels-hl": "0.3",
+        "ramsize-hl": "1.5",
+        "chipset-hl": "MT8167D",
+        "batsize-hl": "2580",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2019, September. Released 2019, Q4",
+        "status": "Discontinued",
+        "dimensions": "176 x 126 x 12 mm (6.93 x 4.96 x 0.47 in)",
+        "weight": "268 g (9.45 oz)",
+        "sim": "No",
+        "bodyother": "Built-in kickstand",
+        "displaytype": "TN TFT LCD",
+        "displaysize": "7.0 inches, 137.9 cm2 (~62.2% screen-to-body ratio)",
+        "displayresolution": "600 x 1024 pixels, 16:9 ratio (~170 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT8167D",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "IMG GE8300",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 1.5GB RAM",
+        "cam1modules": "0.3 MP, f/2.4, 1/5.0\"",
+        "cam2modules": "2 MP, f/2.4, 1/5.0\", 1.65µm",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 2580 mAh, non-removable",
+        "colors": "Black",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2019, September. Released 2019, Q4",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "176 x 126 x 12 mm (6.93 x 4.96 x 0.47 in)",
+        "weight": "268 g (9.45 oz)",
+        "sim": "No",
+        "extra": "Built-in kickstand"
+      },
+      "display": {
+        "type": "TN TFT LCD",
+        "size": "7.0 inches, 137.9 cm2 (~62.2% screen-to-body ratio)",
+        "resolution": "600 x 1024 pixels, 16:9 ratio (~170 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT8167D",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "IMG GE8300"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 1.5GB RAM"
+      },
+      "main_camera": {
+        "single": "0.3 MP, f/2.4, 1/5.0\""
+      },
+      "selfie_camera": {
+        "single": "2 MP, f/2.4, 1/5.0\", 1.65µm"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2580 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 80 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:14.400Z",
+  "timestamp": "2026-03-10T03:58:56.090Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:14.508Z"
+  "_generated_at": "2026-03-10T03:58:56.127Z"
 }

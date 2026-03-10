@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Juice 4 Q382",
+    "slug": "micromax-canvas-juice-4-q382",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-canvas-juice-3-q392.jpg",
+    "source": "micromax_canvas_juice_4_q382-7899.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Juice 4 Q382",
+        "released-hl": "Released 2015, December",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Spreadtrum SC7731",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, December. Released 2015, December",
+        "status": "Discontinued",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Spreadtrum SC7731",
+        "cpu": "Quad-core 1.3 GHz",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "5 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, removable",
+        "batstandby1": "Up to 385 h",
+        "battalktime1": "Up to 11 h",
+        "colors": "Black, White",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, December. Released 2015, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Spreadtrum SC7731",
+        "cpu": "Quad-core 1.3 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, removable",
+        "stand-by": "Up to 385 h",
+        "talk_time": "Up to 11 h"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "price": "About 170 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:01.664Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:01.828Z"
+}

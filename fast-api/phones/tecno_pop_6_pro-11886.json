@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pop 6 Pro",
+    "slug": "tecno-pop-6-pro",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pop6-pro.jpg",
+    "source": "tecno_pop_6_pro-11886.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pop 6 Pro",
+        "released-hl": "Released 2022, September 28",
+        "body-hl": "195g, 8.8mm thickness",
+        "os-hl": "Android 12, HiOS 8.6",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.56\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "5000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022, September 17",
+        "status": "Available. Released 2022, September 28",
+        "dimensions": "164.9 x 76.3 x 8.8 mm (6.49 x 3.00 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash resistant",
+        "displaytype": "IPS LCD, 480 nits (peak)",
+        "displaysize": "6.56 inches, 103.4 cm2 (~82.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 12 (Go edition), HiOS 8.6",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, f/2.0\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Peaceful Blue, Polar Black",
+        "models": "BE8",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, September 17",
+        "status": "Available. Released 2022, September 28"
+      },
+      "body": {
+        "dimensions": "164.9 x 76.3 x 8.8 mm (6.49 x 3.00 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash resistant"
+      },
+      "display": {
+        "type": "IPS LCD, 480 nits (peak)",
+        "size": "6.56 inches, 103.4 cm2 (~82.2% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12 (Go edition), HiOS 8.6",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "8 MP, f/2.0\nAuxiliary lens",
+        "features": "Dual-LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh"
+      },
+      "misc": {
+        "colors": "Peaceful Blue, Polar Black",
+        "models": "BE8",
+        "price": "About 80 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.664Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.696Z"
+}

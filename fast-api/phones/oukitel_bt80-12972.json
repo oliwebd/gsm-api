@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel BT80",
+    "slug": "oukitel-bt80",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-bt80.jpg",
+    "source": "oukitel_bt80-12972.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel BT80",
+        "released-hl": "Released 2024, May",
+        "body-hl": "14.2mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "2.13\"",
+        "displayres-hl": "410x502 pixels",
+        "batsize-hl": "1000",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, April",
+        "status": "Available. Released 2024, May",
+        "dimensions": "52.7 x 44.5 x 14.2 mm (2.07 x 1.75 x 0.56 in)",
+        "weight": "-",
+        "sim": "No",
+        "bodyother": "Waterproof (2ATM) 20m",
+        "displaytype": "AMOLED",
+        "displaysize": "2.13 inches",
+        "displayresolution": "410 x 502 pixels (~304 ppi density)",
+        "displayprotection": "Tempered glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure, barometer, compass",
+        "batdescription1": "1000 mAh",
+        "colors": "Black, Titanium",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, April",
+        "status": "Available. Released 2024, May"
+      },
+      "body": {
+        "dimensions": "52.7 x 44.5 x 14.2 mm (2.07 x 1.75 x 0.56 in)",
+        "weight": "-",
+        "sim": "No",
+        "extra": "Waterproof (2ATM) 20m"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "2.13 inches",
+        "resolution": "410 x 502 pixels (~304 ppi density)",
+        "protection": "Tempered glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure, barometer, compass"
+      },
+      "battery": {
+        "type": "1000 mAh"
+      },
+      "misc": {
+        "colors": "Black, Titanium",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:10.969Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:11.009Z"
+}

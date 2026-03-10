@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia XA2",
+    "slug": "sony-xperia-xa2",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-xa2-.jpg",
+    "source": "sony_xperia_xa2-8986.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia XA2",
+        "released-hl": "Released 2018, February",
+        "body-hl": "171g, 9.7mm thickness",
+        "os-hl": "Android 8.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "23",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 630",
+        "batsize-hl": "3300",
+        "battype-hl": "18W",
+        "comment": "Also known as Sony Xperia XA2 Dual with dual-SIM card slots",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - H3123",
+        "net4g": "1, 2, 4, 5, 7, 8, 12, 13, 17, 25, 28, 29, 66 - H3123",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat13 600/150 Mbps",
+        "year": "2018, January. Released 2018, February",
+        "status": "Discontinued",
+        "dimensions": "142 x 70 x 9.7 mm (5.59 x 2.76 x 0.38 in)",
+        "weight": "171 g (6.03 oz)",
+        "build": "Glass front (Gorilla Glass 4), plastic back, aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2 (~75.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~424 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 4",
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Qualcomm SDM630 Snapdragon 630 (14 nm)",
+        "cpu": "Octa-core 2.2 GHz Cortex-A53",
+        "gpu": "Adreno 508",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps, stereo sound rec., HDR",
+        "cam2modules": "8 MP, f/2.4, 1/4.0\"",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3300 mAh, non-removable",
+        "colors": "Silver, Black, Blue, Pink",
+        "models": "H4113, H3113, H4133, H3123",
+        "price": "About 200 EUR",
+        "tbench": "GeekBench: 4215 (v4.4)\nGFXBench: 6fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 92h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - H3123",
+        "extra": "1, 2, 3, 5, 7, 8, 28, 38, 39, 40, 41 - H3133, H4133",
+        "4g_bands": "1, 2, 4, 5, 7, 8, 12, 13, 17, 25, 28, 29, 66 - H3123",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat13 600/150 Mbps"
+      },
+      "launch": {
+        "announced": "2018, January. Released 2018, February",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "142 x 70 x 9.7 mm (5.59 x 2.76 x 0.38 in)",
+        "weight": "171 g (6.03 oz)",
+        "build": "Glass front (Gorilla Glass 4), plastic back, aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2 (~75.0% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~424 ppi density)",
+        "protection": "Corning Gorilla Glass 4"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Qualcomm SDM630 Snapdragon 630 (14 nm)",
+        "cpu": "Octa-core 2.2 GHz Cortex-A53",
+        "gpu": "Adreno 508"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps, stereo sound rec., HDR"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.4, 1/4.0\"",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, aptX HD, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3300 mAh, non-removable",
+        "charging": "18W wired, QC3"
+      },
+      "misc": {
+        "colors": "Silver, Black, Blue, Pink",
+        "models": "H4113, H3113, H4133, H3123",
+        "price": "About 200 EUR"
+      },
+      "our_tests": {
+        "performance": "GeekBench: 4215 (v4.4)\nGFXBench: 6fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 1327:1 (nominal), 2.938 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 68dB / Noise 72dB / Ring 78dB",
+        "audio_quality": "Noise -92.8dB / Crosstalk -87.8dB",
+        "battery_(old)": "Endurance rating 92h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:47.371Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:47.416Z"
+}

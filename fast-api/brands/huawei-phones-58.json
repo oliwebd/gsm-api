@@ -1,12 +1,513 @@
 {
   "success": true,
   "data": {
-    "phones": [],
+    "phones": [
+      {
+        "link": "huawei_watch_gt_runner_2-14514",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-gt-runner2.jpg",
+        "name": "Huawei Watch GT Runner 2"
+      },
+      {
+        "link": "huawei_nova_15_ultra_5g-14370",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova15-ultra.jpg",
+        "name": "Huawei nova 15 Ultra"
+      },
+      {
+        "link": "huawei_nova_15_pro_5g-14371",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova15-pro.jpg",
+        "name": "Huawei nova 15 Pro"
+      },
+      {
+        "link": "huawei_nova_15_5g-14372",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova15.jpg",
+        "name": "Huawei nova 15"
+      },
+      {
+        "link": "huawei_matepad_11_5_(2026)-14375",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-11-5-2025.jpg",
+        "name": "Huawei MatePad 11.5 (2026)"
+      },
+      {
+        "link": "huawei_mate_x7_5g-14314",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x7.jpg",
+        "name": "Huawei Mate X7"
+      },
+      {
+        "link": "huawei_mate_80_rs_ultimate_5g-14313",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-80-rs-ultimate.jpg",
+        "name": "Huawei Mate 80 RS Ultimate"
+      },
+      {
+        "link": "huawei_mate_80_pro_max_5g-14310",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-80-pro-max.jpg",
+        "name": "Huawei Mate 80 Pro Max"
+      },
+      {
+        "link": "huawei_mate_80_pro_5g-14311",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-80-pro.jpg",
+        "name": "Huawei Mate 80 Pro"
+      },
+      {
+        "link": "huawei_mate_80_5g-14312",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-80.jpg",
+        "name": "Huawei Mate 80"
+      },
+      {
+        "link": "huawei_matepad_edge-14316",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-edge.jpg",
+        "name": "Huawei MatePad Edge"
+      },
+      {
+        "link": "huawei_mate_70_air_5g-14283",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-air.jpg",
+        "name": "Huawei Mate 70 Air"
+      },
+      {
+        "link": "huawei_nova_14_lite_5g-14241",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-14-energy-.jpg",
+        "name": "Huawei nova 14 Lite"
+      },
+      {
+        "link": "huawei_nova_flip_s_5g-14240",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-s.jpg",
+        "name": "Huawei nova Flip S"
+      },
+      {
+        "link": "huawei_nova_14i-14193",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-14i.jpg",
+        "name": "Huawei nova 14i"
+      },
+      {
+        "link": "huawei_watch_ultimate_2-14166",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-ultimate2.jpg",
+        "name": "Huawei Watch Ultimate 2"
+      },
+      {
+        "link": "huawei_watch_gt_6_pro-14167",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt6-pro.jpg",
+        "name": "Huawei Watch GT 6 Pro"
+      },
+      {
+        "link": "huawei_watch_gt_6-14168",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt6.jpg",
+        "name": "Huawei Watch GT 6"
+      },
+      {
+        "link": "huawei_matepad_12_x_(2025)-14169",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-12x-2025.jpg",
+        "name": "Huawei MatePad 12 X (2025)"
+      },
+      {
+        "link": "huawei_mate_xts_ultimate_5g-14121",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-xts-ultimate.jpg",
+        "name": "Huawei Mate XTs Ultimate"
+      },
+      {
+        "link": "huawei_matepad_mini_5g-14122",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-mini.jpg",
+        "name": "Huawei MatePad Mini"
+      },
+      {
+        "link": "huawei_matepad_air_(2025)-14084",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-air-2025.jpg",
+        "name": "Huawei MatePad Air (2025)"
+      },
+      {
+        "link": "huawei_matepad_11_5_s_(2025)-14083",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-115-s-2025.jpg",
+        "name": "Huawei MatePad 11.5 S (2025)"
+      },
+      {
+        "link": "huawei_matepad_11_5_(2025)-14008",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-11-5-2025.jpg",
+        "name": "Huawei MatePad 11.5 (2025)"
+      },
+      {
+        "link": "huawei_pura_80_ultra_5g-13944",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-ultra-.jpg",
+        "name": "Huawei Pura 80 Ultra"
+      },
+      {
+        "link": "huawei_pura_80_pro+_5g-13945",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-pro-plus.jpg",
+        "name": "Huawei Pura 80 Pro Plus"
+      },
+      {
+        "link": "huawei_pura_80_pro_5g-13946",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-pro.jpg",
+        "name": "Huawei Pura 80 Pro"
+      },
+      {
+        "link": "huawei_pura_80_5g-13947",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80.jpg",
+        "name": "Huawei Pura 80"
+      },
+      {
+        "link": "huawei_nova_y73_4g-13827",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y73.jpg",
+        "name": "Huawei Nova Y73"
+      },
+      {
+        "link": "huawei_nova_14_ultra_5g-13877",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova14-ultra.jpg",
+        "name": "Huawei nova 14 Ultra"
+      },
+      {
+        "link": "huawei_nova_14_pro_5g-13878",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova14-pro.jpg",
+        "name": "Huawei nova 14 Pro"
+      },
+      {
+        "link": "huawei_nova_14_5g-13879",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova14.jpg",
+        "name": "Huawei nova 14"
+      },
+      {
+        "link": "huawei_watch_5-13868",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch5.jpg",
+        "name": "Huawei Watch 5"
+      },
+      {
+        "link": "huawei_watch_fit_4_pro-14114",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-fit-4-pro.jpg",
+        "name": "Huawei Watch Fit 4 Pro"
+      },
+      {
+        "link": "huawei_watch_fit_4-14113",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-fit4.jpg",
+        "name": "Huawei Watch Fit 4"
+      },
+      {
+        "link": "huawei_matepad_pro_12_2_(2025)-13870",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-122-2025.jpg",
+        "name": "Huawei MatePad Pro 12.2 (2025)"
+      },
+      {
+        "link": "huawei_nova_y72s_4g-13846",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y72s.jpg",
+        "name": "Huawei Nova Y72S"
+      },
+      {
+        "link": "huawei_nova_y63_4g-13845",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y63.jpg",
+        "name": "Huawei Nova Y63"
+      },
+      {
+        "link": "huawei_enjoy_80_4g-13809",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-80-4g.jpg",
+        "name": "Huawei Enjoy 80"
+      },
+      {
+        "link": "huawei_pura_x-13744",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura-x.jpg",
+        "name": "Huawei Pura X"
+      },
+      {
+        "link": "huawei_mate_xt_ultimate-13320",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-xt-ultimate.jpg",
+        "name": "Huawei Mate XT Ultimate"
+      },
+      {
+        "link": "huawei_nova_13i-13606",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-13i.jpg",
+        "name": "Huawei nova 13i"
+      },
+      {
+        "link": "huawei_enjoy_70x_energy_4g-13811",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70x-energy.jpg",
+        "name": "Huawei Enjoy 70X Energy"
+      },
+      {
+        "link": "huawei_enjoy_70x-13600",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70x.jpg",
+        "name": "Huawei Enjoy 70X"
+      },
+      {
+        "link": "huawei_mate_70_rs_ultimate-13520",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-rs-ultimate.jpg",
+        "name": "Huawei Mate 70 RS Ultimate"
+      },
+      {
+        "link": "huawei_mate_70_pro+-13517",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-pro-plus.jpg",
+        "name": "Huawei Mate 70 Pro Plus"
+      },
+      {
+        "link": "huawei_mate_70_pro-13518",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-pro.jpg",
+        "name": "Huawei Mate 70 Pro"
+      },
+      {
+        "link": "huawei_mate_70-13519",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70.jpg",
+        "name": "Huawei Mate 70"
+      },
+      {
+        "link": "huawei_mate_x6-13521",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x6-.jpg",
+        "name": "Huawei Mate X6"
+      },
+      {
+        "link": "huawei_matepad_pro_13_2_(2024)-13523",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-132-2024.jpg",
+        "name": "Huawei MatePad Pro 13.2 (2025)"
+      },
+      {
+        "link": "huawei_nova_13_pro-13465",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-13-pro.jpg",
+        "name": "Huawei nova 13 Pro"
+      },
+      {
+        "link": "huawei_nova_13-13466",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-13.jpg",
+        "name": "Huawei nova 13"
+      },
+      {
+        "link": "huawei_watch_gt_5_pro-13349",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt-5-pro-.jpg",
+        "name": "Huawei Watch GT 5 Pro"
+      },
+      {
+        "link": "huawei_watch_gt_5-13350",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt-5-.jpg",
+        "name": "Huawei Watch GT 5"
+      },
+      {
+        "link": "huawei_watch_d2-13351",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-d2.jpg",
+        "name": "Huawei Watch D2"
+      },
+      {
+        "link": "huawei_matepad_12_x-13352",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-air-2024-.jpg",
+        "name": "Huawei MatePad 12 X"
+      },
+      {
+        "link": "huawei_matepad_air_(2024)-13251",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-air-2024-.jpg",
+        "name": "Huawei MatePad Air (2024)"
+      },
+      {
+        "link": "huawei_matepad_pro_12_2_(2024)-13250",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-122-2024.jpg",
+        "name": "Huawei MatePad Pro 12.2 (2024)"
+      },
+      {
+        "link": "huawei_nova_flip-13248",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-flip.jpg",
+        "name": "Huawei nova Flip"
+      },
+      {
+        "link": "huawei_matepad_se_11-13135",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-se-11.jpg",
+        "name": "Huawei MatePad SE 11"
+      },
+      {
+        "link": "huawei_matepad_11_5_s-12993",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-115-s.jpg",
+        "name": "Huawei MatePad 11.5 S"
+      },
+      {
+        "link": "huawei_pura_70_ultra-12940",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-ultra.jpg",
+        "name": "Huawei Pura 70 Ultra"
+      },
+      {
+        "link": "huawei_pura_70_pro+-12941",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-pro-plus.jpg",
+        "name": "Huawei Pura 70 Pro Plus"
+      },
+      {
+        "link": "huawei_pura_70_pro-12942",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-pro.jpg",
+        "name": "Huawei Pura 70 Pro"
+      },
+      {
+        "link": "huawei_pura_70-12943",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70.jpg",
+        "name": "Huawei Pura 70"
+      },
+      {
+        "link": "huawei_nova_12i-12882",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12i.jpg",
+        "name": "Huawei nova 12i"
+      },
+      {
+        "link": "huawei_nova_12_se-12881",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-11-se.jpg",
+        "name": "Huawei nova 12 SE"
+      },
+      {
+        "link": "huawei_nova_12s-12880",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12s.jpg",
+        "name": "Huawei nova 12s"
+      },
+      {
+        "link": "huawei_pocket_2-12837",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pocket2.jpg",
+        "name": "Huawei Pocket 2"
+      },
+      {
+        "link": "huawei_enjoy_70z-12835",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70z.jpg",
+        "name": "Huawei Enjoy 70z"
+      },
+      {
+        "link": "huawei_nova_y72-12807",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70.jpg",
+        "name": "Huawei nova Y72"
+      },
+      {
+        "link": "huawei_nova_12_ultra-12761",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12-ultra.jpg",
+        "name": "Huawei nova 12 Ultra"
+      },
+      {
+        "link": "huawei_nova_12_pro-12588",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12-pro.jpg",
+        "name": "Huawei nova 12 Pro"
+      },
+      {
+        "link": "huawei_nova_12-12589",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12.jpg",
+        "name": "Huawei nova 12"
+      },
+      {
+        "link": "huawei_nova_12_lite-12762",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12-lite.jpg",
+        "name": "Huawei nova 12 Lite"
+      },
+      {
+        "link": "huawei_enjoy_70-12720",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70.jpg",
+        "name": "Huawei Enjoy 70"
+      },
+      {
+        "link": "huawei_matepad_pro_11_(2024)-12713",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-11-2024.jpg",
+        "name": "Huawei MatePad Pro 11 (2024)"
+      },
+      {
+        "link": "huawei_nova_11_se-12648",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-11-se.jpg",
+        "name": "Huawei nova 11 SE"
+      },
+      {
+        "link": "huawei_watch_ultimate_design-12607",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-ultimate-design.jpg",
+        "name": "Huawei Watch Ultimate Design"
+      },
+      {
+        "link": "huawei_matepad_pro_13_2-12586",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-132.jpg",
+        "name": "Huawei MatePad Pro 13.2"
+      },
+      {
+        "link": "huawei_mate_60_rs_ultimate-12585",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-rs-ultimate.jpg",
+        "name": "Huawei Mate 60 RS Ultimate"
+      },
+      {
+        "link": "huawei_watch_gt_4-12563",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt4.jpg",
+        "name": "Huawei Watch GT 4"
+      },
+      {
+        "link": "huawei_mate_60_pro+-12549",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-pro-plus.jpg",
+        "name": "Huawei Mate 60 Pro Plus"
+      },
+      {
+        "link": "huawei_mate_x5-12550",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x5.jpg",
+        "name": "Huawei Mate X5"
+      },
+      {
+        "link": "huawei_mate_60_pro-12530",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-pro.jpg",
+        "name": "Huawei Mate 60 Pro"
+      },
+      {
+        "link": "huawei_mate_60-12539",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60.jpg",
+        "name": "Huawei Mate 60"
+      },
+      {
+        "link": "huawei_matepad_11_5-12420",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-115.jpg",
+        "name": "Huawei MatePad 11.5"
+      },
+      {
+        "link": "huawei_matepad_air-12415",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-air.jpg",
+        "name": "Huawei MatePad Air"
+      },
+      {
+        "link": "huawei_nova_y91-12290",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y91.jpg",
+        "name": "Huawei nova Y91"
+      },
+      {
+        "link": "huawei_watch_4_pro-12278",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch4-pro.jpg",
+        "name": "Huawei Watch 4 Pro"
+      },
+      {
+        "link": "huawei_watch_4-12279",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch4.jpg",
+        "name": "Huawei Watch 4"
+      },
+      {
+        "link": "huawei_nova_11i-12268",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-11i.jpg",
+        "name": "Huawei nova 11i"
+      },
+      {
+        "link": "huawei_nova_y71-12259",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y71.jpg",
+        "name": "Huawei nova Y71"
+      },
+      {
+        "link": "huawei_enjoy_60x-12235",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-60x.jpg",
+        "name": "Huawei Enjoy 60X"
+      },
+      {
+        "link": "huawei_nova_11_ultra-12230",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova11-ultra.jpg",
+        "name": "Huawei nova 11 Ultra"
+      },
+      {
+        "link": "huawei_nova_11_pro-12233",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova11-pro.jpg",
+        "name": "Huawei nova 11 Pro"
+      },
+      {
+        "link": "huawei_nova_11-12234",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova11.jpg",
+        "name": "Huawei nova 11"
+      },
+      {
+        "link": "huawei_mate_x3-12186",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x3.jpg",
+        "name": "Huawei Mate X3"
+      },
+      {
+        "link": "huawei_p60_pro-12172",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p60-pro.jpg",
+        "name": "Huawei P60 Pro"
+      },
+      {
+        "link": "huawei_p60-12191",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p60.jpg",
+        "name": "Huawei P60"
+      }
+    ],
     "pages": 2,
-    "totalCount": 0
+    "totalCount": 100
   },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:51.760Z",
+  "timestamp": "2026-03-10T03:58:38.344Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:51.843Z"
+  "_generated_at": "2026-03-10T03:58:38.395Z"
 }

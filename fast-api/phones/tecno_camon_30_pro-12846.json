@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Camon 30 Pro",
+    "slug": "tecno-camon-30-pro",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-camon-30-pro-new.jpg",
+    "source": "tecno_camon_30_pro-12846.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Camon 30 Pro",
+        "released-hl": "Released 2024, April 02",
+        "body-hl": "188.6g, 7.7mm thickness",
+        "os-hl": "Android 14, up to 2 major upgrades, HIOS 14",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2436 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 8200 Ultimate",
+        "batsize-hl": "5000",
+        "battype-hl": "70W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, February 27",
+        "status": "Available. Released 2024, April 02",
+        "dimensions": "164 x 74.5 x 7.7 mm (6.46 x 2.93 x 0.30 in)",
+        "weight": "188.6 g (6.67 oz)",
+        "build": "Glass front, glass back or silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 144Hz",
+        "displaysize": "6.78 inches, 109.9 cm2 (~89.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2436 pixels (~393 ppi density)",
+        "os": "Android 14, up to 2 major Android upgrades, HIOS 14",
+        "chipset": "Mediatek Dimensity 8200 Ultimate (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-A78 & 3x3.0 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC6",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n50 MP, f/2.2, 14mm, 114˚ (ultrawide), 1/2.76\", 0.64µm, PDAF\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps (HDR), 1080p@30fps",
+        "cam2modules": "50 MP, f/2.5, 24mm (wide), 1/2.8\", 0.64µm, PDAF",
+        "cam2video": "Yes",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Iceland Basaltic Dark, Alps Snowy Silver",
+        "models": "CL8",
+        "tbench": "AnTuTu: 949357 (v10)\nGeekBench: 3931 (v6)\n3DMark: 1727 (Wild Life Extreme)",
+        "batlife2": "Active use score 14:29h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, February 27",
+        "status": "Available. Released 2024, April 02"
+      },
+      "body": {
+        "dimensions": "164 x 74.5 x 7.7 mm (6.46 x 2.93 x 0.30 in)",
+        "weight": "188.6 g (6.67 oz)",
+        "build": "Glass front, glass back or silicone polymer back (eco leather)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz",
+        "size": "6.78 inches, 109.9 cm2 (~89.9% screen-to-body ratio)",
+        "resolution": "1080 x 2436 pixels (~393 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, up to 2 major Android upgrades, HIOS 14",
+        "chipset": "Mediatek Dimensity 8200 Ultimate (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-A78 & 3x3.0 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC6"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n50 MP, f/2.2, 14mm, 114˚ (ultrawide), 1/2.76\", 0.64µm, PDAF\nAuxiliary lens",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30/60fps (HDR), 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.5, 24mm (wide), 1/2.8\", 0.64µm, PDAF",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "70W wired, 0-100% in 47 min"
+      },
+      "misc": {
+        "colors": "Iceland Basaltic Dark, Alps Snowy Silver",
+        "models": "CL8"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 949357 (v10)\nGeekBench: 3931 (v6)\n3DMark: 1727 (Wild Life Extreme)",
+        "display": "998 nits max brightness (measured)",
+        "loudspeaker": "-25.5 LUFS (Very good)",
+        "battery": "Active use score 14:29h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.566Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.603Z"
+}

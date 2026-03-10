@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Nitro 3 E352",
+    "slug": "micromax-canvas-nitro-3-e352",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-canvas-nitro3-e352.jpg",
+    "source": "micromax_canvas_nitro_3_e352-7784.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Nitro 3 E352",
+        "released-hl": "Released 2015, November",
+        "body-hl": "8.7mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "16GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6592M",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, November. Released 2015, November",
+        "status": "Discontinued",
+        "dimensions": "144.3 x 72 x 8.7 mm (5.68 x 2.83 x 0.34 in)",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~66.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6592M (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A7",
+        "gpu": "Mali-450MP4",
+        "memoryslot": "microSDHC",
+        "internalmemory": "16GB 2GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, removable",
+        "batstandby1": "Up to 375 h (3G)",
+        "battalktime1": "Up to 9 h (3G)",
+        "colors": "Black",
+        "models": "E352",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, November. Released 2015, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "144.3 x 72 x 8.7 mm (5.68 x 2.83 x 0.34 in)",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~66.3% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6592M (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A7",
+        "gpu": "Mali-450MP4"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, removable",
+        "stand-by": "Up to 375 h (3G)",
+        "talk_time": "Up to 9 h (3G)"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "E352",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:01.325Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:01.399Z"
+}

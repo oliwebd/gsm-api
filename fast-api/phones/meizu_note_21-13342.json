@@ -1,8 +1,134 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Meizu Note 21",
+    "slug": "meizu-note-21",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-21.jpg",
+    "source": "meizu_note_21-13342.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu Note 21",
+        "released-hl": "Released 2024, October",
+        "os-hl": "Flyme OS",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.74\"",
+        "displayres-hl": "720x1600 pixels*",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "comment": "Not to be confused with Meizu 21 Note for China",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, September 13",
+        "status": "Available. Released 2024, October",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 450 nits",
+        "displaysize": "6.74 inches, 109.7 cm2",
+        "displayresolution": "720 x 1600 pixels*, 20:9 ratio (~260 ppi density)",
+        "displayother": "* display resolution is not officially specified",
+        "os": "Flyme OS",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "50 MP, AF\n2 MP",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "6000 mAh",
+        "colors": "Ivory, Diamond Black, Gulf Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September 13",
+        "status": "Available. Released 2024, October"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 450 nits",
+        "size": "6.74 inches, 109.7 cm2",
+        "resolution": "720 x 1600 pixels*, 20:9 ratio (~260 ppi density)",
+        "extra": "* display resolution is not officially specified"
+      },
+      "platform": {
+        "os": "Flyme OS",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, AF\n2 MP",
+        "features": "LED flash, panorama, HDR",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Ivory, Diamond Black, Gulf Blue"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:33.595Z",
+  "timestamp": "2026-03-10T03:58:55.444Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:33.737Z"
+  "_generated_at": "2026-03-10T03:58:55.488Z"
 }

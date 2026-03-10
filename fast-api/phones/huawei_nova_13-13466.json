@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei nova 13",
+    "slug": "huawei-nova-13",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-13.jpg",
+    "source": "huawei_nova_13-13466.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei nova 13",
+        "released-hl": "Released 2024, October 25",
+        "body-hl": "195g, 7mm thickness",
+        "os-hl": "HarmonyOS 4.2, up to 6.0",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1084x2412 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "batsize-hl": "5000",
+        "battype-hl": "100W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, October 22",
+        "status": "Available. Released 2024, October 25",
+        "dimensions": "161.4 x 75.3 x 7 mm (6.35 x 2.96 x 0.28 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash, water and dust resistant",
+        "displaytype": "OLED, 1B colors, HDR, 120Hz",
+        "displaysize": "6.7 inches, 108.3 cm2 (~89.1% screen-to-body ratio)",
+        "displayresolution": "1084 x 2412 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Aluminosilicate glass",
+        "os": "HarmonyOS 4.2, up to 6.0",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "cam1modules": "50 MP, f/1.9, (wide), PDAF\n8 MP, f/2.2, 112˚ (ultrawide), AF",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p, gyro-EIS",
+        "cam2modules": "60 MP, f/2.4, 17mm, 100˚ (ultrawide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30fps, 1080p@30fps, gyro-EIS",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC (320-960 kbps HD audio)",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass",
+        "featuresother": "BDS Satellite Calling and Messaging - China only\nVirtual proximity sensing",
+        "batdescription1": "5000 mAh",
+        "colors": "Black, White, Purple, Green",
+        "models": "BLK-AL80, BLK-LX9",
+        "price": "About 350 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, October 22",
+        "status": "Available. Released 2024, October 25"
+      },
+      "body": {
+        "dimensions": "161.4 x 75.3 x 7 mm (6.35 x 2.96 x 0.28 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash, water and dust resistant"
+      },
+      "display": {
+        "type": "OLED, 1B colors, HDR, 120Hz",
+        "size": "6.7 inches, 108.3 cm2 (~89.1% screen-to-body ratio)",
+        "resolution": "1084 x 2412 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Aluminosilicate glass"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.2, up to 6.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, (wide), PDAF\n8 MP, f/2.2, 112˚ (ultrawide), AF",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "60 MP, f/2.4, 17mm, 100˚ (ultrawide)",
+        "features": "HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC (320-960 kbps HD audio)",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass",
+        "extra": "BDS Satellite Calling and Messaging - China only\nVirtual proximity sensing"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "100W wired, 3-50% in 10 min\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Purple, Green",
+        "models": "BLK-AL80, BLK-LX9",
+        "price": "About 350 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.648Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.710Z"
+}

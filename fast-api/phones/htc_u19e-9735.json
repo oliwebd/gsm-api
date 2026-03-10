@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC U19e",
+    "slug": "htc-u19e",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-u19e.jpg",
+    "source": "htc_u19e-9735.php",
+    "price": {
+      "unofficial_price": 46300,
+      "official_price": 60190
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC U19e",
+        "released-hl": "Released 2019, June 11",
+        "body-hl": "180g, 8mm thickness",
+        "os-hl": "Android 9.0, HTC Sense",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 710",
+        "batsize-hl": "3930",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat15 800/150 Mbps",
+        "year": "2019, June 11. Released 2019, June 11",
+        "status": "Discontinued",
+        "dimensions": "156.6 x 75.9 x 8 mm (6.17 x 2.99 x 0.31 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "OLED, HDR10",
+        "displaysize": "6.0 inches, 92.9 cm2 (~78.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass (unspecified)",
+        "os": "Android 9.0 (Pie), HTC Sense",
+        "chipset": "Qualcomm SDM710 Snapdragon 710 (10 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Kryo 360 Gold & 6x1.7 GHz Kryo 360 Silver)",
+        "gpu": "Adreno 616",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 6GB RAM",
+        "cam1modules": "12 MP, f/1.8, 26mm (wide), PDAF\n20 MP, f/2.6, 52mm (telephoto), 2x optical zoom",
+        "cam1features": "Dual-LED dual-tone flash, Auto HDR, panorama",
+        "cam1video": "4K@30fps",
+        "cam2modules": "24 MP, f/2.0, 26mm (wide), 1/2.8\", 0.9µm\n2 MP, f/2.2 (depth sensor)",
+        "cam2features": "Auto HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1",
+        "sensors": "Iris scanner, fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3930 mAh, non-removable",
+        "colors": "Extraordinary Purple, Modest Green",
+        "price": "About 420 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat15 800/150 Mbps"
+      },
+      "launch": {
+        "announced": "2019, June 11. Released 2019, June 11",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "156.6 x 75.9 x 8 mm (6.17 x 2.99 x 0.31 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "OLED, HDR10",
+        "size": "6.0 inches, 92.9 cm2 (~78.2% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass (unspecified)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), HTC Sense",
+        "chipset": "Qualcomm SDM710 Snapdragon 710 (10 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Kryo 360 Gold & 6x1.7 GHz Kryo 360 Silver)",
+        "gpu": "Adreno 616"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 6GB RAM"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 26mm (wide), PDAF\n20 MP, f/2.6, 52mm (telephoto), 2x optical zoom",
+        "features": "Dual-LED dual-tone flash, Auto HDR, panorama",
+        "video": "4K@30fps"
+      },
+      "selfie_camera": {
+        "dual": "24 MP, f/2.0, 26mm (wide), 1/2.8\", 0.9µm\n2 MP, f/2.2 (depth sensor)",
+        "features": "Auto HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1"
+      },
+      "features": {
+        "sensors": "Iris scanner, fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3930 mAh, non-removable",
+        "charging": "18W wired, QC4"
+      },
+      "misc": {
+        "colors": "Extraordinary Purple, Modest Green",
+        "price": "About 420 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:52.045Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:52.096Z"
+}

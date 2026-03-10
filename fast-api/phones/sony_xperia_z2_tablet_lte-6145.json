@@ -1,0 +1,161 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia Z2 Tablet LTE",
+    "slug": "sony-xperia-z2-tablet-lte",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-z2-tablet.jpg",
+    "source": "sony_xperia_z2_tablet_lte-6145.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia Z2 Tablet LTE",
+        "released-hl": "Released 2014, March",
+        "body-hl": "439g, 6.4mm thickness",
+        "os-hl": "Android 4.4.2, up to 5.1.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 801",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - all models",
+        "net3g": "HSDPA 850 / 900 / 1700 / 1900 / 2100 - SGP541, SGP521, SGP551",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 13, 17, 20 - SGP521",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat3 100/50 Mbps",
+        "year": "2014, February. Released 2014, March",
+        "status": "Discontinued",
+        "dimensions": "266 x 172 x 6.4 mm (10.47 x 6.77 x 0.25 in)",
+        "weight": "439 g (15.49 oz)",
+        "sim": "Micro-SIM",
+        "bodyother": "IP58 dust/water resistant (up to 1.5m for 30 min)",
+        "displaytype": "TFT",
+        "displaysize": "10.1 inches, 295.8 cm2 (~64.7% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "displayprotection": "Shatter proof glass",
+        "displayother": "Triluminos display\nX-Reality Engine",
+        "os": "Android 4.4.2 (KitKat), upgradable to 5.1.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8974AB Snapdragon 801 (28 nm)",
+        "cpu": "Quad-core 2.3 GHz Krait 400",
+        "gpu": "Adreno 330",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 3GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "8.1 MP, AF",
+        "cam1features": "HDR, panorama",
+        "cam1video": "1080p@30fps, 720p@30fps (HDR), stereo sound rec.",
+        "cam2modules": "2.2 MP",
+        "cam2video": "1080p@30fps",
+        "optionalother": "3D surround sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), magnetic connector",
+        "sensors": "Accelerometer, gyro, compass",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Po 6000 mAh, non-removable",
+        "batstandby1": "Up to 1240 h (2G) / Up to 1200 h (3G)",
+        "battalktime1": "Up to 13 h (multimedia)",
+        "batmusicplayback1": "Up to 188 h",
+        "colors": "Black, White (SGP521) / Black (SGP541, SGP551)",
+        "price": "About 350 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - all models",
+        "3g_bands": "HSDPA 850 / 900 / 1700 / 1900 / 2100 - SGP541, SGP521, SGP551",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 13, 17, 20 - SGP521",
+        "extra": "1, 2, 3, 4, 5, 7, 8 - SGP551",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat3 100/50 Mbps"
+      },
+      "launch": {
+        "announced": "2014, February. Released 2014, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "266 x 172 x 6.4 mm (10.47 x 6.77 x 0.25 in)",
+        "weight": "439 g (15.49 oz)",
+        "sim": "Micro-SIM",
+        "extra": "IP58 dust/water resistant (up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "10.1 inches, 295.8 cm2 (~64.7% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "protection": "Shatter proof glass",
+        "extra": "Triluminos display\nX-Reality Engine"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat), upgradable to 5.1.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8974AB Snapdragon 801 (28 nm)",
+        "cpu": "Quad-core 2.3 GHz Krait 400",
+        "gpu": "Adreno 330"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 3GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "8.1 MP, AF",
+        "features": "HDR, panorama",
+        "video": "1080p@30fps, 720p@30fps (HDR), stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "2.2 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "3D surround sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh, non-removable",
+        "charging": "18W wired, QC2",
+        "stand-by": "Up to 1240 h (2G) / Up to 1200 h (3G)",
+        "talk_time": "Up to 13 h (multimedia)",
+        "music_play": "Up to 188 h"
+      },
+      "misc": {
+        "colors": "Black, White (SGP521) / Black (SGP541, SGP551)",
+        "price": "About 350 EUR"
+      },
+      "our_tests": {
+        "camera": "Photo / Video"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:49.035Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:49.087Z"
+}

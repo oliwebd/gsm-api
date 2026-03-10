@@ -1,8 +1,139 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 8210 4G",
+    "slug": "nokia-8210-4g",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-8210-4g.jpg",
+    "source": "nokia_8210_4g-11666.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "128MB",
+        "ram": "48MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 8210 4G",
+        "released-hl": "Released 2022, July 28",
+        "body-hl": "107g, 13.8mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "128MB 48MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.8\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.3",
+        "ramsize-hl": "48",
+        "chipset-hl": "Unisoc T107",
+        "batsize-hl": "1450",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100 - International",
+        "net4g": "1, 3, 5, 7, 8, 20 - APAC, EU, RUCIS",
+        "speed": "HSPA, LTE",
+        "year": "2022, July 12",
+        "status": "Available. Released 2022, July 28",
+        "dimensions": "131.3 x 56.2 x 13.8 mm (5.17 x 2.21 x 0.54 in)",
+        "weight": "107 g (3.77 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "TFT LCD",
+        "displaysize": "2.8 inches, 24.3 cm2 (~32.9% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)",
+        "chipset": "Unisoc T107 (22 nm)",
+        "cpu": "1.0 GHz Cortex-A7",
+        "memoryslot": "microSDHC",
+        "internalmemory": "128MB 48MB RAM",
+        "cam1modules": "0.3 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Unspecified",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Sand, Blue, Red",
+        "models": "TA-1507, TA-1494, TA-1489, TA-1485, TA-1483",
+        "sar-us": "0.98 W/kg (head)     1.34 W/kg (body)",
+        "sar-eu": "0.98 W/kg (head)     1.43 W/kg (body)",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - International",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 28, 40 - LATAM",
+        "4g_bands": "1, 3, 5, 7, 8, 20 - APAC, EU, RUCIS",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, July 12",
+        "status": "Available. Released 2022, July 28"
+      },
+      "body": {
+        "dimensions": "131.3 x 56.2 x 13.8 mm (5.17 x 2.21 x 0.54 in)",
+        "weight": "107 g (3.77 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "2.8 inches, 24.3 cm2 (~32.9% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+      },
+      "platform": {
+        "chipset": "Unisoc T107 (22 nm)",
+        "cpu": "1.0 GHz Cortex-A7"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "128MB 48MB RAM"
+      },
+      "main_camera": {
+        "single": "0.3 MP",
+        "features": "LED flash",
+        "video": "Unspecified"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "messaging": "SMS, MMS",
+        "games": "Yes",
+        "java": "No"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Sand, Blue, Red",
+        "models": "TA-1507, TA-1494, TA-1489, TA-1485, TA-1483",
+        "sar": "0.98 W/kg (head)     1.34 W/kg (body)",
+        "sar_eu": "0.98 W/kg (head)     1.43 W/kg (body)",
+        "price": "About 170 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:58.895Z",
+  "timestamp": "2026-03-10T03:58:46.759Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:58.997Z"
+  "_generated_at": "2026-03-10T03:58:46.806Z"
 }

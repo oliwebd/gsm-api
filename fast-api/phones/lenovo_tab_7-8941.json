@@ -1,8 +1,139 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Tab 7",
+    "slug": "lenovo-tab-7",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-7-.jpg",
+    "source": "lenovo_tab_7-8941.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      },
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab 7",
+        "released-hl": "Released 2017, November",
+        "body-hl": "260g, 8.4mm thickness",
+        "os-hl": "Android 7.0",
+        "storage-hl": "16GB storage, no card slot",
+        "displaysize-hl": "7.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "1/2",
+        "chipset-hl": "MT8161",
+        "batsize-hl": "3500",
+        "comment": "Versions: Wi-Fi or LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900",
+        "net3g": "HSDPA 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2017, November. Released 2017, November",
+        "status": "Discontinued",
+        "dimensions": "193 x 98.7 x 8.4 mm (7.60 x 3.89 x 0.33 in)",
+        "weight": "260 g (9.17 oz)",
+        "sim": "Nano-SIM (cellular model only)",
+        "displaytype": "IPS LCD",
+        "displaysize": "7.0 inches, 135.1 cm2 (~70.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~210 ppi density)",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT8161 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "No",
+        "internalmemory": "16GB 1GB RAM, 16GB 2GB RAM",
+        "cam1modules": "5 MP, AF",
+        "cam1video": "Yes",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Po 3500 mAh, non-removable",
+        "colors": "Slate Black, White",
+        "models": "TB-7504X, TB-7504F, TB-7504N",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900",
+        "3g_bands": "HSDPA 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2017, November. Released 2017, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "193 x 98.7 x 8.4 mm (7.60 x 3.89 x 0.33 in)",
+        "weight": "260 g (9.17 oz)",
+        "sim": "Nano-SIM (cellular model only)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "7.0 inches, 135.1 cm2 (~70.9% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~210 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT8161 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "16GB 1GB RAM, 16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 3500 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Slate Black, White",
+        "models": "TB-7504X, TB-7504F, TB-7504N",
+        "price": "About 100 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:21.511Z",
+  "timestamp": "2026-03-10T03:58:53.290Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:21.619Z"
+  "_generated_at": "2026-03-10T03:58:53.322Z"
 }

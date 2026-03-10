@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Camon 50 4G",
+    "slug": "tecno-camon-50-4g",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-camon-50-4g.jpg",
+    "source": "tecno_camon_50-14501.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Camon 50 4G",
+        "released-hl": "Exp. release 2026, March",
+        "body-hl": "7.5mm thickness",
+        "os-hl": "Android 16, up to 3 major upgrades, HIOS 16",
+        "storage-hl": "256GB storage, Unspecified",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1208x2644 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G200 Ultimate",
+        "batsize-hl": "6150",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2026, February 17",
+        "status": "Coming soon. Exp. release 2026, March",
+        "dimensions": "162.4 x 77.2 x 7.5 mm (6.39 x 3.04 x 0.30 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nMIL-STD-810 compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "AMOLED, 144Hz",
+        "displaysize": "6.78 inches, 112.1 cm2 (~89.4% screen-to-body ratio)",
+        "displayresolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+        "displayprotection": "Unspecified",
+        "displayother": "HDR image support",
+        "os": "Android 16, up to 3 major Android upgrades, HIOS 16",
+        "chipset": "Mediatek Helio G200 Ultimate (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2 (1.1GHz)",
+        "memoryslot": "Unspecified",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n8 MP, f/2.2, 14mm, 112˚ (ultrawide), AF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "32 MP, f/2.5, (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass",
+        "batdescription1": "6150 mAh",
+        "colors": "Moonlight black, Malachite green, Nebula titanium, Fir green, Lavender mist, Mint cream",
+        "models": "CN5"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2026, February 17",
+        "status": "Coming soon. Exp. release 2026, March"
+      },
+      "body": {
+        "dimensions": "162.4 x 77.2 x 7.5 mm (6.39 x 3.04 x 0.30 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nMIL-STD-810 compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz",
+        "size": "6.78 inches, 112.1 cm2 (~89.4% screen-to-body ratio)",
+        "resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+        "protection": "Unspecified",
+        "extra": "HDR image support"
+      },
+      "platform": {
+        "os": "Android 16, up to 3 major Android upgrades, HIOS 16",
+        "chipset": "Mediatek Helio G200 Ultimate (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2 (1.1GHz)"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n8 MP, f/2.2, 14mm, 112˚ (ultrawide), AF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "6150 mAh",
+        "charging": "45W wired"
+      },
+      "misc": {
+        "colors": "Moonlight black, Malachite green, Nebula titanium, Fir green, Lavender mist, Mint cream",
+        "models": "CN5"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.438Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.474Z"
+}

@@ -1,8 +1,141 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG Aristo 2",
+    "slug": "lg-aristo-2",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-aristo2.jpg",
+    "source": "lg_aristo_2-9047.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG Aristo 2",
+        "released-hl": "Released 2018, January",
+        "body-hl": "139g, 8.1mm thickness",
+        "os-hl": "Android 7.1.2",
+        "storage-hl": "16GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "2410",
+        "comment": "For Metro PCS, T-Mobile",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, January. Released 2018, January",
+        "status": "Discontinued",
+        "dimensions": "144.8 x 71.9 x 8.1 mm (5.70 x 2.83 x 0.32 in)",
+        "weight": "139 g (4.90 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~66.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 7.1.2 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDHC",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, 1/3.1\", 1.12µm, PDAF",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.4, 1/5.0\", 1.12µm",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, S-GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2410 mAh, removable",
+        "colors": "Titan",
+        "models": "LM-X210, LM-X210(G), M210, LM-X210VPP",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, January. Released 2018, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "144.8 x 71.9 x 8.1 mm (5.70 x 2.83 x 0.32 in)",
+        "weight": "139 g (4.90 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~66.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1.2 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.1\", 1.12µm, PDAF",
+        "features": "LED flash, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.4, 1/5.0\", 1.12µm"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, S-GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2410 mAh, removable"
+      },
+      "misc": {
+        "colors": "Titan",
+        "models": "LM-X210, LM-X210(G), M210, LM-X210VPP",
+        "price": "About 70 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:10.073Z",
+  "timestamp": "2026-03-10T03:58:48.891Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:10.170Z"
+  "_generated_at": "2026-03-10T03:58:48.923Z"
 }

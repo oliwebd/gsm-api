@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Camon 40",
+    "slug": "tecno-camon-40",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-camon-40-4g.jpg",
+    "source": "tecno_camon_40-13697.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Camon 40",
+        "released-hl": "Released 2025, May",
+        "body-hl": "177.2g, 7.3mm thickness",
+        "os-hl": "Android 15, up to 3 major upgrades, HIOS 15",
+        "storage-hl": "128GB/256GB storage, Unspecified",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2436 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Helio G100 Ultimate",
+        "batsize-hl": "5200",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, March 03",
+        "status": "Available. Released 2025, May",
+        "dimensions": "164.1 x 74.6 x 7.3 mm (6.46 x 2.94 x 0.29 in)",
+        "weight": "177.2 g (6.24 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP66 dust tight and water resistant (high pressure water jets)",
+        "displaytype": "AMOLED, 120Hz",
+        "displaysize": "6.78 inches, 109.9 cm2 (~89.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2436 pixels (~393 ppi density)",
+        "displayprotection": "Panda King Glass",
+        "displayother": "HDR image support",
+        "os": "Android 15, up to 3 major Android upgrades, HIOS 15",
+        "chipset": "Mediatek Helio G100 Ultimate (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "Unspecified",
+        "internalmemory": "128GB 8GB RAM, 128GB 12GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n8 MP, (ultrawide)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "Yes",
+        "cam2modules": "32 MP, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5200 mAh",
+        "colors": "Emerald Lake Green, Galaxy Black, Glacier White, Emerald Glow Green",
+        "models": "CM5"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, March 03",
+        "status": "Available. Released 2025, May"
+      },
+      "body": {
+        "dimensions": "164.1 x 74.6 x 7.3 mm (6.46 x 2.94 x 0.29 in)",
+        "weight": "177.2 g (6.24 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP66 dust tight and water resistant (high pressure water jets)"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz",
+        "size": "6.78 inches, 109.9 cm2 (~89.8% screen-to-body ratio)",
+        "resolution": "1080 x 2436 pixels (~393 ppi density)",
+        "protection": "Panda King Glass",
+        "extra": "HDR image support"
+      },
+      "platform": {
+        "os": "Android 15, up to 3 major Android upgrades, HIOS 15",
+        "chipset": "Mediatek Helio G100 Ultimate (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "128GB 8GB RAM, 128GB 12GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n8 MP, (ultrawide)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "32 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5200 mAh",
+        "charging": "45W wired, 50% in 23 min, 100% in 43 min"
+      },
+      "misc": {
+        "colors": "Emerald Lake Green, Galaxy Black, Glacier White, Emerald Glow Green",
+        "models": "CM5"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.453Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.484Z"
+}

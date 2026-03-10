@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel WP19",
+    "slug": "oukitel-wp19",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-wp19-.jpg",
+    "source": "oukitel_wp19-12665.php",
+    "price": {
+      "unofficial_price": 41900,
+      "official_price": 54470
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel WP19",
+        "released-hl": "Released 2022, July",
+        "os-hl": "Android 12",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "MT6785V",
+        "batsize-hl": "21000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022, June",
+        "status": "Available. Released 2022, July",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.78 inches, 109.2 cm2",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "os": "Android 12",
+        "chipset": "Mediatek MT6785V/CD Helio G95 (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "64 MP, f/1.8, (wide), PDAF\n20 MP, f/2.0, (night vision), 4 infrared night vision lights\n2 MP (macro)",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "16 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Unspecified",
+        "batdescription1": "Li-Po 21000 mAh",
+        "colors": "Blue, Camo, Camouflage",
+        "price": "About 380 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "extra": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, June",
+        "status": "Available. Released 2022, July"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.78 inches, 109.2 cm2",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek MT6785V/CD Helio G95 (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "triple": "64 MP, f/1.8, (wide), PDAF\n20 MP, f/2.0, (night vision), 4 infrared night vision lights\n2 MP (macro)",
+        "features": "LED flash, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Unspecified"
+      },
+      "battery": {
+        "type": "Li-Po 21000 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Blue, Camo, Camouflage",
+        "price": "About 380 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:07.280Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:07.407Z"
+}

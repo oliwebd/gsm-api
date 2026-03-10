@@ -1,8 +1,143 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG K30",
+    "slug": "lg-k30",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-k30-.jpg",
+    "source": "lg_k30-9190.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG K30",
+        "released-hl": "Released 2018, May",
+        "body-hl": "168.1g, 8.6mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.3\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "2880",
+        "battype-hl": "10W",
+        "comment": "Also known as LG X2 (2019) for South Korea",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 / 2100 - T-Mobile",
+        "net4g": "2, 3, 4, 7, 12, 66, 71 - T-Mobile",
+        "speed": "HSPA, LTE",
+        "year": "2018, May. Released 2018, May",
+        "status": "Discontinued",
+        "dimensions": "148.6 x 75 x 8.6 mm (5.85 x 2.95 x 0.34 in)",
+        "weight": "168.1 g (5.93 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.3 inches, 77.4 cm2 (~69.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, PDAF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2880 mAh, non-removable",
+        "colors": "New Aurora Black, Blue",
+        "models": "LM-X410.F, LM-X410(FG), LM-X410.FN, LM-X410.FGN, LM-X410PM, LM-X410UM, LM-X210K, LM-K830",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100 - T-Mobile",
+        "4g_bands": "2, 3, 4, 7, 12, 66, 71 - T-Mobile",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2018, May. Released 2018, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.6 x 75 x 8.6 mm (5.85 x 2.95 x 0.34 in)",
+        "weight": "168.1 g (5.93 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.3 inches, 77.4 cm2 (~69.5% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, PDAF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2880 mAh, non-removable",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "New Aurora Black, Blue",
+        "models": "LM-X410.F, LM-X410(FG), LM-X410.FN, LM-X410.FGN, LM-X410PM, LM-X410UM, LM-X210K, LM-K830",
+        "price": "About 160 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:09.673Z",
+  "timestamp": "2026-03-10T03:58:51.745Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:09.767Z"
+  "_generated_at": "2026-03-10T03:58:51.790Z"
 }

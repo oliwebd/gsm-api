@@ -1,8 +1,152 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG K20 plus",
+    "slug": "lg-k20-plus",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-k20-plus.jpg",
+    "source": "lg_k20_plus-8678.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG K20 plus",
+        "released-hl": "Released 2016, December",
+        "body-hl": "140g, 7.9mm thickness",
+        "os-hl": "Android 7.0",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.3\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "2700",
+        "comment": "For T-Mobile & MetroPCS; K20 V VS501 (Verizon)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 - T-Mobile & MetroPCS",
+        "net4g": "2, 4, 5, 12 - T-Mobile & MetroPCS",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps, EV-DO Rev.A 3.1 Mbps",
+        "year": "2016, December. Released 2016, December",
+        "status": "Discontinued",
+        "dimensions": "148.6 x 75.2 x 7.9 mm (5.85 x 2.96 x 0.31 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.3 inches, 77.4 cm2 (~69.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3 (T-Mobile)",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, 1/3.1\", 1.12µm, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.4, 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, S-GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2700 mAh, removable",
+        "batstandby1": "Up to 408 h (3G)",
+        "battalktime1": "Up to 14 h (3G)",
+        "colors": "Black",
+        "models": "LGMP260, TP260, VS501, M255",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "2, 4, 5, 13 - Verizon",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 - T-Mobile & MetroPCS",
+        "4g_bands": "2, 4, 5, 12 - T-Mobile & MetroPCS",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2016, December. Released 2016, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.6 x 75.2 x 7.9 mm (5.85 x 2.96 x 0.31 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.3 inches, 77.4 cm2 (~69.3% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)",
+        "protection": "Corning Gorilla Glass 3 (T-Mobile)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.1\", 1.12µm, AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.4, 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, S-GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 2800 mAh battery - Verizon",
+        "stand-by": "Up to 300 h",
+        "talk_time": "Up to 31 h"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "LGMP260, TP260, VS501, M255",
+        "price": "About 160 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:11.399Z",
+  "timestamp": "2026-03-10T03:58:48.993Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:11.510Z"
+  "_generated_at": "2026-03-10T03:58:49.026Z"
 }

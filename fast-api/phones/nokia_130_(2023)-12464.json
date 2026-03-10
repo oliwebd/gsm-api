@@ -1,8 +1,116 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 130 (2023)",
+    "slug": "nokia-130-2023",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-130-music.jpg",
+    "source": "nokia_130_(2023)-12464.php",
+    "price": {
+      "unofficial_price": 2300,
+      "official_price": 2990
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 130 (2023)",
+        "released-hl": "Released 2023, August 10",
+        "body-hl": "98.2g, 14mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "4MB storage, microSDHC slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "240x320 pixels",
+        "ramsize-hl": "4",
+        "batsize-hl": "1450",
+        "comment": "Also known as Nokia 130M (2023), Nokia 130 Music (2023)",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, August 10",
+        "status": "Available. Released 2023, August 10",
+        "dimensions": "130.9 x 50.6 x 14 mm (5.15 x 1.99 x 0.55 in)",
+        "weight": "98.2 g (3.46 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "bodyother": "Flashlight",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "2.4 inches, 17.8 cm2 (~26.9% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio; built-in antenna",
+        "usb": "microUSB 1.1",
+        "sensors": "No",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Dark Blue, Purple, Light Gold",
+        "price": "About 20 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, August 10",
+        "status": "Available. Released 2023, August 10"
+      },
+      "body": {
+        "dimensions": "130.9 x 50.6 x 14 mm (5.15 x 1.99 x 0.55 in)",
+        "weight": "98.2 g (3.46 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "extra": "Flashlight"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "2.4 inches, 17.8 cm2 (~26.9% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "2000 entries",
+        "call_records": "Yes",
+        "internal": "4MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio; built-in antenna",
+        "usb": "microUSB 1.1"
+      },
+      "features": {
+        "sensors": "No",
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Dark Blue, Purple, Light Gold",
+        "price": "About 20 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:56.948Z",
+  "timestamp": "2026-03-10T03:58:44.904Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:57.066Z"
+  "_generated_at": "2026-03-10T03:58:44.934Z"
 }

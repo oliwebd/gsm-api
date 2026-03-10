@@ -1,0 +1,176 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Mate X3",
+    "slug": "huawei-mate-x3",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x3.jpg",
+    "source": "huawei_mate_x3-12186.php",
+    "price": {
+      "unofficial_price": 165100,
+      "official_price": 214630
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Mate X3",
+        "released-hl": "Released 2023, April 08",
+        "body-hl": "239g or 241g, 5.3mm thickness",
+        "os-hl": "HarmonyOS 3.1, EMUI 13.1",
+        "storage-hl": "256GB/512GB/1TB storage, Nano Memory",
+        "displaysize-hl": "7.85\"",
+        "displayres-hl": "2224x2496 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Snapdragon 8+ Gen 1 4G",
+        "batsize-hl": "4800",
+        "battype-hl": "66W50W",
+        "comment": "Versions:\nGlobal model with 4800 mAh battery\nChina-only model with 5060 mAh battery",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41",
+        "net5g": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)",
+        "year": "2023, March 23",
+        "status": "Available. Released 2023, April 08",
+        "dimensions": "Unfolded: 156.9 x 141.5 x 5.3 mmFolded: 156.9 x 72.4 x 11.1 mm",
+        "weight": "239 g or 241 g (8.43 oz)",
+        "build": "Glass front, glass back or eco leather back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IPX8 dust/water resistant (up to 1.5m for 30 min)\nStylus support (both displays)",
+        "displaytype": "Foldable OLED, 1B colors, 120Hz",
+        "displaysize": "7.85 inches, 197.5 cm2 (~88.9% screen-to-body ratio)",
+        "displayresolution": "2224 x 2496 pixels (~426 ppi density)",
+        "displayprotection": "Kunlun Glass (cover display only)",
+        "displayother": "Cover display:\nOLED, 120Hz, 6.4 inches, 1080 x 2504 pixels",
+        "os": "HarmonyOS 3.1 (China), EMUI 13.1 (Europe), no Google Play Services",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 4G (4 nm)",
+        "cpu": "Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 730",
+        "memoryslot": "Nano Memory (uses shared SIM slot)",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "50 MP, f/1.8, 23mm (wide), PDAF, OIS\n12 MP, f/3.4, 125mm (periscope telephoto), PDAF, OIS, 5x optical zoom\n13 MP, f/2.2, 13mm (ultrawide), AF",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS",
+        "cam2modules": "8 MP, f/2.4, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K@30fps, 1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS (B1I+B1c+B2a), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, DisplayPort 1.2, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer, altimeter",
+        "featuresother": "BDS Satellite Messaging - China only",
+        "batdescription1": "Market-dependent versions:· Li-Po 4800 mAh (Global)· Si/C Li-Ion 5060 mAh (China only)",
+        "colors": "Black, White, Violet, Dark Green, Gold",
+        "models": "ALT-AL00, ALT-L29",
+        "price": "About 1500 EUR",
+        "tbench": "AnTuTu: 993592 (v9)\nGeekBench: 4283 (v5.5), 4512 (v6)\nGFXBench: 41fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 81h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41",
+        "5g_bands": "SA/NSA - China model only",
+        "speed": "HSPA, LTE, 5G (China only)"
+      },
+      "launch": {
+        "announced": "2023, March 23",
+        "status": "Available. Released 2023, April 08"
+      },
+      "body": {
+        "dimensions": "Unfolded: 156.9 x 141.5 x 5.3 mmFolded: 156.9 x 72.4 x 11.1 mm",
+        "weight": "239 g or 241 g (8.43 oz)",
+        "build": "Glass front, glass back or eco leather back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IPX8 dust/water resistant (up to 1.5m for 30 min)\nStylus support (both displays)"
+      },
+      "display": {
+        "type": "Foldable OLED, 1B colors, 120Hz",
+        "size": "7.85 inches, 197.5 cm2 (~88.9% screen-to-body ratio)",
+        "resolution": "2224 x 2496 pixels (~426 ppi density)",
+        "protection": "Kunlun Glass (cover display only)",
+        "extra": "Cover display:\nOLED, 120Hz, 6.4 inches, 1080 x 2504 pixels"
+      },
+      "platform": {
+        "os": "HarmonyOS 3.1 (China), EMUI 13.1 (Europe), no Google Play Services",
+        "chipset": "Qualcomm SM8475 Snapdragon 8+ Gen 1 4G (4 nm)",
+        "cpu": "Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 730"
+      },
+      "memory": {
+        "card_slot": "Nano Memory (uses shared SIM slot)",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, 23mm (wide), PDAF, OIS\n12 MP, f/3.4, 125mm (periscope telephoto), PDAF, OIS, 5x optical zoom\n13 MP, f/2.2, 13mm (ultrawide), AF",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.4, (wide)\nCover camera:\n8 MP, f/2.4, (wide)",
+        "features": "HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS (B1I+B1c+B2a), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, DisplayPort 1.2, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer, altimeter",
+        "extra": "BDS Satellite Messaging - China only"
+      },
+      "battery": {
+        "type": "Market-dependent versions:· Li-Po 4800 mAh (Global)· Si/C Li-Ion 5060 mAh (China only)",
+        "charging": "66W wired\n50W wireless\n7.5W reverse wireless"
+      },
+      "misc": {
+        "colors": "Black, White, Violet, Dark Green, Gold",
+        "models": "ALT-AL00, ALT-L29",
+        "price": "About 1500 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 993592 (v9)\nGeekBench: 4283 (v5.5), 4512 (v6)\nGFXBench: 41fps (ES 3.1 onscreen)",
+        "display": "926 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-26.3 LUFS (Good)",
+        "battery_(old)": "Endurance rating 81h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.805Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.854Z"
+}

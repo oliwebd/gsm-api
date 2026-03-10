@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Mega 3",
+    "slug": "coolpad-mega-3",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-mega3.jpg",
+    "source": "coolpad_mega_3-8464.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Mega 3",
+        "released-hl": "Released 2016, December",
+        "body-hl": "170g, 8.2mm thickness",
+        "os-hl": "Android 6.0, Cool UI",
+        "storage-hl": "16GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6737",
+        "batsize-hl": "3050",
+        "comment": "Also known as Coolpad 3503I",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 5, 7, 20, 40",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, December. Released 2016, December",
+        "status": "Discontinued",
+        "dimensions": "152 x 77 x 8.2 mm (5.98 x 3.03 x 0.32 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Nano-SIM + Nano-SIM + Nano-SIM (max 2 at a time)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 6.0 (Marshmallow), Cool UI",
+        "chipset": "Mediatek MT6737 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A53",
+        "gpu": "Mali-T860",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "8 MP, f/2.2, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "720p@30fps",
+        "cam2modules": "8 MP, f/2.2",
+        "cam2features": "LED flash",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Stereo FM radio; recording",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Po 3050 mAh, non-removable",
+        "batstandby1": "Up to 200 h (3G)",
+        "battalktime1": "Up to 8 h (3G)",
+        "colors": "Champagne White, Moondust Grey, Gold White",
+        "models": "3503I",
+        "sar-eu": "0.68 W/kg (head)     0.66 W/kg (body)",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 20, 40",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, December. Released 2016, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152 x 77 x 8.2 mm (5.98 x 3.03 x 0.32 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Nano-SIM + Nano-SIM + Nano-SIM (max 2 at a time)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), Cool UI",
+        "chipset": "Mediatek MT6737 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A53",
+        "gpu": "Mali-T860"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Stereo FM radio; recording",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 3050 mAh, non-removable",
+        "stand-by": "Up to 200 h (3G)",
+        "talk_time": "Up to 8 h (3G)"
+      },
+      "misc": {
+        "colors": "Champagne White, Moondust Grey, Gold White",
+        "models": "3503I",
+        "sar_eu": "0.68 W/kg (head)     0.66 W/kg (body)",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:58.755Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:58.799Z"
+}

@@ -1,8 +1,141 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG K3 (2017)",
+    "slug": "lg-k3-2017",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-k3-2017.jpg",
+    "source": "lg_k3_(2017)-8488.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG K3 (2017)",
+        "released-hl": "Released 2017, April",
+        "body-hl": "132g, 9.5mm thickness",
+        "os-hl": "Android 6.0.1",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Snapdragon 210",
+        "batsize-hl": "2100",
+        "comment": "Versions: US110 (US Cellular)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2016, December. Released 2017, April",
+        "status": "Discontinued",
+        "dimensions": "133.9 x 69.8 x 9.5 mm (5.27 x 2.75 x 0.37 in)",
+        "weight": "132 g (4.66 oz)",
+        "sim": "Single SIM (Micro-SIM) or Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.5 inches, 55.8 cm2 (~59.7% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8909 Snapdragon 210 (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 2100 mAh, removable",
+        "batstandby1": "Up to 500 h (3G)",
+        "battalktime1": "Up to 5 h 30 min (3G)",
+        "colors": "Black",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2016, December. Released 2017, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "133.9 x 69.8 x 9.5 mm (5.27 x 2.75 x 0.37 in)",
+        "weight": "132 g (4.66 oz)",
+        "sim": "Single SIM (Micro-SIM) or Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.5 inches, 55.8 cm2 (~59.7% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8909 Snapdragon 210 (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2100 mAh, removable",
+        "stand-by": "Up to 500 h (3G)",
+        "talk_time": "Up to 5 h 30 min (3G)"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 90 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:12.031Z",
+  "timestamp": "2026-03-10T03:58:49.157Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:12.141Z"
+  "_generated_at": "2026-03-10T03:58:49.191Z"
 }

@@ -1,8 +1,141 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Tab3 8 Plus",
+    "slug": "lenovo-tab3-8-plus",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab3-8.jpg",
+    "source": "lenovo_tab3_8_plus-8559.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab3 8 Plus",
+        "released-hl": "Released 2017, March",
+        "body-hl": "329g, 8.9mm thickness",
+        "os-hl": "Android 6.0.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "8.0\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 625",
+        "batsize-hl": "4250",
+        "comment": "Versions: Wi-Fi only (TB-8703F); 3G/LTE (TB-8703X)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2017, March. Released 2017, March",
+        "status": "Discontinued",
+        "dimensions": "210 x 125 x 8.9 mm (8.27 x 4.92 x 0.35 in)",
+        "weight": "329 g (11.61 oz)",
+        "sim": "Micro-SIM - cellular model only",
+        "displaytype": "IPS LCD",
+        "displaysize": "8.0 inches, 185.6 cm2 (~70.7% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~283 ppi density)",
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS, GLONASS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "MP3/WAV/WMA/AAC player\nMP4/H.264 player\nDocument viewer\nPhoto viewer/editor",
+        "batdescription1": "Li-Po 4250 mAh, non-removable",
+        "colors": "Black, White",
+        "models": "TB-8703X",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2017, March. Released 2017, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "210 x 125 x 8.9 mm (8.27 x 4.92 x 0.35 in)",
+        "weight": "329 g (11.61 oz)",
+        "sim": "Micro-SIM - cellular model only"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "8.0 inches, 185.6 cm2 (~70.7% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~283 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS, GLONASS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "MP3/WAV/WMA/AAC player\nMP4/H.264 player\nDocument viewer\nPhoto viewer/editor"
+      },
+      "battery": {
+        "type": "Li-Po 4250 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "TB-8703X",
+        "price": "About 170 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:22.165Z",
+  "timestamp": "2026-03-10T03:58:53.362Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:22.253Z"
+  "_generated_at": "2026-03-10T03:58:53.396Z"
 }

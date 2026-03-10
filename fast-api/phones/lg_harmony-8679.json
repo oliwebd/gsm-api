@@ -1,8 +1,143 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG Harmony",
+    "slug": "lg-harmony",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-harmony.jpg",
+    "source": "lg_harmony-8679.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1.5GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG Harmony",
+        "released-hl": "Released 2017, April",
+        "body-hl": "141.8g, 7.6mm thickness",
+        "os-hl": "Android 7.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.3\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1.5",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "2800",
+        "comment": "For Cricket Wireless",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2017, April. Released 2017, April",
+        "status": "Discontinued",
+        "dimensions": "149.9 x 76.2 x 7.6 mm (5.90 x 3.00 x 0.30 in)",
+        "weight": "141.8 g (5.01 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.3 inches, 77.4 cm2 (~67.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 1.5GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Yes",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2800 mAh, removable",
+        "batstandby1": "Up to 350 h (3G)",
+        "battalktime1": "Up to 14 h (3G)",
+        "colors": "Black",
+        "models": "M257",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, April. Released 2017, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "149.9 x 76.2 x 7.6 mm (5.90 x 3.00 x 0.30 in)",
+        "weight": "141.8 g (5.01 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.3 inches, 77.4 cm2 (~67.8% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 1.5GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Yes",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2800 mAh, removable",
+        "stand-by": "Up to 350 h (3G)",
+        "talk_time": "Up to 14 h (3G)"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "M257",
+        "price": "About 90 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:11.251Z",
+  "timestamp": "2026-03-10T03:58:50.381Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:11.344Z"
+  "_generated_at": "2026-03-10T03:58:50.428Z"
 }

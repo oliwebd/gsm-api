@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia Z Ultra",
+    "slug": "sony-xperia-z-ultra",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-z-ultra.jpg",
+    "source": "sony_xperia_z_ultra-5540.php",
+    "price": {
+      "unofficial_price": 30900,
+      "official_price": 40170
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia Z Ultra",
+        "released-hl": "Released 2013, July",
+        "body-hl": "212g, 6.5mm thickness",
+        "os-hl": "Android 4.2, up to 5.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "6.4\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 800",
+        "batsize-hl": "3050",
+        "comment": "Also known as Sony Xperia Z Ultra HSPA+ C6802, Sony Xperia Z Ultra LTE C6806, Sony Xperia Z Ultra LTE C6833",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - all versions",
+        "net3g": "HSDPA 850 / 900 / 1700 / 1900 / 2100 - all versions",
+        "net4g": "1, 2, 4, 5, 7, 8, 17 - C6806",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2013, June. Released 2013, July",
+        "status": "Discontinued",
+        "dimensions": "179.4 x 92.2 x 6.5 mm (7.06 x 3.63 x 0.26 in)",
+        "weight": "212 g (7.48 oz)",
+        "sim": "Micro-SIM",
+        "bodyother": "IP58 dust/water resistant (up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.4 inches, 112.9 cm2 (~68.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~344 ppi density)",
+        "displayprotection": "Shatter proof glass",
+        "displayother": "Triluminos display\nX-Reality Engine",
+        "os": "Android 4.2 (Jelly Bean), upgradable to 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8274 or MSM8974 Snapdragon 800 (28 nm)",
+        "cpu": "Quad-core 2.2 GHz Krait 400",
+        "gpu": "Adreno 330",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP, f/2.4, AF",
+        "cam1features": "HDR",
+        "cam1video": "1080p@30fps, HDR",
+        "cam2modules": "2 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Ion 3050 mAh, non-removable",
+        "batstandby1": "Up to 790 h (2G) / Up to 820 h (3G)",
+        "battalktime1": "Up to 14 h (2G) / Up to 16 h (3G)",
+        "batmusicplayback1": "Up to 120 h",
+        "colors": "Black, White, Purple",
+        "models": "C6833, C6802, C6806, C6806",
+        "sar-us": "1.01 W/kg (head)     1.54 W/kg (body)",
+        "sar-eu": "0.34 W/kg (head)",
+        "price": "About 280 EUR",
+        "tbench": "Basemark X: 11606",
+        "batlife": "Endurance rating 52h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - all versions",
+        "3g_bands": "HSDPA 850 / 900 / 1700 / 1900 / 2100 - all versions",
+        "4g_bands": "1, 2, 4, 5, 7, 8, 17 - C6806",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 20 - C6833",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2013, June. Released 2013, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "179.4 x 92.2 x 6.5 mm (7.06 x 3.63 x 0.26 in)",
+        "weight": "212 g (7.48 oz)",
+        "sim": "Micro-SIM",
+        "extra": "IP58 dust/water resistant (up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.4 inches, 112.9 cm2 (~68.3% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~344 ppi density)",
+        "protection": "Shatter proof glass",
+        "extra": "Triluminos display\nX-Reality Engine"
+      },
+      "platform": {
+        "os": "Android 4.2 (Jelly Bean), upgradable to 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8274 or MSM8974 Snapdragon 800 (28 nm)",
+        "cpu": "Quad-core 2.2 GHz Krait 400",
+        "gpu": "Adreno 330"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.4, AF",
+        "features": "HDR",
+        "video": "1080p@30fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Ion 3050 mAh, non-removable",
+        "stand-by": "Up to 790 h (2G) / Up to 820 h (3G)",
+        "talk_time": "Up to 14 h (2G) / Up to 16 h (3G)",
+        "music_play": "Up to 120 h"
+      },
+      "misc": {
+        "colors": "Black, White, Purple",
+        "models": "C6833, C6802, C6806, C6806",
+        "sar": "1.01 W/kg (head)     1.54 W/kg (body)",
+        "sar_eu": "0.34 W/kg (head)",
+        "price": "About 280 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark X: 11606",
+        "display": "Contrast ratio: 1001:1 (nominal) / 1.578:1 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 63dB / Noise 60dB / Ring 59dB",
+        "audio_quality": "Noise -92.5dB / Crosstalk -90.7dB",
+        "battery_(old)": "Endurance rating 52h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:50.340Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:50.381Z"
+}

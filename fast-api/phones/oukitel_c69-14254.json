@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel C69",
+    "slug": "oukitel-c69",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-c69.jpg",
+    "source": "oukitel_c69-14254.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel C69",
+        "released-hl": "Released 2025, September",
+        "body-hl": "243g, 9.5mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "128GB/256GB/512GB storage, microSDXC",
+        "displaysize-hl": "7.2\"",
+        "displayres-hl": "720x1560 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/8",
+        "chipset-hl": "Unisoc T615",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, September",
+        "status": "Available. Released 2025, September",
+        "dimensions": "176.2 x 83 x 9.5 mm (6.94 x 3.27 x 0.37 in)",
+        "weight": "243 g (8.57 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz, 500 nits",
+        "displaysize": "7.2 inches, 127.3 cm2 (~87.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1560 pixels, 19.5:9 ratio (~239 ppi density)",
+        "displayprotection": "Panda Glass, Mohs level 5",
+        "os": "Android 15",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM, 256GB 8GB RAM, 512GB 8GB RAM",
+        "cam1modules": "64 MP, f/1.8 (wide), 1/2\", AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide), 1/4.0\"",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted), accelerometer",
+        "batdescription1": "Li-Po 6000 mAh",
+        "colors": "Gold, Purple, Green, Black",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September",
+        "status": "Available. Released 2025, September"
+      },
+      "body": {
+        "dimensions": "176.2 x 83 x 9.5 mm (6.94 x 3.27 x 0.37 in)",
+        "weight": "243 g (8.57 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 500 nits",
+        "size": "7.2 inches, 127.3 cm2 (~87.0% screen-to-body ratio)",
+        "resolution": "720 x 1560 pixels, 19.5:9 ratio (~239 ppi density)",
+        "protection": "Panda Glass, Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "64 MP, f/1.8 (wide), 1/2\", AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\"",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Gold, Purple, Green, Black",
+        "price": "About 250 EUR"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "65:08h endurance, 1000 cycles",
+        "free_fall": "Class B (180 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:04.803Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:04.846Z"
+}

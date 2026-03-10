@@ -1,8 +1,119 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 110 4G (2023)",
+    "slug": "nokia-110-4g-2023",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-4g-2023.jpg",
+    "source": "nokia_110_4g_(2023)-12285.php",
+    "price": {
+      "unofficial_price": 4500,
+      "official_price": 5850
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 110 4G (2023)",
+        "released-hl": "Released 2023, June",
+        "body-hl": "94.5g, 14.4mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "Unspecified storage, microSDHC slot",
+        "displaysize-hl": "1.8\"",
+        "displayres-hl": "120x160 pixels",
+        "camerapixels-hl": "0.1",
+        "batsize-hl": "1450",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, May 18",
+        "status": "Available. Released 2023, June",
+        "dimensions": "121.5 x 50 x 14.4 mm (4.78 x 1.97 x 0.57 in)",
+        "weight": "94.5 g (3.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "Flashlight\nSplash resistant",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "1.8 inches, 10.0 cm2 (~16.5% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "Unspecified",
+        "cam1modules": "QVGA",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1450 mAh",
+        "colors": "Midnight Blue, Arctic Purple",
+        "price": "About 40 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, May 18",
+        "status": "Available. Released 2023, June"
+      },
+      "body": {
+        "dimensions": "121.5 x 50 x 14.4 mm (4.78 x 1.97 x 0.57 in)",
+        "weight": "94.5 g (3.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "Flashlight\nSplash resistant"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "1.8 inches, 10.0 cm2 (~16.5% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "Unspecified"
+      },
+      "main_camera": {
+        "single": "QVGA"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh"
+      },
+      "misc": {
+        "colors": "Midnight Blue, Arctic Purple",
+        "price": "About 40 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:56.978Z",
+  "timestamp": "2026-03-10T03:58:46.083Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:57.089Z"
+  "_generated_at": "2026-03-10T03:58:46.124Z"
 }

@@ -1,8 +1,149 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG K22",
+    "slug": "lg-k22",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-k22.jpg",
+    "source": "lg_k22-10597.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG K22",
+        "released-hl": "Released 2020, September 12",
+        "body-hl": "169.5g, 8.4mm thickness",
+        "os-hl": "Android 10",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.2\"",
+        "displayres-hl": "720x1520 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Snapdragon 215",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 38, 40 - International",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2020, September 12. Released 2020, September 12",
+        "status": "Discontinued",
+        "dimensions": "155.7 x 75.4 x 8.4 mm (6.13 x 2.97 x 0.33 in)",
+        "weight": "169.5 g (6.00 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "MIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 400 nits (typ)",
+        "displaysize": "6.2 inches, 95.9 cm2 (~81.7% screen-to-body ratio)",
+        "displayresolution": "720 x 1520 pixels, 19:9 ratio (~271 ppi density)",
+        "os": "Android 10",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM, 64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, 27mm (wide), 1/3.1\", 1.12µm, PDAF\n2 MP (macro)",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, 24mm (wide), 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio (market/operator dependent)",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 3000 mAh",
+        "colors": "Titan, Blue",
+        "models": "LMK200Z, LMK200E, LMK200B, LM-K200",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "extra": "1, 3, 5, 7, 8, 20, 28, 40 - Brazil",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40 - International",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2020, September 12. Released 2020, September 12",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "155.7 x 75.4 x 8.4 mm (6.13 x 2.97 x 0.33 in)",
+        "weight": "169.5 g (6.00 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "MIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits (typ)",
+        "size": "6.2 inches, 95.9 cm2 (~81.7% screen-to-body ratio)",
+        "resolution": "720 x 1520 pixels, 19:9 ratio (~271 ppi density)"
+      },
+      "platform": {
+        "os": "Android 10",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM, 64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, 27mm (wide), 1/3.1\", 1.12µm, PDAF\n2 MP (macro)",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, 24mm (wide), 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio (market/operator dependent)",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh"
+      },
+      "misc": {
+        "colors": "Titan, Blue",
+        "models": "LMK200Z, LMK200E, LMK200B, LM-K200",
+        "price": "About 140 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:04.294Z",
+  "timestamp": "2026-03-10T03:58:48.372Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:04.414Z"
+  "_generated_at": "2026-03-10T03:58:48.404Z"
 }

@@ -1,12 +1,513 @@
 {
   "success": true,
   "data": {
-    "phones": [],
+    "phones": [
+      {
+        "link": "htc_wildfire_e5_life-14222",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e5-life.jpg",
+        "name": "Htc Wildfire E5 Life"
+      },
+      {
+        "link": "htc_wildfire_e6-14070",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e6.jpg",
+        "name": "Htc Wildfire E6"
+      },
+      {
+        "link": "htc_wildfire_e6_star-14069",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e6-star-.jpg",
+        "name": "Htc Wildfire E6 Star"
+      },
+      {
+        "link": "htc_wildfire_e4_plus-14068",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e4-plus.jpg",
+        "name": "Htc Wildfire E4 Plus"
+      },
+      {
+        "link": "htc_wildfire_e5-14067",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e5.jpg",
+        "name": "Htc Wildfire E5"
+      },
+      {
+        "link": "htc_wildfire_e5_plus-13719",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e5-plus.jpg",
+        "name": "Htc Wildfire E5 Plus"
+      },
+      {
+        "link": "htc_u24_pro-13138",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u24-pro.jpg",
+        "name": "Htc U24 Pro"
+      },
+      {
+        "link": "htc_a101_plus-12975",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a101-plus.jpg",
+        "name": "Htc A101 Plus"
+      },
+      {
+        "link": "htc_a104-12976",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a104.jpg",
+        "name": "Htc A104"
+      },
+      {
+        "link": "htc_wildfire_e_star-12454",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e-star.jpg",
+        "name": "Htc Wildfire E star"
+      },
+      {
+        "link": "htc_u23-12427",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u23.jpg",
+        "name": "Htc U23"
+      },
+      {
+        "link": "htc_u23_pro-12269",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u23-pro.jpg",
+        "name": "Htc U23 Pro"
+      },
+      {
+        "link": "htc_a103_plus-12522",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a103-plus.jpg",
+        "name": "Htc A103 Plus"
+      },
+      {
+        "link": "htc_a103-12523",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a103.jpg",
+        "name": "Htc A103"
+      },
+      {
+        "link": "htc_a102-12524",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a102.jpg",
+        "name": "Htc A102"
+      },
+      {
+        "link": "htc_a101-12525",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a101.jpg",
+        "name": "Htc A101"
+      },
+      {
+        "link": "htc_wildfire_e2_play-12232",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e2-plus.jpg",
+        "name": "Htc Wildfire E2 Play"
+      },
+      {
+        "link": "htc_wildfire_e3_lite-12221",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e3-lite.jpg",
+        "name": "Htc Wildfire E3 lite"
+      },
+      {
+        "link": "htc_wildfire_e_plus-11948",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e-plus.jpg",
+        "name": "Htc Wildfire E plus"
+      },
+      {
+        "link": "htc_desire_22_pro-11642",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-22-pro.jpg",
+        "name": "Htc Desire 22 Pro"
+      },
+      {
+        "link": "htc_wildfire_e2_plus-11266",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e2-plus.jpg",
+        "name": "Htc Wildfire E2 Plus"
+      },
+      {
+        "link": "htc_wildfire_e3-10790",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e3.jpg",
+        "name": "Htc Wildfire E3"
+      },
+      {
+        "link": "htc_desire_21_pro_5g-10681",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-21-pro-5g.jpg",
+        "name": "Htc Desire 21 Pro 5G"
+      },
+      {
+        "link": "htc_desire_20+-10529",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-20-plus.jpg",
+        "name": "Htc Desire 20 Plus"
+      },
+      {
+        "link": "htc_wildfire_e1_lite-10594",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e1-lite-.jpg",
+        "name": "Htc Wildfire E1 lite"
+      },
+      {
+        "link": "htc_wildfire_e2-10357",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e2.jpg",
+        "name": "Htc Wildfire E2"
+      },
+      {
+        "link": "htc_wildfire_e1_plus-10593",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e1-plus.jpg",
+        "name": "Htc Wildfire E1 plus"
+      },
+      {
+        "link": "htc_wildfire_e1-10592",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e1.jpg",
+        "name": "Htc Wildfire E1"
+      },
+      {
+        "link": "htc_wildfire_e-10595",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e.jpg",
+        "name": "Htc Wildfire E"
+      },
+      {
+        "link": "htc_u20_5g-10298",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u20-5g.jpg",
+        "name": "Htc U20 5G"
+      },
+      {
+        "link": "htc_desire_20_pro-10297",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire20-pro.jpg",
+        "name": "Htc Desire 20 Pro"
+      },
+      {
+        "link": "htc_desire_19s-9965",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-19s.jpg",
+        "name": "Htc Desire 19s"
+      },
+      {
+        "link": "htc_exodus_1s-9924",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-exodus-1s-.jpg",
+        "name": "Htc Exodus 1s"
+      },
+      {
+        "link": "htc_wildfire_x-9797",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-x-.jpg",
+        "name": "Htc Wildfire X"
+      },
+      {
+        "link": "htc_u19e-9735",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u19e.jpg",
+        "name": "Htc U19e"
+      },
+      {
+        "link": "htc_desire_19+-9734",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-19-plus-.jpg",
+        "name": "Htc Desire 19 Plus"
+      },
+      {
+        "link": "htc_desire_12s-9487",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-12s-.jpg",
+        "name": "Htc Desire 12s"
+      },
+      {
+        "link": "htc_exodus_1-9385",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-exodus-1-new.jpg",
+        "name": "Htc Exodus 1"
+      },
+      {
+        "link": "htc_u12_life-9179",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u12-life.jpg",
+        "name": "Htc U12 life"
+      },
+      {
+        "link": "htc_u12+-9119",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u12-plus-.jpg",
+        "name": "Htc U12 Plus"
+      },
+      {
+        "link": "htc_desire_12+-9102",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-12-plus.jpg",
+        "name": "Htc Desire 12 Plus"
+      },
+      {
+        "link": "htc_desire_12-9071",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-12.jpg",
+        "name": "Htc Desire 12"
+      },
+      {
+        "link": "htc_u11_eyes-8990",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u11-eyes-.jpg",
+        "name": "Htc U11 Eyes"
+      },
+      {
+        "link": "htc_u11+-8908",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u11-plus-.jpg",
+        "name": "Htc U11 Plus"
+      },
+      {
+        "link": "htc_u11_life-8885",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u11-life-r1.jpg",
+        "name": "Htc U11 Life"
+      },
+      {
+        "link": "htc_u11-8630",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u11.jpg",
+        "name": "Htc U11"
+      },
+      {
+        "link": "htc_one_x10-8487",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-x10.jpg",
+        "name": "Htc One X10"
+      },
+      {
+        "link": "htc_u_ultra-8519",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u-ultra.jpg",
+        "name": "Htc U Ultra"
+      },
+      {
+        "link": "htc_u_play-8518",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-u-play.jpg",
+        "name": "Htc U Play"
+      },
+      {
+        "link": "htc_10_evo-8404",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-10-evo.jpg",
+        "name": "Htc 10 evo"
+      },
+      {
+        "link": "htc_desire_650-8444",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-650.jpg",
+        "name": "Htc Desire 650"
+      },
+      {
+        "link": "htc_desire_10_pro-8277",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-10-pro.jpg",
+        "name": "Htc Desire 10 Pro"
+      },
+      {
+        "link": "htc_desire_10_compact-8884",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-10-compact.jpg",
+        "name": "Htc Desire 10 Compact"
+      },
+      {
+        "link": "htc_one_a9s-8297",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a9sr.jpg",
+        "name": "Htc One A9s"
+      },
+      {
+        "link": "htc_desire_10_lifestyle-8276",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-10-lifestyle-new.jpg",
+        "name": "Htc Desire 10 Lifestyle"
+      },
+      {
+        "link": "htc_desire_728_ultra-8633",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-728-ultra-edition.jpg",
+        "name": "Htc Desire 728 Ultra"
+      },
+      {
+        "link": "htc_desire_628-8128",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-628.jpg",
+        "name": "Htc Desire 628"
+      },
+      {
+        "link": "htc_one_m9_prime_camera-8086",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m9s-.jpg",
+        "name": "Htc One M9 Prime Camera"
+      },
+      {
+        "link": "htc_desire_830-8066",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-830.jpg",
+        "name": "Htc Desire 830"
+      },
+      {
+        "link": "htc_one_s9-8072",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-s9.jpg",
+        "name": "Htc One S9"
+      },
+      {
+        "link": "htc_10_lifestyle-8031",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-10-lifestyle.jpg",
+        "name": "Htc 10 Lifestyle"
+      },
+      {
+        "link": "htc_10-7884",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-10-r.jpg",
+        "name": "Htc 10"
+      },
+      {
+        "link": "htc_desire_825-7942",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a56-desire-825.jpg",
+        "name": "Htc Desire 825"
+      },
+      {
+        "link": "htc_desire_630-7941",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a16-desire-530.jpg",
+        "name": "Htc Desire 630"
+      },
+      {
+        "link": "htc_desire_530-7940",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-a16-desire-530.jpg",
+        "name": "Htc Desire 530"
+      },
+      {
+        "link": "htc_desire_625-8348",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-625.jpg",
+        "name": "Htc Desire 625"
+      },
+      {
+        "link": "htc_one_x9-7836",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-x9.jpg",
+        "name": "Htc One X9"
+      },
+      {
+        "link": "htc_one_m9s-7758",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m9s-.jpg",
+        "name": "Htc One M9s"
+      },
+      {
+        "link": "htc_desire_828_dual_sim-7731",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-828w.jpg",
+        "name": "Htc Desire 828 dual sim"
+      },
+      {
+        "link": "htc_desire_728_dual_sim-7753",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-728.jpg",
+        "name": "Htc Desire 728 dual sim"
+      },
+      {
+        "link": "htc_one_e9s_dual_sim-7627",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-e9s-dual-sim.jpg",
+        "name": "Htc One E9s dual sim"
+      },
+      {
+        "link": "htc_butterfly_3-7592",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-butterfly-3.jpg",
+        "name": "Htc Butterfly 3"
+      },
+      {
+        "link": "htc_one_m9+_supreme_camera-7591",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m9-plus-new.jpg",
+        "name": "Htc One M9 Plus Supreme Camera"
+      },
+      {
+        "link": "htc_one_a9-7576",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-a9-new.jpg",
+        "name": "Htc One A9"
+      },
+      {
+        "link": "htc_desire_626_(usa)-7421",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-626s.jpg",
+        "name": "Htc Desire 626 (USA)"
+      },
+      {
+        "link": "htc_desire_626s-7418",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-626s.jpg",
+        "name": "Htc Desire 626s"
+      },
+      {
+        "link": "htc_desire_526-7419",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-526.jpg",
+        "name": "Htc Desire 526"
+      },
+      {
+        "link": "htc_desire_520-7420",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-520.jpg",
+        "name": "Htc Desire 520"
+      },
+      {
+        "link": "htc_one_me-7275",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-me.jpg",
+        "name": "Htc One ME"
+      },
+      {
+        "link": "htc_desire_820g+_dual_sim-7267",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-820g-plus.jpg",
+        "name": "Htc Desire 820G Plus dual sim"
+      },
+      {
+        "link": "htc_desire_326g_dual_sim-7194",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-326g.jpg",
+        "name": "Htc Desire 326G dual sim"
+      },
+      {
+        "link": "htc_one_m9+-6977",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m9-plus-new.jpg",
+        "name": "Htc One M9 Plus"
+      },
+      {
+        "link": "htc_one_m8s-7165",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m8s.jpg",
+        "name": "Htc One M8s"
+      },
+      {
+        "link": "htc_one_e9+-7111",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-e9plus.jpg",
+        "name": "Htc One E9 Plus"
+      },
+      {
+        "link": "htc_one_e9-7310",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-e9.jpg",
+        "name": "Htc One E9"
+      },
+      {
+        "link": "htc_one_m9-6891",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m9-1.jpg",
+        "name": "Htc One M9"
+      },
+      {
+        "link": "htc_desire_820s_dual_sim-7115",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-820q.jpg",
+        "name": "Htc Desire 820s dual sim"
+      },
+      {
+        "link": "htc_desire_626g+-7183",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-626g-plus.jpg",
+        "name": "Htc Desire 626G Plus"
+      },
+      {
+        "link": "htc_desire_626-6968",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-626.jpg",
+        "name": "Htc Desire 626"
+      },
+      {
+        "link": "htc_desire_526g+_dual_sim_-6947",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-526Gplus-dual-sim.jpg",
+        "name": "Htc Desire 526G Plus dual sim"
+      },
+      {
+        "link": "htc_desire_826_dual_sim-6921",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-826r.jpg",
+        "name": "Htc Desire 826 dual sim"
+      },
+      {
+        "link": "htc_desire_320-6913",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-320.jpg",
+        "name": "Htc Desire 320"
+      },
+      {
+        "link": "htc_desire_620g_dual_sim-6841",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-620g.jpg",
+        "name": "Htc Desire 620G dual sim"
+      },
+      {
+        "link": "htc_desire_620-6830",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-620.jpg",
+        "name": "Htc Desire 620"
+      },
+      {
+        "link": "htc_nexus_9-5823",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-nexus-9.jpg",
+        "name": "Htc Nexus 9"
+      },
+      {
+        "link": "htc_desire_816g_dual_sim-6736",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-816-dual-sim1.jpg",
+        "name": "Htc Desire 816G dual sim"
+      },
+      {
+        "link": "htc_one_(m8_eye)-6713",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m8.jpg",
+        "name": "Htc One (M8 Eye)"
+      },
+      {
+        "link": "htc_desire_eye-6715",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-eye-ofic1.jpg",
+        "name": "Htc Desire Eye"
+      },
+      {
+        "link": "htc_desire_612-6719",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-612.jpg",
+        "name": "Htc Desire 612"
+      },
+      {
+        "link": "htc_desire_820q_dual_sim-6854",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-820q.jpg",
+        "name": "Htc Desire 820q dual sim"
+      }
+    ],
     "pages": 2,
-    "totalCount": 0
+    "totalCount": 100
   },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:51.983Z",
+  "timestamp": "2026-03-10T03:58:37.586Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:52.082Z"
+  "_generated_at": "2026-03-10T03:58:37.699Z"
 }

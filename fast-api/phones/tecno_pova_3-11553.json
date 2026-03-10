@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pova 3",
+    "slug": "tecno-pova-3",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pova3.jpg",
+    "source": "tecno_pova_3-11553.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pova 3",
+        "released-hl": "Released 2022, May 25",
+        "body-hl": "230g, 9.4mm thickness",
+        "os-hl": "Android 11, HIOS",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Helio G88",
+        "batsize-hl": "7000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022, May 25",
+        "status": "Available. Released 2022, May 25",
+        "dimensions": "173.1 x 78.5 x 9.4 mm (6.81 x 3.09 x 0.37 in)",
+        "weight": "230 g (8.11 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "RGB notification light stripe on the back (Electric Blue model only)",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.9 inches, 113.1 cm2 (~83.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~389 ppi density)",
+        "os": "Android 11, HIOS",
+        "chipset": "Mediatek MT6769H Helio G88 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 6GB RAM",
+        "cam1modules": "50 MP, (wide), PDAF\nAuxiliary lenses",
+        "cam1features": "Quad-LED flash, HDR",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2features": "Dual-LED flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "7000 mAh",
+        "colors": "Electric Blue, Tech Silver, Eco Black",
+        "models": "LF7n",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, May 25",
+        "status": "Available. Released 2022, May 25"
+      },
+      "body": {
+        "dimensions": "173.1 x 78.5 x 9.4 mm (6.81 x 3.09 x 0.37 in)",
+        "weight": "230 g (8.11 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "RGB notification light stripe on the back (Electric Blue model only)"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.9 inches, 113.1 cm2 (~83.2% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~389 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11, HIOS",
+        "chipset": "Mediatek MT6769H Helio G88 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, (wide), PDAF\nAuxiliary lenses",
+        "features": "Quad-LED flash, HDR",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "features": "Dual-LED flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "7000 mAh",
+        "charging": "33W wired\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Electric Blue, Tech Silver, Eco Black",
+        "models": "LF7n",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.704Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.742Z"
+}

@@ -1,0 +1,124 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch 5",
+    "slug": "huawei-watch-5",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch5.jpg",
+    "source": "huawei_watch_5-13868.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch 5",
+        "released-hl": "Released 2025, May 21",
+        "body-hl": "48/51/58/63g, 11.3mm thickness",
+        "os-hl": "HarmonyOS 4.0",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "867",
+        "battype-hl": "10W",
+        "comment": "Versions:\nHuawei Watch 10th Anniversary Edition (Blue 904L Stainless Steel Case and Blue Vegan Leather Composite Strap)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 9, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66 - cellular model only",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2025, May 15",
+        "status": "Available. Released 2025, May 21",
+        "dimensions": "46 x 46.7 x 11.3 mm (1.81 x 1.84 x 0.44 in)",
+        "weight": "48/51/58/63 g (1.69 oz)",
+        "build": "Sapphire Glass, ceramic backAerospace-grade titanium or 316L stainless steel frame (46mm)904L stainless steel or 316L stainless steel frame (42mm)",
+        "sim": "eSIM - cellular model only",
+        "bodyother": "5 ATM (immersible up to 50m for 10 min)\nIP68/IP69 dust tight and water resistant (high pressure water jets)\nEN13319 certified (40m swimproof/diving)\nECG certified",
+        "displaytype": "LTPO AMOLED, 3000 nits (peak)",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~310 ppi density)",
+        "displayprotection": "Sapphire Glass",
+        "os": "HarmonyOS 4.0",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1C), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "featuresother": "Heart Rate Variability (HRV)\nArterial Stiffness Detection",
+        "batdescription1": "Li-Ion 867 mAh",
+        "colors": "Purple, Silver, Black, Beige, White, Blue (10th Anniversary Edition)",
+        "models": "RTS-AL00, SOC-AL00",
+        "price": "€ 279.00 / $ 368.16"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 9, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66 - cellular model only",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, May 15",
+        "status": "Available. Released 2025, May 21"
+      },
+      "body": {
+        "dimensions": "46 x 46.7 x 11.3 mm (1.81 x 1.84 x 0.44 in)",
+        "weight": "48/51/58/63 g (1.69 oz)",
+        "build": "Sapphire Glass, ceramic backAerospace-grade titanium or 316L stainless steel frame (46mm)904L stainless steel or 316L stainless steel frame (42mm)",
+        "sim": "eSIM - cellular model only",
+        "extra": "5 ATM (immersible up to 50m for 10 min)\nIP68/IP69 dust tight and water resistant (high pressure water jets)\nEN13319 certified (40m swimproof/diving)\nECG certified"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 3000 nits (peak)",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~310 ppi density)",
+        "protection": "Sapphire Glass"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1C), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "extra": "Heart Rate Variability (HRV)\nArterial Stiffness Detection"
+      },
+      "battery": {
+        "type": "Li-Ion 867 mAh",
+        "charging": "10W wireless"
+      },
+      "misc": {
+        "colors": "Purple, Silver, Black, Beige, White, Blue (10th Anniversary Edition)",
+        "models": "RTS-AL00, SOC-AL00",
+        "price": "€ 279.00 / $ 368.16"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.644Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.705Z"
+}

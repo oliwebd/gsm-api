@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei MatePad Mini",
+    "slug": "huawei-matepad-mini",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-mini.jpg",
+    "source": "huawei_matepad_mini_5g-14122.php",
+    "price": {
+      "unofficial_price": 51800,
+      "official_price": 67340
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei MatePad Mini",
+        "released-hl": "Released 2025, September 13",
+        "body-hl": "260g, 5.2mm thickness",
+        "os-hl": "HarmonyOS 5.1",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "8.8\"",
+        "displayres-hl": "1600x2560 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "batsize-hl": "6400",
+        "battype-hl": "66W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, September 04",
+        "status": "Available. Released 2025, September 13",
+        "dimensions": "198.6 x 127.3 x 5.2 mm (7.82 x 5.01 x 0.20 in)",
+        "weight": "260 g (9.17 oz)",
+        "sim": "Nano-SIM",
+        "bodyother": "Stylus support",
+        "displaytype": "OLED, 1B colors, 120Hz, 1800 nits (peak), HDR Vivid",
+        "displaysize": "8.8 inches, 224.5 cm2 (~88.8% screen-to-body ratio)",
+        "displayresolution": "1600 x 2560 pixels, 16:10 ratio (~343 ppi density)",
+        "os": "HarmonyOS 5.1",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\n8 MP, f/2.2, (ultrawide)",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "4K, 1080p",
+        "cam2modules": "32 MP, f/2.4",
+        "cam2video": "1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.0",
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, proximity, compass",
+        "featuresother": "BDS Satellite Messaging - China only",
+        "batdescription1": "6400 mAh",
+        "colors": "Green, White, Black",
+        "models": "MLR-AL10",
+        "price": "About 470 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, September 04",
+        "status": "Available. Released 2025, September 13"
+      },
+      "body": {
+        "dimensions": "198.6 x 127.3 x 5.2 mm (7.82 x 5.01 x 0.20 in)",
+        "weight": "260 g (9.17 oz)",
+        "sim": "Nano-SIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "OLED, 1B colors, 120Hz, 1800 nits (peak), HDR Vivid",
+        "size": "8.8 inches, 224.5 cm2 (~88.8% screen-to-body ratio)",
+        "resolution": "1600 x 2560 pixels, 16:10 ratio (~343 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 5.1"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\n8 MP, f/2.2, (ultrawide)",
+        "features": "LED flash, panorama",
+        "video": "4K, 1080p"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4",
+        "video": "1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (top-mounted), accelerometer, gyro, proximity, compass",
+        "extra": "BDS Satellite Messaging - China only"
+      },
+      "battery": {
+        "type": "6400 mAh",
+        "charging": "66W wired"
+      },
+      "misc": {
+        "colors": "Green, White, Black",
+        "models": "MLR-AL10",
+        "price": "About 470 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.640Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.700Z"
+}

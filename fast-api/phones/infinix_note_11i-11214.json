@@ -1,8 +1,142 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Infinix Note 11i",
+    "slug": "infinix-note-11i",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-note-11i.jpg",
+    "source": "infinix_note_11i-11214.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Note 11i",
+        "released-hl": "Released 2021, November 15",
+        "body-hl": "8.8mm thickness",
+        "os-hl": "Android 11, XOS 7.6",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.95\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Helio G85",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA, LTE",
+        "year": "2021, November 15",
+        "status": "Available. Released 2021, November 15",
+        "dimensions": "173.2 x 78.7 x 8.8 mm (6.82 x 3.10 x 0.35 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.95 inches, 114.7 cm2 (~84.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~387 ppi density)",
+        "os": "Android 11, XOS 7.6",
+        "chipset": "Mediatek MT6769Z Helio G85 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "48 MP, f/1.8, PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "Quad-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "16 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Black, Blue, Green",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, November 15",
+        "status": "Available. Released 2021, November 15"
+      },
+      "body": {
+        "dimensions": "173.2 x 78.7 x 8.8 mm (6.82 x 3.10 x 0.35 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.95 inches, 114.7 cm2 (~84.2% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~387 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11, XOS 7.6",
+        "chipset": "Mediatek MT6769Z Helio G85 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "48 MP, f/1.8, PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "Quad-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Blue, Green",
+        "price": "About 140 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:34:23.276Z",
+  "timestamp": "2026-03-10T03:59:02.913Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:34:23.367Z"
+  "_generated_at": "2026-03-10T03:59:02.961Z"
 }

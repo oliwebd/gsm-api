@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pova 7 Pro",
+    "slug": "tecno-pova-7-pro",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pova7-pro.jpg",
+    "source": "tecno_pova_7_pro_5g-13990.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pova 7 Pro",
+        "released-hl": "Released 2025, July 10",
+        "body-hl": "195g, 8.2mm thickness",
+        "os-hl": "Android 15, HIOS 15",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1224x2720 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 7300 Ultimate",
+        "batsize-hl": "6000",
+        "battype-hl": "45W30W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, July 04",
+        "status": "Available. Released 2025, July 10",
+        "dimensions": "163.5 x 75.9 x 8.2 mm (6.44 x 2.99 x 0.32 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nStatus light LED (on the back)",
+        "displaytype": "AMOLED, 144Hz, 2304Hz PWM, 4500 nits (peak)",
+        "displaysize": "6.78 inches, 111.0 cm2 (~89.4% screen-to-body ratio)",
+        "displayresolution": "1224 x 2720 pixels, 20:9 ratio (~440 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "os": "Android 15, HIOS 15",
+        "chipset": "Mediatek Dimensity 7300 Ultimate (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "64 MP, (wide), 1/1.73\", PDAF\n8 MP, (ultrawide)",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "13 MP, (wide)",
+        "cam2video": "Yes",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 6000 mAh",
+        "colors": "Geek Black, Dynamic Grey, Neon Cyan",
+        "models": "LJ8",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, July 04",
+        "status": "Available. Released 2025, July 10"
+      },
+      "body": {
+        "dimensions": "163.5 x 75.9 x 8.2 mm (6.44 x 2.99 x 0.32 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nStatus light LED (on the back)"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz, 2304Hz PWM, 4500 nits (peak)",
+        "size": "6.78 inches, 111.0 cm2 (~89.4% screen-to-body ratio)",
+        "resolution": "1224 x 2720 pixels, 20:9 ratio (~440 ppi density)",
+        "protection": "Corning Gorilla Glass 7i"
+      },
+      "platform": {
+        "os": "Android 15, HIOS 15",
+        "chipset": "Mediatek Dimensity 7300 Ultimate (4 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "64 MP, (wide), 1/1.73\", PDAF\n8 MP, (ultrawide)",
+        "features": "Dual-LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh",
+        "charging": "45W wired, 50% in 26 min, 100% in 61 min\n30W wireless (magnetic)\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Geek Black, Dynamic Grey, Neon Cyan",
+        "models": "LJ8",
+        "price": "About 190 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.430Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.466Z"
+}

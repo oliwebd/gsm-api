@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Mega 4G Q417",
+    "slug": "micromax-canvas-mega-4g-q417",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-q417.jpg",
+    "source": "micromax_canvas_mega_4g_q417-7901.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Mega 4G Q417",
+        "released-hl": "Released 2015, December",
+        "body-hl": "145g, 8.1mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "16GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6735",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 5, 40",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps",
+        "year": "2015, December. Released 2015, December",
+        "status": "Discontinued",
+        "dimensions": "146.5 x 74.9 x 8.1 mm (5.77 x 2.95 x 0.32 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Dual SIM (Micro-SIM/ Mini-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~76.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6735 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDHC",
+        "internalmemory": "16GB 3GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, removable",
+        "batstandby1": "Up to 280 h",
+        "battalktime1": "Up to 8 h",
+        "colors": "Black",
+        "models": "Q417",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 5, 40",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, December. Released 2015, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "146.5 x 74.9 x 8.1 mm (5.77 x 2.95 x 0.32 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Dual SIM (Micro-SIM/ Mini-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~76.0% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6735 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "16GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, removable",
+        "stand-by": "Up to 280 h",
+        "talk_time": "Up to 8 h"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "Q417",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.044Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.094Z"
+}

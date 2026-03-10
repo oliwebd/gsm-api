@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC Desire 530",
+    "slug": "htc-desire-530",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-a16-desire-530.jpg",
+    "source": "htc_desire_530-7940.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1.5GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC Desire 530",
+        "released-hl": "Released 2016, March",
+        "body-hl": "140g, 8.3mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1.5",
+        "chipset-hl": "Snapdragon 210",
+        "batsize-hl": "2200",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps",
+        "year": "2016, February. Released 2016, March",
+        "status": "Discontinued",
+        "dimensions": "146.9 x 70.9 x 8.3 mm (5.78 x 2.79 x 0.33 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "Super LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~66.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8909 Snapdragon 210 (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 1.5GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP, f/2.4, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "720p@30fps",
+        "cam2modules": "5 MP, f/2.8",
+        "wlan": "Wi-Fi 802.11 b/g/nWi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct - USA version",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes (market dependant)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2200 mAh, non-removable",
+        "colors": "Black, White",
+        "models": "Desire 530, D530u, HTCD160LVW",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "extra": "2, 4, 5, 7, 12, 13 - USA",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28",
+        "speed": "HSPA, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, February. Released 2016, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "146.9 x 70.9 x 8.3 mm (5.78 x 2.79 x 0.33 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "Super LCD",
+        "size": "5.0 inches, 68.9 cm2 (~66.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8909 Snapdragon 210 (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 1.5GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.4, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.8"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/nWi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct - USA version",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes (market dependant)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2200 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "Desire 530, D530u, HTCD160LVW",
+        "price": "About 170 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:53.014Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:53.053Z"
+}

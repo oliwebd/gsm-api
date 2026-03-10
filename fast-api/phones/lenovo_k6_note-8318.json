@@ -1,8 +1,162 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo K6 Note",
+    "slug": "lenovo-k6-note",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-k6-note.jpg",
+    "source": "lenovo_k6_note-8318.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo K6 Note",
+        "released-hl": "Released 2016, December",
+        "body-hl": "169g, 8.4mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon 430",
+        "batsize-hl": "4000",
+        "comment": "Also known as Lenovo K6 Plus in LATAM",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 38, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, September. Released 2016, December",
+        "status": "Discontinued",
+        "dimensions": "151 x 76 x 8.4 mm (5.94 x 2.99 x 0.33 in)",
+        "weight": "169 g (5.96 oz)",
+        "build": "Glass front, aluminum/plastic back, aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~72.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 505",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 3GB RAM, 32GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, PDAF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "batstandby1": "Up to 600 h (2G) / Up to 600 h (3G)",
+        "battalktime1": "Up to 46 h (2G) / Up to 31 h (3G)",
+        "colors": "Silver, Gold, Dark Grey",
+        "models": "K53a48",
+        "price": "About 250 EUR",
+        "tbench": "GFXBench: 2.4fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 91h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 28 - LATAM",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 38, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, September. Released 2016, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "151 x 76 x 8.4 mm (5.94 x 2.99 x 0.33 in)",
+        "weight": "169 g (5.96 oz)",
+        "build": "Glass front, aluminum/plastic back, aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~72.7% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 505"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 3GB RAM, 32GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "16 MP, PDAF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable",
+        "stand-by": "Up to 600 h (2G) / Up to 600 h (3G)",
+        "talk_time": "Up to 46 h (2G) / Up to 31 h (3G)"
+      },
+      "misc": {
+        "colors": "Silver, Gold, Dark Grey",
+        "models": "K53a48",
+        "price": "About 250 EUR"
+      },
+      "our_tests": {
+        "performance": "GFXBench: 2.4fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 65125 (nominal), 2.544 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 63dB / Noise 69dB / Ring 71dB",
+        "audio_quality": "Noise-92.7dB / Crosstalk -86.8dB",
+        "battery_(old)": "Endurance rating 91h"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:22.774Z",
+  "timestamp": "2026-03-10T03:58:53.359Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:22.868Z"
+  "_generated_at": "2026-03-10T03:58:53.409Z"
 }

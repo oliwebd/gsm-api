@@ -1,0 +1,161 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia Z5 Premium Dual",
+    "slug": "sony-xperia-z5-premium-dual",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-z5-premium-.jpg",
+    "source": "sony_xperia_z5_premium_dual-7538.php",
+    "price": {
+      "unofficial_price": 24300,
+      "official_price": 31590
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia Z5 Premium Dual",
+        "released-hl": "Released 2015, November",
+        "body-hl": "180g, 7.8mm thickness",
+        "os-hl": "Android 5.1.1, up to 7.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "2160x3840 pixels",
+        "camerapixels-hl": "23",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 810",
+        "batsize-hl": "3430",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - E6833, E6883",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20 - E6833",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, September. Released 2015, November",
+        "status": "Discontinued",
+        "dimensions": "154.4 x 75.8 x 7.8 mm (6.08 x 2.98 x 0.31 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front, glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "displayresolution": "2160 x 3840 pixels, 16:9 ratio (~801 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "displayother": "Runs at 1080 x 1920 pixels except for select use cases",
+        "os": "Android 5.1.1 (Lollipop), upgradable to 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@60fps, 720p@120fps, HDR",
+        "cam2modules": "5.1 MP, f/2.4",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "gps": "GPS, GLONASS/ BDS (market dependant)",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Ion 3430 mAh, non-removable",
+        "colors": "Chrome, Black, Gold",
+        "models": "E6833, E6883",
+        "sar-us": "0.39 W/kg (head)     1.14 W/kg (body)",
+        "sar-eu": "0.66 W/kg (head)     0.68 W/kg (body)",
+        "price": "About 220 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - E6833, E6883",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20 - E6833",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 38, 39, 40, 41 - E6883",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, September. Released 2015, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "154.4 x 75.8 x 7.8 mm (6.08 x 2.98 x 0.31 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front, glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "resolution": "2160 x 3840 pixels, 16:9 ratio (~801 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating",
+        "extra": "Runs at 1080 x 1920 pixels except for select use cases"
+      },
+      "platform": {
+        "os": "Android 5.1.1 (Lollipop), upgradable to 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@60fps, 720p@120fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "5.1 MP, f/2.4",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "positioning": "GPS, GLONASS/ BDS (market dependant)",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Ion 3430 mAh, non-removable",
+        "charging": "18W wired, QC2"
+      },
+      "misc": {
+        "colors": "Chrome, Black, Gold",
+        "models": "E6833, E6883",
+        "sar": "0.39 W/kg (head)     1.14 W/kg (body)",
+        "sar_eu": "0.66 W/kg (head)     0.68 W/kg (body)",
+        "price": "About 220 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:57.697Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:57.744Z"
+}

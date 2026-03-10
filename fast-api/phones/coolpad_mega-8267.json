@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Mega",
+    "slug": "coolpad-mega",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-mega.jpg",
+    "source": "coolpad_mega-8267.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Mega",
+        "released-hl": "Released 2016, August",
+        "body-hl": "143g, 7.9mm thickness",
+        "os-hl": "Android 6, Cool UI 8",
+        "storage-hl": "16GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6735P",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, August. Released 2016, August",
+        "status": "Discontinued",
+        "dimensions": "153 x 76.8 x 7.9 mm (6.02 x 3.02 x 0.31 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Hybrid Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 109.5 cm2 (~93.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~233 ppi density)",
+        "os": "Android 6 (Marshmallow), Cool UI 8",
+        "chipset": "Mediatek MT6735P (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDHC (uses shared SIM slot)",
+        "internalmemory": "16GB 3GB RAM",
+        "cam1modules": "8 MP, f/2.2, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP, f/2.2",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, non-removable",
+        "colors": "Gold, White, Black",
+        "models": "Y83-I00",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, August. Released 2016, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153 x 76.8 x 7.9 mm (6.02 x 3.02 x 0.31 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Hybrid Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 109.5 cm2 (~93.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~233 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6 (Marshmallow), Cool UI 8",
+        "chipset": "Mediatek MT6735P (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC (uses shared SIM slot)",
+        "internal": "16GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gold, White, Black",
+        "models": "Y83-I00",
+        "price": "About 80 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:57.902Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:57.953Z"
+}

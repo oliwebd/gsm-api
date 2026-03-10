@@ -1,8 +1,140 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia C12 Plus",
+    "slug": "nokia-c12-plus",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c12.jpg",
+    "source": "nokia_c12_plus-12210.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C12 Plus",
+        "released-hl": "Cancelled",
+        "body-hl": "8.8mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "720x1520 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, April 01",
+        "status": "Cancelled",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.3 inches, 99.1 cm2 (~83.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1520 pixels, 19:9 ratio (~267 ppi density)",
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 4000 mAh, removable",
+        "colors": "Dark Cyan, Charcoal, Light Mint",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, April 01",
+        "status": "Cancelled"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.3 inches, 99.1 cm2 (~83.0% screen-to-body ratio)",
+        "resolution": "720 x 1520 pixels, 19:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash, HDR",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 4000 mAh, removable"
+      },
+      "misc": {
+        "colors": "Dark Cyan, Charcoal, Light Mint",
+        "price": "About 90 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:57.377Z",
+  "timestamp": "2026-03-10T03:58:44.976Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:57.482Z"
+  "_generated_at": "2026-03-10T03:58:45.024Z"
 }

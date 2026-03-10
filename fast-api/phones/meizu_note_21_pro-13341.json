@@ -1,8 +1,131 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Meizu Note 21 Pro",
+    "slug": "meizu-note-21-pro",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-note-21-pro.jpg",
+    "source": "meizu_note_21_pro-13341.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu Note 21 Pro",
+        "released-hl": "Released 2024, October",
+        "os-hl": "Flyme OS",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "5000",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, September 13",
+        "status": "Available. Released 2024, October",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz, 550 nits",
+        "displaysize": "6.78 inches, 111.0 cm2",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "os": "Flyme OS",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "64 MP, AF\n2 MP",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "Yes",
+        "cam2modules": "13 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "5000 mAh",
+        "colors": "Bay Blue, Sandstone, Marble"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September 13",
+        "status": "Available. Released 2024, October"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 550 nits",
+        "size": "6.78 inches, 111.0 cm2",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)"
+      },
+      "platform": {
+        "os": "Flyme OS",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "64 MP, AF\n2 MP",
+        "features": "LED flash, panorama, HDR",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "13 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "30W wired"
+      },
+      "misc": {
+        "colors": "Bay Blue, Sandstone, Marble"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:32.937Z",
+  "timestamp": "2026-03-10T03:58:55.439Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:33.127Z"
+  "_generated_at": "2026-03-10T03:58:55.487Z"
 }

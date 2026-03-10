@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC One M8s",
+    "slug": "htc-one-m8s",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-one-m8s.jpg",
+    "source": "htc_one_m8s-7165.php",
+    "price": {
+      "unofficial_price": 36400,
+      "official_price": 47320
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC One M8s",
+        "released-hl": "Released 2015, May",
+        "body-hl": "160g, 9.6mm thickness",
+        "os-hl": "Android 5, Sense UI 7",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 615",
+        "batsize-hl": "2840",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - EMEA",
+        "net4g": "3, 5, 7, 8, 20 - EMEA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, April. Released 2015, May",
+        "status": "Discontinued",
+        "dimensions": "146.4 x 70.6 x 9.6 mm (5.76 x 2.78 x 0.38 in)",
+        "weight": "160 g (5.64 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "Super LCD3",
+        "displaysize": "5.0 inches, 68.9 cm2 (~66.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~441 ppi density)",
+        "displayprotection": "To be confirmed",
+        "os": "Android 5 (Lollipop), Sense UI 7",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.7 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "13 MP, f/2.0, 28mm (wide), AF\nAuxiliary lens",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@60fps, 720p@120fps, HDR, stereo sound rec.",
+        "cam2modules": "5 MP, f/2.8, 34mm (standard)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes (market/operator dependent)",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 2840 mAh, non-removable",
+        "batstandby1": "Up to 753 h (3G)",
+        "battalktime1": "Up to 20 h (3G)",
+        "colors": "Gunmetal Gray, Glacial Silver, Amber Gold",
+        "models": "One M8s",
+        "price": "About 330 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - EMEA",
+        "extra": "HSDPA 850 / 900 / 2100 - Germany",
+        "4g_bands": "3, 5, 7, 8, 20 - EMEA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, April. Released 2015, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "146.4 x 70.6 x 9.6 mm (5.76 x 2.78 x 0.38 in)",
+        "weight": "160 g (5.64 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "Super LCD3",
+        "size": "5.0 inches, 68.9 cm2 (~66.7% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~441 ppi density)",
+        "protection": "To be confirmed"
+      },
+      "platform": {
+        "os": "Android 5 (Lollipop), Sense UI 7",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.7 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.0, 28mm (wide), AF\nAuxiliary lens",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@60fps, 720p@120fps, HDR, stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.8, 34mm (standard)",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes (market/operator dependent)",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 2840 mAh, non-removable",
+        "stand-by": "Up to 753 h (3G)",
+        "talk_time": "Up to 20 h (3G)"
+      },
+      "misc": {
+        "colors": "Gunmetal Gray, Glacial Silver, Amber Gold",
+        "models": "One M8s",
+        "price": "About 330 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:54.300Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:54.430Z"
+}

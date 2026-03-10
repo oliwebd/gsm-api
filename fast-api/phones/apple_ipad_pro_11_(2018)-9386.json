@@ -1,8 +1,164 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Apple iPad Pro 11 (2018)",
+    "slug": "apple-ipad-pro-11-2018",
+    "brand": "Apple",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-11-2018.jpg",
+    "source": "apple_ipad_pro_11_(2018)-9386.php",
+    "price": {
+      "unofficial_price": 96900,
+      "official_price": 125970
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Apple iPad Pro 11 (2018)",
+        "released-hl": "Released 2018, November",
+        "body-hl": "468g, 5.9mm thickness",
+        "os-hl": "iOS 12, up to iPadOS 26.3",
+        "storage-hl": "64GB/256GB/1TB storage, no card slot",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1668x2388 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Apple A12X Bionic",
+        "batsize-hl": "7812",
+        "comment": "Also known as Apple iPad Pro (11-inch, 1st generation)\nWi-Fi + Cellular & GPS: A2013, A1934 (Global); A1979 (China)\nWi-Fi only, w/o GPS: A1980 (Global)",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 34, 38, 39, 40, 41, 46, 66, 71 - A2013",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat16 1024/150 Mbps, EV-DO Rev.A 3.1 Mbps",
+        "year": "2018, October. Released 2018, November",
+        "status": "Discontinued",
+        "dimensions": "247.6 x 178.5 x 5.9 mm (9.75 x 7.03 x 0.23 in)",
+        "weight": "468 g (1.03 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "11.0 inches, 366.5 cm2 (~82.9% screen-to-body ratio)",
+        "displayresolution": "1668 x 2388 pixels (~265 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "os": "iOS 12, upgradable to iPadOS 26.3",
+        "chipset": "Apple A12X Bionic (7 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (7-core graphics)",
+        "memoryslot": "No",
+        "internalmemory": "64GB 4GB RAM, 256GB 4GB RAM, 512GB 4GB RAM, 1TB 6GB RAM",
+        "cam1modules": "12 MP, f/1.8, 29mm (standard), 1/3.0\", 1.22µm, PDAF",
+        "cam1features": "Quad-LED dual-tone flash, HDR",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120fps, 720p@240fps",
+        "cam2modules": "7 MP, f/2.2, 32mm (standard)",
+        "cam2features": "Face detection, HDR, panorama",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE, EDR",
+        "gps": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, magnetic connector",
+        "sensors": "Face ID, accelerometer, gyro, proximity, barometer",
+        "batdescription1": "Li-Po 7812 mAh, non-removable (29.45 Wh)",
+        "colors": "Silver, Space Gray",
+        "models": "A2013, A1934, A1980, A1979, iPad8,1, iPad8,2, iPad8,3, iPad8,4",
+        "sar-us": "1.19 W/kg (body)",
+        "sar-eu": "0.99 W/kg (body)",
+        "price": "About 880 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 34, 38, 39, 40, 41, 42, 46, 66, 71 - A1934",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 29, 30, 34, 38, 39, 40, 41, 46, 66, 71 - A2013",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat16 1024/150 Mbps, EV-DO Rev.A 3.1 Mbps"
+      },
+      "launch": {
+        "announced": "2018, October. Released 2018, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "247.6 x 178.5 x 5.9 mm (9.75 x 7.03 x 0.23 in)",
+        "weight": "468 g (1.03 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "11.0 inches, 366.5 cm2 (~82.9% screen-to-body ratio)",
+        "resolution": "1668 x 2388 pixels (~265 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating"
+      },
+      "platform": {
+        "os": "iOS 12, upgradable to iPadOS 26.3",
+        "chipset": "Apple A12X Bionic (7 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Vortex + 4x1.6 GHz Tempest)",
+        "gpu": "Apple GPU (7-core graphics)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 4GB RAM, 256GB 4GB RAM, 512GB 4GB RAM, 1TB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.8, 29mm (standard), 1/3.0\", 1.22µm, PDAF",
+        "features": "Quad-LED dual-tone flash, HDR",
+        "video": "4K@30/60fps, 1080p@30/60/120fps, 720p@240fps"
+      },
+      "selfie_camera": {
+        "single": "7 MP, f/2.2, 32mm (standard)",
+        "features": "Face detection, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP, LE, EDR",
+        "positioning": "GPS, GLONASS, GALILEO, QZSS (Wi‑Fi + Cellular model only)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, magnetic connector"
+      },
+      "features": {
+        "sensors": "Face ID, accelerometer, gyro, proximity, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 7812 mAh, non-removable (29.45 Wh)"
+      },
+      "misc": {
+        "colors": "Silver, Space Gray",
+        "models": "A2013, A1934, A1980, A1979, iPad8,1, iPad8,2, iPad8,3, iPad8,4",
+        "sar": "1.19 W/kg (body)",
+        "sar_eu": "0.99 W/kg (body)",
+        "price": "About 880 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:54.736Z",
+  "timestamp": "2026-03-10T03:58:44.441Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:54.815Z"
+  "_generated_at": "2026-03-10T03:58:44.498Z"
 }

@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Shine",
+    "slug": "coolpad-shine",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-shine.jpg",
+    "source": "coolpad_shine-7654.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Shine",
+        "released-hl": "Released 2015, October",
+        "body-hl": "8.6mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 615",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, October. Released 2015, October",
+        "status": "Discontinued",
+        "dimensions": "153 x 77.2 x 8.6 mm (6.02 x 3.04 x 0.34 in)",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~70.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 2GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, non-removable",
+        "colors": "Gold",
+        "models": "R106",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, October. Released 2015, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153 x 77.2 x 8.6 mm (6.02 x 3.04 x 0.34 in)",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~70.6% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 2GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gold",
+        "models": "R106",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:59.714Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:59.766Z"
+}

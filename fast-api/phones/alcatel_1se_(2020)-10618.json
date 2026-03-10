@@ -1,8 +1,152 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "alcatel 1SE (2020)",
+    "slug": "alcatel-1se-2020",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-1-se-2020.jpg",
+    "source": "alcatel_1se_(2020)-10618.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 1SE (2020)",
+        "released-hl": "Released 2020, October 28",
+        "body-hl": "175g, 8.7mm thickness",
+        "os-hl": "Android 10",
+        "storage-hl": "32GB/64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.22\"",
+        "displayres-hl": "720x1520 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2-4",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2020, October 28. Released 2020, October 28",
+        "status": "Discontinued",
+        "dimensions": "159.2 x 75.2 x 8.7 mm (6.27 x 2.96 x 0.34 in)",
+        "weight": "175 g (6.17 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.22 inches, 96.6 cm2 (~80.7% screen-to-body ratio)",
+        "displayresolution": "720 x 1520 pixels, 19:9 ratio (~270 ppi density)",
+        "os": "Android 10",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 3GB RAM, 64GB 2GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, (wide), 1/3.06\", 1.12µm, AF\n5 MP, f/2.2, (ultrawide), 1/5.0\", 1.12µm\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Agate Greeen, Power Gray",
+        "models": "5030F, 5030U, 5030D_EEA, 5030F_EEA, 5030D, 5030E, 5030A, 5030E_TCL, 5030I, 5030M",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2020, October 28. Released 2020, October 28",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "159.2 x 75.2 x 8.7 mm (6.27 x 2.96 x 0.34 in)",
+        "weight": "175 g (6.17 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.22 inches, 96.6 cm2 (~80.7% screen-to-body ratio)",
+        "resolution": "720 x 1520 pixels, 19:9 ratio (~270 ppi density)"
+      },
+      "platform": {
+        "os": "Android 10",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 3GB RAM, 64GB 2GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "13 MP, f/2.2, (wide), 1/3.06\", 1.12µm, AF\n5 MP, f/2.2, (ultrawide), 1/5.0\", 1.12µm\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh"
+      },
+      "misc": {
+        "colors": "Agate Greeen, Power Gray",
+        "models": "5030F, 5030U, 5030D_EEA, 5030F_EEA, 5030D, 5030E, 5030A, 5030E_TCL, 5030I, 5030M",
+        "price": "About 150 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:11.932Z",
+  "timestamp": "2026-03-10T03:58:56.096Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:12.203Z"
+  "_generated_at": "2026-03-10T03:58:56.131Z"
 }

@@ -1,8 +1,143 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE Blade V70",
+    "slug": "zte-blade-v70",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v70.jpg",
+    "source": "zte_blade_v70-13501.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade V70",
+        "released-hl": "Released 2025, January",
+        "os-hl": "Android 14",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "batsize-hl": "5000",
+        "battype-hl": "23W",
+        "comment": "Also known as ZTE nubia V70, ZTE Axon 70 in LATAM",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, November 18",
+        "status": "Available. Released 2025, January",
+        "dimensions": "8.2 mm thickness",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.7 inches, 108.4 cm2",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~262 ppi density)",
+        "displayprotection": "Mohs level 4",
+        "os": "Android 14",
+        "cpu": "Octa-core 2.0 GHz",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "108 MP, f/1.8, (wide), 1/1.67\", PDAF\nother unspecified cameras",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "16 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Glacier Green, Stardust Gray, Sunshine Gold",
+        "models": "Z2459",
+        "price": "€ 139.99"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, November 18",
+        "status": "Available. Released 2025, January"
+      },
+      "body": {
+        "dimensions": "8.2 mm thickness",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.7 inches, 108.4 cm2",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~262 ppi density)",
+        "protection": "Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 14",
+        "cpu": "Octa-core 2.0 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "triple": "108 MP, f/1.8, (wide), 1/1.67\", PDAF\nother unspecified cameras",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "22.5W wired"
+      },
+      "misc": {
+        "colors": "Glacier Green, Stardust Gray, Sunshine Gold",
+        "models": "Z2459",
+        "price": "€ 139.99"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "60:00h endurance, 800 cycles",
+        "free_fall": "Class D (45 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:30.403Z",
+  "timestamp": "2026-03-10T03:58:56.382Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:30.496Z"
+  "_generated_at": "2026-03-10T03:58:56.431Z"
 }

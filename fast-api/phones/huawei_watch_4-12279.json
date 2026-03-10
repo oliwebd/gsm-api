@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch 4",
+    "slug": "huawei-watch-4",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch4.jpg",
+    "source": "huawei_watch_4-12279.php",
+    "price": {
+      "unofficial_price": 49600,
+      "official_price": 64480
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch 4",
+        "released-hl": "Released 2023, June 22",
+        "body-hl": "48g, 10.9mm thickness",
+        "os-hl": "HarmonyOS 3.0",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon W5 Gen 1",
+        "battype-hl": "10W",
+        "nettech": "HSPA / LTE",
+        "net2g": "N/A",
+        "net3g": "HSDPA 850 / 900 / 1800 / 1900 / 2100 / 800",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, May 10",
+        "status": "Available. Released 2023, June 22",
+        "dimensions": "46.2 x 46.2 x 10.9 mm (1.82 x 1.82 x 0.43 in)",
+        "weight": "48 g (1.69 oz)",
+        "build": "Glass front, ceramic back, stainless steel frame",
+        "sim": "eSIM",
+        "bodyother": "50m water resistant\n5 ATM\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~310 ppi density)",
+        "os": "HarmonyOS 3.0",
+        "chipset": "Qualcomm Snapdragon W5 Gen 1 (4 nm)",
+        "cpu": "Quad-core 1.7 GHz Cortex-A53",
+        "gpu": "Adreno 702",
+        "memoryslot": "No",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n (market/region dependent)",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "batdescription1": "Li-Ion 530 mAh",
+        "colors": "Black",
+        "models": "ARC-AL00",
+        "price": "About 450 EUR"
+      },
+      "network": {
+        "technology": "HSPA / LTE",
+        "2g_bands": "N/A",
+        "3g_bands": "HSDPA 850 / 900 / 1800 / 1900 / 2100 / 800",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, May 10",
+        "status": "Available. Released 2023, June 22"
+      },
+      "body": {
+        "dimensions": "46.2 x 46.2 x 10.9 mm (1.82 x 1.82 x 0.43 in)",
+        "weight": "48 g (1.69 oz)",
+        "build": "Glass front, ceramic back, stainless steel frame",
+        "sim": "eSIM",
+        "extra": "50m water resistant\n5 ATM\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~310 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 3.0",
+        "chipset": "Qualcomm Snapdragon W5 Gen 1 (4 nm)",
+        "cpu": "Quad-core 1.7 GHz Cortex-A53",
+        "gpu": "Adreno 702"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 2GB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n (market/region dependent)",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 530 mAh",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "ARC-AL00",
+        "price": "About 450 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.805Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.848Z"
+}

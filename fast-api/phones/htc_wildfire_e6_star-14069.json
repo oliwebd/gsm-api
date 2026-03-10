@@ -1,0 +1,130 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC Wildfire E6 Star",
+    "slug": "htc-wildfire-e6-star",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e6-star-.jpg",
+    "source": "htc_wildfire_e6_star-14069.php",
+    "price": {
+      "unofficial_price": 4500,
+      "official_price": 5850
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC Wildfire E6 Star",
+        "released-hl": "Released 2025, July",
+        "os-hl": "Android 13",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.56\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, June 10",
+        "status": "Available. Released 2025, July",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "TFT LCD",
+        "displaysize": "6.56 inches, 103.9 cm2",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13 (Go edition)",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "3000 mAh",
+        "colors": "Black",
+        "price": "About 40 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, June 10",
+        "status": "Available. Released 2025, July"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "6.56 inches, 103.9 cm2",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13 (Go edition)"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "3000 mAh"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 40 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:49.867Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:49.917Z"
+}

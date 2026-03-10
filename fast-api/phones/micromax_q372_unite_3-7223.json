@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Q372 Unite 3",
+    "slug": "micromax-q372-unite-3",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-unite-3-q372.jpg",
+    "source": "micromax_q372_unite_3-7223.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Q372 Unite 3",
+        "released-hl": "Released 2015, May",
+        "os-hl": "Android 5.0",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "4.7\"",
+        "displayres-hl": "480x800 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6582M",
+        "batsize-hl": "2000",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, May. Released 2015, May",
+        "status": "Discontinued",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.7 inches, 62.9 cm2",
+        "displayresolution": "480 x 800 pixels, 5:3 ratio (~199 ppi density)",
+        "displayprotection": "Corning Gorilla Glass (unspecified version)",
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Mediatek MT6582M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2000 mAh, removable",
+        "batstandby1": "Up to 220 h",
+        "battalktime1": "Up to 8 h",
+        "colors": "Black",
+        "models": "Q372",
+        "sar-us": "0.20 W/kg (head)     0.40 W/kg (body)",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, May. Released 2015, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.7 inches, 62.9 cm2",
+        "resolution": "480 x 800 pixels, 5:3 ratio (~199 ppi density)",
+        "protection": "Corning Gorilla Glass (unspecified version)"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Mediatek MT6582M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2000 mAh, removable",
+        "stand-by": "Up to 220 h",
+        "talk_time": "Up to 8 h"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "Q372",
+        "sar": "0.20 W/kg (head)     0.40 W/kg (body)",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.167Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.214Z"
+}

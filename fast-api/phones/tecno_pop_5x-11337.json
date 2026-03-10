@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pop 5X",
+    "slug": "tecno-pop-5x",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pop-5x.jpg",
+    "source": "tecno_pop_5x-11337.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pop 5X",
+        "released-hl": "Released 2022, January 27",
+        "body-hl": "150g, 8.5mm thickness",
+        "os-hl": "Android 10, HiOS",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Unisoc SC9832E",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2022, January 27",
+        "status": "Available. Released 2022, January 27",
+        "dimensions": "166 x 75.9 x 8.5 mm (6.54 x 2.99 x 0.33 in)",
+        "weight": "150 g (5.29 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~81.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 10 (Go edition), HiOS",
+        "chipset": "Unisoc SC9832E (28 nm)",
+        "cpu": "Quad-core 1.4 GHz",
+        "gpu": "Mali-T820 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP\nAuxiliary lenses",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 4000 mAh",
+        "colors": "Cosmic Shine, Crystal Blue, Dazzle Black",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2022, January 27",
+        "status": "Available. Released 2022, January 27"
+      },
+      "body": {
+        "dimensions": "166 x 75.9 x 8.5 mm (6.54 x 2.99 x 0.33 in)",
+        "weight": "150 g (5.29 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~81.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 10 (Go edition), HiOS",
+        "chipset": "Unisoc SC9832E (28 nm)",
+        "cpu": "Quad-core 1.4 GHz",
+        "gpu": "Mali-T820 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "8 MP\nAuxiliary lenses",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 4000 mAh"
+      },
+      "misc": {
+        "colors": "Cosmic Shine, Crystal Blue, Dazzle Black",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.687Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.722Z"
+}

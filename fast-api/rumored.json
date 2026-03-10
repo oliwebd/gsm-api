@@ -3,6 +3,11 @@
   "data": {
     "phones": [
       {
+        "link": "samsung_galaxy_m17e_5g-14534",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m17e-.jpg",
+        "name": "Samsung Galaxy M17e"
+      },
+      {
         "link": "samsung_galaxy_a57_5g-14379",
         "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a56-.jpg",
         "name": "Samsung Galaxy A57"
@@ -16,11 +21,6 @@
         "link": "xiaomi_poco_x8_pro_5g-14506",
         "img": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x8-pro.jpg",
         "name": "Xiaomi Poco X8 Pro"
-      },
-      {
-        "link": "samsung_galaxy_m17e_5g-14534",
-        "img": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-m17e-.jpg",
-        "name": "Samsung Galaxy M17e"
       },
       {
         "link": "xiaomi_poco_x8_pro_max_5g-14507",
@@ -53,14 +53,14 @@
         "name": "Oppo Find N6"
       },
       {
-        "link": "oppo_k14_5g-14530",
-        "img": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a6t-pro.jpg",
-        "name": "Oppo K14"
-      },
-      {
         "link": "apple_iphone_fold_5g-13804",
         "img": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-fold-r4.jpg",
         "name": "Apple iPhone Fold"
+      },
+      {
+        "link": "oppo_k14_5g-14530",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a6t-pro.jpg",
+        "name": "Oppo K14"
       },
       {
         "link": "infinix_gt_50_pro_5g-14497",
@@ -73,14 +73,14 @@
         "name": "Motorola Edge 70 Ultra"
       },
       {
-        "link": "motorola_moto_g36_5g-14158",
-        "img": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g56.jpg",
-        "name": "Motorola Moto G36"
-      },
-      {
         "link": "honor_gt_2_pro_5g-14302",
         "img": "https://fdn2.gsmarena.com/vv/bigpic/honor-gt-pro.jpg",
         "name": "Honor GT 2 Pro"
+      },
+      {
+        "link": "motorola_moto_g36_5g-14158",
+        "img": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g56.jpg",
+        "name": "Motorola Moto G36"
       },
       {
         "link": "oppo_find_x9+_5g-14101",
@@ -92,7 +92,7 @@
     "totalCount": 17
   },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:50.937Z",
+  "timestamp": "2026-03-10T03:58:36.020Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:51.055Z"
+  "_generated_at": "2026-03-10T03:58:36.149Z"
 }

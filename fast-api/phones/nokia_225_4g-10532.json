@@ -1,8 +1,134 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 225 4G",
+    "slug": "nokia-225-4g",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-225-4g.jpg",
+    "source": "nokia_225_4g-10532.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "128MB",
+        "ram": "64MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 225 4G",
+        "released-hl": "Released 2020, October 17",
+        "body-hl": "90.1g, 13.7mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "128MB 64MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.3",
+        "ramsize-hl": "64",
+        "chipset-hl": "Unisoc UMS9117",
+        "batsize-hl": "1150",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100 - International",
+        "net4g": "1, 3, 5, 7, 8, 20, 38, 40 - EU, APAC, SSA",
+        "speed": "HSPA, LTE",
+        "year": "2020, October 10. Released 2020, October 17",
+        "status": "Discontinued",
+        "dimensions": "124.7 x 51 x 13.7 mm (4.91 x 2.01 x 0.54 in)",
+        "weight": "90.1 g (3.17 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "TFT LCD, 256K colors",
+        "displaysize": "2.4 inches, 17.8 cm2 (~28.0% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)",
+        "chipset": "Unisoc UMS9117",
+        "memoryslot": "microSDHC",
+        "internalmemory": "128MB 64MB RAM",
+        "cam1modules": "0.3 MP",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio, built-in antenna",
+        "usb": "microUSB 2.0",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1150 mAh, removable",
+        "colors": "Black, Classic Blue, Metallic Sand",
+        "models": "TA-1321, TA-1296, TA-1279, TA-1276, TA-1282",
+        "sar-us": "1.41 W/kg (head)     1.34 W/kg (body)",
+        "sar-eu": "1.63 W/kg (head)     1.79 W/kg (body)",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - International",
+        "extra": "2, 3, 4, 5, 7, 12, 13, 17, 28 - NA, LATAM",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 38, 40 - EU, APAC, SSA",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2020, October 10. Released 2020, October 17",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "124.7 x 51 x 13.7 mm (4.91 x 2.01 x 0.54 in)",
+        "weight": "90.1 g (3.17 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD, 256K colors",
+        "size": "2.4 inches, 17.8 cm2 (~28.0% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+      },
+      "platform": {
+        "chipset": "Unisoc UMS9117"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "128MB 64MB RAM"
+      },
+      "main_camera": {
+        "single": "0.3 MP"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio, built-in antenna",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "messaging": "SMS(threaded view), MMS, IM",
+        "games": "Yes",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1150 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, Classic Blue, Metallic Sand",
+        "models": "TA-1321, TA-1296, TA-1279, TA-1276, TA-1282",
+        "sar": "1.41 W/kg (head)     1.34 W/kg (body)",
+        "sar_eu": "1.63 W/kg (head)     1.79 W/kg (body)",
+        "price": "About 60 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:01.719Z",
+  "timestamp": "2026-03-10T03:58:45.150Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:01.820Z"
+  "_generated_at": "2026-03-10T03:58:45.184Z"
 }

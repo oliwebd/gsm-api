@@ -1,8 +1,144 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "alcatel Idol 5s",
+    "slug": "alcatel-idol-5s",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-idol-5s.jpg",
+    "source": "alcatel_idol_5s-8844.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Idol 5s",
+        "released-hl": "Released 2017, September",
+        "body-hl": "147g, 7.5mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio P20",
+        "batsize-hl": "2850",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, September. Released 2017, September",
+        "status": "Discontinued",
+        "dimensions": "148.6 x 72 x 7.5 mm (5.85 x 2.83 x 0.30 in)",
+        "weight": "147 g (5.19 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2 (~69.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~424 ppi density)",
+        "displayprotection": "Oleophobic coating",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT6757 Helio P20 (16 nm)",
+        "cpu": "Octa-core (4x2.35 GHz Cortex-A53 & 4x1.65 GHz Cortex-A53)",
+        "gpu": "Mali-T880MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "12 MP, f/2.0, 1/2.8\", 1.25µm, PDAF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 1/3.2\", 1.4µm",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio with RDS",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 2850 mAh, non-removable",
+        "batstandby1": "Up to 500 h (2G) / Up to 500 h (3G)",
+        "battalktime1": "Up to 18 h (2G) / Up to 18 h (3G)",
+        "colors": "Dark Gray",
+        "models": "6060X",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, September. Released 2017, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.6 x 72 x 7.5 mm (5.85 x 2.83 x 0.30 in)",
+        "weight": "147 g (5.19 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2 (~69.7% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~424 ppi density)",
+        "protection": "Oleophobic coating"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT6757 Helio P20 (16 nm)",
+        "cpu": "Octa-core (4x2.35 GHz Cortex-A53 & 4x1.65 GHz Cortex-A53)",
+        "gpu": "Mali-T880MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/2.0, 1/2.8\", 1.25µm, PDAF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 1/3.2\", 1.4µm"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio with RDS",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2850 mAh, non-removable",
+        "charging": "10W wired",
+        "stand-by": "Up to 500 h (2G) / Up to 500 h (3G)",
+        "talk_time": "Up to 18 h (2G) / Up to 18 h (3G)"
+      },
+      "misc": {
+        "colors": "Dark Gray",
+        "models": "6060X",
+        "price": "About 140 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:16.541Z",
+  "timestamp": "2026-03-10T03:58:56.134Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:17.083Z"
+  "_generated_at": "2026-03-10T03:58:56.172Z"
 }

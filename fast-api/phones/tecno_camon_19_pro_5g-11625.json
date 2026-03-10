@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Camon 19 Pro 5G",
+    "slug": "tecno-camon-19-pro-5g",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-camon-19-pro-5g.jpg",
+    "source": "tecno_camon_19_pro_5g-11625.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Camon 19 Pro 5G",
+        "released-hl": "Released 2022, July 13",
+        "body-hl": "8.6mm thickness",
+        "os-hl": "Android 12, HIOS 8.6",
+        "storage-hl": "128GB/256GB storage, Unspecified",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 810",
+        "batsize-hl": "5000",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2022, June 15",
+        "status": "Available. Released 2022, July 13",
+        "dimensions": "166.7 x 74.3 x 8.6 mm (6.56 x 2.93 x 0.34 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.8 inches, 109.8 cm2 (~88.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~395 ppi density)",
+        "os": "Android 12, HIOS 8.6",
+        "chipset": "Mediatek Dimensity 810 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "Unspecified",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "cam1modules": "64 MP, f/1.6, 26mm (wide), 1/1.7\", 0.8µm, PDAF, OIS\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "Quad-LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps, HDR",
+        "cam2modules": "16 MP, f/2.0, (wide)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Eco Black, Cedar Green",
+        "models": "CI7n"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2022, June 15",
+        "status": "Available. Released 2022, July 13"
+      },
+      "body": {
+        "dimensions": "166.7 x 74.3 x 8.6 mm (6.56 x 2.93 x 0.34 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.8 inches, 109.8 cm2 (~88.7% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~395 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, HIOS 8.6",
+        "chipset": "Mediatek Dimensity 810 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM"
+      },
+      "main_camera": {
+        "triple": "64 MP, f/1.6, 26mm (wide), 1/1.7\", 0.8µm, PDAF, OIS\n2 MP (macro)\nAuxiliary lens",
+        "features": "Quad-LED flash, panorama, HDR",
+        "video": "1080p@30fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, (wide)",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "33W wired, 100% in 65 min"
+      },
+      "misc": {
+        "colors": "Eco Black, Cedar Green",
+        "models": "CI7n"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.698Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.731Z"
+}

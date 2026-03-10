@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC Wildfire E5",
+    "slug": "htc-wildfire-e5",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-wildfire-e5.jpg",
+    "source": "htc_wildfire_e5-14067.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC Wildfire E5",
+        "released-hl": "Released 2025, July 04",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, June 18",
+        "status": "Available. Released 2025, July 04",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.75 inches, 110.0 cm2",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 14",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "16 MP, (wide)\nVGA",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "5000 mAh",
+        "colors": "Black",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, June 18",
+        "status": "Available. Released 2025, July 04"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.75 inches, 110.0 cm2",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "16 MP, (wide)\nVGA",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 80 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:50.672Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:50.713Z"
+}

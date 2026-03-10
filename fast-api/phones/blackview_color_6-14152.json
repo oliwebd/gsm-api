@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Color 6",
+    "slug": "blackview-color-6",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-color6.jpg",
+    "source": "blackview_color_6-14152.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Color 6",
+        "released-hl": "Released 2025, September",
+        "body-hl": "199.4g, 8.7mm thickness",
+        "os-hl": "Android 15, DokeOS 4.1",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G81",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2025, September",
+        "status": "Available. Released 2025, September",
+        "dimensions": "165.7 x 76.5 x 8.7 mm (6.52 x 3.01 x 0.34 in)",
+        "weight": "199.4 g (7.05 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 650 nits",
+        "displaysize": "6.67 inches, 107.2 cm2 (~84.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Panda Glass, Mohs level 7",
+        "os": "Android 15, DokeOS 4.1",
+        "chipset": "Mediatek Helio G81 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/2.76\", PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "13 MP, f/2.0, (wide), 1/4.0\"",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Midnight Black, Celestial Blue, Snowy White",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September",
+        "status": "Available. Released 2025, September"
+      },
+      "body": {
+        "dimensions": "165.7 x 76.5 x 8.7 mm (6.52 x 3.01 x 0.34 in)",
+        "weight": "199.4 g (7.05 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 650 nits",
+        "size": "6.67 inches, 107.2 cm2 (~84.6% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Panda Glass, Mohs level 7"
+      },
+      "platform": {
+        "os": "Android 15, DokeOS 4.1",
+        "chipset": "Mediatek Helio G81 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, (wide), 1/2.76\", PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, f/2.0, (wide), 1/4.0\"",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Midnight Black, Celestial Blue, Snowy White",
+        "price": "About 90 EUR"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "48:35h endurance, 800 cycles",
+        "free_fall": "Class C (156 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:03.040Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:03.077Z"
+}

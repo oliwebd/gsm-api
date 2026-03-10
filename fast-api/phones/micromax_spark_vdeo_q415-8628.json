@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Spark Vdeo Q415",
+    "slug": "micromax-spark-vdeo-q415",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-spark-vdeo-q415.jpg",
+    "source": "micromax_spark_vdeo_q415-8628.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Spark Vdeo Q415",
+        "released-hl": "Released 2017, March",
+        "body-hl": "140g, 10mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Spreadtrum SC9832A",
+        "batsize-hl": "1800",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 5, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, March. Released 2017, March",
+        "status": "Discontinued",
+        "dimensions": "133.8 x 67.5 x 10 mm (5.27 x 2.66 x 0.39 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.5 inches, 55.8 cm2 (~61.8% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Spreadtrum SC9832A",
+        "cpu": "Quad-core 1.1 GHz",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 1800 mAh, non-removable",
+        "batstandby1": "Up to 150 h (3G)",
+        "battalktime1": "Up to 5 h (3G)",
+        "colors": "Gold",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 5, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, March. Released 2017, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "133.8 x 67.5 x 10 mm (5.27 x 2.66 x 0.39 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.5 inches, 55.8 cm2 (~61.8% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Spreadtrum SC9832A",
+        "cpu": "Quad-core 1.1 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 1800 mAh, non-removable",
+        "stand-by": "Up to 150 h (3G)",
+        "talk_time": "Up to 5 h (3G)"
+      },
+      "misc": {
+        "colors": "Gold",
+        "price": "About 60 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:00.312Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:00.358Z"
+}

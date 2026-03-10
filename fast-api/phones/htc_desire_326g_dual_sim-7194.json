@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC Desire 326G dual sim",
+    "slug": "htc-desire-326g-dual-sim",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-326g.jpg",
+    "source": "htc_desire_326g_dual_sim-7194.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC Desire 326G dual sim",
+        "released-hl": "Released 2015, June",
+        "body-hl": "146g, 9.7mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Spreadtrum SC7731G",
+        "batsize-hl": "2000",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, April. Released 2015, June",
+        "status": "Discontinued",
+        "dimensions": "139.7 x 69.6 x 9.7 mm (5.5 x 2.74 x 0.38 in)",
+        "weight": "146 g (5.15 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "TFT",
+        "displaysize": "4.5 inches, 55.8 cm2 (~57.4% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Spreadtrum SC7731G",
+        "cpu": "Quad-core 1.2 GHz",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2000 mAh, removable",
+        "batstandby1": "Up to 524 h (2G) / Up to 386 h (3G)",
+        "battalktime1": "Up to 20 h (2G) / Up to 11 h (3G)",
+        "colors": "White Birch, Black Onyx",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, April. Released 2015, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "139.7 x 69.6 x 9.7 mm (5.5 x 2.74 x 0.38 in)",
+        "weight": "146 g (5.15 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "4.5 inches, 55.8 cm2 (~57.4% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Spreadtrum SC7731G",
+        "cpu": "Quad-core 1.2 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2000 mAh, removable",
+        "stand-by": "Up to 524 h (2G) / Up to 386 h (3G)",
+        "talk_time": "Up to 20 h (2G) / Up to 11 h (3G)"
+      },
+      "misc": {
+        "colors": "White Birch, Black Onyx",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:52.394Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:52.452Z"
+}

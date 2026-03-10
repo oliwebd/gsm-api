@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pova Neo",
+    "slug": "tecno-pova-neo",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pova-neo.jpg",
+    "source": "tecno_pova_neo-11260.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pova Neo",
+        "released-hl": "Released 2021, December 09",
+        "body-hl": "9.1mm thickness",
+        "os-hl": "Android 11, HIOS 7.6",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "720x1640 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Helio G25",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2021, December 09",
+        "status": "Available. Released 2021, December 09",
+        "dimensions": "171.4 x 77.3 x 9.1 mm (6.75 x 3.04 x 0.36 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash resistant",
+        "displaytype": "IPS LCD, 480 nits",
+        "displaysize": "6.8 inches, 109.8 cm2 (~82.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1640 pixels (~263 ppi density)",
+        "os": "Android 11, HIOS 7.6",
+        "chipset": "Mediatek MT6762G Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/1.8, (wide), AF\nSecondary unknown camera",
+        "cam1features": "Quad-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2features": "Dual-LED flash, HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "6000 mAh",
+        "colors": "Obsidian, Geek blue, Powehi",
+        "models": "LE6, LE6h",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2021, December 09",
+        "status": "Available. Released 2021, December 09"
+      },
+      "body": {
+        "dimensions": "171.4 x 77.3 x 9.1 mm (6.75 x 3.04 x 0.36 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash resistant"
+      },
+      "display": {
+        "type": "IPS LCD, 480 nits",
+        "size": "6.8 inches, 109.8 cm2 (~82.9% screen-to-body ratio)",
+        "resolution": "720 x 1640 pixels (~263 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11, HIOS 7.6",
+        "chipset": "Mediatek MT6762G Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/1.8, (wide), AF\nSecondary unknown camera",
+        "features": "Quad-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "features": "Dual-LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Obsidian, Geek blue, Powehi",
+        "models": "LE6, LE6h",
+        "price": "About 160 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.707Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.744Z"
+}

@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC A101",
+    "slug": "htc-a101",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-a101.jpg",
+    "source": "htc_a101-12525.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC A101",
+        "released-hl": "Released 2022, August",
+        "body-hl": "530g, 8.4mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc Tiger T618",
+        "batsize-hl": "7000",
+        "battype-hl": "10W",
+        "comment": "Also known as HTC A100",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2022, July 04",
+        "status": "Available. Released 2022, August",
+        "dimensions": "241.5 x 160.3 x 8.4 mm (9.51 x 6.31 x 0.33 in)",
+        "weight": "530 g (1.17 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~76.4% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T618 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali G52 MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "16 MP, f/2.2, (wide), AF\n2 MP, f/2.2, (ultrawide)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p",
+        "cam2modules": "5 MP, f/2.2",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector",
+        "sensors": "Accelerometer, gyro, proximity",
+        "batdescription1": "Li-Po 7000 mAh",
+        "colors": "Gray, Silver",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, July 04",
+        "status": "Available. Released 2022, August"
+      },
+      "body": {
+        "dimensions": "241.5 x 160.3 x 8.4 mm (9.51 x 6.31 x 0.33 in)",
+        "weight": "530 g (1.17 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~76.4% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T618 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali G52 MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/2.2, (wide), AF\n2 MP, f/2.2, (ultrawide)",
+        "features": "LED flash",
+        "video": "1080p"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 7000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Gray, Silver",
+        "price": "About 300 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:50.627Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:50.667Z"
+}

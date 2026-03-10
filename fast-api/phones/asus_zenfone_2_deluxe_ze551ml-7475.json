@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 2 Deluxe ZE551ML",
+    "slug": "asus-zenfone-2-deluxe-ze551ml",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zenfone-2-deluxe-ze551ml.jpg",
+    "source": "asus_zenfone_2_deluxe_ze551ml-7475.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 2 Deluxe ZE551ML",
+        "released-hl": "Released 2015, September",
+        "body-hl": "170g, 10.9mm thickness",
+        "os-hl": "Android 5.0, up to 6.0, ZenUI",
+        "storage-hl": "64GB/128GB/256GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Intel Atom Z3580",
+        "batsize-hl": "3000",
+        "battype-hl": "18W",
+        "comment": "Also known as Asus Zenfone 2 Deluxe Special Edition",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 8, 9, 18, 19, 28 - Taiwan",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4+ 250/50 Mbps, LTE (2CA) Cat6 300/50 Mbps (Special Edition)",
+        "year": "2015, August. Released 2015, September",
+        "status": "Discontinued",
+        "dimensions": "152.5 x 77.2 x 10.9 mm (6.00 x 3.04 x 0.43 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~70.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 5.0 (Lollipop), upgradable to 6.0 (Marshmallow), ZenUI",
+        "chipset": "Intel Atom Z3580Intel Atom Z3560Intel Atom Z3590",
+        "cpu": "Quad-core 2.3 GHzQuad-core 1.8 GHzQuad-core 2.5 GHz",
+        "gpu": "PowerVR G6430",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 256GB 4GB RAM",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1features": "Dual-LED dual-tone flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 3000 mAh, non-removable",
+        "colors": "White, Pink, PurpleSilver Polygon/Carbon Night (Black) - Special Edition",
+        "sar-eu": "0.35 W/kg (head)",
+        "price": "About 350 EUR",
+        "tbench": "Basemark OS II 2.0: 1090Basemark X: 12565",
+        "batlife": "Endurance rating 59h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "1, 3, 38, 39, 40, 41 - India",
+        "4g_bands": "1, 2, 3, 4, 5, 8, 9, 18, 19, 28 - Taiwan",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4+ 250/50 Mbps, LTE (2CA) Cat6 300/50 Mbps (Special Edition)"
+      },
+      "launch": {
+        "announced": "2015, August. Released 2015, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152.5 x 77.2 x 10.9 mm (6.00 x 3.04 x 0.43 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~70.8% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop), upgradable to 6.0 (Marshmallow), ZenUI",
+        "chipset": "Intel Atom Z3580Intel Atom Z3560Intel Atom Z3590",
+        "cpu": "Quad-core 2.3 GHzQuad-core 1.8 GHzQuad-core 2.5 GHz",
+        "gpu": "PowerVR G6430"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 256GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "features": "Dual-LED dual-tone flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh, non-removable",
+        "charging": "18W wired, 60% in 40 min"
+      },
+      "misc": {
+        "colors": "White, Pink, PurpleSilver Polygon/Carbon Night (Black) - Special Edition",
+        "sar_eu": "0.35 W/kg (head)",
+        "price": "About 350 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 1090Basemark X: 12565",
+        "loudspeaker": "Voice 62dB / Noise 61dB / Ring 67dB",
+        "battery_(old)": "Endurance rating 59h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:56.018Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:56.057Z"
+}

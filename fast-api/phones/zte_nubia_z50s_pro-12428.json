@@ -1,8 +1,167 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE nubia Z50S Pro",
+    "slug": "zte-nubia-z50s-pro",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z50s-pro.jpg",
+    "source": "zte_nubia_z50s_pro-12428.php",
+    "price": {
+      "unofficial_price": 88100,
+      "official_price": 114530
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE nubia Z50S Pro",
+        "released-hl": "Released 2023, July 27",
+        "body-hl": "228g, 8.3mm thickness",
+        "os-hl": "Android 13, MyOS 13",
+        "storage-hl": "256GB/1TB storage, no card slot",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1260x2800 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8+ Gen 2",
+        "batsize-hl": "5100",
+        "battype-hl": "80W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "net5g": "1, 3, 5, 7, 8, 20, 28, 38, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, July 20",
+        "status": "Available. Released 2023, July 27",
+        "dimensions": "163.9 x 76.3 x 8.3 mm (6.45 x 3.00 x 0.33 in)",
+        "weight": "228 g (8.04 oz)",
+        "build": "Glass front, silicone polymer back (eco leather), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 1200 nits (peak)",
+        "displaysize": "6.8 inches, 111.6 cm2 (~89.3% screen-to-body ratio)",
+        "displayresolution": "1260 x 2800 pixels, 20:9 ratio (~452 ppi density)",
+        "os": "Android 13, MyOS 13, no planned android upgrades",
+        "chipset": "Qualcomm SM8550-AC Snapdragon 8+ Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.36 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740 (719 MHz)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.0 - 256GB\nUFS 3.1 - 1TB",
+        "cam1modules": "50 MP, f/1.6, 35mm (standard), 1/1.49\", 1.0µm, PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), 1/4.4\", PDAF, OIS, optical zoom\n50 MP, f/2.0, 13mm, 125˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "8K@30fps, 4K@30/60/120fps, 1080p, gyro-EIS, 10-bit",
+        "cam2modules": "16 MP, f/2.5, 26mm (wide), 1/3.06\", 1.0µm",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio\nSnapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band or tri-band (market/region dependent), Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 5100 mAh",
+        "colors": "Black, Khaki, Silver/White",
+        "models": "NX713J",
+        "price": "About 800 EUR",
+        "tbench": "AnTuTu: 1650939 (v10)\nGeekBench: 5569 (v6)\nGFXBench: 83fps (ES 3.1 onscreen)",
+        "batlife2": "Active use score 12:29h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, July 20",
+        "status": "Available. Released 2023, July 27"
+      },
+      "body": {
+        "dimensions": "163.9 x 76.3 x 8.3 mm (6.45 x 3.00 x 0.33 in)",
+        "weight": "228 g (8.04 oz)",
+        "build": "Glass front, silicone polymer back (eco leather), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 1200 nits (peak)",
+        "size": "6.8 inches, 111.6 cm2 (~89.3% screen-to-body ratio)",
+        "resolution": "1260 x 2800 pixels, 20:9 ratio (~452 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, MyOS 13, no planned android upgrades",
+        "chipset": "Qualcomm SM8550-AC Snapdragon 8+ Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.36 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740 (719 MHz)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.0 - 256GB\nUFS 3.1 - 1TB"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.6, 35mm (standard), 1/1.49\", 1.0µm, PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), 1/4.4\", PDAF, OIS, optical zoom\n50 MP, f/2.0, 13mm, 125˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "8K@30fps, 4K@30/60/120fps, 1080p, gyro-EIS, 10-bit"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.5, 26mm (wide), 1/3.06\", 1.0µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio\nSnapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band or tri-band (market/region dependent), Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5100 mAh",
+        "charging": "80W wired"
+      },
+      "misc": {
+        "colors": "Black, Khaki, Silver/White",
+        "models": "NX713J",
+        "price": "About 800 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1650939 (v10)\nGeekBench: 5569 (v6)\nGFXBench: 83fps (ES 3.1 onscreen)",
+        "display": "1029 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-25.2 LUFS (Very good)",
+        "battery": "Active use score 12:29h"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:39.018Z",
+  "timestamp": "2026-03-10T03:58:56.507Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:39.428Z"
+  "_generated_at": "2026-03-10T03:58:56.547Z"
 }

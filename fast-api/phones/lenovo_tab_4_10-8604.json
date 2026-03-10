@@ -1,8 +1,146 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Tab 4 10",
+    "slug": "lenovo-tab-4-10",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-4-10.jpg",
+    "source": "lenovo_tab_4_10-8604.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab 4 10",
+        "released-hl": "Released 2017, July",
+        "body-hl": "500g, 8.3mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425 (Wi-Fi",
+        "batsize-hl": "7000",
+        "battype-hl": "10W",
+        "comment": "Versions: TB-X304L (Wi-Fi/LTE); TB-X304F (Wi-Fi only)",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 38, 40 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps - cellular model only",
+        "year": "2017, February. Released 2017, July",
+        "status": "Discontinued",
+        "dimensions": "247 x 171 x 8.3 mm (9.72 x 6.73 x 0.33 in)",
+        "weight": "500 g (1.10 lb)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM (cellular model only)",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~70.0% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm) (Wi-Fi/LTE model)Qualcomm APQ8017 (Wi-Fi only model)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 306",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "5 MP, AF",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS - cellular model only",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Po 7000 mAh, non-removable",
+        "colors": "Black, White",
+        "models": "TB-X304L, TB-X304F, TB-X304X",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 3, 38, 39, 40, 41 - China",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 38, 40 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps - cellular model only"
+      },
+      "launch": {
+        "announced": "2017, February. Released 2017, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "247 x 171 x 8.3 mm (9.72 x 6.73 x 0.33 in)",
+        "weight": "500 g (1.10 lb)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM (cellular model only)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~70.0% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm) (Wi-Fi/LTE model)Qualcomm APQ8017 (Wi-Fi only model)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 306"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS - cellular model only",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 7000 mAh, non-removable",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "TB-X304L, TB-X304F, TB-X304X",
+        "price": "About 180 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:21.865Z",
+  "timestamp": "2026-03-10T03:58:53.335Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:21.955Z"
+  "_generated_at": "2026-03-10T03:58:53.365Z"
 }

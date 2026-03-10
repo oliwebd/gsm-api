@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Cool 3 Plus",
+    "slug": "coolpad-cool-3-plus",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-cool-3-plus.jpg",
+    "source": "coolpad_cool_3_plus-9762.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Cool 3 Plus",
+        "released-hl": "Released 2019, June",
+        "body-hl": "135g, 8.2mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.71\"",
+        "displayres-hl": "720x1520 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2019, June. Released 2019, June",
+        "status": "Discontinued",
+        "dimensions": "145.7 x 70.9 x 8.2 mm (5.74 x 2.79 x 0.32 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.71 inches, 81.4 cm2 (~78.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1520 pixels, 19:9 ratio (~295 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Ocean Blue, Cherry Black",
+        "models": "1825-I01",
+        "price": "About 6000 INR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2019, June. Released 2019, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "145.7 x 70.9 x 8.2 mm (5.74 x 2.79 x 0.32 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.71 inches, 81.4 cm2 (~78.8% screen-to-body ratio)",
+        "resolution": "720 x 1520 pixels, 19:9 ratio (~295 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM, 32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Ocean Blue, Cherry Black",
+        "models": "1825-I01",
+        "price": "About 6000 INR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:57.591Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:57.653Z"
+}

@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Legacy",
+    "slug": "coolpad-legacy",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-legacy.jpg",
+    "source": "coolpad_legacy-9960.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Legacy",
+        "released-hl": "Released 2019, May",
+        "body-hl": "170g, 8.4mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.36\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 450",
+        "batsize-hl": "4000",
+        "battype-hl": "15W",
+        "comment": "For USA",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2019, May. Released 2019, May",
+        "status": "Discontinued",
+        "dimensions": "165.9 x 80.5 x 8.4 mm (6.53 x 3.17 x 0.33 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.36 inches, 104.4 cm2 (~78.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~380 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM450 Snapdragon 450 (14 nm)",
+        "cpu": "Octa-core 1.8 GHz Cortex-A53",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, AF\n5 MP",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "13 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "colors": "Silver",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2019, May. Released 2019, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "165.9 x 80.5 x 8.4 mm (6.53 x 3.17 x 0.33 in)",
+        "weight": "170 g (6.00 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.36 inches, 104.4 cm2 (~78.2% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~380 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM450 Snapdragon 450 (14 nm)",
+        "cpu": "Octa-core 1.8 GHz Cortex-A53",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, AF\n5 MP",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Silver",
+        "price": "About 160 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:58.419Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:58.474Z"
+}

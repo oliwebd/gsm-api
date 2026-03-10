@@ -1,8 +1,163 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG G8X ThinQ",
+    "slug": "lg-g8x-thinq",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-g8x-thinq.jpg",
+    "source": "lg_g8x_thinq-9844.php",
+    "price": {
+      "unofficial_price": 61700,
+      "official_price": 80210
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG G8X ThinQ",
+        "released-hl": "Released 2019, November 01",
+        "body-hl": "192g, 8.4mm thickness",
+        "os-hl": "Android 9.0, up to Android 12",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.4\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 855",
+        "batsize-hl": "4000",
+        "battype-hl": "21W9W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat20 1960/75 Mbps",
+        "year": "2019, September 06. Released 2019, November 01",
+        "status": "Discontinued",
+        "dimensions": "159.3 x 75.8 x 8.4 mm (6.27 x 2.98 x 0.33 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "OLED, HDR10",
+        "displaysize": "6.4 inches, 100.5 cm2 (~83.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~403 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 6",
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SM8150 Snapdragon 855 (7 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Kryo 485 & 3x2.42 GHz Kryo 485 & 4x1.78 GHz Kryo 485)",
+        "gpu": "Adreno 640",
+        "memoryslot": "microSDXC (uses shared SIM slot) - dual-SIM model",
+        "internalmemory": "128GB 6GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "12 MP, f/1.8, 27mm (wide), 1/2.55\", 1.4µm, dual pixel PDAF, OIS\n13 MP, f/2.4, 9mm (ultrawide), 1.0µm",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60/240fps, 24-bit/192kHz stereo sound rec., gyro-EIS",
+        "cam2modules": "32 MP, f/1.9, 26mm (wide), 1/2.8\", 0.8µm",
+        "cam2features": "HDR",
+        "cam2video": "4K@30fps, gyro-EIS",
+        "optionalother": "32-bit/192kHz Hi-Res audio\n24-bit/192kHz Hi-Res audio recording\nTuned by Meridian Audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "colors": "New Aurora Black",
+        "models": "LMG850EMW, LM-G850, 901LG, LM-G850N",
+        "price": "About 560 EUR",
+        "tbench": "AnTuTu: 339726 (v7), 411980 (v8)\nGeekBench: 11251 (v4.4), 2870 (v5.1)\nGFXBench: 38fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 111h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 4, 5, 7, 12, 14, 20, 29, 30, 38, 39, 40, 41, 46, 66 - USA",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat20 1960/75 Mbps"
+      },
+      "launch": {
+        "announced": "2019, September 06. Released 2019, November 01",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "159.3 x 75.8 x 8.4 mm (6.27 x 2.98 x 0.33 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back (Gorilla Glass 5), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "OLED, HDR10",
+        "size": "6.4 inches, 100.5 cm2 (~83.3% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~403 ppi density)",
+        "protection": "Corning Gorilla Glass 6"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SM8150 Snapdragon 855 (7 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Kryo 485 & 3x2.42 GHz Kryo 485 & 4x1.78 GHz Kryo 485)",
+        "gpu": "Adreno 640"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot) - dual-SIM model",
+        "internal": "128GB 6GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 27mm (wide), 1/2.55\", 1.4µm, dual pixel PDAF, OIS\n13 MP, f/2.4, 9mm (ultrawide), 1.0µm",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60/240fps, 24-bit/192kHz stereo sound rec., gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/1.9, 26mm (wide), 1/2.8\", 0.8µm",
+        "features": "HDR",
+        "video": "4K@30fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz Hi-Res audio\n24-bit/192kHz Hi-Res audio recording\nTuned by Meridian Audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable",
+        "charging": "21W wired, PD, QC3\n9W wireless"
+      },
+      "misc": {
+        "colors": "New Aurora Black",
+        "models": "LMG850EMW, LM-G850, 901LG, LM-G850N",
+        "price": "About 560 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 339726 (v7), 411980 (v8)\nGeekBench: 11251 (v4.4), 2870 (v5.1)\nGFXBench: 38fps (ES 3.1 onscreen)",
+        "display": "603 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-24.9 LUFS (Very good)",
+        "audio_quality": "Noise -93.2dB / Crosstalk -93.4dB",
+        "battery_(old)": "Endurance rating 111h"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:05.735Z",
+  "timestamp": "2026-03-10T03:58:48.565Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:05.837Z"
+  "_generated_at": "2026-03-10T03:58:48.599Z"
 }

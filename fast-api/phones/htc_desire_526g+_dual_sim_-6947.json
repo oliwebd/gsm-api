@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC Desire 526G+ dual sim ",
+    "slug": "htc-desire-526g-dual-sim",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-desire-526Gplus-dual-sim.jpg",
+    "source": "htc_desire_526g+_dual_sim_-6947.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      },
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC Desire 526G+ dual sim",
+        "released-hl": "Released 2015, January",
+        "body-hl": "154g, 9.9mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "8GB/16GB storage, microSDHC",
+        "displaysize-hl": "4.7\"",
+        "displayres-hl": "540x960 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "batsize-hl": "2000",
+        "comment": "Available as HTC Desire 526G dual sim with Quad-core 1.3 GHz CPU",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, January. Released 2015, January",
+        "status": "Discontinued",
+        "dimensions": "139.8 x 69.8 x 9.9 mm (5.50 x 2.75 x 0.39 in)",
+        "weight": "154 g (5.43 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD,",
+        "displaysize": "4.7 inches, 60.9 cm2 (~62.4% screen-to-body ratio)",
+        "displayresolution": "540 x 960 pixels, 16:9 ratio (~234 ppi density)",
+        "os": "Android 4.4.2 (KitKat)",
+        "cpu": "Octa-core 1.7 GHz - 526G+ modelQuad-core 1.3 GHz - 526G model",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM, 16GB 1GB RAM",
+        "cam1modules": "8 MP, f/2.2, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2000 mAh, removable",
+        "batstandby1": "Up to 622 h (3G)",
+        "battalktime1": "Up to 15 h (3G)",
+        "colors": "Glacier blue, Stealth black, Lacquer black, Fervor red - 526G+Glacier blue, Stealth black - 526G",
+        "models": "Desire 526GPLUS dual, Desire 526G dual sim, Desire_526G_dual_sim, D526h",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, January. Released 2015, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "139.8 x 69.8 x 9.9 mm (5.50 x 2.75 x 0.39 in)",
+        "weight": "154 g (5.43 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD,",
+        "size": "4.7 inches, 60.9 cm2 (~62.4% screen-to-body ratio)",
+        "resolution": "540 x 960 pixels, 16:9 ratio (~234 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "cpu": "Octa-core 1.7 GHz - 526G+ modelQuad-core 1.3 GHz - 526G model"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM, 16GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, aptX",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2000 mAh, removable",
+        "stand-by": "Up to 622 h (3G)",
+        "talk_time": "Up to 15 h (3G)"
+      },
+      "misc": {
+        "colors": "Glacier blue, Stealth black, Lacquer black, Fervor red - 526G+Glacier blue, Stealth black - 526G",
+        "models": "Desire 526GPLUS dual, Desire 526G dual sim, Desire_526G_dual_sim, D526h",
+        "price": "About 160 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:53.653Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:53.700Z"
+}

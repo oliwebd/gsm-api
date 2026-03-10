@@ -1,0 +1,165 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia 10 Plus",
+    "slug": "sony-xperia-10-plus",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-10-plus-.jpg",
+    "source": "sony_xperia_10_plus-9591.php",
+    "price": {
+      "unofficial_price": 61700,
+      "official_price": 80210
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia 10 Plus",
+        "released-hl": "Released 2019, February 27",
+        "body-hl": "180g, 8.3mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "1080x2520 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Snapdragon 636",
+        "batsize-hl": "3000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - I3213, I4213, I4293",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 28, 32, 38 - I3213, I4213",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat12 600/50 Mbps",
+        "year": "2019, February 25. Released 2019, February 27",
+        "status": "Discontinued",
+        "dimensions": "167 x 73 x 8.3 mm (6.57 x 2.87 x 0.33 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass 5), plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.5 inches, 98.7 cm2 (~81.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2520 pixels, 21:9 ratio (~422 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 64GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, f/1.8, 27mm (wide), 1/2.8\", 1.25µm, PDAF\n8 MP, f/2.4, 53mm (telephoto), 1/4.0\", 1.12µm, PDAF, 2x optical zoom",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Black, Navy, Silver, Gold",
+        "models": "I3213, I4213, I4293, I3223",
+        "price": "About 560 EUR",
+        "tbench": "AnTuTu: 120573 (v7), 147163 (v8)\nGeekBench: 4780 (v4.4), 1238 (v5.1)\nGFXBench: 5fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 78h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - I3213, I4213, I4293",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 25, 28, 29, 66 - I3223",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 28, 32, 38 - I3213, I4213",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat12 600/50 Mbps"
+      },
+      "launch": {
+        "announced": "2019, February 25. Released 2019, February 27",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "167 x 73 x 8.3 mm (6.57 x 2.87 x 0.33 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front (Gorilla Glass 5), plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.5 inches, 98.7 cm2 (~81.0% screen-to-body ratio)",
+        "resolution": "1080 x 2520 pixels, 21:9 ratio (~422 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 64GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 27mm (wide), 1/2.8\", 1.25µm, PDAF\n8 MP, f/2.4, 53mm (telephoto), 1/4.0\", 1.12µm, PDAF, 2x optical zoom",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable",
+        "charging": "18W wired, PD, QC3"
+      },
+      "misc": {
+        "colors": "Black, Navy, Silver, Gold",
+        "models": "I3213, I4213, I4293, I3223",
+        "price": "About 560 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 120573 (v7), 147163 (v8)\nGeekBench: 4780 (v4.4), 1238 (v5.1)\nGFXBench: 5fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 1530:1 (nominal)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-28.8 LUFS (Average)",
+        "audio_quality": "Noise -92.4dB / Crosstalk -96.7dB",
+        "battery_(old)": "Endurance rating 78h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:46.676Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:46.727Z"
+}

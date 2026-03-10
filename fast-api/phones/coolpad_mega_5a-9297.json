@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad Mega 5A",
+    "slug": "coolpad-mega-5a",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-mega-5a-.jpg",
+    "source": "coolpad_mega_5a-9297.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad Mega 5A",
+        "released-hl": "Released 2018, August",
+        "os-hl": "Android 8.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.45\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Spreadtrum SC9850K",
+        "batsize-hl": "2500",
+        "comment": "For India",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 40",
+        "speed": "HSPA, LTE",
+        "year": "2018, August. Released 2018, August",
+        "status": "Discontinued",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.45 inches, 76.7 cm2",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~295 ppi density)",
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Spreadtrum SC9850K",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-820MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "cam1modules": "8 MP, f/2.0, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer",
+        "batdescription1": "Li-Ion 2500 mAh, non-removable",
+        "colors": "Gold",
+        "price": "About 7000 INR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 & TD-SCDMA",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2018, August. Released 2018, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.45 inches, 76.7 cm2",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~295 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Spreadtrum SC9850K",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-820MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM"
+      },
+      "main_camera": {
+        "dual": "8 MP, f/2.0, PDAF\nAuxiliary lens",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gold",
+        "price": "About 7000 INR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:57.789Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:57.831Z"
+}

@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Mate 80 Pro Max",
+    "slug": "huawei-mate-80-pro-max",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-80-pro-max.jpg",
+    "source": "huawei_mate_80_pro_max_5g-14310.php",
+    "price": {
+      "unofficial_price": 107900,
+      "official_price": 140270
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Mate 80 Pro Max",
+        "released-hl": "Released 2025, November 25",
+        "body-hl": "239g, 8.3mm thickness",
+        "os-hl": "HarmonyOS 6.0",
+        "storage-hl": "512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "1320x2848 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Kirin 9030 Pro",
+        "batsize-hl": "6000",
+        "battype-hl": "100W80W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, November 25",
+        "status": "Available. Released 2025, November 25",
+        "dimensions": "164.4 x 79 x 8.3 mm (6.47 x 3.11 x 0.33 in)",
+        "weight": "239 g (8.43 oz)",
+        "build": "Glass front, aluminum alloy frame, aluminum alloy back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 6m for 30 min)",
+        "displaytype": "LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, 8000 nits (peak)",
+        "displaysize": "6.9 inches, 117.2 cm2 (~90.2% screen-to-body ratio)",
+        "displayresolution": "1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density)",
+        "displayprotection": "Huawei Kunlun Glass 2",
+        "os": "HarmonyOS 6.0",
+        "chipset": "Kirin 9030 Pro (6 nm)",
+        "cpu": "9-core (1x2.75 GHz & 4x2.27 GHz & 4x1.72 GHz)",
+        "gpu": "Maleoon 935",
+        "memoryslot": "No",
+        "internalmemory": "512GB 16GB RAM, 1TB 16GB RAM",
+        "cam1modules": "50 MP, f/1.4-f/4.0, 24mm (wide), PDAF, OIS\n50 MP, f/2.1, 91mm (periscope telephoto), PDAF, OIS, 4x optical zoom\n50 MP, f/3.2, 140mm (periscope telephoto), PDAF, OIS, 6.2x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "cam1video": "4K, 1080p@960fps, HDR, gyro-EIS, OIS, HDR Vivid",
+        "cam2modules": "13 MP, f/2.0, 18mm (ultrawide), AF\nTOF 3D, (depth/biometrics sensor)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K, 1080p, HDR, gyro-EIS",
+        "optionalother": "High-definition audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2",
+        "sensors": "Face ID, fingerprint (side-mounted), accelerometer, gyro, proximity, barometer, compass",
+        "featuresother": "BDS Satellite Calling and Messaging - China only",
+        "batdescription1": "6000 mAh",
+        "colors": "Black, Silver, Blue, Gold",
+        "models": "SGT-AL10",
+        "price": "About 980 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, November 25",
+        "status": "Available. Released 2025, November 25"
+      },
+      "body": {
+        "dimensions": "164.4 x 79 x 8.3 mm (6.47 x 3.11 x 0.33 in)",
+        "weight": "239 g (8.43 oz)",
+        "build": "Glass front, aluminum alloy frame, aluminum alloy back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 6m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, 8000 nits (peak)",
+        "size": "6.9 inches, 117.2 cm2 (~90.2% screen-to-body ratio)",
+        "resolution": "1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density)",
+        "protection": "Huawei Kunlun Glass 2"
+      },
+      "platform": {
+        "os": "HarmonyOS 6.0",
+        "chipset": "Kirin 9030 Pro (6 nm)",
+        "cpu": "9-core (1x2.75 GHz & 4x2.27 GHz & 4x1.72 GHz)",
+        "gpu": "Maleoon 935"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 16GB RAM, 1TB 16GB RAM"
+      },
+      "main_camera": {
+        "quad": "50 MP, f/1.4-f/4.0, 24mm (wide), PDAF, OIS\n50 MP, f/2.1, 91mm (periscope telephoto), PDAF, OIS, 4x optical zoom\n50 MP, f/3.2, 140mm (periscope telephoto), PDAF, OIS, 6.2x optical zoom\n40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF",
+        "features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+        "video": "4K, 1080p@960fps, HDR, gyro-EIS, OIS, HDR Vivid"
+      },
+      "selfie_camera": {
+        "single": "13 MP, f/2.0, 18mm (ultrawide), AF\nTOF 3D, (depth/biometrics sensor)",
+        "features": "HDR, panorama",
+        "video": "4K, 1080p, HDR, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "High-definition audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+      },
+      "features": {
+        "sensors": "Face ID, fingerprint (side-mounted), accelerometer, gyro, proximity, barometer, compass",
+        "extra": "BDS Satellite Calling and Messaging - China only"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "100W wired\n80W wireless\n20W reverse wireless\n18W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Silver, Blue, Gold",
+        "models": "SGT-AL10",
+        "price": "About 980 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.563Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.599Z"
+}

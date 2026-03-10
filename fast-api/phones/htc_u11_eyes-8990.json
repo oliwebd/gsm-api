@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "HTC U11 Eyes",
+    "slug": "htc-u11-eyes",
+    "brand": "Htc",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/htc-u11-eyes-.jpg",
+    "source": "htc_u11_eyes-8990.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "HTC U11 Eyes",
+        "released-hl": "Released 2018, January",
+        "body-hl": "185g, 8.5mm thickness",
+        "os-hl": "Android 8.0, Sense UI",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 652",
+        "batsize-hl": "3930",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2018, January. Released 2018, January",
+        "status": "Discontinued",
+        "dimensions": "157.9 x 75 x 8.5 mm (6.22 x 2.95 x 0.33 in)",
+        "weight": "185 g (6.53 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP67 dust/water resistant (up to 1m for 30 min)",
+        "displaytype": "Super LCD3",
+        "displaysize": "6.0 inches, 92.9 cm2 (~78.4% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 8.0 (Oreo), Sense UI",
+        "chipset": "Qualcomm MSM8976 Snapdragon 652 (28 nm)",
+        "cpu": "Octa-core",
+        "gpu": "Adreno 510",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, f/1.7, 1.4 μm, PDAF, OIS",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@120fps",
+        "cam2modules": "5 MP, f/2.2\n5 MP",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3930 mAh, non-removable",
+        "colors": "Black, Red, Blue",
+        "models": "2Q4R100",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, January. Released 2018, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "157.9 x 75 x 8.5 mm (6.22 x 2.95 x 0.33 in)",
+        "weight": "185 g (6.53 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP67 dust/water resistant (up to 1m for 30 min)"
+      },
+      "display": {
+        "type": "Super LCD3",
+        "size": "6.0 inches, 92.9 cm2 (~78.4% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), Sense UI",
+        "chipset": "Qualcomm MSM8976 Snapdragon 652 (28 nm)",
+        "cpu": "Octa-core",
+        "gpu": "Adreno 510"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "12 MP, f/1.7, 1.4 μm, PDAF, OIS",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@120fps"
+      },
+      "selfie_camera": {
+        "dual": "5 MP, f/2.2\n5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3930 mAh, non-removable",
+        "charging": "18W wired, QC3"
+      },
+      "misc": {
+        "colors": "Black, Red, Blue",
+        "models": "2Q4R100",
+        "price": "About 300 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:51.581Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:51.622Z"
+}

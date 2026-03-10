@@ -1,8 +1,145 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG G Pad 5 10.1",
+    "slug": "lg-g-pad-5-10-1",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-gpad-5-101-lmt600l.jpg",
+    "source": "lg_g_pad_5_10_1-9952.php",
+    "price": {
+      "unofficial_price": 37500,
+      "official_price": 48750
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG G Pad 5 10.1",
+        "released-hl": "Released 2019, November",
+        "body-hl": "498g, 8mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 821",
+        "batsize-hl": "8200",
+        "battype-hl": "18W",
+        "comment": "Versions: LM-T600L (Korea)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2019, October. Released 2019, November",
+        "status": "Discontinued",
+        "dimensions": "247.2 x 150.7 x 8 mm (9.73 x 5.93 x 0.31 in)",
+        "weight": "498 g (1.10 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~79.4% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.15 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 4GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "8 MP, AF",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer",
+        "batdescription1": "Li-Po 8200 mAh, non-removable",
+        "colors": "Silver",
+        "models": "LM-T600L, T600L",
+        "sar-us": "1.10 W/kg (body)",
+        "price": "About 340 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2019, October. Released 2019, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "247.2 x 150.7 x 8 mm (9.73 x 5.93 x 0.31 in)",
+        "weight": "498 g (1.10 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~79.4% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Qualcomm MSM8996 Snapdragon 821 (14 nm)",
+        "cpu": "Quad-core (2x2.15 GHz Kryo & 2x1.6 GHz Kryo)",
+        "gpu": "Adreno 530"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 4GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 8200 mAh, non-removable",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Silver",
+        "models": "LM-T600L, T600L",
+        "sar": "1.10 W/kg (body)",
+        "price": "About 340 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:05.627Z",
+  "timestamp": "2026-03-10T03:58:48.538Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:05.733Z"
+  "_generated_at": "2026-03-10T03:58:48.576Z"
 }

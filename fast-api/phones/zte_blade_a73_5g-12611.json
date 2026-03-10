@@ -1,8 +1,140 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE Blade A73 5G",
+    "slug": "zte-blade-a73-5g",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a73-5g.jpg",
+    "source": "zte_blade_a73_5g-12611.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade A73 5G",
+        "released-hl": "Released 2023, September",
+        "body-hl": "197g, 8.5mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, no card slot",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T760",
+        "batsize-hl": "5000",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "net5g": "1, 3, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, August 10",
+        "status": "Available. Released 2023, September",
+        "dimensions": "163.5 x 75.2 x 8.5 mm (6.44 x 2.96 x 0.33 in)",
+        "weight": "197 g (6.95 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.52 inches, 102.6 cm2 (~83.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc T760 (6 nm)",
+        "cpu": "Octa-core (1x2.2 GHz Cortex-A76 & 3x Cortex-A76 & 4x Cortex-A55)",
+        "gpu": "Mali-G57",
+        "memoryslot": "No",
+        "internalmemory": "128GB 4GB RAM",
+        "cam1modules": "50 MP (13 MP in Asia), (wide), AF\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Gray, Blue",
+        "sar-eu": "1.42 W/kg (head)     1.69 W/kg (body)",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "5g_bands": "1, 3, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, August 10",
+        "status": "Available. Released 2023, September"
+      },
+      "body": {
+        "dimensions": "163.5 x 75.2 x 8.5 mm (6.44 x 2.96 x 0.33 in)",
+        "weight": "197 g (6.95 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.52 inches, 102.6 cm2 (~83.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc T760 (6 nm)",
+        "cpu": "Octa-core (1x2.2 GHz Cortex-A76 & 3x Cortex-A76 & 4x Cortex-A55)",
+        "gpu": "Mali-G57"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP (13 MP in Asia), (wide), AF\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh"
+      },
+      "misc": {
+        "colors": "Gray, Blue",
+        "sar_eu": "1.42 W/kg (head)     1.69 W/kg (body)",
+        "price": "About 120 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:38.190Z",
+  "timestamp": "2026-03-10T03:58:56.510Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:38.375Z"
+  "_generated_at": "2026-03-10T03:58:56.551Z"
 }

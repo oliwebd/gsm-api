@@ -188,6 +188,7 @@ function getDashboardHTML(): string {
 
   const stats: [string, string][] = [
     ['7', 'Endpoints'],
+    ['3139', 'Static'],
     ['6h/72h', 'Cache TTL'],
     ['D1', 'Database'],
     ['~10ms', 'Cache hit'],
@@ -433,6 +434,14 @@ function getDashboardHTML(): string {
     </select>
   </div>
 
+  <div class="flex gap-4 items-center mb-4">
+    <label class="flex items-center gap-3 cursor-pointer group px-4 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-950/50 hover:border-cyan-500/50 transition-all shadow-sm">
+      <input type="checkbox" id="try-fast" onchange="toggleFast(this.checked)"
+        class="size-4 shrink-0 appearance-none rounded border-2 border-zinc-300 dark:border-zinc-700 checked:bg-cyan-500 checked:border-cyan-500 transition-all cursor-pointer relative after:content-['✓'] after:absolute after:inset-0 after:flex after:items-center after:justify-center after:text-[10px] after:text-white after:font-black after:opacity-0 checked:after:opacity-100"/>
+      <span class="font-mono text-[10px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-400 group-hover:text-zinc-900 dark:group-hover:text-cyan-400 transition-colors select-none">Fast API Mode (Static)</span>
+    </label>
+  </div>
+
   <div class="flex gap-2 flex-wrap mb-4">
     <select id="try-method"
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm font-bold text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
@@ -548,7 +557,18 @@ function getDashboardHTML(): string {
     const [m, p] = v.split('|');
     document.getElementById('try-method').value = m;
     document.getElementById('try-path').value = p;
+    document.getElementById('try-fast').checked = p.startsWith('/fast/api/');
     tryRequest();
+  }
+
+  function toggleFast(checked) {
+    const pathEl = document.getElementById('try-path');
+    let p = pathEl.value;
+    if (checked) {
+      if (p.startsWith('/api/')) pathEl.value = p.replace('/api/', '/fast/api/');
+    } else {
+      if (p.startsWith('/fast/api/')) pathEl.value = p.replace('/fast/api/', '/api/');
+    }
   }
 
   async function tryRequest() {

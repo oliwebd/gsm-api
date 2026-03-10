@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel WP210",
+    "slug": "oukitel-wp210",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-wp210.jpg",
+    "source": "oukitel_wp210_5g-14185.php",
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel WP210",
+        "released-hl": "Released 2025, July 15",
+        "body-hl": "311g, 13.7mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "512GB storage, microSDXC",
+        "displaysize-hl": "6.7\"",
+        "displayres-hl": "1080x2408 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 8200",
+        "batsize-hl": "8800",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 34, 38, 39, 40, 41, 48, 66, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, July",
+        "status": "Available. Released 2025, July 15",
+        "dimensions": "163.6 x 77.9 x 13.7 mm (6.44 x 3.07 x 0.54 in)",
+        "weight": "311 g (10.97 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant",
+        "displaytype": "AMOLED, 120Hz, 500 nits",
+        "displaysize": "6.7 inches, 108.1 cm2 (~84.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2408 pixels, 20:9 ratio (~394 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5, Mohs level 5",
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 8200 (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-A78 & 3x3.0 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC6",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "512GB 12GB RAM",
+        "cam1modules": "108 MP, f/1.9, (wide), 1/1.8\", PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps",
+        "cam2modules": "32 MP, f/2.2, (wide), 1/2.74\"",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 8800 mAh",
+        "colors": "Gray, Black, Red"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 34, 38, 39, 40, 41, 48, 66, 71, 77, 78 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, July",
+        "status": "Available. Released 2025, July 15"
+      },
+      "body": {
+        "dimensions": "163.6 x 77.9 x 13.7 mm (6.44 x 3.07 x 0.54 in)",
+        "weight": "311 g (10.97 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz, 500 nits",
+        "size": "6.7 inches, 108.1 cm2 (~84.9% screen-to-body ratio)",
+        "resolution": "1080 x 2408 pixels, 20:9 ratio (~394 ppi density)",
+        "protection": "Corning Gorilla Glass 5, Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 8200 (4 nm)",
+        "cpu": "Octa-core (1x3.1 GHz Cortex-A78 & 3x3.0 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G610 MC6"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "512GB 12GB RAM"
+      },
+      "main_camera": {
+        "triple": "108 MP, f/1.9, (wide), 1/1.8\", PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, (wide), 1/2.74\"",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 8800 mAh",
+        "charging": "45W wired"
+      },
+      "misc": {
+        "colors": "Gray, Black, Red"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "86:17h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:05.597Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:05.635Z"
+}

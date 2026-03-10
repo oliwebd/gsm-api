@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia E3 Dual",
+    "slug": "sony-xperia-e3-dual",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-e3-dual.jpg",
+    "source": "sony_xperia_e3_dual-6663.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia E3 Dual",
+        "released-hl": "Released 2014, September",
+        "body-hl": "143.8g, 8.5mm thickness",
+        "os-hl": "Android 4.4.2, up to Android 4.4.4",
+        "storage-hl": "4GB 1GB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Snapdragon 400",
+        "batsize-hl": "2330",
+        "comment": "Also known as Sony Xperia E3 Dual D2212",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2014, September. Released 2014, September",
+        "status": "Discontinued",
+        "dimensions": "137.1 x 69.4 x 8.5 mm (5.40 x 2.73 x 0.33 in)",
+        "weight": "143.8 g (5.08 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.5 inches, 55.8 cm2 (~58.6% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "displayprotection": "Shatter proof glass",
+        "os": "Android 4.4.2 (KitKat), upgradable to Android 4.4.4 (KitKat)",
+        "chipset": "Qualcomm MSM8226-2 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "4GB 1GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "5 MP, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Ion 2330 mAh, non-removable",
+        "batstandby1": "Up to 508 h (2G) / Up to 505 h (3G)",
+        "battalktime1": "Up to 12 h 20 min (2G) / Up to 8 h 41 min (3G)",
+        "batmusicplayback1": "Up to 49 h",
+        "colors": "Black, White, Yellow, Copper",
+        "models": "D2212",
+        "sar-us": "1.07 W/kg (head)     0.96 W/kg (body)",
+        "sar-eu": "0.94 W/kg (head)     0.83 W/kg (body)",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2014, September. Released 2014, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "137.1 x 69.4 x 8.5 mm (5.40 x 2.73 x 0.33 in)",
+        "weight": "143.8 g (5.08 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.5 inches, 55.8 cm2 (~58.6% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "protection": "Shatter proof glass"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat), upgradable to Android 4.4.4 (KitKat)",
+        "chipset": "Qualcomm MSM8226-2 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "4GB 1GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Ion 2330 mAh, non-removable",
+        "stand-by": "Up to 508 h (2G) / Up to 505 h (3G)",
+        "talk_time": "Up to 12 h 20 min (2G) / Up to 8 h 41 min (3G)",
+        "music_play": "Up to 49 h"
+      },
+      "misc": {
+        "colors": "Black, White, Yellow, Copper",
+        "models": "D2212",
+        "sar": "1.07 W/kg (head)     0.96 W/kg (body)",
+        "sar_eu": "0.94 W/kg (head)     0.83 W/kg (body)",
+        "price": "About 190 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:48.706Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:48.749Z"
+}

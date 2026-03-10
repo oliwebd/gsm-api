@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel WP21 Ultra",
+    "slug": "oukitel-wp21-ultra",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-wp21-ultra-1.jpg",
+    "source": "oukitel_wp21_ultra-12656.php",
+    "price": {
+      "unofficial_price": 51800,
+      "official_price": 67340
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel WP21 Ultra",
+        "released-hl": "Released 2023, March",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "9800",
+        "battype-hl": "66W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, March",
+        "status": "Available. Released 2023, March",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.78 inches, 109.2 cm2",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "64 MP, f/1.9, (wide), PDAF\n20 MP, (night vision), 3 infrared night vision lights\n5 MP, (thermal camera), 256×192 pixels",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "20 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Unspecified",
+        "batdescription1": "Li-Po 9800 mAh",
+        "colors": "Black",
+        "price": "About 470 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, March",
+        "status": "Available. Released 2023, March"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.78 inches, 109.2 cm2",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "64 MP, f/1.9, (wide), PDAF\n20 MP, (night vision), 3 infrared night vision lights\n5 MP, (thermal camera), 256×192 pixels",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "20 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Unspecified"
+      },
+      "battery": {
+        "type": "Li-Po 9800 mAh",
+        "charging": "66W wired, 50% in 25 min"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 470 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:06.840Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:06.876Z"
+}

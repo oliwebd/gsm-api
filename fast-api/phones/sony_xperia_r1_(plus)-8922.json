@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia R1 (Plus)",
+    "slug": "sony-xperia-r1-plus",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-r1.jpg",
+    "source": "sony_xperia_r1_(plus)-8922.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia R1 (Plus)",
+        "released-hl": "Released 2017, November",
+        "body-hl": "154g, 8.9mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Snapdragon 430",
+        "batsize-hl": "2620",
+        "comment": "For India",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, October. Released 2017, November",
+        "status": "Discontinued",
+        "dimensions": "146 x 73.2 x 8.9 mm (5.75 x 2.88 x 0.35 in)",
+        "weight": "154 g (5.43 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2 (~69.7% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.5 GHz Cortex-A53",
+        "gpu": "Adreno 505",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, predictive PDAF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, predictive PDAF, 1/4.0\"",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2620 mAh, non-removable",
+        "colors": "Black, Silver",
+        "models": "G2299, G2199",
+        "price": "About 14000 INR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, October. Released 2017, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "146 x 73.2 x 8.9 mm (5.75 x 2.88 x 0.35 in)",
+        "weight": "154 g (5.43 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2 (~69.7% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.5 GHz Cortex-A53",
+        "gpu": "Adreno 505"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, predictive PDAF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, predictive PDAF, 1/4.0\"",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2620 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, Silver",
+        "models": "G2299, G2199",
+        "price": "About 14000 INR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:46.894Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:46.937Z"
+}

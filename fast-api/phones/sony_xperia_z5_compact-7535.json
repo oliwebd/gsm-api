@@ -1,0 +1,176 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia Z5 Compact",
+    "slug": "sony-xperia-z5-compact",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-z5-compact-.jpg",
+    "source": "sony_xperia_z5_compact-7535.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia Z5 Compact",
+        "released-hl": "Released 2015, October",
+        "body-hl": "138g, 8.9mm thickness",
+        "os-hl": "Android 5.1.1, up to 7.1.1",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "4.6\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "23",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 810",
+        "batsize-hl": "2700",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - E5803, E5823",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38, 40 - E5803, E5823",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps (E5803), LTE Cat6 300/50 Mbps (E5823)",
+        "year": "2015, September. Released 2015, October",
+        "status": "Discontinued",
+        "dimensions": "127 x 65 x 8.9 mm (5.0 x 2.56 x 0.35 in)",
+        "weight": "138 g (4.87 oz)",
+        "build": "Glass front, glass back, plastic frame",
+        "sim": "Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.6 inches, 56.9 cm2 (~68.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~323 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "displayother": "Triluminos display\nX-Reality Engine",
+        "os": "Android 5.1.1 (Lollipop), upgradable to 7.1.1 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@60fps, 720p@120fps, HDR",
+        "cam2modules": "5.1 MP, f/2.4",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "gps": "GPS, GLONASS/ BDS (market dependant)",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), OTG",
+        "sensors": "Fingerprint (side-mounted; EU model only), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Ion 2700 mAh, non-removable",
+        "batstandby1": "Up to 520 h (2G) / Up to 520 h (3G)",
+        "battalktime1": "Up to 11 h 30 min (2G) / Up to 14 h 50 min (3G)",
+        "batmusicplayback1": "Up to 77 h",
+        "colors": "White, Graphite Black, Yellow, Coral",
+        "models": "SO-02H, E5823, E5803",
+        "sar-us": "0.97 W/kg (head)     0.72 W/kg (body)",
+        "sar-eu": "1.07 W/kg (head)     0.71 W/kg (body)",
+        "price": "About 200 EUR",
+        "tbench": "Basemark OS II 2.0: 1440Basemark X: 23703",
+        "batlife": "Endurance rating 86h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - E5803, E5823",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38, 40 - E5803, E5823",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps (E5803), LTE Cat6 300/50 Mbps (E5823)"
+      },
+      "launch": {
+        "announced": "2015, September. Released 2015, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "127 x 65 x 8.9 mm (5.0 x 2.56 x 0.35 in)",
+        "weight": "138 g (4.87 oz)",
+        "build": "Glass front, glass back, plastic frame",
+        "sim": "Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.6 inches, 56.9 cm2 (~68.9% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~323 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating",
+        "extra": "Triluminos display\nX-Reality Engine"
+      },
+      "platform": {
+        "os": "Android 5.1.1 (Lollipop), upgradable to 7.1.1 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "23 MP, f/2.0, 24mm (wide), 1/2.3\", PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@60fps, 720p@120fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "5.1 MP, f/2.4",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "positioning": "GPS, GLONASS/ BDS (market dependant)",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3 TV-out), OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted; EU model only), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Ion 2700 mAh, non-removable",
+        "charging": "18W wired, QC2",
+        "stand-by": "Up to 520 h (2G) / Up to 520 h (3G)",
+        "talk_time": "Up to 11 h 30 min (2G) / Up to 14 h 50 min (3G)",
+        "music_play": "Up to 77 h"
+      },
+      "misc": {
+        "colors": "White, Graphite Black, Yellow, Coral",
+        "models": "SO-02H, E5823, E5803",
+        "sar": "0.97 W/kg (head)     0.72 W/kg (body)",
+        "sar_eu": "1.07 W/kg (head)     0.71 W/kg (body)",
+        "price": "About 200 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 1440Basemark X: 23703",
+        "display": "Contrast ratio: 1053 (nominal), 2.78(sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 66dB / Noise 65dB / Ring 70dB",
+        "audio_quality": "Noise -95.9dB / Crosstalk -94.4dB",
+        "battery_(old)": "Endurance rating 86h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:47.528Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:47.604Z"
+}

@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Spark Slim",
+    "slug": "tecno-spark-slim",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-spark-slim.jpg",
+    "source": "tecno_spark_slim-14112.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Spark Slim",
+        "released-hl": "Released 2025, October 10",
+        "body-hl": "156g, 5.9mm thickness",
+        "os-hl": "Android 15, HIOS 15",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1224x2720 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G200",
+        "batsize-hl": "5160",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, September 02",
+        "status": "Available. Released 2025, October 10",
+        "dimensions": "164.2 x 75.9 x 5.9 mm (6.46 x 2.99 x 0.23 in)",
+        "weight": "156 g (5.50 oz)",
+        "build": "Glass front (Gorilla Glass 7i), fiber-reinforced plastic back",
+        "sim": "Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nStatus light LED (on the back)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "AMOLED, 144Hz, 1600 nits (HBM), 4500 nits (peak)",
+        "displaysize": "6.78 inches, 111.0 cm2 (~89.1% screen-to-body ratio)",
+        "displayresolution": "1224 x 2720 pixels, 20:9 ratio (~440 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "os": "Android 15, HIOS 15",
+        "chipset": "Mediatek Helio G200 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2 (1.1GHz)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "50 MP, (wide), PDAF",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "13 MP, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro",
+        "batdescription1": "5160 mAh",
+        "colors": "Slim White, Cool Black",
+        "models": "KM7k",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September 02",
+        "status": "Available. Released 2025, October 10"
+      },
+      "body": {
+        "dimensions": "164.2 x 75.9 x 5.9 mm (6.46 x 2.99 x 0.23 in)",
+        "weight": "156 g (5.50 oz)",
+        "build": "Glass front (Gorilla Glass 7i), fiber-reinforced plastic back",
+        "sim": "Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nStatus light LED (on the back)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz, 1600 nits (HBM), 4500 nits (peak)",
+        "size": "6.78 inches, 111.0 cm2 (~89.1% screen-to-body ratio)",
+        "resolution": "1224 x 2720 pixels, 20:9 ratio (~440 ppi density)",
+        "protection": "Corning Gorilla Glass 7i"
+      },
+      "platform": {
+        "os": "Android 15, HIOS 15",
+        "chipset": "Mediatek Helio G200 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2 (1.1GHz)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, (wide), PDAF",
+        "features": "Dual-LED flash",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro"
+      },
+      "battery": {
+        "type": "5160 mAh",
+        "charging": "45W wired, 100% in 57 min\n10W reverse wired\nBypass charging"
+      },
+      "misc": {
+        "colors": "Slim White, Cool Black",
+        "models": "KM7k",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.425Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.461Z"
+}

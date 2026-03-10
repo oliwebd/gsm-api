@@ -1,8 +1,129 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "itel A49",
+    "slug": "itel-a49",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-a49.jpg",
+    "source": "itel_a49-12496.php",
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel A49",
+        "released-hl": "Released 2022",
+        "os-hl": "Android 11",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Unisoc SC9832E",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022",
+        "status": "Available. Released 2022",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 105.2 cm2",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~266 ppi density)",
+        "os": "Android 11 (Go edition)",
+        "chipset": "Unisoc SC9832E (28 nm)",
+        "cpu": "Quad-core 1.4 GHz",
+        "gpu": "Mali-T820 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB",
+        "sensors": "Fingerprint (rear-mounted), accelerometer",
+        "batdescription1": "4000 mAh",
+        "colors": "Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022",
+        "status": "Available. Released 2022"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 105.2 cm2",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~266 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11 (Go edition)",
+        "chipset": "Unisoc SC9832E (28 nm)",
+        "cpu": "Quad-core 1.4 GHz",
+        "gpu": "Mali-T820 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "4000 mAh"
+      },
+      "misc": {
+        "colors": "Blue"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:35:42.698Z",
+  "timestamp": "2026-03-10T03:59:17.594Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:35:42.789Z"
+  "_generated_at": "2026-03-10T03:59:17.718Z"
 }

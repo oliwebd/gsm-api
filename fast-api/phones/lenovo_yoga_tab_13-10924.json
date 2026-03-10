@@ -1,8 +1,143 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Yoga Tab 13",
+    "slug": "lenovo-yoga-tab-13",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-pad-pro.jpg",
+    "source": "lenovo_yoga_tab_13-10924.php",
+    "price": {
+      "unofficial_price": 88100,
+      "official_price": 114530
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Yoga Tab 13",
+        "released-hl": "Released 2021, May 31",
+        "body-hl": "830g, 6.2mm thickness",
+        "os-hl": "Android 11, ZUI 12.5",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "13.0\"",
+        "displayres-hl": "1350x2160 pixels",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 870 5G",
+        "batsize-hl": "10200",
+        "comment": "Also known as Lenovo Yoga Pad Pro for the Chinese market",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2021, May 24",
+        "status": "Available. Released 2021, May 31",
+        "dimensions": "293.4 mm x 204 mm x 6.2-24.9 mm",
+        "weight": "830 g (1.83 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "Built-in stainless steel kickstand\nStylus support",
+        "displaytype": "IPS LCD, HDR10, Dolby Vision, 400 nits",
+        "displaysize": "13.0 inches, 490.0 cm2 (~56.7% screen-to-body ratio)",
+        "displayresolution": "1350 x 2160 pixels, 16:10 ratio (~196 ppi density)",
+        "os": "Android 11, ZUI 12.5",
+        "chipset": "Qualcomm SM8250-AC Snapdragon 870 5G (7 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Kryo 585 & 3x2.42 GHz Kryo 585 & 4x1.80 GHz Kryo 585)",
+        "gpu": "Adreno 650",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 3.0",
+        "cam1modules": "No",
+        "cam2modules": "8 MP\nTOF 3D, (biometrics sensor)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Tuned by JBL",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, micro HDMI",
+        "sensors": "Face recognition, accelerometer, gyro, proximity",
+        "batdescription1": "Li-Po 10200 mAh",
+        "colors": "Gray",
+        "models": "ZA8E0018CN",
+        "price": "About 800 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2021, May 24",
+        "status": "Available. Released 2021, May 31"
+      },
+      "body": {
+        "dimensions": "293.4 mm x 204 mm x 6.2-24.9 mm",
+        "weight": "830 g (1.83 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "Built-in stainless steel kickstand\nStylus support"
+      },
+      "display": {
+        "type": "IPS LCD, HDR10, Dolby Vision, 400 nits",
+        "size": "13.0 inches, 490.0 cm2 (~56.7% screen-to-body ratio)",
+        "resolution": "1350 x 2160 pixels, 16:10 ratio (~196 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11, ZUI 12.5",
+        "chipset": "Qualcomm SM8250-AC Snapdragon 870 5G (7 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Kryo 585 & 3x2.42 GHz Kryo 585 & 4x1.80 GHz Kryo 585)",
+        "gpu": "Adreno 650"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 3.0"
+      },
+      "main_camera": {
+        "extra": "No"
+      },
+      "selfie_camera": {
+        "single": "8 MP\nTOF 3D, (biometrics sensor)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Tuned by JBL"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, micro HDMI"
+      },
+      "features": {
+        "sensors": "Face recognition, accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 10200 mAh"
+      },
+      "misc": {
+        "colors": "Gray",
+        "models": "ZA8E0018CN",
+        "price": "About 800 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:17.277Z",
+  "timestamp": "2026-03-10T03:58:53.999Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:17.369Z"
+  "_generated_at": "2026-03-10T03:58:54.040Z"
 }

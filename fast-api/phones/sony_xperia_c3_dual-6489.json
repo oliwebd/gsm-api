@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia C3 Dual",
+    "slug": "sony-xperia-c3-dual",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sony-xperia-c3.jpg",
+    "source": "sony_xperia_c3_dual-6489.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia C3 Dual",
+        "released-hl": "Released 2014, August",
+        "body-hl": "149.7g, 7.6mm thickness",
+        "os-hl": "Android 4.4.2, up to 5.1",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Snapdragon 400",
+        "batsize-hl": "2500",
+        "comment": "Also known as Sony Xperia C3 Dual D2502",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 42.2/5.76 Mbps",
+        "year": "2014, July. Released 2014, August",
+        "status": "Discontinued",
+        "dimensions": "156.2 x 78.7 x 7.6 mm (6.15 x 3.10 x 0.30 in)",
+        "weight": "149.7 g (5.29 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~67.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "os": "Android 4.4.2 (KitKat), upgradable to 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP, f/2.3, AF",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p, HDR",
+        "cam2modules": "5 MP, f/2.3",
+        "cam2features": "LED flash",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Ion 2500 mAh, non-removable",
+        "batstandby1": "Up to 1040 h (2G) / Up to 960 h (3G)",
+        "battalktime1": "Up to 11 h (2G) / Up to 25 h (3G)",
+        "batmusicplayback1": "Up to 65 h",
+        "colors": "Black, White, Mint",
+        "models": "D2502",
+        "sar-us": "0.91 W/kg (head)     0.84 W/kg (body)",
+        "sar-eu": "0.53 W/kg (head)     0.36 W/kg (body)",
+        "price": "About 250 EUR",
+        "tbench": "Basemark OS II 2.0: 175",
+        "batlife": "Endurance rating 91h"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 42.2/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2014, July. Released 2014, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "156.2 x 78.7 x 7.6 mm (6.15 x 3.10 x 0.30 in)",
+        "weight": "149.7 g (5.29 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~67.8% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat), upgradable to 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.3, AF",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p, HDR"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.3",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, DLNA, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, non-removable",
+        "stand-by": "Up to 1040 h (2G) / Up to 960 h (3G)",
+        "talk_time": "Up to 11 h (2G) / Up to 25 h (3G)",
+        "music_play": "Up to 65 h"
+      },
+      "misc": {
+        "colors": "Black, White, Mint",
+        "models": "D2502",
+        "sar": "0.91 W/kg (head)     0.84 W/kg (body)",
+        "sar_eu": "0.53 W/kg (head)     0.36 W/kg (body)",
+        "price": "About 250 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 175",
+        "display": "Contrast ratio: 1153:1 (nominal), 2.120 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 66dB / Noise 61dB / Ring 75dB",
+        "audio_quality": "Noise -87.0dB / Crosstalk -89.0dB",
+        "battery_(old)": "Endurance rating 91h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:49.301Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:49.365Z"
+}

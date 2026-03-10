@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Unite 4 plus",
+    "slug": "micromax-unite-4-plus",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/canvas-unite4-plus.jpg",
+    "source": "micromax_unite_4_plus-8219.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Unite 4 plus",
+        "released-hl": "Released 2016, July",
+        "body-hl": "8.4mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6735P",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 5, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, July. Released 2016, July",
+        "status": "Discontinued",
+        "dimensions": "143.2 x 71.2 x 8.4 mm (5.64 x 2.80 x 0.33 in)",
+        "weight": "-",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~67.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6735P (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "16GB 2GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, non-removable",
+        "batstandby1": "Up to 280 h",
+        "battalktime1": "Up to 20 h",
+        "colors": "Champagne, Grey, Silver"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 5, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, July. Released 2016, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "143.2 x 71.2 x 8.4 mm (5.64 x 2.80 x 0.33 in)",
+        "weight": "-",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~67.6% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6735P (28 nm)",
+        "cpu": "Quad-core 1.0 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, non-removable",
+        "stand-by": "Up to 280 h",
+        "talk_time": "Up to 20 h"
+      },
+      "misc": {
+        "colors": "Champagne, Grey, Silver"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:01.148Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:01.284Z"
+}

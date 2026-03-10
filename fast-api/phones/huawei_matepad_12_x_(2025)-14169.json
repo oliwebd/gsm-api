@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei MatePad 12 X (2025)",
+    "slug": "huawei-matepad-12-x-2025",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-12x-2025.jpg",
+    "source": "huawei_matepad_12_x_(2025)-14169.php",
+    "price": {
+      "unofficial_price": 76000,
+      "official_price": 98800
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei MatePad 12 X (2025)",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "555g, 5.9mm thickness",
+        "os-hl": "HarmonyOS 4.3",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "12.0\"",
+        "displayres-hl": "2800x1840 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Kirin T92B",
+        "batsize-hl": "10100",
+        "battype-hl": "66W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, September 19",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "270 x 183 x 5.9 mm (10.63 x 7.20 x 0.23 in)",
+        "weight": "555 g (1.22 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support (magnetic)",
+        "displaytype": "IPS LCD, 144Hz, 1000 nits (peak), HDR Vivid",
+        "displaysize": "12.0 inches, 426.4 cm2 (~86.3% screen-to-body ratio)",
+        "displayresolution": "2800 x 1840 pixels, 3:2 ratio (~279 ppi density)",
+        "displayprotection": "Mohs level 4",
+        "displayother": "PaperMatte Display (optional)",
+        "os": "HarmonyOS 4.3",
+        "chipset": "Kirin T92B",
+        "cpu": "Octa-core",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF",
+        "cam1features": "LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.2",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Audio Vivid",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, magnetic accessory connector",
+        "sensors": "Accelerometer, gyro, proximity (accessories only)",
+        "batdescription1": "Li-Po 10100 mAh",
+        "colors": "White, Greenery",
+        "models": "LRT-W09",
+        "price": "About 690 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, September 19",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "270 x 183 x 5.9 mm (10.63 x 7.20 x 0.23 in)",
+        "weight": "555 g (1.22 lb)",
+        "sim": "No",
+        "extra": "Stylus support (magnetic)"
+      },
+      "display": {
+        "type": "IPS LCD, 144Hz, 1000 nits (peak), HDR Vivid",
+        "size": "12.0 inches, 426.4 cm2 (~86.3% screen-to-body ratio)",
+        "resolution": "2800 x 1840 pixels, 3:2 ratio (~279 ppi density)",
+        "protection": "Mohs level 4",
+        "extra": "PaperMatte Display (optional)"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.3",
+        "chipset": "Kirin T92B",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, (wide), PDAF",
+        "features": "LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (6 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Audio Vivid"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG, magnetic accessory connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity (accessories only)"
+      },
+      "battery": {
+        "type": "Li-Po 10100 mAh",
+        "charging": "66W wired"
+      },
+      "misc": {
+        "colors": "White, Greenery",
+        "models": "LRT-W09",
+        "price": "About 690 EUR"
+      },
+      "eu_label": {
+        "energy": "Class G",
+        "battery": "94:00h endurance, 1000 cycles",
+        "free_fall": "Class E (0 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.567Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.625Z"
+}

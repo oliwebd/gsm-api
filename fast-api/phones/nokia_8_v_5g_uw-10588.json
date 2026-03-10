@@ -1,8 +1,147 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 8 V 5G UW",
+    "slug": "nokia-8-v-5g-uw",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-8-v-5g-uw.jpg",
+    "source": "nokia_8_v_5g_uw-10588.php",
+    "price": {
+      "unofficial_price": 65000,
+      "official_price": 84500
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 8 V 5G UW",
+        "released-hl": "Released 2020, November 12",
+        "body-hl": "230g, 9mm thickness",
+        "os-hl": "Android 10",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.81\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 765G 5G",
+        "batsize-hl": "4500",
+        "battype-hl": "18W",
+        "comment": "For Verizon",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 12, 13, 17, 20, 28, 46, 66",
+        "net5g": "2, 5, 66, 260, 261 Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat18 1200/150 Mbps, 5G 2.4/1.2 Gbps",
+        "year": "2020, November 09. Released 2020, November 12",
+        "status": "Discontinued",
+        "dimensions": "171.9 x 78.6 x 9 mm (6.77 x 3.09 x 0.35 in)",
+        "weight": "230 g (8.11 oz)",
+        "sim": "Nano-SIM (pre-installed)",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.81 inches, 112.0 cm2 (~82.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~386 ppi density)",
+        "displayprotection": "Corning Gorilla Glass",
+        "os": "Android 10",
+        "chipset": "Qualcomm SM7250 Snapdragon 765G 5G (7 nm)",
+        "cpu": "Octa-core (1x2.4 GHz Kryo 475 Prime & 1x2.2 GHz Kryo 475 Gold & 6x1.8 GHz Kryo 475 Silver)",
+        "gpu": "Adreno 620",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "64 MP, f/1.8, (wide), 1/1.72\", 0.8µm, PDAF\n12 MP, f/2.2, 120˚ (ultrawide), 1/2.43\", 1.4µm, AF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "Zeiss optics, Dual-LED flash, panorama, HDR",
+        "cam1video": "4K@30/60fps, 1080p@30/240fps, 720p@960fps, gyro-EIS",
+        "cam2modules": "24 MP, f/2.0, (wide), 1/2.8\", 0.9µm",
+        "cam2features": "Zeiss optics, HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, EDR, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Meteor Gray",
+        "price": "About 590 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 12, 13, 17, 20, 28, 46, 66",
+        "5g_bands": "2, 5, 66, 260, 261 Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (4CA) Cat18 1200/150 Mbps, 5G 2.4/1.2 Gbps"
+      },
+      "launch": {
+        "announced": "2020, November 09. Released 2020, November 12",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "171.9 x 78.6 x 9 mm (6.77 x 3.09 x 0.35 in)",
+        "weight": "230 g (8.11 oz)",
+        "sim": "Nano-SIM (pre-installed)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.81 inches, 112.0 cm2 (~82.9% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~386 ppi density)",
+        "protection": "Corning Gorilla Glass"
+      },
+      "platform": {
+        "os": "Android 10",
+        "chipset": "Qualcomm SM7250 Snapdragon 765G 5G (7 nm)",
+        "cpu": "Octa-core (1x2.4 GHz Kryo 475 Prime & 1x2.2 GHz Kryo 475 Gold & 6x1.8 GHz Kryo 475 Silver)",
+        "gpu": "Adreno 620"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "quad": "64 MP, f/1.8, (wide), 1/1.72\", 0.8µm, PDAF\n12 MP, f/2.2, 120˚ (ultrawide), 1/2.43\", 1.4µm, AF\n2 MP (macro)\nAuxiliary lens",
+        "features": "Zeiss optics, Dual-LED flash, panorama, HDR",
+        "video": "4K@30/60fps, 1080p@30/240fps, 720p@960fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "24 MP, f/2.0, (wide), 1/2.8\", 0.9µm",
+        "features": "Zeiss optics, HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, EDR, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Meteor Gray",
+        "price": "About 590 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:01.560Z",
+  "timestamp": "2026-03-10T03:58:45.092Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:01.677Z"
+  "_generated_at": "2026-03-10T03:58:45.140Z"
 }

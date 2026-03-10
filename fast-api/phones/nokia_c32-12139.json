@@ -1,8 +1,158 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia C32",
+    "slug": "nokia-c32",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c32-2023.jpg",
+    "source": "nokia_c32-12139.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C32",
+        "released-hl": "Released 2023, February 25",
+        "body-hl": "199.4g, 8.6mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3-6",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, February 25",
+        "status": "Available. Released 2023, February 25",
+        "dimensions": "164.6 x 75.9 x 8.6 mm (6.48 x 2.99 x 0.34 in)",
+        "weight": "199.4 g (7.02 oz)",
+        "build": "Glass front, glass back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "Splash and dust resistant",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.5 inches, 102.0 cm2 (~81.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 13",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 3GB RAM, 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, (wide), AF\n2 MP (macro)",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Charcoal, Autumn Green, Beach Pink",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, February 25",
+        "status": "Available. Released 2023, February 25"
+      },
+      "body": {
+        "dimensions": "164.6 x 75.9 x 8.6 mm (6.48 x 2.99 x 0.34 in)",
+        "weight": "199.4 g (7.02 oz)",
+        "build": "Glass front, glass back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "Splash and dust resistant"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.5 inches, 102.0 cm2 (~81.6% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 3GB RAM, 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, (wide), AF\n2 MP (macro)",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Charcoal, Autumn Green, Beach Pink",
+        "price": "About 100 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:57.665Z",
+  "timestamp": "2026-03-10T03:58:44.971Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:57.760Z"
+  "_generated_at": "2026-03-10T03:58:45.008Z"
 }

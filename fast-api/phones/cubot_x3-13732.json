@@ -1,8 +1,113 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Cubot X3",
+    "slug": "cubot-x3",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-x3.jpg",
+    "source": "cubot_x3-13732.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot X3",
+        "released-hl": "Released 2025, March",
+        "body-hl": "94.6g, 13.5mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "16MB storage, no card slot",
+        "displaysize-hl": "1.73\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "900",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, March",
+        "status": "Available. Released 2025, March",
+        "dimensions": "53.8 x 53.8 x 13.5 mm (2.12 x 2.12 x 0.53 in)",
+        "weight": "94.6 g (3.35 oz)",
+        "build": "Zinc alloy frame and rear",
+        "sim": "No",
+        "bodyother": "Waterproof (5ATM)",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.73 inches",
+        "displayresolution": "466 x 466 pixels (~381 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "16MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, barometer, compass",
+        "batdescription1": "900 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, March",
+        "status": "Available. Released 2025, March"
+      },
+      "body": {
+        "dimensions": "53.8 x 53.8 x 13.5 mm (2.12 x 2.12 x 0.53 in)",
+        "weight": "94.6 g (3.35 oz)",
+        "build": "Zinc alloy frame and rear",
+        "sim": "No",
+        "extra": "Waterproof (5ATM)"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.73 inches",
+        "resolution": "466 x 466 pixels (~381 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "16MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, barometer, compass"
+      },
+      "battery": {
+        "type": "900 mAh"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:35:27.452Z",
+  "timestamp": "2026-03-10T03:59:03.368Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:35:27.531Z"
+  "_generated_at": "2026-03-10T03:59:03.407Z"
 }

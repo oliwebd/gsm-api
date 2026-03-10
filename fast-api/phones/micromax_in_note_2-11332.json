@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax In note 2",
+    "slug": "micromax-in-note-2",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-in-note2.jpg",
+    "source": "micromax_in_note_2-11332.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax In note 2",
+        "released-hl": "Released 2022, January 30",
+        "body-hl": "205g, 8.3mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.43\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "MT6785V",
+        "batsize-hl": "5000",
+        "battype-hl": "30W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2022, January 25",
+        "status": "Available. Released 2022, January 30",
+        "dimensions": "159.9 x 74.3 x 8.3 mm (6.30 x 2.93 x 0.33 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 550 nits (typ)",
+        "displaysize": "6.43 inches, 99.8 cm2 (~84.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~409 ppi density)",
+        "displayprotection": "Corning Gorilla Glass",
+        "os": "Android 11",
+        "chipset": "Mediatek MT6785V/CD Helio G95 (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "48 MP, f/1.8, 26mm (wide), 1/2.0\", 0.8µm, PDAF\n5 MP, f/2.2, 115˚ (ultrawide), 1/5.0\", 1.12µm\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "16 MP, f/2.0, 27mm (wide), 1/3.06\", 1.0µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Black, Oak",
+        "models": "E7446",
+        "sar-us": "1.01 W/kg (head)     0.77 W/kg (body)",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, January 25",
+        "status": "Available. Released 2022, January 30"
+      },
+      "body": {
+        "dimensions": "159.9 x 74.3 x 8.3 mm (6.30 x 2.93 x 0.33 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 550 nits (typ)",
+        "size": "6.43 inches, 99.8 cm2 (~84.0% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~409 ppi density)",
+        "protection": "Corning Gorilla Glass"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek MT6785V/CD Helio G95 (12 nm)",
+        "cpu": "Octa-core (2x2.05 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G76 MC4"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "quad": "48 MP, f/1.8, 26mm (wide), 1/2.0\", 0.8µm, PDAF\n5 MP, f/2.2, 115˚ (ultrawide), 1/5.0\", 1.12µm\n2 MP (macro)\nAuxiliary lens",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, 27mm (wide), 1/3.06\", 1.0µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "30W wired, 50% in 25 min\nReverse wired"
+      },
+      "misc": {
+        "colors": "Black, Oak",
+        "models": "E7446",
+        "sar": "1.01 W/kg (head)     0.77 W/kg (body)",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:59.569Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:59.613Z"
+}

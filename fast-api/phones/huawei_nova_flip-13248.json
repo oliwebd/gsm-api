@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei nova Flip",
+    "slug": "huawei-nova-flip",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-flip.jpg",
+    "source": "huawei_nova_flip-13248.php",
+    "price": {
+      "unofficial_price": 74900,
+      "official_price": 97370
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei nova Flip",
+        "released-hl": "Released 2024, August 10",
+        "body-hl": "195g or 199g, 6.9mm thickness",
+        "os-hl": "HarmonyOS 4.2",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.94\"",
+        "displayres-hl": "1136x2690 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Kirin 8000",
+        "batsize-hl": "4440",
+        "battype-hl": "66W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "5G",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 05",
+        "status": "Available. Released 2024, August 10",
+        "dimensions": "Unfolded: 169.8 x 75.4 x 6.9 mmFolded: 87.6 x 75.4 x 15.1 mm",
+        "weight": "195 g or 199 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash/dust resistant",
+        "displaytype": "Foldable LTPO OLED, 120Hz",
+        "displaysize": "6.94 inches, 111.4 cm2 (~87.0% screen-to-body ratio)",
+        "displayresolution": "1136 x 2690 pixels (~421 ppi density)",
+        "displayother": "Cover display:\nLTPO OLED, 2.14 inch, 480 x 480 pixels, 120Hz, 318ppi",
+        "os": "HarmonyOS 4.2",
+        "chipset": "Kirin 8000 (7 nm)",
+        "cpu": "Octa-core",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.56\", PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide)",
+        "cam1features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "4K, 1080p, gyro-EIS",
+        "cam2modules": "32 MP, f/2.2, 21mm (ultrawide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass",
+        "featuresother": "Virtual proximity sensing",
+        "batdescription1": "Li-Po 4400 mAh",
+        "colors": "Green, Pink, White, Black",
+        "models": "PSD-AL00",
+        "price": "About 680 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "5G",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 05",
+        "status": "Available. Released 2024, August 10"
+      },
+      "body": {
+        "dimensions": "Unfolded: 169.8 x 75.4 x 6.9 mmFolded: 87.6 x 75.4 x 15.1 mm",
+        "weight": "195 g or 199 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash/dust resistant"
+      },
+      "display": {
+        "type": "Foldable LTPO OLED, 120Hz",
+        "size": "6.94 inches, 111.4 cm2 (~87.0% screen-to-body ratio)",
+        "resolution": "1136 x 2690 pixels (~421 ppi density)",
+        "extra": "Cover display:\nLTPO OLED, 2.14 inch, 480 x 480 pixels, 120Hz, 318ppi"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.2",
+        "chipset": "Kirin 8000 (7 nm)",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide)",
+        "features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "video": "4K, 1080p, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 21mm (ultrawide)",
+        "features": "HDR, panorama",
+        "video": "4K, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass",
+        "extra": "Virtual proximity sensing"
+      },
+      "battery": {
+        "type": "Li-Po 4400 mAh",
+        "charging": "66W wired, 100% in 40 min\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Green, Pink, White, Black",
+        "models": "PSD-AL00",
+        "price": "About 680 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.690Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.726Z"
+}

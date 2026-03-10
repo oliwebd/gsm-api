@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei nova Flip S",
+    "slug": "huawei-nova-flip-s",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-s.jpg",
+    "source": "huawei_nova_flip_s_5g-14240.php",
+    "price": {
+      "unofficial_price": 45200,
+      "official_price": 58760
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei nova Flip S",
+        "released-hl": "Released 2025, October 25",
+        "body-hl": "195g or 199g, 6.9mm thickness",
+        "os-hl": "HarmonyOS 5.1",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.94\"",
+        "displayres-hl": "1136x2690 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Kirin 8030",
+        "batsize-hl": "4440",
+        "battype-hl": "66W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE",
+        "year": "2025, October 17",
+        "status": "Available. Released 2025, October 25",
+        "dimensions": "Unfolded: 169.8 x 75.4 x 6.9 mmFolded: 87.8 x 75.4 x 15.1 mm",
+        "weight": "195 g or 199 g (6.88 oz)",
+        "build": "Aluminum alloy frame, glass back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash/dust resistant",
+        "displaytype": "Foldable LTPO OLED, 120Hz, HDR",
+        "displaysize": "6.94 inches, 111.4 cm2 (~87.0% screen-to-body ratio)",
+        "displayresolution": "1136 x 2690 pixels (~421 ppi density)",
+        "displayother": "Cover display:\nLTPO OLED, 2.14 inch, 480 x 480 pixels, 120Hz, 1440Hz PWM, 318ppi",
+        "os": "HarmonyOS 5.1",
+        "chipset": "Kirin 8030",
+        "cpu": "Octa-core",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.56\", PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide)",
+        "cam1features": "Laser AF, color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "4K, 1080p, gyro-EIS",
+        "cam2modules": "32 MP, f/2.2, 21mm (ultrawide)",
+        "cam2features": "HDR, panorama",
+        "cam2video": "4K, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass",
+        "featuresother": "Virtual proximity sensing",
+        "batdescription1": "Li-Po 4400 mAh",
+        "colors": "Green, Pink, White, Black, Nova Black, Blue",
+        "models": "PSD-AL80",
+        "price": "About 410 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, October 17",
+        "status": "Available. Released 2025, October 25"
+      },
+      "body": {
+        "dimensions": "Unfolded: 169.8 x 75.4 x 6.9 mmFolded: 87.8 x 75.4 x 15.1 mm",
+        "weight": "195 g or 199 g (6.88 oz)",
+        "build": "Aluminum alloy frame, glass back or silicone polymer (eco leather) back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash/dust resistant"
+      },
+      "display": {
+        "type": "Foldable LTPO OLED, 120Hz, HDR",
+        "size": "6.94 inches, 111.4 cm2 (~87.0% screen-to-body ratio)",
+        "resolution": "1136 x 2690 pixels (~421 ppi density)",
+        "extra": "Cover display:\nLTPO OLED, 2.14 inch, 480 x 480 pixels, 120Hz, 1440Hz PWM, 318ppi"
+      },
+      "platform": {
+        "os": "HarmonyOS 5.1",
+        "chipset": "Kirin 8030",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide)",
+        "features": "Laser AF, color spectrum sensor, LED flash, HDR, panorama",
+        "video": "4K, 1080p, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 21mm (ultrawide)",
+        "features": "HDR, panorama",
+        "video": "4K, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, L2HC",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass",
+        "extra": "Virtual proximity sensing"
+      },
+      "battery": {
+        "type": "Li-Po 4400 mAh",
+        "charging": "66W wired, 100% in 40 min\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Green, Pink, White, Black, Nova Black, Blue",
+        "models": "PSD-AL80",
+        "price": "About 410 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.577Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.612Z"
+}

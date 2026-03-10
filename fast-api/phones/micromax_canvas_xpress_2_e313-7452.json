@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Canvas Xpress 2 E313",
+    "slug": "micromax-canvas-xpress-2-e313",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-canvas-xpress2-e313.jpg",
+    "source": "micromax_canvas_xpress_2_e313-7452.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Canvas Xpress 2 E313",
+        "released-hl": "Released 2015, August",
+        "body-hl": "135g, 9.3mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6592M",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, July. Released 2015, August",
+        "status": "Discontinued",
+        "dimensions": "140.5 x 69.8 x 9.3 mm (5.53 x 2.75 x 0.37 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~70.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "displayprotection": "Corning Gorilla Glass (unspecified version)",
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Mediatek MT6592M (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A7",
+        "gpu": "Mali-450MP4",
+        "memoryslot": "microSDHC",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2500 mAh, removable",
+        "batstandby1": "Up to 393 h (3G)",
+        "battalktime1": "Up to 9 h 30 min (3G)",
+        "colors": "Black",
+        "models": "E313",
+        "sar-us": "0.54 W/kg (head)     0.48 W/kg (body)",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, July. Released 2015, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "140.5 x 69.8 x 9.3 mm (5.53 x 2.75 x 0.37 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~70.3% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "protection": "Corning Gorilla Glass (unspecified version)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Mediatek MT6592M (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A7",
+        "gpu": "Mali-450MP4"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "Dual-LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, removable",
+        "stand-by": "Up to 393 h (3G)",
+        "talk_time": "Up to 9 h 30 min (3G)"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "E313",
+        "sar": "0.54 W/kg (head)     0.48 W/kg (body)",
+        "price": "About 90 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:01.532Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:01.570Z"
+}

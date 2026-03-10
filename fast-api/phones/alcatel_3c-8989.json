@@ -1,8 +1,136 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "alcatel 3c",
+    "slug": "alcatel-3c",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-3c-.jpg",
+    "source": "alcatel_3c-8989.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 3c",
+        "released-hl": "Released 2018, May",
+        "body-hl": "169g, 7.9mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT8321",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, January. Released 2018, May",
+        "status": "Discontinued",
+        "dimensions": "161 x 76 x 7.9 mm (6.34 x 2.99 x 0.31 in)",
+        "weight": "169 g (5.96 oz)",
+        "sim": "Dual SIM (dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.0 inches, 92.9 cm2 (~75.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~268 ppi density)",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT8321 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400",
+        "memoryslot": "microSDXC",
+        "internalmemory": "16GB 1GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Black, Gold, Blue",
+        "models": "5026D, 5026A",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, January. Released 2018, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "161 x 76 x 7.9 mm (6.34 x 2.99 x 0.31 in)",
+        "weight": "169 g (5.96 oz)",
+        "sim": "Dual SIM (dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.0 inches, 92.9 cm2 (~75.9% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~268 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT8321 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "16GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, Gold, Blue",
+        "models": "5026D, 5026A",
+        "price": "About 130 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:16.198Z",
+  "timestamp": "2026-03-10T03:58:56.818Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:16.338Z"
+  "_generated_at": "2026-03-10T03:58:56.861Z"
 }

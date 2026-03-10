@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Micromax Bolt Supreme Q300",
+    "slug": "micromax-bolt-supreme-q300",
+    "brand": "Micromax",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/micromax-q300.jpg",
+    "source": "micromax_bolt_supreme_q300-8226.php",
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Micromax Bolt Supreme Q300",
+        "released-hl": "Released 2016, May",
+        "body-hl": "222g, 9mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "4GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "3.5\"",
+        "displayres-hl": "320x480 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "320p",
+        "ramsize-hl": "512",
+        "chipset-hl": "Spreadtrum SC7731C",
+        "batsize-hl": "1200",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA",
+        "year": "2016, May. Released 2016, May",
+        "status": "Discontinued",
+        "dimensions": "135 x 84 x 9 mm (5.31 x 3.31 x 0.35 in)",
+        "weight": "222 g (7.83 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "3.5 inches, 36.5 cm2 (~32.2% screen-to-body ratio)",
+        "displayresolution": "320 x 480 pixels, 3:2 ratio (~165 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Spreadtrum SC7731C",
+        "cpu": "Quad-core 1.2 GHz",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4GB 512MB RAM",
+        "cam1modules": "2 MP",
+        "cam1features": "LED flash",
+        "cam1video": "320p",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 1200 mAh, removable",
+        "batstandby1": "Up to 216 h",
+        "battalktime1": "Up to 13 h",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA"
+      },
+      "launch": {
+        "announced": "2016, May. Released 2016, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "135 x 84 x 9 mm (5.31 x 3.31 x 0.35 in)",
+        "weight": "222 g (7.83 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "3.5 inches, 36.5 cm2 (~32.2% screen-to-body ratio)",
+        "resolution": "320 x 480 pixels, 3:2 ratio (~165 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Spreadtrum SC7731C",
+        "cpu": "Quad-core 1.2 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "4GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "320p"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 1200 mAh, removable",
+        "stand-by": "Up to 216 h",
+        "talk_time": "Up to 13 h"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:00.688Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:00.753Z"
+}

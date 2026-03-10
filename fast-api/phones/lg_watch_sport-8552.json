@@ -1,8 +1,138 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "LG Watch Sport",
+    "slug": "lg-watch-sport",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-watch-sport-r1.jpg",
+    "source": "lg_watch_sport-8552.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "768MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG Watch Sport",
+        "released-hl": "Released 2017, February",
+        "body-hl": "14.2mm thickness",
+        "os-hl": "Android Wear OS 2.1",
+        "storage-hl": "4GB 768MB RAM storage, no card slot",
+        "displaysize-hl": "1.38\"",
+        "displayres-hl": "480x480 pixels",
+        "videopixels-hl": "No video recorder",
+        "ramsize-hl": "768",
+        "chipset-hl": "Snapdragon Wear 2100",
+        "batsize-hl": "430",
+        "comment": "Versions: W280; W280A (AT&T)",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100",
+        "net4g": "2, 4, 5",
+        "speed": "HSPA, LTE",
+        "year": "2017, February. Released 2017, February",
+        "status": "Discontinued",
+        "dimensions": "45.4 x 51.2 x 14.2 mm (1.79 x 2.02 x 0.56 in)",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass 3), stainless steel 316L frame",
+        "sim": "Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "P-OLED",
+        "displaysize": "1.38 inches",
+        "displayresolution": "480 x 480 pixels (~348 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android Wear OS 2.1",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2100",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304",
+        "memoryslot": "No",
+        "internalmemory": "4GB 768MB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, LE",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, proximity, heart rate, barometer",
+        "featuresother": "MP3 player\nPhoto viewer\nVoice dial/commands",
+        "batdescription1": "Li-Ion 430 mAh, non-removable",
+        "colors": "Titanium, dark blue",
+        "models": "W280",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100",
+        "4g_bands": "2, 4, 5",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, February. Released 2017, February",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "45.4 x 51.2 x 14.2 mm (1.79 x 2.02 x 0.56 in)",
+        "weight": "-",
+        "build": "Glass front (Gorilla Glass 3), stainless steel 316L frame",
+        "sim": "Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "P-OLED",
+        "size": "1.38 inches",
+        "resolution": "480 x 480 pixels (~348 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android Wear OS 2.1",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2100",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Adreno 304"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 768MB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, LE",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, heart rate, barometer",
+        "extra": "MP3 player\nPhoto viewer\nVoice dial/commands"
+      },
+      "battery": {
+        "type": "Li-Ion 430 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Titanium, dark blue",
+        "models": "W280",
+        "price": "About 250 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:11.000Z",
+  "timestamp": "2026-03-10T03:58:50.206Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:11.106Z"
+  "_generated_at": "2026-03-10T03:58:50.252Z"
 }

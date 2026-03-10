@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oukitel K16",
+    "slug": "oukitel-k16",
+    "brand": "Oukitel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oukitel-k16.jpg",
+    "source": "oukitel_k16-12659.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oukitel K16",
+        "released-hl": "Released 2023, March",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "3.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "MT8788",
+        "batsize-hl": "3050",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, March",
+        "status": "Available. Released 2023, March",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Leather back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 400 nits",
+        "displaysize": "3.5 inches, 33.8 cm2",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~420 ppi density)",
+        "os": "Android 13",
+        "chipset": "Mediatek MT8788 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "48 MP, f/1.8, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "Yes",
+        "sensors": "Unspecified",
+        "batdescription1": "Li-Ion 3050 mAh",
+        "colors": "Black, Brown",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, March",
+        "status": "Available. Released 2023, March"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Leather back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits",
+        "size": "3.5 inches, 33.8 cm2",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~420 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek MT8788 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "48 MP, f/1.8, (wide), AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "Yes"
+      },
+      "features": {
+        "sensors": "Unspecified"
+      },
+      "battery": {
+        "type": "Li-Ion 3050 mAh"
+      },
+      "misc": {
+        "colors": "Black, Brown",
+        "price": "About 140 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:07.602Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:07.784Z"
+}

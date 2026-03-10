@@ -1,8 +1,163 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Lenovo Tab K11 Plus",
+    "slug": "lenovo-tab-k11-plus",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-k-11-plus.jpg",
+    "source": "lenovo_tab_k11_plus-13186.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Tab K11 Plus",
+        "released-hl": "Released 2024, July",
+        "body-hl": "520g, 7.2mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB/128GB/256GB storage, microSDXC",
+        "displaysize-hl": "11.45\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4-8",
+        "chipset-hl": "Snapdragon 680 4G",
+        "batsize-hl": "8600",
+        "battype-hl": "20W",
+        "comment": "Versions: Wi-Fi only; LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 19, 20, 26, 28, 38, 40, 41",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2024, July 01",
+        "status": "Available. Released 2024, July",
+        "dimensions": "169 x 268.7 x 7.2 mm (6.65 x 10.58 x 0.28 in)",
+        "weight": "520 g (1.15 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM (cellular model only)",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 90Hz, 400 nits (typ)",
+        "displaysize": "11.45 inches, 373.2 cm2 (~82.2% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~204 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 14",
+        "chipset": "Qualcomm SM6225 Snapdragon 680 4G (6 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Kryo 265 Gold & 4x1.9 GHz Kryo 265 Silver)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "13 MP, f/2.2, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS - cellular model only",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, magnetic connector pins",
+        "sensors": "Accelerometer, gyro, proximity",
+        "batdescription1": "Li-Po 8600 mAh",
+        "colors": "Luna grey",
+        "models": "TB352FU",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 26, 28, 38, 40, 41",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2024, July 01",
+        "status": "Available. Released 2024, July"
+      },
+      "body": {
+        "dimensions": "169 x 268.7 x 7.2 mm (6.65 x 10.58 x 0.28 in)",
+        "weight": "520 g (1.15 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM (cellular model only)",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 400 nits (typ)",
+        "size": "11.45 inches, 373.2 cm2 (~82.2% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~204 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Qualcomm SM6225 Snapdragon 680 4G (6 nm)",
+        "cpu": "Octa-core (4x2.4 GHz Kryo 265 Gold & 4x1.9 GHz Kryo 265 Silver)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, (wide), AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS - cellular model only",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, magnetic connector pins"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 8600 mAh",
+        "charging": "20W wired"
+      },
+      "misc": {
+        "colors": "Luna grey",
+        "models": "TB352FU",
+        "price": "About 200 EUR"
+      },
+      "eu_label": {
+        "energy": "Class F",
+        "battery": "92:26h endurance, 1000 cycles",
+        "free_fall": "Class E (3 falls)",
+        "repairability": "Class A"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:14.851Z",
+  "timestamp": "2026-03-10T03:58:54.086Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:14.964Z"
+  "_generated_at": "2026-03-10T03:58:54.130Z"
 }

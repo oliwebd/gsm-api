@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch GT 4",
+    "slug": "huawei-watch-gt-4",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt4.jpg",
+    "source": "huawei_watch_gt_4-12563.php",
+    "price": {
+      "unofficial_price": 29800,
+      "official_price": 38740
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch GT 4",
+        "released-hl": "Released 2023, October 02",
+        "body-hl": "37g (41mm) / 48g (46mm), 10.9mm thickness",
+        "os-hl": "HarmonyOS 4.0",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "524",
+        "battype-hl": "5W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, September 14",
+        "status": "Available. Released 2023, October 02",
+        "dimensions": "46 x 46 x 10.9 mm (1.81 x 1.81 x 0.43 in)",
+        "weight": "37 g (41mm) / 48 g (46mm) (1.31 oz)",
+        "build": "Glass front, plastic back, stainless steel frame",
+        "sim": "No",
+        "bodyother": "50m water resistant\n5 ATM\nCompatible with standard 22mm straps (46mm model), 20mm straps (41mm model)",
+        "displaytype": "AMOLED",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "os": "HarmonyOS 4.0",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "batdescription1": "Li-Ion 524 mAh",
+        "colors": "Black, Steel, Silver, Gold",
+        "models": "ARA-B19, PNX-B19",
+        "price": "About 270 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, September 14",
+        "status": "Available. Released 2023, October 02"
+      },
+      "body": {
+        "dimensions": "46 x 46 x 10.9 mm (1.81 x 1.81 x 0.43 in)",
+        "weight": "37 g (41mm) / 48 g (46mm) (1.31 oz)",
+        "build": "Glass front, plastic back, stainless steel frame",
+        "sim": "No",
+        "extra": "50m water resistant\n5 ATM\nCompatible with standard 22mm straps (46mm model), 20mm straps (41mm model)"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 524 mAh",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Black, Steel, Silver, Gold",
+        "models": "ARA-B19, PNX-B19",
+        "price": "About 270 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.803Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.837Z"
+}

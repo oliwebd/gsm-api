@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Tecno Pova Neo 5G",
+    "slug": "tecno-pova-neo-5g",
+    "brand": "Tecno",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pova-neo-5g.jpg",
+    "source": "tecno_pova_neo_5g-11898.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Tecno Pova Neo 5G",
+        "released-hl": "Released 2022, September 26",
+        "body-hl": "9.5mm thickness",
+        "os-hl": "Android 12, HIOS 8.6",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Dimensity 810",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps, 5G",
+        "year": "2022, September 23",
+        "status": "Available. Released 2022, September 26",
+        "dimensions": "170.8 x 77.9 x 9.5 mm (6.72 x 3.07 x 0.37 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash resistant",
+        "displaytype": "IPS LCD, 120Hz, 500 nits",
+        "displaysize": "6.8 inches, 109.8 cm2 (~82.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~395 ppi density)",
+        "os": "Android 12, HIOS 8.6",
+        "chipset": "Mediatek Dimensity 810 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "cam1modules": "50 MP, (wide), AF\nAuxiliary lens",
+        "cam1features": "Quad-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps",
+        "cam2modules": "8 MP",
+        "cam2features": "Dual-LED flash, HDR",
+        "cam2video": "1440p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "6000 mAh",
+        "colors": "Sprint Blue, Sapphire Black",
+        "models": "LE6j",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps, 5G"
+      },
+      "launch": {
+        "announced": "2022, September 23",
+        "status": "Available. Released 2022, September 26"
+      },
+      "body": {
+        "dimensions": "170.8 x 77.9 x 9.5 mm (6.72 x 3.07 x 0.37 in)",
+        "weight": "-",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash resistant"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 500 nits",
+        "size": "6.8 inches, 109.8 cm2 (~82.5% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~395 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, HIOS 8.6",
+        "chipset": "Mediatek Dimensity 810 (6 nm)",
+        "cpu": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, (wide), AF\nAuxiliary lens",
+        "features": "Quad-LED flash, HDR, panorama",
+        "video": "1440p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "features": "Dual-LED flash, HDR",
+        "video": "1440p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Sprint Blue, Sapphire Black",
+        "models": "LE6j",
+        "price": "About 190 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:59:02.669Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:59:02.704Z"
+}

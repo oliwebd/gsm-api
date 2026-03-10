@@ -1,8 +1,122 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 150 (2023)",
+    "slug": "nokia-150-2023",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-150-2023.jpg",
+    "source": "nokia_150_(2023)-12465.php",
+    "price": {
+      "unofficial_price": 6700,
+      "official_price": 8710
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 150 (2023)",
+        "released-hl": "Released 2023, September",
+        "body-hl": "106.3g, 15.2mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "4MB storage, microSDHC slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.3",
+        "ramsize-hl": "4",
+        "batsize-hl": "1450",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, August 10",
+        "status": "Available. Released 2023, September",
+        "dimensions": "131 x 50.6 x 15.2 mm (5.16 x 1.99 x 0.60 in)",
+        "weight": "106.3 g (3.63 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "bodyother": "Flashlight\nSplash & dust resistant",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "2.4 inches, 17.8 cm2 (~26.9% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4MB",
+        "cam1modules": "VGA",
+        "cam1features": "LED flash",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio; built-in antenna",
+        "usb": "microUSB 1.1",
+        "sensors": "No",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "colors": "Black, Cyan, Red",
+        "price": "About 60 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, August 10",
+        "status": "Available. Released 2023, September"
+      },
+      "body": {
+        "dimensions": "131 x 50.6 x 15.2 mm (5.16 x 1.99 x 0.60 in)",
+        "weight": "106.3 g (3.63 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "extra": "Flashlight\nSplash & dust resistant"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "2.4 inches, 17.8 cm2 (~26.9% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "2000 entries",
+        "call_records": "Yes",
+        "internal": "4MB"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "features": "LED flash"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio; built-in antenna",
+        "usb": "microUSB 1.1"
+      },
+      "features": {
+        "sensors": "No",
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, Cyan, Red",
+        "price": "About 60 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:56.682Z",
+  "timestamp": "2026-03-10T03:58:44.970Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:56.791Z"
+  "_generated_at": "2026-03-10T03:58:45.004Z"
 }

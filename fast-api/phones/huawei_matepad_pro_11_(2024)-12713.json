@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei MatePad Pro 11 (2024)",
+    "slug": "huawei-matepad-pro-11-2024",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-pro-11-2024.jpg",
+    "source": "huawei_matepad_pro_11_(2024)-12713.php",
+    "price": {
+      "unofficial_price": 59500,
+      "official_price": 77350
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei MatePad Pro 11 (2024)",
+        "released-hl": "Released 2023, December 18",
+        "body-hl": "449gg cellular model), 5.9mm thickness",
+        "os-hl": "HarmonyOS 4.0",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "2560x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Kirin 9000S",
+        "batsize-hl": "8300",
+        "battype-hl": "66W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, November 28",
+        "status": "Available. Released 2023, December 18",
+        "dimensions": "249.2 x 160.4 x 5.9 mm (9.81 x 6.31 x 0.23 in)",
+        "weight": "449 g g cellular model) (15.84 oz)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "OLED, 1B colors, 120Hz, 600 nits (typ)",
+        "displaysize": "11.0 inches, 350.9 cm2 (~87.8% screen-to-body ratio)",
+        "displayresolution": "2560 x 1600 pixels, 16:10 ratio (~274 ppi density)",
+        "os": "HarmonyOS 4.0",
+        "chipset": "Kirin 9000S (7 nm)",
+        "cpu": "Octa-core (1x2.49 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.53GHz Cortex-A510)",
+        "gpu": "Maleoon 910 MP4",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "13 MP, f/1.8, (wide), PDAF\n8 MP, f/2.2, (ultrawide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "16 MP, f/2.2",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Accelerometer, gyro, proximity (accessories only), compass",
+        "featuresother": "BDS Satellite Calling and Messaging - China only",
+        "batdescription1": "Li-Po 8300 mAh",
+        "colors": "Gray, Blue, White, Black",
+        "models": "XYAO-W00",
+        "price": "About 540 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, November 28",
+        "status": "Available. Released 2023, December 18"
+      },
+      "body": {
+        "dimensions": "249.2 x 160.4 x 5.9 mm (9.81 x 6.31 x 0.23 in)",
+        "weight": "449 g g cellular model) (15.84 oz)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "OLED, 1B colors, 120Hz, 600 nits (typ)",
+        "size": "11.0 inches, 350.9 cm2 (~87.8% screen-to-body ratio)",
+        "resolution": "2560 x 1600 pixels, 16:10 ratio (~274 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.0",
+        "chipset": "Kirin 9000S (7 nm)",
+        "cpu": "Octa-core (1x2.49 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.53GHz Cortex-A510)",
+        "gpu": "Maleoon 910 MP4"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/1.8, (wide), PDAF\n8 MP, f/2.2, (ultrawide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.2",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (6 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity (accessories only), compass",
+        "extra": "BDS Satellite Calling and Messaging - China only"
+      },
+      "battery": {
+        "type": "Li-Po 8300 mAh",
+        "charging": "66W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Blue, White, Black",
+        "models": "XYAO-W00",
+        "price": "About 540 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.819Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.867Z"
+}

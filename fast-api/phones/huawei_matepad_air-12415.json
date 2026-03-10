@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei MatePad Air",
+    "slug": "huawei-matepad-air",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-matepad-air.jpg",
+    "source": "huawei_matepad_air-12415.php",
+    "price": {
+      "unofficial_price": 55100,
+      "official_price": 71630
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei MatePad Air",
+        "released-hl": "Released 2023, July 22",
+        "body-hl": "508g, 6.4mm thickness",
+        "os-hl": "HarmonyOS 3.1",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "11.5\"",
+        "displayres-hl": "2800x1840 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 888 4G",
+        "batsize-hl": "8300",
+        "battype-hl": "40W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2023, May 18",
+        "status": "Available. Released 2023, July 22",
+        "dimensions": "261.9 x 178.2 x 6.4 mm (10.31 x 7.02 x 0.25 in)",
+        "weight": "508 g (1.12 lb)",
+        "sim": "Nano-SIM",
+        "bodyother": "Stylus support (magnetic)",
+        "displaytype": "IPS LCD, 144Hz",
+        "displaysize": "11.5 inches, 391.6 cm2 (~83.9% screen-to-body ratio)",
+        "displayresolution": "2800 x 1840 pixels, 3:2 ratio (~291 ppi density)",
+        "displayother": "A matte anti-glare screen is available on Huawei MatePad Air PaperMatte version",
+        "os": "HarmonyOS 3.1",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 4G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM",
+        "cam1modules": "13 MP, f/1.8, PDAF",
+        "cam1features": "LED flash",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 105˚ (ultrawide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic accessory connector",
+        "sensors": "Accelerometer, gyro, compass, proximity (accessories only)",
+        "batdescription1": "Li-Po 8300 mAh",
+        "colors": "Graphite Black, White",
+        "models": "DBY2-L09CK",
+        "price": "About 500 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, May 18",
+        "status": "Available. Released 2023, July 22"
+      },
+      "body": {
+        "dimensions": "261.9 x 178.2 x 6.4 mm (10.31 x 7.02 x 0.25 in)",
+        "weight": "508 g (1.12 lb)",
+        "sim": "Nano-SIM",
+        "extra": "Stylus support (magnetic)"
+      },
+      "display": {
+        "type": "IPS LCD, 144Hz",
+        "size": "11.5 inches, 391.6 cm2 (~83.9% screen-to-body ratio)",
+        "resolution": "2800 x 1840 pixels, 3:2 ratio (~291 ppi density)",
+        "extra": "A matte anti-glare screen is available on Huawei MatePad Air PaperMatte version"
+      },
+      "platform": {
+        "os": "HarmonyOS 3.1",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 4G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/1.8, PDAF",
+        "features": "LED flash",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 105˚ (ultrawide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic accessory connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass, proximity (accessories only)"
+      },
+      "battery": {
+        "type": "Li-Po 8300 mAh",
+        "charging": "40W wired\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Graphite Black, White",
+        "models": "DBY2-L09CK",
+        "price": "About 500 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.810Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.853Z"
+}

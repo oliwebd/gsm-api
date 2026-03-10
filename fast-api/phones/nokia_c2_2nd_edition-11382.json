@@ -1,8 +1,151 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia C2 2nd Edition",
+    "slug": "nokia-c2-2nd-edition",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c2-2nd-edition-blue.jpg",
+    "source": "nokia_c2_2nd_edition-11382.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "1GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C2 2nd Edition",
+        "released-hl": "Released 2022, April 19",
+        "body-hl": "180g, 10mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "480x960 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1/2",
+        "batsize-hl": "2400",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2022, February 28",
+        "status": "Available. Released 2022, April 19",
+        "dimensions": "154 x 75.9 x 10 mm (6.06 x 2.99 x 0.39 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.7 inches, 83.8 cm2 (~71.7% screen-to-body ratio)",
+        "displayresolution": "480 x 960 pixels, 18:9 ratio (~188 ppi density)",
+        "os": "Android 11 (Go edition)",
+        "cpu": "Quad-core 1.5 GHz",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 1GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "720p@30fps",
+        "cam2modules": "2 MP",
+        "cam2features": "LED flash",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 2400 mAh, removable",
+        "colors": "Dark Blue, Warm Gray",
+        "models": "TA-1468, TA-1454",
+        "sar-us": "0.52 W/kg (head)     0.68 W/kg (body)",
+        "sar-eu": "0.42 W/kg (head)     1.14 W/kg (body)",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2022, February 28",
+        "status": "Available. Released 2022, April 19"
+      },
+      "body": {
+        "dimensions": "154 x 75.9 x 10 mm (6.06 x 2.99 x 0.39 in)",
+        "weight": "180 g (6.35 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.7 inches, 83.8 cm2 (~71.7% screen-to-body ratio)",
+        "resolution": "480 x 960 pixels, 18:9 ratio (~188 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11 (Go edition)",
+        "cpu": "Quad-core 1.5 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 1GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash, panorama",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2400 mAh, removable"
+      },
+      "misc": {
+        "colors": "Dark Blue, Warm Gray",
+        "models": "TA-1468, TA-1454",
+        "sar": "0.52 W/kg (head)     0.68 W/kg (body)",
+        "sar_eu": "0.42 W/kg (head)     1.14 W/kg (body)",
+        "price": "About 240 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:31:59.754Z",
+  "timestamp": "2026-03-10T03:58:44.989Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:31:59.868Z"
+  "_generated_at": "2026-03-10T03:58:45.044Z"
 }

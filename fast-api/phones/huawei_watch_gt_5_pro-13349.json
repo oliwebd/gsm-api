@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch GT 5 Pro",
+    "slug": "huawei-watch-gt-5-pro",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt-5-pro-.jpg",
+    "source": "huawei_watch_gt_5_pro-13349.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "32MB",
+        "ram": "RAM"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch GT 5 Pro",
+        "released-hl": "Released 2024, September 19",
+        "body-hl": "44g or 53g, 10.9mm thickness",
+        "os-hl": "HarmonyOS 5.0",
+        "storage-hl": "4GB storage, no card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "ramsize-hl": "32",
+        "batsize-hl": "524",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, September 19",
+        "status": "Available. Released 2024, September 19",
+        "dimensions": "46.3 x 46.3 x 10.9 mm (1.82 x 1.82 x 0.43 in)",
+        "weight": "44 g or 53 g (1.55 oz)",
+        "build": "Glass front, titanium alloy frame, ceramic back (Ceramic White model only)",
+        "sim": "No",
+        "bodyother": "40m swimproof/diving (EN13319)\nIP69K dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)\nECG certified",
+        "displaytype": "AMOLED, 1200 nits (peak)",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "os": "HarmonyOS 5.0",
+        "memoryslot": "No",
+        "internalmemory": "4GB, 32MB RAM",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "batdescription1": "Li-Ion 524 mAh",
+        "colors": "Titanium, Black, Ceramic White, White",
+        "models": "VLI-B29",
+        "price": "€ 217.70 / $ 153.40"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, September 19",
+        "status": "Available. Released 2024, September 19"
+      },
+      "body": {
+        "dimensions": "46.3 x 46.3 x 10.9 mm (1.82 x 1.82 x 0.43 in)",
+        "weight": "44 g or 53 g (1.55 oz)",
+        "build": "Glass front, titanium alloy frame, ceramic back (Ceramic White model only)",
+        "sim": "No",
+        "extra": "40m swimproof/diving (EN13319)\nIP69K dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)\nECG certified"
+      },
+      "display": {
+        "type": "AMOLED, 1200 nits (peak)",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 5.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB, 32MB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 524 mAh",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Titanium, Black, Ceramic White, White",
+        "models": "VLI-B29",
+        "price": "€ 217.70 / $ 153.40"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.661Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.712Z"
+}

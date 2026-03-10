@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch GT 6",
+    "slug": "huawei-watch-gt-6",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-gt6.jpg",
+    "source": "huawei_watch_gt_6-14168.php",
+    "price": {
+      "unofficial_price": 28700,
+      "official_price": 37310
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch GT 6",
+        "released-hl": "Released 2025, September 19",
+        "body-hl": "51.3g or 37.5g, 11mm thickness",
+        "os-hl": "HarmonyOS 6.0",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "1.47\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "867",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, September 19",
+        "status": "Available. Released 2025, September 19",
+        "dimensions": "46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in)",
+        "weight": "51.3 g or 37.5 g (1.34 oz)",
+        "build": "Glass front, stainless steel frame",
+        "sim": "No",
+        "bodyother": "IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)",
+        "displaytype": "AMOLED, 3000 nits (peak)",
+        "displaysize": "1.47 inches",
+        "displayresolution": "466 x 466 pixels (~317 ppi density)",
+        "os": "HarmonyOS 6.0",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "6.0, A2DP, LE",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "batdescription1": "Li-Ion 867 mAh",
+        "colors": "Black, Silver, Gold",
+        "price": "About 260 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, September 19",
+        "status": "Available. Released 2025, September 19"
+      },
+      "body": {
+        "dimensions": "46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in)",
+        "weight": "51.3 g or 37.5 g (1.34 oz)",
+        "build": "Glass front, stainless steel frame",
+        "sim": "No",
+        "extra": "IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min)"
+      },
+      "display": {
+        "type": "AMOLED, 3000 nits (peak)",
+        "size": "1.47 inches",
+        "resolution": "466 x 466 pixels (~317 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 6.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "6.0, A2DP, LE",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+      },
+      "battery": {
+        "type": "Li-Ion 867 mAh",
+        "charging": "10W wireless"
+      },
+      "misc": {
+        "colors": "Black, Silver, Gold",
+        "price": "About 260 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.642Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.701Z"
+}

@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Enjoy 80",
+    "slug": "huawei-enjoy-80",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-80-4g.jpg",
+    "source": "huawei_enjoy_80_4g-13809.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Enjoy 80",
+        "released-hl": "Released 2025, April 26",
+        "body-hl": "203g or 206g, 8.3mm thickness",
+        "os-hl": "HarmonyOS 4.0",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "720x1604 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "batsize-hl": "6620",
+        "battype-hl": "40W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, April 22",
+        "status": "Available. Released 2025, April 26",
+        "dimensions": "166 x 76.6 x 8.3 mm (6.54 x 3.02 x 0.33 in)",
+        "weight": "203 g or 206 g (7.16 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nDrop resistant up to 1.8m",
+        "displaytype": "IPS LCD, 90Hz, 1000 nits (peak)",
+        "displaysize": "6.67 inches, 107.2 cm2 (~84.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "displayprotection": "Aluminosilicate glass",
+        "os": "HarmonyOS 4.0",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 6620 mAh",
+        "colors": "Black, White, Blue, Green",
+        "models": "JUY-AL00",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, April 22",
+        "status": "Available. Released 2025, April 26"
+      },
+      "body": {
+        "dimensions": "166 x 76.6 x 8.3 mm (6.54 x 3.02 x 0.33 in)",
+        "weight": "203 g or 206 g (7.16 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nDrop resistant up to 1.8m"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 1000 nits (peak)",
+        "size": "6.67 inches, 107.2 cm2 (~84.3% screen-to-body ratio)",
+        "resolution": "720 x 1604 pixels, 20:9 ratio (~264 ppi density)",
+        "protection": "Aluminosilicate glass"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, (wide), PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6620 mAh",
+        "charging": "40W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, White, Blue, Green",
+        "models": "JUY-AL00",
+        "price": "About 140 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.635Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.693Z"
+}

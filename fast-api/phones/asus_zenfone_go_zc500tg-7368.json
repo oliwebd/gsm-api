@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Go ZC500TG",
+    "slug": "asus-zenfone-go-zc500tg",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-go-zc500tg.jpg",
+    "source": "asus_zenfone_go_zc500tg-7368.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Go ZC500TG",
+        "released-hl": "Released 2015, August",
+        "body-hl": "135g, 10mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB/16GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6580",
+        "batsize-hl": "2070",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 42.2/5.76 Mbps",
+        "year": "2015, August. Released 2015, August",
+        "status": "Discontinued",
+        "dimensions": "144.5 x 71 x 10 mm (5.69 x 2.80 x 0.39 in)",
+        "weight": "135 g (4.76 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~67.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6580 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "8GB 2GB RAM, 16GB 2GB RAM",
+        "cam1modules": "8 MP, f/2.0, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP, f/2.4",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 2070 mAh, removable",
+        "colors": "Black, White, Red",
+        "models": "Z00VD",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 42.2/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, August. Released 2015, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "144.5 x 71 x 10 mm (5.69 x 2.80 x 0.39 in)",
+        "weight": "135 g (4.76 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~67.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6580 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "8GB 2GB RAM, 16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.0, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP, f/2.4"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 2070 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, White, Red",
+        "models": "Z00VD",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:55.992Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:56.026Z"
+}

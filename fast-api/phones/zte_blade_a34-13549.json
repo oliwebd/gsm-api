@@ -1,8 +1,134 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE Blade A34",
+    "slug": "zte-blade-a34",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a34.jpg",
+    "source": "zte_blade_a34-13549.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade A34",
+        "released-hl": "Released 2024, March",
+        "body-hl": "8.8mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/4",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "5000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, February",
+        "status": "Available. Released 2024, March",
+        "dimensions": "164 x 75.8 x 8.8 mm (6.46 x 2.98 x 0.35 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 104.6 cm2 (~84.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13 (Go edition)",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 2GB RAM, 64GB 4GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "5000 mAh",
+        "colors": "Green, Gray"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, February",
+        "status": "Available. Released 2024, March"
+      },
+      "body": {
+        "dimensions": "164 x 75.8 x 8.8 mm (6.46 x 2.98 x 0.35 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 104.6 cm2 (~84.2% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13 (Go edition)",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 2GB RAM, 64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "5000 mAh"
+      },
+      "misc": {
+        "colors": "Green, Gray"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:32.634Z",
+  "timestamp": "2026-03-10T03:58:56.531Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:32.723Z"
+  "_generated_at": "2026-03-10T03:58:56.632Z"
 }

@@ -1,0 +1,125 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Huawei Watch Ultimate Design",
+    "slug": "huawei-watch-ultimate-design",
+    "brand": "Huawei",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-watch-ultimate-design.jpg",
+    "source": "huawei_watch_ultimate_design-12607.php",
+    "price": {
+      "unofficial_price": 479700,
+      "official_price": 623610
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Huawei Watch Ultimate Design",
+        "released-hl": "Released 2023, October 04",
+        "body-hl": "78g, 13mm thickness",
+        "os-hl": "HarmonyOS 4.0",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "530",
+        "battype-hl": "5W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, September 25",
+        "status": "Available. Released 2023, October 04",
+        "dimensions": "49.4 x 49.4 x 13 mm (1.94 x 1.94 x 0.51 in)",
+        "weight": "78 g (2.75 oz)",
+        "build": "Sapphire crystal front, 18k gold bezzel and crown, zircon-based amorphous alloy case, ceramic back",
+        "sim": "No",
+        "bodyother": "Swimproof/diving (EN13319, ISO 22810:2010)\nIP68 dust tight and water resistant (immersible up to 100m/10ATM)\nECG certified",
+        "displaytype": "LTPO AMOLED",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~311 ppi density)",
+        "os": "HarmonyOS 4.0",
+        "memoryslot": "No",
+        "internalmemory": "32GB",
+        "cam1modules": "No",
+        "wlan": "Yes (only for Bluetooth transmission acceleration)",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "featuresother": "BDS Satellite Messaging - China only",
+        "batdescription1": "Li-Po 530 mAh",
+        "colors": "Gold",
+        "models": "CLB-B19",
+        "price": "About 4360 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, September 25",
+        "status": "Available. Released 2023, October 04"
+      },
+      "body": {
+        "dimensions": "49.4 x 49.4 x 13 mm (1.94 x 1.94 x 0.51 in)",
+        "weight": "78 g (2.75 oz)",
+        "build": "Sapphire crystal front, 18k gold bezzel and crown, zircon-based amorphous alloy case, ceramic back",
+        "sim": "No",
+        "extra": "Swimproof/diving (EN13319, ISO 22810:2010)\nIP68 dust tight and water resistant (immersible up to 100m/10ATM)\nECG certified"
+      },
+      "display": {
+        "type": "LTPO AMOLED",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~311 ppi density)"
+      },
+      "platform": {
+        "os": "HarmonyOS 4.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Yes (only for Bluetooth transmission acceleration)",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)",
+        "extra": "BDS Satellite Messaging - China only"
+      },
+      "battery": {
+        "type": "Li-Po 530 mAh",
+        "charging": "Wireless"
+      },
+      "misc": {
+        "colors": "Gold",
+        "models": "CLB-B19",
+        "price": "About 4360 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:44.809Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:44.852Z"
+}

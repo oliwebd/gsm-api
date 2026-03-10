@@ -1,8 +1,154 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "Nokia 3.4",
+    "slug": "nokia-3-4",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-34.jpg",
+    "source": "nokia_3_4-10404.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 3.4",
+        "released-hl": "Released 2020, October 26",
+        "body-hl": "180g, 8.7mm thickness",
+        "os-hl": "Android 10, up to Android 11",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.39\"",
+        "displayres-hl": "720x1560 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon 460",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 13, 28, 66",
+        "speed": "HSPA, LTE",
+        "year": "2020, September 22. Released 2020, October 26",
+        "status": "Discontinued",
+        "dimensions": "161 x 76 x 8.7 mm (6.34 x 2.99 x 0.34 in)",
+        "weight": "180 g (6.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 400 nits (typ)",
+        "displaysize": "6.39 inches, 100.2 cm2 (~81.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1560 pixels, 19.5:9 ratio (~269 ppi density)",
+        "os": "Android 10, upgradable to Android 11",
+        "chipset": "Qualcomm SM4250 Snapdragon 460 (11 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A73 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "Adreno 610",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM, 64GB 3GB RAM, 64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, (wide), PDAF\n5 MP, (ultrawide)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, aptX",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Fjord, Dusk, Charcoal",
+        "models": "TA-1288, TA-1285, TA-1283",
+        "sar-us": "0.83 W/kg (head)     1.05 W/kg (body)",
+        "sar-eu": "0.36 W/kg (head)     1.56 W/kg (body)",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 13, 28, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2020, September 22. Released 2020, October 26",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "161 x 76 x 8.7 mm (6.34 x 2.99 x 0.34 in)",
+        "weight": "180 g (6.35 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits (typ)",
+        "size": "6.39 inches, 100.2 cm2 (~81.9% screen-to-body ratio)",
+        "resolution": "720 x 1560 pixels, 19.5:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 10, upgradable to Android 11",
+        "chipset": "Qualcomm SM4250 Snapdragon 460 (11 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A73 & 4x1.8 GHz Cortex-A53)",
+        "gpu": "Adreno 610"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM, 64GB 3GB RAM, 64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "13 MP, (wide), PDAF\n5 MP, (ultrawide)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, aptX",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Fjord, Dusk, Charcoal",
+        "models": "TA-1288, TA-1285, TA-1283",
+        "sar": "0.83 W/kg (head)     1.05 W/kg (body)",
+        "sar_eu": "0.36 W/kg (head)     1.56 W/kg (body)",
+        "price": "About 100 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:32:01.971Z",
+  "timestamp": "2026-03-10T03:58:45.141Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:32:02.088Z"
+  "_generated_at": "2026-03-10T03:58:45.199Z"
 }

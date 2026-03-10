@@ -1,8 +1,149 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE Blade A72 5G",
+    "slug": "zte-blade-a72-5g",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a72-5g.jpg",
+    "source": "zte_blade_a72_5g-11958.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade A72 5G",
+        "released-hl": "Released 2022, June 10",
+        "body-hl": "211g, 9.2mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Dimensity 700",
+        "batsize-hl": "4000",
+        "comment": "Also known as ZTE Voyage 30, ZTE Yuanhang 30",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2022, June 10",
+        "status": "Available. Released 2022, June 10",
+        "dimensions": "164 x 75.5 x 9.2 mm (6.46 x 2.97 x 0.36 in)",
+        "weight": "211 g (7.44 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.52 inches, 102.6 cm2 (~82.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM",
+        "cam1modules": "13 MP, f/1.8, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "720p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 4000 mAh",
+        "colors": "Blue, Gray",
+        "models": "7540N",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2022, June 10",
+        "status": "Available. Released 2022, June 10"
+      },
+      "body": {
+        "dimensions": "164 x 75.5 x 9.2 mm (6.46 x 2.97 x 0.36 in)",
+        "weight": "211 g (7.44 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.52 inches, 102.6 cm2 (~82.9% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM"
+      },
+      "main_camera": {
+        "triple": "13 MP, f/1.8, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 4000 mAh"
+      },
+      "misc": {
+        "colors": "Blue, Gray",
+        "models": "7540N",
+        "price": "About 160 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:42.679Z",
+  "timestamp": "2026-03-10T03:58:56.712Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:42.783Z"
+  "_generated_at": "2026-03-10T03:58:56.818Z"
 }

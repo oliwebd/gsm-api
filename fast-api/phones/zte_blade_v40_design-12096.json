@@ -1,8 +1,147 @@
 {
   "success": true,
-  "data": {},
+  "data": {
+    "modelName": "ZTE Blade V40 Design",
+    "slug": "zte-blade-v40-design",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v40-design.jpg",
+    "source": "zte_blade_v40_design-12096.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade V40 Design",
+        "released-hl": "Released 2023, January 10",
+        "body-hl": "183.4g, 8mm thickness",
+        "os-hl": "Android 12, MyOS 12",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "1080x2408 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "4500",
+        "battype-hl": "23W",
+        "comment": "Also known as ZTE nubia V40 Design",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022, December 21",
+        "status": "Available. Released 2023, January 10",
+        "dimensions": "163 x 74 x 8 mm (6.42 x 2.91 x 0.31 in)",
+        "weight": "183.4 g (6.46 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 104.9 cm2 (~87.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2408 pixels, 20:9 ratio (~400 ppi density)",
+        "os": "Android 12, MyOS 12",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM, 128GB 6GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 4500 mAh",
+        "colors": "Sky Blue, Starry Black",
+        "models": "8046",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, December 21",
+        "status": "Available. Released 2023, January 10"
+      },
+      "body": {
+        "dimensions": "163 x 74 x 8 mm (6.42 x 2.91 x 0.31 in)",
+        "weight": "183.4 g (6.46 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 104.9 cm2 (~87.0% screen-to-body ratio)",
+        "resolution": "1080 x 2408 pixels, 20:9 ratio (~400 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, MyOS 12",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM, 128GB 6GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4500 mAh",
+        "charging": "22.5W wired"
+      },
+      "misc": {
+        "colors": "Sky Blue, Starry Black",
+        "models": "8046",
+        "price": "About 200 EUR"
+      }
+    }
+  },
   "cached": true,
-  "timestamp": "2026-03-10T01:33:40.016Z",
+  "timestamp": "2026-03-10T03:58:56.503Z",
   "_static": true,
-  "_generated_at": "2026-03-10T01:33:40.430Z"
+  "_generated_at": "2026-03-10T03:58:56.552Z"
 }

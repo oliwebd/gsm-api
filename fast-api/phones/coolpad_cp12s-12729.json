@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Coolpad CP12s",
+    "slug": "coolpad-cp12s",
+    "brand": "Coolpad",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/coolpad-cp12s.jpg",
+    "source": "coolpad_cp12s-12729.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Coolpad CP12s",
+        "released-hl": "Released 2023, November 29",
+        "body-hl": "209.7g, 8.2mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.79\"",
+        "displayres-hl": "720x1640 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "net4g": "1, 3, 5, 7, 8, 28, 40, 41 - International",
+        "speed": "HSPA, LTE",
+        "year": "2023, November 29",
+        "status": "Available. Released 2023, November 29",
+        "dimensions": "169.7 x 76.7 x 8.2 mm (6.68 x 3.02 x 0.32 in)",
+        "weight": "209.7 g (7.41 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.79 inches, 109.5 cm2 (~84.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1640 pixels (~264 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "48 MP, f/1.8, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "Yes",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Pearl White, Glacier Blue, Mint Green, Starlight Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - International",
+        "extra": "2, 3, 4, 5, 7, 8, 12, 13, 17, 25, 26, 28, 66 - USA",
+        "4g_bands": "1, 3, 5, 7, 8, 28, 40, 41 - International",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, November 29",
+        "status": "Available. Released 2023, November 29"
+      },
+      "body": {
+        "dimensions": "169.7 x 76.7 x 8.2 mm (6.68 x 3.02 x 0.32 in)",
+        "weight": "209.7 g (7.41 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.79 inches, 109.5 cm2 (~84.1% screen-to-body ratio)",
+        "resolution": "720 x 1640 pixels (~264 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "48 MP, f/1.8, (wide), AF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "Yes"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Pearl White, Glacier Blue, Mint Green, Starlight Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:57.589Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:57.663Z"
+}

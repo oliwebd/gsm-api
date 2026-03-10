@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sony Xperia Z4 Tablet WiFi",
+    "slug": "sony-xperia-z4-tablet-wifi",
+    "brand": "Sony",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/-sony-xperia-z4-tablet.jpg",
+    "source": "sony_xperia_z4_tablet_wifi-7238.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sony Xperia Z4 Tablet WiFi",
+        "released-hl": "Released 2015, June",
+        "body-hl": "389g (Wi-FI), 6.1mm thickness",
+        "os-hl": "Android 5.0, up to 7.1",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "2560x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 810",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "comment": "Also known as Sony Xperia Z4 Tablet SGP712",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2015, March. Released 2015, June",
+        "status": "Discontinued",
+        "dimensions": "254 x 167 x 6.1 mm (10.0 x 6.57 x 0.24 in)",
+        "weight": "389 g (Wi-FI) (13.72 oz)",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~69.7% screen-to-body ratio)",
+        "displayresolution": "2560 x 1600 pixels, 16:10 ratio (~299 ppi density)",
+        "displayprotection": "Scratch-resistant glass, oleophobic coating",
+        "displayother": "Triluminos display\nX-Reality Engine",
+        "os": "Android 5.0 (Lollipop), upgradable to 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "8.1 MP, AF",
+        "cam1features": "HDR",
+        "cam1video": "1080p@30fps, HDR",
+        "cam2modules": "5.1 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, DLNA, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE, aptX",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3.0 TV-out)",
+        "sensors": "Accelerometer, gyro, compass",
+        "featuresother": "ANT+",
+        "batdescription1": "Li-Po 6000 mAh, non-removable",
+        "battalktime1": "Up to 17 h (multimedia)",
+        "colors": "Black, White",
+        "models": "SGP712, SO-05G",
+        "price": "About 400 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2015, March. Released 2015, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "254 x 167 x 6.1 mm (10.0 x 6.57 x 0.24 in)",
+        "weight": "389 g (Wi-FI) (13.72 oz)",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~69.7% screen-to-body ratio)",
+        "resolution": "2560 x 1600 pixels, 16:10 ratio (~299 ppi density)",
+        "protection": "Scratch-resistant glass, oleophobic coating",
+        "extra": "Triluminos display\nX-Reality Engine"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop), upgradable to 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8994 Snapdragon 810 (20 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x2.0 GHz Cortex-A57)",
+        "gpu": "Adreno 430"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "8.1 MP, AF",
+        "features": "HDR",
+        "video": "1080p@30fps, HDR"
+      },
+      "selfie_camera": {
+        "single": "5.1 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, DLNA, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE, aptX",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0 (MHL 3.0 TV-out)"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass",
+        "extra": "ANT+"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh, non-removable",
+        "charging": "18W wired, QC2",
+        "talk_time": "Up to 17 h (multimedia)"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "SGP712, SO-05G",
+        "price": "About 400 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T03:58:49.311Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T03:58:49.353Z"
+}
