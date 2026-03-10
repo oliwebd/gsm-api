@@ -16,11 +16,11 @@ import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
-const __dir       = dirname(fileURLToPath(import.meta.url));
-const OUT_DIR     = join(__dir, '..', 'fast-api');
-const BASE        = process.env.BASE_URL    || 'http://localhost:8787';
-const BRAND_PAGES = parseInt(process.env.BRAND_PAGES  || '1', 10);
-const CONCURRENCY = parseInt(process.env.CONCURRENCY  || '5', 10);
+const __dir = dirname(fileURLToPath(import.meta.url));
+const OUT_DIR = join(__dir, '..', 'public', 'fast', 'api');
+const BASE = process.env.BASE_URL || 'http://localhost:8787';
+const BRAND_PAGES = parseInt(process.env.BRAND_PAGES || '1', 10);
+const CONCURRENCY = parseInt(process.env.CONCURRENCY || '5', 10);
 const SKIP_PHONES = process.env.SKIP_PHONES === 'true';
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
@@ -38,10 +38,7 @@ async function fetchJSON(route) {
 function save(file, data) {
   const outPath = join(OUT_DIR, file);
   ensureDir(outPath);
-  writeFileSync(outPath, JSON.stringify(
-    { ...data, _static: true, _generated_at: new Date().toISOString() },
-    null, 2
-  ), 'utf8');
+  writeFileSync(outPath, JSON.stringify(data, null, 2), 'utf8');
 }
 
 async function pool(tasks, concurrency) {
@@ -70,10 +67,10 @@ let totalOk = 0, totalFail = 0;
 // ── Step 1: Core endpoints ────────────────────────────────────────────────────
 console.log('── Step 1: Core endpoints');
 const CORE = [
-  ['/api/phones',      'phones.json'],
-  ['/api/latest',      'latest.json'],
-  ['/api/instores',    'instores.json'],
-  ['/api/rumored',     'rumored.json'],
+  ['/api/phones', 'phones.json'],
+  ['/api/latest', 'latest.json'],
+  ['/api/instores', 'instores.json'],
+  ['/api/rumored', 'rumored.json'],
   ['/api/cache/stats', 'cache-stats.json'],
 ];
 for (const [route, file] of CORE) {
@@ -105,7 +102,7 @@ const brandResult = await pool(brands.map(brand => async () => {
   save(`brands/${brand.link}.json`, await fetchJSON(route));
   console.log('✅');
 }), CONCURRENCY);
-totalOk   += brandResult.ok;
+totalOk += brandResult.ok;
 totalFail += brandResult.fail;
 
 // ── Step 3: All individual phones ─────────────────────────────────────────────
@@ -128,7 +125,7 @@ if (!SKIP_PHONES) {
     save(`phones/${slug}.json`, await fetchJSON(`/api/phones/${slug}`));
     console.log('✅');
   }), CONCURRENCY);
-  totalOk   += phoneResult.ok;
+  totalOk += phoneResult.ok;
   totalFail += phoneResult.fail;
 } else {
   console.log('\n── Step 3: Skipped (SKIP_PHONES=true)');

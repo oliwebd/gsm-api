@@ -3,9 +3,9 @@ main = "src/index.ts"
 compatibility_date = "2024-01-01"
 compatibility_flags = ["nodejs_compat"]
 
-# Static assets for /fast-api/* routes — put pre-built .json files in ./fast-api/
+# Static assets (Zero-cost serving from ./public/fast/api/*.json)
 [assets]
-directory = "./fast-api"
+directory = "./public"
 binding   = "ASSETS"
 
 

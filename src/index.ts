@@ -16,52 +16,6 @@ export default {
     // ── CORS preflight ───────────────────────────────────────────────────────
     if (request.method === 'OPTIONS') return corsHeaders();
 
-    // ── /fast/api — Static asset router (no DB, no scraping) ─────────────────
-    // Maps /fast/api/* → /fast-api/*.json served from Cloudflare Assets.
-    // Add new static files to /fast-api/ and they're instantly available here.
-    if (pathname.startsWith('/fast/api')) {
-      if (request.method !== 'GET') {
-        return json<ApiResponse>({ success: false, error: 'Static API is read-only', timestamp: new Date().toISOString() }, 405);
-      }
-
-      // /fast/api  →  /fast-api/index.json  (route listing)
-      // /fast/api/phones  →  /fast-api/phones.json
-      // /fast/api/brands/samsung-phones-9  →  /fast-api/brands/samsung-phones-9.json
-      // /fast/api/phones/samsung_galaxy_s25-13610  →  /fast-api/phones/samsung_galaxy_s25-13610.json
-      const sub = pathname.replace(/^\/fast\/api\/?/, '') || 'index';  // e.g. "brands/samsung-phones-9"
-      const assetPath = `/${sub}.json`;
-
-      try {
-        const assetRes = await env.ASSETS.fetch(
-          new Request(new URL(assetPath, url.origin).toString())
-        );
-
-        if (!assetRes.ok) {
-          return json<ApiResponse>({
-            success: false,
-            error: `Static snapshot not found: ${assetPath}`,
-            hint: 'Run: node scripts/generate-static.mjs  to generate static files',
-            timestamp: new Date().toISOString(),
-          }, 404);
-        }
-
-        const body = await assetRes.text();
-        return new Response(body, {
-          status: 200,
-          headers: {
-            'Content-Type': 'application/json',
-            'Access-Control-Allow-Origin': '*',
-            'Access-Control-Allow-Methods': 'GET, OPTIONS',
-            'Access-Control-Allow-Headers': '*',
-            'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
-            'X-Static-Api': 'true',
-          },
-        });
-      } catch {
-        return json<ApiResponse>({ success: false, error: 'Failed to serve static asset', timestamp: new Date().toISOString() }, 500);
-      }
-    }
-
     // ── Dashboard UI ─────────────────────────────────────────────────────────
     if (pathname === '/') {
       return new Response(getDashboardHTML(), {
@@ -202,7 +156,7 @@ function getDashboardHTML(): string {
 
   type Endpoint = { method: string; path: string; desc: string; example: string };
   const endpoints: Endpoint[] = [
-    { method: 'GET', path: '/fast/api/:asset', desc: 'Static JSON assets · Instant load', example: 'Assets: phones · latest · instores · brands/samsung-phones-9\\n\\n{ "success": true, "data": [...], "_static": true }' },
+    { method: 'GET', path: '/fast/api/:asset.json', desc: 'Static JSON assets · Zero Worker Cost', example: 'Assets: phones.json · latest.json · instores.json · brands/samsung-phones-9.json\\n\\n{ "success": true, "data": [...] }' },
     { method: 'GET', path: '/api/phones', desc: 'All brands list · ?refresh=true', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
     { method: 'GET', path: '/api/latest', desc: 'Latest devices sidebar', example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
     { method: 'GET', path: '/api/instores', desc: 'In stores now sidebar', example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
@@ -236,7 +190,7 @@ function getDashboardHTML(): string {
     p.replace(/:(\w+)/g, '<span class="text-amber-400">:$1</span>');
 
   const tryPath = (p: string) =>
-    p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610').replace(':asset', 'phones');
+    p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610').replace(':asset', 'phones.json');
 
   const sectionLabel = (text: string) =>
     `<div class="mb-12">
@@ -425,7 +379,7 @@ function getDashboardHTML(): string {
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
       <option value="GET|/api/phones">GET /api/phones</option>
-      <option value="GET|/fast/api/phones">GET /fast/api/phones (High Performance)</option>
+      <option value="GET|/fast/api/phones.json">GET /fast/api/phones.json (Zero Cost)</option>
       <option value="GET|/api/latest">GET /api/latest</option>
       <option value="GET|/api/instores">GET /api/instores</option>
       <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
@@ -567,9 +521,13 @@ function getDashboardHTML(): string {
     const pathEl = document.getElementById('try-path');
     let p = pathEl.value;
     if (checked) {
-      if (p.startsWith('/api/')) pathEl.value = p.replace('/api/', '/fast/api/');
+      if (p.startsWith('/api/')) {
+        pathEl.value = p.replace('/api/', '/fast/api/') + '.json';
+      }
     } else {
-      if (p.startsWith('/fast/api/')) pathEl.value = p.replace('/fast/api/', '/api/');
+      if (p.startsWith('/fast/api/')) {
+        pathEl.value = p.replace('/fast/api/', '/api/').replace('.json', '');
+      }
     }
   }
 
