@@ -18,9 +18,6 @@ database_id = "7e57b16a-6add-496b-a78e-6b1feca4d64b"
 EXCHANGE_RATE = "110"
 PRICE_MARKUP = "0.3"
 CACHE_TTL_SECONDS = "259200"
-ADMIN_KEY = "xadmin556677"
-PROXY_USER = "ziebbkcd-rotate"
-PROXY_PASS = "xvx4xx09zonu"
 
 [[rules]]
 type = "Text"
