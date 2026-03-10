@@ -38,7 +38,7 @@ export default {
     }
 
     try {
-      // ── GET /api/phones ────────────────────────────────────────────────────
+      // ── GET /api/phones ───────────────────────────────────────────────────
       if (pathname === '/api/phones' && request.method === 'GET') {
         const forceRefresh = url.searchParams.get('refresh') === 'true';
         const data = await parseHome(env, forceRefresh);
@@ -170,6 +170,13 @@ function getDashboardHTML(): string {
     ['<svg class="w-6 h-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>', 'Price Engine', 'EUR → BDT · rate & markup via env vars'],
     ['<svg class="w-6 h-6 text-cyan-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>', 'Force Refresh', '?refresh=true bypasses + overwrites cache'],
     ['<svg class="w-6 h-6 text-rose-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>', 'Scheduled Pruning', 'Cron trigger auto-expires stale D1 rows daily'],
+  ];
+
+  const edgeFeatures: [string, string][] = [
+    ['Cached by Cloudflare', 'Optimized edge-level caching for sub-millisecond response times'],
+    ['Served from worldwide edge', 'Requests handled by the nearest of 200+ global data centers'],
+    ['Returned as JSON', 'Standardized, machine-readable data for any application'],
+    ['Delivered via HTTP/2', 'Modern multiplexed protocol for high-concurrency performance'],
   ];
 
   const methodClass: Record<string, string> = {
@@ -408,6 +415,67 @@ function getDashboardHTML(): string {
       </div>
       <pre id="try-response" class="font-mono text-xs text-sky-700 dark:text-sky-300 bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-900 rounded-xl p-6 overflow-auto max-h-96 leading-relaxed whitespace-pre-wrap shadow-inner selection:bg-cyan-500/20">// Response will appear here</pre>
     </div>
+</div>
+
+  </div>
+</div>
+
+<!-- FAST API INFO -->
+<div class="max-w-5xl mx-auto px-6 pb-24">
+  ${sectionLabel('High Performance Edge DB')}
+  <div class="relative overflow-hidden rounded-3xl bg-zinc-900 border border-zinc-800 p-8 md:p-12 shadow-2xl">
+    <div class="absolute top-0 right-0 -u-32 -r-32 w-64 h-64 bg-cyan-500/10 blur-[100px] pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 -u-32 -l-32 w-64 h-64 bg-violet-500/10 blur-[100px] pointer-events-none"></div>
+
+    <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h3 class="text-3xl font-black text-white uppercase tracking-tighter mb-6 leading-none">
+          Fast API <span class="text-cyan-400">Mobile Database</span>
+        </h3>
+        <p class="text-zinc-400 font-mono text-sm leading-relaxed mb-8">
+          Our global edge infrastructure ensures that your mobile application receives phone data with zero cold starts and industry-leading latency.
+        </p>
+        <div class="space-y-4">
+          ${edgeFeatures.map(([title, desc]) => `
+            <div class="flex items-start gap-3 group">
+              <div class="mt-1 shrink-0 size-5 flex items-center justify-center rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30 group-hover:bg-cyan-500 group-hover:text-zinc-950 transition-colors">
+                <svg class="size-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-zinc-100 uppercase tracking-wide mb-0.5">${title}</div>
+                <div class="text-[11px] font-mono text-zinc-500 leading-tight">${desc}</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+      <div class="bg-black/40 border border-zinc-800 rounded-2xl p-6 backdrop-blur-xl shadow-inner font-mono text-[11px] text-cyan-400/80 leading-relaxed overflow-hidden">
+        <div class="flex items-center gap-2 mb-4 border-b border-zinc-800 pb-3">
+          <div class="size-2 rounded-full bg-red-500/50"></div>
+          <div class="size-2 rounded-full bg-amber-500/50"></div>
+          <div class="size-2 rounded-full bg-emerald-500/50"></div>
+          <span class="ml-2 text-[9px] text-zinc-600 uppercase font-black tracking-widest">Global Edge Node</span>
+        </div>
+        <div class="space-y-1">
+          <div class="flex justify-between"><span class="text-zinc-500">REGION</span><span>GLOBAL-W1</span></div>
+          <div class="flex justify-between"><span class="text-zinc-500">PROTOCOL</span><span>HTTP/2 + TLS 1.3</span></div>
+          <div class="flex justify-between"><span class="text-zinc-500">CACHE-STATE</span><span class="text-emerald-400">HIT (L1-EDGE)</span></div>
+          <div class="flex justify-between"><span class="text-zinc-500">LATENCY</span><span>13ms</span></div>
+          <div class="flex justify-between"><span class="text-zinc-500">COMPRESSION</span><span>BROTLI/GZIP</span></div>
+          <div class="h-px bg-zinc-800 my-4"></div>
+          <div class="text-[10px] text-zinc-400 mb-2 font-black tracking-tighter uppercase">Available Response Formats</div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="bg-white/5 border border-white/10 px-2 py-1.5 rounded flex items-center gap-2 text-[9px]">
+              <span class="size-1 rounded-full bg-cyan-400"></span> JSON (DEFAULT)
+            </div>
+            <div class="bg-white/5 border border-white/10 px-2 py-1.5 rounded flex items-center gap-2 text-[9px]">
+              <span class="size-1 rounded-full bg-zinc-500"></span> PROTOBUF
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- INFRA -->
