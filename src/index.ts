@@ -158,6 +158,7 @@ function getDashboardHTML(): string {
   const endpoints: Endpoint[] = [
     { method: 'GET', path: '/fast/api/phones.json', desc: 'All brands list · zero latency', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung" }, ...] }' },
     { method: 'GET', path: '/fast/api/latest.json', desc: 'Latest devices snapshot', example: '{ "success": true, "data": [...] }' },
+    { method: 'GET', path: '/fast/api/rumored.json', desc: 'Rumored devices snapshot', example: '{ "success": true, "data": [...] }' },
     { method: 'GET', path: '/fast/api/brands/:brand.json', desc: 'Phones in a brand', example: 'Example: /fast/api/brands/samsung-phones-9.json' },
     { method: 'GET', path: '/fast/api/phones/:slug.json', desc: 'Full device specifications', example: 'Example: /fast/api/phones/samsung_galaxy_s25-13610.json' },
   ];
@@ -375,6 +376,7 @@ function getDashboardHTML(): string {
       <option value="">Quick-select…</option>
       <option value="GET|/fast/api/phones.json">GET /fast/api/phones.json</option>
       <option value="GET|/fast/api/latest.json">GET /fast/api/latest.json</option>
+      <option value="GET|/fast/api/rumored.json">GET /fast/api/rumored.json</option>
       <option value="GET|/fast/api/brands/samsung-phones-9.json">GET /fast/api/brands/samsung</option>
       <option value="GET|/fast/api/phones/samsung_galaxy_s25-13610.json">GET /fast/api/phones/:slug</option>
     </select>
