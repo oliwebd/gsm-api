@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi G3 Tab",
+    "slug": "umidigi-g3-tab",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-tab-.jpg",
+    "source": "umidigi_g3_tab-13114.php",
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi G3 Tab",
+        "released-hl": "Released 2021",
+        "body-hl": "570g, 10.7mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "6000",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "N/A",
+        "edge": "N/A",
+        "year": "2021. Released 2021",
+        "status": "Discontinued",
+        "dimensions": "244.8 x 162.2 x 10.7 mm (9.64 x 6.39 x 0.42 in)",
+        "weight": "570 g (1.26 lb)",
+        "sim": "No",
+        "displaytype": "TFT",
+        "displaysize": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8300",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, f/2.2, (wide)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity (accessories only), compass",
+        "batdescription1": "6000 mAh",
+        "colors": "Graphite Black, Dark Green, Midnight Blue"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "extra": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "N/A",
+        "edge": "N/A"
+      },
+      "launch": {
+        "announced": "2021. Released 2021",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "244.8 x 162.2 x 10.7 mm (9.64 x 6.39 x 0.42 in)",
+        "weight": "570 g (1.26 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8300"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), compass"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Graphite Black, Dark Green, Midnight Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:01.249Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:02.156Z"
+}

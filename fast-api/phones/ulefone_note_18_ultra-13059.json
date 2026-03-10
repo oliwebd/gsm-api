@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Note 18 Ultra",
+    "slug": "ulefone-note-18-ultra",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-18-ultra.jpg",
+    "source": "ulefone_note_18_ultra-13059.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Note 18 Ultra",
+        "released-hl": "Released 2024, May",
+        "body-hl": "211.6g, 8.9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Dimensity 720",
+        "batsize-hl": "5450",
+        "battype-hl": "18W",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "net5g": "1, 3, 5, 8, 20, 28, 38, 41, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, May",
+        "status": "Available. Released 2024, May",
+        "dimensions": "168.8 x 76.8 x 8.9 mm (6.65 x 3.02 x 0.35 in)",
+        "weight": "211.6 g (7.48 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.78 inches, 109.2 cm2 (~84.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "displayprotection": "Corning Gorilla Glass, Mohs level 4",
+        "os": "Android 13",
+        "chipset": "Mediatek Dimensity 720 (7 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC3",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 6GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/2.0, (wide), 1/1.31\", 0.7µm, PDAF\n50 MP, f/2.2, 117˚, (ultrawide), 1/2.8\"",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "32 MP, f/2.5, (wide), 1/2.8\", 0.7µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 5450 mAh",
+        "colors": "Lustrous Black, Moonlit White, Titanium Gray",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "5g_bands": "1, 3, 5, 8, 20, 28, 38, 41, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, May",
+        "status": "Available. Released 2024, May"
+      },
+      "body": {
+        "dimensions": "168.8 x 76.8 x 8.9 mm (6.65 x 3.02 x 0.35 in)",
+        "weight": "211.6 g (7.48 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.78 inches, 109.2 cm2 (~84.2% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)",
+        "protection": "Corning Gorilla Glass, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Dimensity 720 (7 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC3"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 6GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/2.0, (wide), 1/1.31\", 0.7µm, PDAF\n50 MP, f/2.2, 117˚, (ultrawide), 1/2.8\"",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, (wide), 1/2.8\", 0.7µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5450 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Lustrous Black, Moonlit White, Titanium Gray",
+        "price": "About 180 EUR"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "50:45h endurance, 1000 cycles",
+        "free_fall": "Class C (108 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:33.130Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:33.224Z"
+}

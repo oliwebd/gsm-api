@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 5 ZE620KL",
+    "slug": "asus-zenfone-5-ze620kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-5-ze620kl-5z-zs620kl.jpg",
+    "source": "asus_zenfone_5_ze620kl-9061.php",
+    "price": {
+      "unofficial_price": 35300,
+      "official_price": 45890
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 5 ZE620KL",
+        "released-hl": "Released 2018, May",
+        "body-hl": "165g, 7.7mm thickness",
+        "os-hl": "Android 8.0, up to Android 9.0, ZenUI 5",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.2\"",
+        "displayres-hl": "1080x2246 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Snapdragon 636",
+        "batsize-hl": "3300",
+        "battype-hl": "10W",
+        "comment": "Versions: ZE620KL, ZF620KL",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1900 / 2100 - A version, B version",
+        "net4g": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 34, 38, 39, 40, 41 - A version",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 400/75 Mbps",
+        "year": "2018, February. Released 2018, May",
+        "status": "Discontinued",
+        "dimensions": "153 x 75.7 x 7.7 mm (6.02 x 2.98 x 0.30 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Gorilla Glass), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.2 inches, 96.9 cm2 (~83.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2246 pixels, 18.7:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass (unspecified version)",
+        "os": "Android 8.0 (Oreo), upgradable to Android 9.0 (Pie), ZenUI 5",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 64GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, f/1.8, 24mm (wide), 1/2.55\", 1.4µm, PDAF, 4-axis OIS\n8 MP, f/2.0, 12mm (ultrawide), 1/4.0\", 1.12µm, no AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@60fps, 1080p@30fps (gyro-EIS)",
+        "cam2modules": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "cam2video": "1080p@30fps (gyro-EIS)",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct",
+        "bluetooth": "v5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3300 mAh, non-removable",
+        "colors": "Midnight Blue, Meteor Silver",
+        "models": "X00QD, ZE620KL, ZF620KL, X00QDA",
+        "price": "About 320 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1900 / 2100 - A version, B version",
+        "extra": "1, 3, 5, 7, 8, 20, 40 - C version",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 18, 19, 20, 26, 28, 32, 34, 38, 39, 40, 41 - A version",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 400/75 Mbps"
+      },
+      "launch": {
+        "announced": "2018, February. Released 2018, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153 x 75.7 x 7.7 mm (6.02 x 2.98 x 0.30 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Gorilla Glass), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.2 inches, 96.9 cm2 (~83.6% screen-to-body ratio)",
+        "resolution": "1080 x 2246 pixels, 18.7:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass (unspecified version)"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), upgradable to Android 9.0 (Pie), ZenUI 5",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 64GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 24mm (wide), 1/2.55\", 1.4µm, PDAF, 4-axis OIS\n8 MP, f/2.0, 12mm (ultrawide), 1/4.0\", 1.12µm, no AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@60fps, 1080p@30fps (gyro-EIS)"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm",
+        "video": "1080p@30fps (gyro-EIS)"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, Wi-Fi Direct",
+        "bluetooth": "v5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3300 mAh, non-removable",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Midnight Blue, Meteor Silver",
+        "models": "X00QD, ZE620KL, ZF620KL, X00QDA",
+        "price": "About 320 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:58.508Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:58.627Z"
+}

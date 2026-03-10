@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Tab 15",
+    "slug": "blackview-tab-15",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-tab15.jpg",
+    "source": "blackview_tab_15-11964.php",
+    "price": {
+      "unofficial_price": 25400,
+      "official_price": 33020
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Tab 15",
+        "released-hl": "Released 2022, October 26",
+        "body-hl": "525g, 7.3mm thickness",
+        "os-hl": "Android 12, Doke OS_P 3.0",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.5\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T610",
+        "batsize-hl": "8280",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2022, October 26",
+        "status": "Available. Released 2022, October 26",
+        "dimensions": "246.4 x 161.5 x 7.3 mm (9.70 x 6.36 x 0.29 in)",
+        "weight": "525 g (1.16 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.5 inches, 319.7 cm2 (~80.3% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~216 ppi density)",
+        "os": "Android 12, Doke OS_P 3.0",
+        "chipset": "Unisoc T610 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer",
+        "batdescription1": "8280 mAh",
+        "colors": "Lunar Silver, Twilight Blue, Space Gray",
+        "price": "About 230 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, October 26",
+        "status": "Available. Released 2022, October 26"
+      },
+      "body": {
+        "dimensions": "246.4 x 161.5 x 7.3 mm (9.70 x 6.36 x 0.29 in)",
+        "weight": "525 g (1.16 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.5 inches, 319.7 cm2 (~80.3% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~216 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, Doke OS_P 3.0",
+        "chipset": "Unisoc T610 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "8280 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Lunar Silver, Twilight Blue, Space Gray",
+        "price": "About 230 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:16.611Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:16.733Z"
+}

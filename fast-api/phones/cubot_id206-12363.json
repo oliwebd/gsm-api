@@ -1,0 +1,110 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot ID206",
+    "slug": "cubot-id206",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-id206-2.jpg",
+    "source": "cubot_id206-12363.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot ID206",
+        "released-hl": "Released 2020",
+        "body-hl": "12mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.7\"",
+        "displayres-hl": "240x280 pixels",
+        "batsize-hl": "300",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2020. Released 2020",
+        "status": "Discontinued",
+        "dimensions": "40 x 40 x 12 mm (1.57 x 1.57 x 0.47 in)",
+        "weight": "-",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.7 inches",
+        "displayresolution": "240 x 280 pixels (~217 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "batdescription1": "300 mAh",
+        "colors": "Black, Pink"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2020. Released 2020",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "40 x 40 x 12 mm (1.57 x 1.57 x 0.47 in)",
+        "weight": "-",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nWaterproof (5ATM)"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.7 inches",
+        "resolution": "240 x 280 pixels (~217 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "300 mAh"
+      },
+      "misc": {
+        "colors": "Black, Pink"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:44.025Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:44.164Z"
+}

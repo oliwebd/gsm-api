@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos sense8",
+    "slug": "sharp-aquos-sense8",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense8.jpg",
+    "source": "sharp_aquos_sense8-12904.php",
+    "price": {
+      "unofficial_price": 34200,
+      "official_price": 44460
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos sense8",
+        "released-hl": "Released 2024, January",
+        "body-hl": "159g, 8.4mm thickness",
+        "os-hl": "Android 13, up to Android 15",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.1\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 6 Gen 1",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, January 17",
+        "status": "Available. Released 2024, January",
+        "dimensions": "153 x 71 x 8.4 mm (6.02 x 2.80 x 0.33 in)",
+        "weight": "159 g (5.61 oz)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "Water-resistant (IPX5/8) & Dust-resistant (IP6X)\nMIL-STD-810H compliant",
+        "displaytype": "IGZO OLED, 1B colors, 90Hz, 1300 nits (peak)",
+        "displaysize": "6.1 inches, 91.3 cm2 (~84.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~422 ppi density)",
+        "os": "Android 13, upgradable to Android 15",
+        "chipset": "Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n8 MP, f/2.4, 15mm, 120˚ (ultrawide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP, f/2.0, 26mm (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.1, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Black, Green, Copper",
+        "models": "SH-M26ID, SH-M26",
+        "price": "About 310 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, January 17",
+        "status": "Available. Released 2024, January"
+      },
+      "body": {
+        "dimensions": "153 x 71 x 8.4 mm (6.02 x 2.80 x 0.33 in)",
+        "weight": "159 g (5.61 oz)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "Water-resistant (IPX5/8) & Dust-resistant (IP6X)\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IGZO OLED, 1B colors, 90Hz, 1300 nits (peak)",
+        "size": "6.1 inches, 91.3 cm2 (~84.1% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~422 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, upgradable to Android 15",
+        "chipset": "Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+        "gpu": "Adreno 710"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n8 MP, f/2.4, 15mm, 120˚ (ultrawide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 26mm (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.1, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Green, Copper",
+        "models": "SH-M26ID, SH-M26",
+        "price": "About 310 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:09.511Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:09.626Z"
+}

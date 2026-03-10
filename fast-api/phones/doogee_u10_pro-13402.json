@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee U10 Pro",
+    "slug": "doogee-u10-pro",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-u10-pro.jpg",
+    "source": "doogee_u10_pro-13402.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee U10 Pro",
+        "released-hl": "Released 2023, September",
+        "body-hl": "478g, 9.9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "8",
+        "chipset-hl": "RK3562",
+        "batsize-hl": "5060",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, September",
+        "status": "Available. Released 2023, September",
+        "dimensions": "245.3 x 163.3 x 9.9 mm (9.66 x 6.43 x 0.39 in)",
+        "weight": "478 g (1.05 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~73.8% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "RK3562",
+        "cpu": "Quad-core 2.0 GHz",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer",
+        "batdescription1": "5060 mAh",
+        "colors": "Black, Pink, Blue"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, September",
+        "status": "Available. Released 2023, September"
+      },
+      "body": {
+        "dimensions": "245.3 x 163.3 x 9.9 mm (9.66 x 6.43 x 0.39 in)",
+        "weight": "478 g (1.05 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~73.8% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "RK3562",
+        "cpu": "Quad-core 2.0 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "5060 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Pink, Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:00.512Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:00.609Z"
+}

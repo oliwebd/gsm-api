@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee T10E",
+    "slug": "doogee-t10e",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10e.jpg",
+    "source": "doogee_t10e-12511.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee T10E",
+        "released-hl": "Released 2023, August",
+        "body-hl": "427g, 8.7mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "6580",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2023, August 04",
+        "status": "Available. Released 2023, August",
+        "dimensions": "240.8 x 159.8 x 8.7 mm (9.48 x 6.29 x 0.34 in)",
+        "weight": "427 g (15.06 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 360 nits",
+        "displaysize": "10.1 inches, 295.8 cm2 (~76.9% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30/60fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "6580 mAh",
+        "colors": "Mint Green, Space Gray, Classic Black",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, August 04",
+        "status": "Available. Released 2023, August"
+      },
+      "body": {
+        "dimensions": "240.8 x 159.8 x 8.7 mm (9.48 x 6.29 x 0.34 in)",
+        "weight": "427 g (15.06 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 360 nits",
+        "size": "10.1 inches, 295.8 cm2 (~76.9% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "6580 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Mint Green, Space Gray, Classic Black",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:02.535Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:03.000Z"
+}

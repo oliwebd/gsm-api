@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee V31GT",
+    "slug": "doogee-v31gt",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/googee-v31gt.jpg",
+    "source": "doogee_v31gt-12573.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee V31GT",
+        "released-hl": "Released 2023, September",
+        "body-hl": "390g, 17.9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.58\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 1080",
+        "batsize-hl": "10800",
+        "battype-hl": "66W",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "net5g": "1, 3, 7, 28, 38, 41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, September",
+        "status": "Available. Released 2023, September",
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "390 g (13.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.8m\nMIL-STD-810H compliant",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.58 inches, 104.5 cm2 (~70.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~400 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 13",
+        "chipset": "Mediatek Dimensity 1080 (6 nm)",
+        "cpu": "Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G68 MC4",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, PDAF\n24 MP, f/1.8, (night vision), 2 infrared night vision lights\n8 MP, f/1.8, (wide)\n256×192 pixels thermal camera",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "32 MP, f/1.8, (wide), 1/2.8\", 0.8µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "10800 mAh",
+        "colors": "Black, Gold, Silver"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "5g_bands": "1, 3, 7, 28, 38, 41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, September",
+        "status": "Available. Released 2023, September"
+      },
+      "body": {
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "390 g (13.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.8m\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.58 inches, 104.5 cm2 (~70.5% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~400 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Dimensity 1080 (6 nm)",
+        "cpu": "Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G68 MC4"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "quad": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, PDAF\n24 MP, f/1.8, (night vision), 2 infrared night vision lights\n8 MP, f/1.8, (wide)\n256×192 pixels thermal camera",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/1.8, (wide), 1/2.8\", 0.8µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "10800 mAh",
+        "charging": "66W wired, 55% in 30 min\nReverse wired"
+      },
+      "misc": {
+        "colors": "Black, Gold, Silver"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:00.418Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:00.536Z"
+}

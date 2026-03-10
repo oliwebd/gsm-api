@@ -1,0 +1,179 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 8",
+    "slug": "asus-zenfone-8",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-8.jpg",
+    "source": "asus_zenfone_8-10893.php",
+    "price": {
+      "unofficial_price": 32000,
+      "official_price": 41600
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 8",
+        "released-hl": "Released 2021, May 13",
+        "body-hl": "169g, 8.9mm thickness",
+        "os-hl": "Android 11, up to Android 13",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "5.9\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "6-16",
+        "chipset-hl": "Snapdragon 888 5G",
+        "batsize-hl": "4000",
+        "battype-hl": "30W",
+        "comment": "Also known as Asus Zenfone 8z",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42 - International",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 28, 38, 77, 78 SA/NSA - International",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat20 2000/150 Mbps, 5G",
+        "year": "2021, May 12",
+        "status": "Available. Released 2021, May 13",
+        "dimensions": "148 x 68.5 x 8.9 mm (5.83 x 2.70 x 0.35 in)",
+        "weight": "169 g (5.96 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass 3), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "Super AMOLED, 120Hz, HDR10+, 700 nits (HBM), 1100 nits (peak)",
+        "displaysize": "5.9 inches, 84.0 cm2 (~82.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~446 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus",
+        "os": "Android 11, upgradable to Android 13",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660",
+        "memoryslot": "No",
+        "internalmemory": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF, OIS\n12 MP, f/2.2, 112˚, 14mm (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "8K@24fps, 4K@30/60/120fps, 1080p@30/60/240fps, 720p@480fps; gyro-EIS, HDR",
+        "cam2modules": "12 MP, f/2.5, 28mm (standard), 1/2.93\", 1.22µm, dual pixel PDAF",
+        "cam2video": "4K@30fps, 1080p@30/60fps",
+        "optionalother": "32-bit/384kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "radio": "FM radio (market/region dependent)",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Obsidian Black, Horizon Silver",
+        "models": "ZS590KS, ZS590KS-2A007EU, I006D",
+        "price": "About 290 EUR",
+        "tbench": "AnTuTu: 676001 (v8) | 799738 (v9)\nGeekBench: 3604 (v5.1)\nGFXBench: 61fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 88h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42 - International",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 20, 25, 38, 40, 66, 71, 77, 78 SA/NSA - USA",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 28, 38, 77, 78 SA/NSA - International",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (5CA) Cat20 2000/150 Mbps, 5G"
+      },
+      "launch": {
+        "announced": "2021, May 12",
+        "status": "Available. Released 2021, May 13"
+      },
+      "body": {
+        "dimensions": "148 x 68.5 x 8.9 mm (5.83 x 2.70 x 0.35 in)",
+        "weight": "169 g (5.96 oz)",
+        "build": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass 3), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "Super AMOLED, 120Hz, HDR10+, 700 nits (HBM), 1100 nits (peak)",
+        "size": "5.9 inches, 84.0 cm2 (~82.9% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~446 ppi density)",
+        "protection": "Corning Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 11, upgradable to Android 13",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "dual": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF, OIS\n12 MP, f/2.2, 112˚, 14mm (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "8K@24fps, 4K@30/60/120fps, 1080p@30/60/240fps, 720p@480fps; gyro-EIS, HDR"
+      },
+      "selfie_camera": {
+        "single": "12 MP, f/2.5, 28mm (standard), 1/2.93\", 1.22µm, dual pixel PDAF",
+        "video": "4K@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/384kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "radio": "FM radio (market/region dependent)",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh",
+        "charging": "30W wired, PD3.0, 60% in 25 min, 100% in 80 min\nReverse wired"
+      },
+      "misc": {
+        "colors": "Obsidian Black, Horizon Silver",
+        "models": "ZS590KS, ZS590KS-2A007EU, I006D",
+        "price": "About 290 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 676001 (v8) | 799738 (v9)\nGeekBench: 3604 (v5.1)\nGFXBench: 61fps (ES 3.1 onscreen)",
+        "display": "800 nits max brightness (measured)",
+        "camera": "Photo / Video",
+        "loudspeaker": "-27.9 LUFS (Good)",
+        "battery_(old)": "Endurance rating 88h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:54.546Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:54.660Z"
+}

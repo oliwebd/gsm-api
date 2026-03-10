@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu 20 Infinity",
+    "slug": "meizu-20-infinity",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-20-infinity.jpg",
+    "source": "meizu_20_infinity-12207.php",
+    "price": {
+      "unofficial_price": 90300,
+      "official_price": 117390
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu 20 Infinity",
+        "released-hl": "Released 2023, June 12",
+        "body-hl": "215g, 8.2mm thickness",
+        "os-hl": "Android 13, Flyme 10",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.79\"",
+        "displayres-hl": "1368x3192 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Gen 2",
+        "batsize-hl": "4800",
+        "battype-hl": "65W50W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 34, 38, 39, 40, 41, 42",
+        "net5g": "1, 3, 5, 7, 8, 28, 38, 40, 41, 66, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, March 30",
+        "status": "Available. Released 2023, June 12",
+        "dimensions": "163.4 x 73.3 x 8.2 mm (6.43 x 2.89 x 0.32 in)",
+        "weight": "215 g (7.58 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "LTPO OLED, 1B colors, 120Hz, 600 nits (typ), 1800 nits (peak)",
+        "displaysize": "6.79 inches, 107.7 cm2 (~89.9% screen-to-body ratio)",
+        "displayresolution": "1368 x 3192 pixels, 21:9 ratio (~511 ppi density)",
+        "os": "Android 13, Flyme 10",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, 23mm (wide), 1/1.56\", PDAF, OIS\n12 MP f/2.0, 50mm (telephoto), 1/2.9\", PDAF, OIS, optical zoom\n12 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\"",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "8K, 4K, 1080p; gyro-EIS",
+        "cam2modules": "32 MP, f/2.4, (wide)",
+        "cam2features": "HDR",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 а/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "featuresother": "Ultra Wideband (UWB) support",
+        "batdescription1": "Li-Po 4800 mAh",
+        "colors": "Gray, Green, Silver",
+        "price": "About 820 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 34, 38, 39, 40, 41, 42",
+        "5g_bands": "1, 3, 5, 7, 8, 28, 38, 40, 41, 66, 77, 78, 79 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, March 30",
+        "status": "Available. Released 2023, June 12"
+      },
+      "body": {
+        "dimensions": "163.4 x 73.3 x 8.2 mm (6.43 x 2.89 x 0.32 in)",
+        "weight": "215 g (7.58 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "LTPO OLED, 1B colors, 120Hz, 600 nits (typ), 1800 nits (peak)",
+        "size": "6.79 inches, 107.7 cm2 (~89.9% screen-to-body ratio)",
+        "resolution": "1368 x 3192 pixels, 21:9 ratio (~511 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, Flyme 10",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, 23mm (wide), 1/1.56\", PDAF, OIS\n12 MP f/2.0, 50mm (telephoto), 1/2.9\", PDAF, OIS, optical zoom\n12 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\"",
+        "features": "LED flash, panorama, HDR",
+        "video": "8K, 4K, 1080p; gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.4, (wide)",
+        "features": "HDR",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 а/b/g/n/ac/6e/7, tri-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, barometer",
+        "extra": "Ultra Wideband (UWB) support"
+      },
+      "battery": {
+        "type": "Li-Po 4800 mAh",
+        "charging": "65W wired, PD PPS, QC4\n50W wireless"
+      },
+      "misc": {
+        "colors": "Gray, Green, Silver",
+        "price": "About 820 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:36.342Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:36.441Z"
+}

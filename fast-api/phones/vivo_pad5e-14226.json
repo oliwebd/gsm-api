@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo Pad5e",
+    "slug": "vivo-pad5e",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-pad5e.jpg",
+    "source": "vivo_pad5e-14226.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "vivo Pad5e",
+        "released-hl": "Released 2025, October 17",
+        "body-hl": "584g or 591g, 6.6mm thickness",
+        "os-hl": "Android 15, OriginOS 5 HD",
+        "storage-hl": "128GB/256GB/512GB storage, no card slot",
+        "displaysize-hl": "12.1\"",
+        "displayres-hl": "1968x2800 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8s Gen 3",
+        "batsize-hl": "10000",
+        "battype-hl": "44W",
+        "comment": "Also known as vivo iQOO Pad5e",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, October 13",
+        "status": "Available. Released 2025, October 17",
+        "dimensions": "266.4 x 192 x 6.6 mm (10.49 x 7.56 x 0.26 in)",
+        "weight": "584 g or 591 g (1.29 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 144Hz, HDR10, 900 nits (peak)",
+        "displaysize": "12.1 inches, 444.4 cm2 (~86.9% screen-to-body ratio)",
+        "displayresolution": "1968 x 2800 pixels (~283 ppi density)",
+        "os": "Android 15, OriginOS 5 HD",
+        "chipset": "Qualcomm SM8635 Snapdragon 8s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520)",
+        "gpu": "Adreno 735",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 3.1 - 128GB\nUFS 4.1 - 256/512GB",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic connector",
+        "sensors": "Accelerometer, proximity (accessories only), gyro",
+        "batdescription1": "10000 mAh",
+        "colors": "Gray, Blue, Purple, Green, Gray, Silver",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, October 13",
+        "status": "Available. Released 2025, October 17"
+      },
+      "body": {
+        "dimensions": "266.4 x 192 x 6.6 mm (10.49 x 7.56 x 0.26 in)",
+        "weight": "584 g or 591 g (1.29 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz, HDR10, 900 nits (peak)",
+        "size": "12.1 inches, 444.4 cm2 (~86.9% screen-to-body ratio)",
+        "resolution": "1968 x 2800 pixels (~283 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, OriginOS 5 HD",
+        "chipset": "Qualcomm SM8635 Snapdragon 8s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520)",
+        "gpu": "Adreno 735"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 3.1 - 128GB\nUFS 4.1 - 256/512GB"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro"
+      },
+      "battery": {
+        "type": "10000 mAh",
+        "charging": "44W wired, PD\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Blue, Purple, Green, Gray, Silver",
+        "price": "About 240 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:30.923Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:31.000Z"
+}

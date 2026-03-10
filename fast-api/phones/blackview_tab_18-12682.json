@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Tab 18",
+    "slug": "blackview-tab-18",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-tab18.jpg",
+    "source": "blackview_tab_18-12682.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Tab 18",
+        "released-hl": "Released 2023, November",
+        "body-hl": "632g, 7.9mm thickness",
+        "os-hl": "Android 13, Doke OS_P 4.0",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "12.0\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "8800",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2023, November",
+        "status": "Available. Released 2023, November",
+        "dimensions": "277.6 x 173.2 x 7.9 mm (10.93 x 6.82 x 0.31 in)",
+        "weight": "632 g (1.39 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 350 nits",
+        "displaysize": "12.0 inches, 409.9 cm2 (~85.2% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~194 ppi density)",
+        "os": "Android 13, Doke OS_P 4.0",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "16 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "optionalother": "Tuned by Harman Kardon",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "8800 mAh",
+        "colors": "Turquoise Green, Glacier Blue, Space Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, November",
+        "status": "Available. Released 2023, November"
+      },
+      "body": {
+        "dimensions": "277.6 x 173.2 x 7.9 mm (10.93 x 6.82 x 0.31 in)",
+        "weight": "632 g (1.39 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 350 nits",
+        "size": "12.0 inches, 409.9 cm2 (~85.2% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~194 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, Doke OS_P 4.0",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "single": "16 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Tuned by Harman Kardon"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "8800 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Turquoise Green, Glacier Blue, Space Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:12.920Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:13.075Z"
+}

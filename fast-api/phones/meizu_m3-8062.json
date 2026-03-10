@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M3",
+    "slug": "meizu-m3",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3.jpg",
+    "source": "meizu_m3-8062.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M3",
+        "released-hl": "Released 2016, May",
+        "body-hl": "132g, 8.3mm thickness",
+        "os-hl": "Android 5.1, Flyme 5.1",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "MT6750",
+        "batsize-hl": "2870",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2016, April. Released 2016, May",
+        "status": "Discontinued",
+        "dimensions": "141.5 x 69.5 x 8.3 mm (5.57 x 2.74 x 0.33 in)",
+        "weight": "132 g (4.66 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~70.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 5.1 (Lollipop), Flyme 5.1",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, PDAF",
+        "cam1features": "Dual-LED dual-tone flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 2870 mAh, non-removable",
+        "colors": "Gray, White, Blue, Pink, Gold",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2016, April. Released 2016, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "141.5 x 69.5 x 8.3 mm (5.57 x 2.74 x 0.33 in)",
+        "weight": "132 g (4.66 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~70.1% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop), Flyme 5.1",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM, 32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, PDAF",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2870 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gray, White, Blue, Pink, Gold",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:46.631Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:46.743Z"
+}

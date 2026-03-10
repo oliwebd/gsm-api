@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL A3",
+    "slug": "tcl-a3",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-a3.jpg",
+    "source": "tcl_a3-11361.php",
+    "price": {
+      "unofficial_price": 4500,
+      "official_price": 5850
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL A3",
+        "released-hl": "Released 2021, October",
+        "body-hl": "171g, 9.9mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio P22",
+        "batsize-hl": "3000",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 13, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2021, October",
+        "status": "Available. Released 2021, October",
+        "dimensions": "145.8 x 71.1 x 9.9 mm (5.74 x 2.80 x 0.39 in)",
+        "weight": "171 g (6.03 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "TFT LCD",
+        "displaysize": "5.5 inches, 78.1 cm2 (~75.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "8 MP, 1/4.0\", 1.12µm",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, removable",
+        "colors": "Black",
+        "models": "A509DL",
+        "price": "About 40 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 13, 66",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2021, October",
+        "status": "Available. Released 2021, October"
+      },
+      "body": {
+        "dimensions": "145.8 x 71.1 x 9.9 mm (5.74 x 2.80 x 0.39 in)",
+        "weight": "171 g (6.03 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "5.5 inches, 78.1 cm2 (~75.3% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, 1/4.0\", 1.12µm",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "A509DL",
+        "price": "About 40 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:58.438Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:58.562Z"
+}

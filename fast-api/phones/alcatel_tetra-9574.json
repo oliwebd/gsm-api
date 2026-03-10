@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Tetra",
+    "slug": "alcatel-tetra",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-tetra.jpg",
+    "source": "alcatel_tetra-9574.php",
+    "price": {
+      "unofficial_price": 4500,
+      "official_price": 5850
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Tetra",
+        "released-hl": "Released 2018, September",
+        "body-hl": "150g, 9.4mm thickness",
+        "os-hl": "Android 8.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6739WM",
+        "batsize-hl": "2050",
+        "comment": "For USA",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 14",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, September. Released 2018, September",
+        "status": "Discontinued",
+        "dimensions": "142.5 x 71.9 x 9.4 mm (5.61 x 2.83 x 0.37 in)",
+        "weight": "150 g (5.29 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~67.2% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass",
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Mediatek MT6739WM (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "5 MP, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "720p@30fps",
+        "cam2modules": "2 MP",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 2050 mAh, removable",
+        "colors": "Stealth Black",
+        "price": "About 40 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 14",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, September. Released 2018, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "142.5 x 71.9 x 9.4 mm (5.61 x 2.83 x 0.37 in)",
+        "weight": "150 g (5.29 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~67.2% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)",
+        "protection": "Asahi Dragontrail Glass"
+      },
+      "platform": {
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Mediatek MT6739WM (28 nm)",
+        "cpu": "Quad-core 1.1 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "features": "LED flash, HDR",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 2050 mAh, removable"
+      },
+      "misc": {
+        "colors": "Stealth Black",
+        "price": "About 40 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:16.060Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:16.333Z"
+}

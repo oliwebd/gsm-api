@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Armor 29 Pro",
+    "slug": "ulefone-armor-29-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-29-pro.jpg",
+    "source": "ulefone_armor_29_pro_5g-14103.php",
+    "price": {
+      "unofficial_price": 63900,
+      "official_price": 83070
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Armor 29 Pro",
+        "released-hl": "Released 2025, September 15",
+        "body-hl": "688g, 33.8mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "512GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Dimensity 7400",
+        "batsize-hl": "21200",
+        "battype-hl": "120W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, August 14",
+        "status": "Available. Released 2025, September 15",
+        "dimensions": "177.4 x 85.6 x 33.8 mm (6.98 x 3.37 x 1.33 in)",
+        "weight": "688 g (1.52 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)\n1000 lumens dedicated flood flashlight\nWarning light",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 2200 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~70.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "displayother": "Secondary display on the back:\nAMOLED, 1.04 inches, 340 x 340 pixels, 600 nits (peak)",
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7400 (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "512GB 16GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/2.0, 23mm (wide), 1/1.31\", 1.2µm, PDAF\n64 MP, f/1.8, 26mm (night vision), 1/2.0\", 0.7µm, 4 infrared lights\n50 MP, f/2.2, 16mm, 117˚ (ultrawide), 1/2.76\", 0.64µm",
+        "cam1features": "Quad-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60fps, gyro-EIS",
+        "cam2modules": "50 MP, f/2.5, 25mm (wide), 1/2.76\", 0.64µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, QZSS, BDS, NavIC",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG, accessory connector pins",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Ion 21200 mAh",
+        "colors": "Black",
+        "price": "About 580 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, August 14",
+        "status": "Available. Released 2025, September 15"
+      },
+      "body": {
+        "dimensions": "177.4 x 85.6 x 33.8 mm (6.98 x 3.37 x 1.33 in)",
+        "weight": "688 g (1.52 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)\n1000 lumens dedicated flood flashlight\nWarning light"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 2200 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~70.7% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass 3",
+        "extra": "Secondary display on the back:\nAMOLED, 1.04 inches, 340 x 340 pixels, 600 nits (peak)"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Mediatek Dimensity 7400 (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "512GB 16GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/2.0, 23mm (wide), 1/1.31\", 1.2µm, PDAF\n64 MP, f/1.8, 26mm (night vision), 1/2.0\", 0.7µm, 4 infrared lights\n50 MP, f/2.2, 16mm, 117˚ (ultrawide), 1/2.76\", 0.64µm",
+        "features": "Quad-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.5, 25mm (wide), 1/2.76\", 0.64µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, QZSS, BDS, NavIC",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG, accessory connector pins"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 21200 mAh",
+        "charging": "120W wired, PPS, 20% in 10 min\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 580 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:26.392Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:26.547Z"
+}

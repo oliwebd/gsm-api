@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot KingKong Ace 5",
+    "slug": "cubot-kingkong-ace-5",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-kingkong-ace5.jpg",
+    "source": "cubot_kingkong_ace_5-14381.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot KingKong Ace 5",
+        "released-hl": "Released 2025, December",
+        "body-hl": "352g, 15.6mm thickness",
+        "os-hl": "Android 16",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T620",
+        "batsize-hl": "10200",
+        "battype-hl": "33W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, December",
+        "status": "Available. Released 2025, December",
+        "dimensions": "177.2 x 83.3 x 15.6 mm (6.98 x 3.28 x 0.61 in)",
+        "weight": "352 g (12.42 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.75 inches, 110.0 cm2 (~74.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 16",
+        "chipset": "Unisoc T620 (12 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A75 & 6xX.X GHz Cortex-A55)",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "48 MP, (wide), PDAF\n2 MP (macro)",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "16 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "10200 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, December",
+        "status": "Available. Released 2025, December"
+      },
+      "body": {
+        "dimensions": "177.2 x 83.3 x 15.6 mm (6.98 x 3.28 x 0.61 in)",
+        "weight": "352 g (12.42 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.75 inches, 110.0 cm2 (~74.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16",
+        "chipset": "Unisoc T620 (12 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A75 & 6xX.X GHz Cortex-A55)"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "48 MP, (wide), PDAF\n2 MP (macro)",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "10200 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:25.747Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:25.943Z"
+}

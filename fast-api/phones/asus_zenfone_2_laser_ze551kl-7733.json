@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 2 Laser ZE551KL",
+    "slug": "asus-zenfone-2-laser-ze551kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zenfone-2-laser-ze550kl.jpg",
+    "source": "asus_zenfone_2_laser_ze551kl-7733.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 2 Laser ZE551KL",
+        "released-hl": "Released 2015, November",
+        "body-hl": "170.1g, 10.9mm thickness",
+        "os-hl": "Android 5, up to 6.1, ZenUI 2",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 615",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 17, 20",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, November. Released 2015, November",
+        "status": "Discontinued",
+        "dimensions": "152.4 x 77.2 x 10.9 mm (6.00 x 3.04 x 0.43 in)",
+        "weight": "170.1 g (6.00 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~70.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 4",
+        "os": "Android 5 (Lollipop), upgradable to 6.1 (Marshmallow), ZenUI 2",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.7 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 3GB RAM, 32GB 3GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "13 MP, f/2.0",
+        "cam1features": "Laser AF, Dual-LED dual-tone flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 3000 mAh, removable",
+        "colors": "Silver",
+        "models": "Z00TD",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 17, 20",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, November. Released 2015, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152.4 x 77.2 x 10.9 mm (6.00 x 3.04 x 0.43 in)",
+        "weight": "170.1 g (6.00 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~70.9% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Corning Gorilla Glass 4"
+      },
+      "platform": {
+        "os": "Android 5 (Lollipop), upgradable to 6.1 (Marshmallow), ZenUI 2",
+        "chipset": "Qualcomm MSM8939 Snapdragon 615 (28 nm)",
+        "cpu": "Octa-core (4x1.7 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Adreno 405"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 3GB RAM, 32GB 3GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0",
+        "features": "Laser AF, Dual-LED dual-tone flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, aptX",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh, removable"
+      },
+      "misc": {
+        "colors": "Silver",
+        "models": "Z00TD",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:05.649Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:08.084Z"
+}

@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Tab A11 Pro",
+    "slug": "ulefone-tab-a11-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-tab-a11-pro.jpg",
+    "source": "ulefone_tab_a11_pro-13195.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Tab A11 Pro",
+        "released-hl": "Released 2024, June",
+        "body-hl": "500.5g, 7.6mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "8800",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, June",
+        "status": "Available. Released 2024, June",
+        "dimensions": "256.9 x 168.4 x 7.6 mm (10.11 x 6.63 x 0.30 in)",
+        "weight": "500.5 g (1.10 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "11.0 inches, 350.9 cm2 (~81.1% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)",
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "16 MP, f/2.2, (wide), 1.0µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity (accessories only)",
+        "batdescription1": "Li-Po 8800 mAh",
+        "colors": "Gray",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, June",
+        "status": "Available. Released 2024, June"
+      },
+      "body": {
+        "dimensions": "256.9 x 168.4 x 7.6 mm (10.11 x 6.63 x 0.30 in)",
+        "weight": "500.5 g (1.10 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "11.0 inches, 350.9 cm2 (~81.1% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "single": "16 MP, f/2.2, (wide), 1.0µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only)"
+      },
+      "battery": {
+        "type": "Li-Po 8800 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Gray",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:32.709Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:33.110Z"
+}

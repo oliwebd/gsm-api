@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot Tab 20",
+    "slug": "cubot-tab-20",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-tab20.jpg",
+    "source": "cubot_tab_20-12306.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot Tab 20",
+        "released-hl": "Released 2023",
+        "body-hl": "530g, 8.3mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "6000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE",
+        "year": "2023",
+        "status": "Available. Released 2023",
+        "dimensions": "241.4 x 160.2 x 8.3 mm (9.50 x 6.31 x 0.33 in)",
+        "weight": "530 g (1.17 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~76.5% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "batdescription1": "6000 mAh",
+        "colors": "Dark Purple"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023",
+        "status": "Available. Released 2023"
+      },
+      "body": {
+        "dimensions": "241.4 x 160.2 x 8.3 mm (9.50 x 6.31 x 0.33 in)",
+        "weight": "530 g (1.17 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~76.5% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {},
+      "battery": {
+        "type": "6000 mAh"
+      },
+      "misc": {
+        "colors": "Dark Purple"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:35.856Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:36.154Z"
+}

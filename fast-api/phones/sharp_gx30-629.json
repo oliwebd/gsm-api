@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp GX30",
+    "slug": "sharp-gx30",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shgx30.gif",
+    "source": "sharp_gx30-629.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp GX30",
+        "released-hl": "Released 2004, Q1",
+        "body-hl": "110g, 26mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "6MB storage, SD slot",
+        "displaysize-hl": "2.2\"",
+        "displayres-hl": "240x320 pixels, 8 lines",
+        "camerapixels-hl": "1",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "780",
+        "comment": "Sharp GX32 for Asia",
+        "nettech": "GSM",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "gprstext": "Class 10",
+        "edge": "No",
+        "year": "2004, Q1",
+        "status": "Discontinued",
+        "dimensions": "95 x 49 x 26 mm (3.74 x 1.93 x 1.02 in)",
+        "weight": "110 g (3.88 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "CGS, 256K colors",
+        "displaysize": "2.2 inches, 33 x 45 mm, 15.0 cm2 (~32.2% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 8 lines, 4:3 ratio (~182 ppi density)",
+        "displayother": "Second external display (64 x 96 pixels), 65K colors\nFour-way navigation\nStatus light in 7 colors",
+        "memoryslot": "SD, 16 MB included",
+        "internalmemory": "6MB",
+        "memoryother": "Voice memo (max 10 sec each)",
+        "cam1modules": "1 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "gps": "No",
+        "radio": "No",
+        "usb": "Proprietary",
+        "featuresother": "MP3 player\nPredictive text input\nOrganizer",
+        "batdescription1": "Removable Li-Ion 780 mAh battery",
+        "batstandby1": "Up to 250 h",
+        "battalktime1": "Up to 3 h"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "gprs": "Class 10",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2004, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "95 x 49 x 26 mm (3.74 x 1.93 x 1.02 in)",
+        "weight": "110 g (3.88 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "CGS, 256K colors",
+        "size": "2.2 inches, 33 x 45 mm, 15.0 cm2 (~32.2% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 8 lines, 4:3 ratio (~182 ppi density)",
+        "extra": "Second external display (64 x 96 pixels), 65K colors\nFour-way navigation\nStatus light in 7 colors"
+      },
+      "memory": {
+        "card_slot": "SD, 16 MB included",
+        "phonebook": "500 x 9 fields, contact groups, Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "6MB",
+        "extra": "Voice memo (max 10 sec each)"
+      },
+      "main_camera": {
+        "single": "1 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "Proprietary"
+      },
+      "features": {
+        "messaging": "SMS, EMS, MMS, Email",
+        "browser": "WAP 1.2.1",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 1.0",
+        "extra": "MP3 player\nPredictive text input\nOrganizer"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 780 mAh battery",
+        "stand-by": "Up to 250 h",
+        "talk_time": "Up to 3 h"
+      },
+      "misc": {}
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:21.411Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:21.507Z"
+}

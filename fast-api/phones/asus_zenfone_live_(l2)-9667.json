@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus ZenFone Live (L2)",
+    "slug": "asus-zenfone-live-l2",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-live-l2.jpg",
+    "source": "asus_zenfone_live_(l2)-9667.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus ZenFone Live (L2)",
+        "released-hl": "Released 2019, May",
+        "body-hl": "140g, 8.2mm thickness",
+        "os-hl": "Android 8.0 Oreo, ZenUI 5",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 425",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - A version",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 40 - A version",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2019, April. Released 2019, May",
+        "status": "Discontinued",
+        "dimensions": "147.3 x 71.8 x 8.2 mm (5.80 x 2.83 x 0.32 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 78.1 cm2 (~73.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)",
+        "os": "Android 8.0 Oreo (Go edition), ZenUI 5",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308Adreno 505",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP or 13 MP, f/2.0, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.4",
+        "cam2features": "LED flash, HDR",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Rocket Red, Cosmic Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - A version",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18 - D version",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 40 - A version",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2019, April. Released 2019, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "147.3 x 71.8 x 8.2 mm (5.80 x 2.83 x 0.32 in)",
+        "weight": "140 g (4.94 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 78.1 cm2 (~73.8% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.0 Oreo (Go edition), ZenUI 5",
+        "chipset": "Qualcomm MSM8917 Snapdragon 425 (28 nm)Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Quad-core 1.4 GHz Cortex-A53Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 308Adreno 505"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP or 13 MP, f/2.0, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.4",
+        "features": "LED flash, HDR"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Rocket Red, Cosmic Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:56.913Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:57.003Z"
+}

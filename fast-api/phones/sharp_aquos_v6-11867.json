@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos V6",
+    "slug": "sharp-aquos-v6",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-v6.jpg",
+    "source": "sharp_aquos_v6-11867.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos V6",
+        "released-hl": "Released 2022, February 16",
+        "body-hl": "190g, 8.9mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio G25",
+        "batsize-hl": "5000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2022, February 16",
+        "status": "Available. Released 2022, February 16",
+        "dimensions": "165.2 x 75.5 x 8.9 mm (6.50 x 2.97 x 0.35 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~82.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 12",
+        "chipset": "Mediatek MT6762G Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "13 MP, (wide)\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Grey Sand, Deep Blue Sea",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, February 16",
+        "status": "Available. Released 2022, February 16"
+      },
+      "body": {
+        "dimensions": "165.2 x 75.5 x 8.9 mm (6.50 x 2.97 x 0.35 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~82.3% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek MT6762G Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "triple": "13 MP, (wide)\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh",
+        "charging": "USB Power Delivery 3.0"
+      },
+      "misc": {
+        "colors": "Grey Sand, Deep Blue Sea",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:10.811Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:11.161Z"
+}

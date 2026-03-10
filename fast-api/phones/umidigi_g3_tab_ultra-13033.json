@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi G3 Tab Ultra",
+    "slug": "umidigi-g3-tab-ultra",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g3-tab-ultra.jpg",
+    "source": "umidigi_g3_tab_ultra-13033.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi G3 Tab Ultra",
+        "released-hl": "Released 2024",
+        "body-hl": "482g, 9.3mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2024",
+        "status": "Available. Released 2024",
+        "dimensions": "244.8 x 162.2 x 9.3 mm (9.64 x 6.39 x 0.37 in)",
+        "weight": "482 g (1.06 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "8 MP, f/2.2, (wide)",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, proximity (accessories only), compass",
+        "batdescription1": "6000 mAh",
+        "colors": "Space Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024",
+        "status": "Available. Released 2024"
+      },
+      "body": {
+        "dimensions": "244.8 x 162.2 x 9.3 mm (9.64 x 6.39 x 0.37 in)",
+        "weight": "482 g (1.06 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), compass"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Space Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:46.813Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:46.899Z"
+}

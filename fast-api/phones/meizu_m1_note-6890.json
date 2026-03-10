@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M1 Note",
+    "slug": "meizu-m1-note",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m1-note-1.jpg",
+    "source": "meizu_m1_note-6890.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M1 Note",
+        "released-hl": "Released 2015, January",
+        "body-hl": "145g, 8.9mm thickness",
+        "os-hl": "Android 4.4.4, Flyme 4",
+        "storage-hl": "16GB/32GB storage, no card slot",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6752",
+        "batsize-hl": "3140",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 1900 / 2100",
+        "net4g": "1, 3, 38, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2014, December. Released 2015, January",
+        "status": "Discontinued",
+        "dimensions": "150.7 x 75.2 x 8.9 mm (5.93 x 2.96 x 0.35 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IGZO IPS LCD",
+        "displaysize": "5.5 inches, 82.6 cm2 (~72.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 4.4.4 (KitKat), Flyme 4",
+        "chipset": "Mediatek MT6752 (28 nm)",
+        "cpu": "Octa-core 1.7 GHz Cortex-A53",
+        "gpu": "Mali-T760",
+        "memoryslot": "No",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "cam1modules": "13 MP, f/2.2, 1/3.0\", AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3140 mAh, non-removable",
+        "battalktime1": "Up to 40 h",
+        "batmusicplayback1": "Up to 60 h",
+        "colors": "White, Blue, Yellow, Green, Pink",
+        "price": "About 130 EUR",
+        "tbench": "Basemark OS II 2.0: 880Basemark X: 4617",
+        "batlife": "Endurance rating 66h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 38, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2014, December. Released 2015, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "150.7 x 75.2 x 8.9 mm (5.93 x 2.96 x 0.35 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IGZO IPS LCD",
+        "size": "5.5 inches, 82.6 cm2 (~72.9% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 4.4.4 (KitKat), Flyme 4",
+        "chipset": "Mediatek MT6752 (28 nm)",
+        "cpu": "Octa-core 1.7 GHz Cortex-A53",
+        "gpu": "Mali-T760"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.0\", AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3140 mAh, non-removable",
+        "talk_time": "Up to 40 h",
+        "music_play": "Up to 60 h"
+      },
+      "misc": {
+        "colors": "White, Blue, Yellow, Green, Pink",
+        "price": "About 130 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 880Basemark X: 4617",
+        "display": "Contrast ratio: 867:1 (nominal), 2.3624 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 67dB / Noise 66dB / Ring 75dB",
+        "audio_quality": "Noise -89.6dB / Crosstalk -86.0dB",
+        "battery_(old)": "Endurance rating 66h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:47.909Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:48.024Z"
+}

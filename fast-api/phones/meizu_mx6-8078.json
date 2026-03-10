@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu MX6",
+    "slug": "meizu-mx6",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx6.jpg",
+    "source": "meizu_mx6-8078.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu MX6",
+        "released-hl": "Released 2016, July",
+        "body-hl": "155g, 7.3mm thickness",
+        "os-hl": "Android 6.0, Flyme 7.3",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Helio X20",
+        "batsize-hl": "3060",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2016, July. Released 2016, July",
+        "status": "Discontinued",
+        "dimensions": "153.6 x 75.2 x 7.3 mm (6.05 x 2.96 x 0.29 in)",
+        "weight": "155 g (5.47 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "TDDI",
+        "displaysize": "5.5 inches, 82.6 cm2 (~71.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "os": "Android 6.0 (Marshmallow), Flyme 7.3",
+        "chipset": "Mediatek MT6797 Helio X20 (20 nm)",
+        "cpu": "Deca-core (2x2.3GHz Cortex-A72, 4x1.9GHz Cortex-A53, 4x1.4GHz Cortex-A53)",
+        "gpu": "Mali-T880 MP4",
+        "memoryslot": "No",
+        "internalmemory": "32GB 3GB RAM, 32GB 4GB RAM",
+        "cam1modules": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3060 mAh, non-removable",
+        "colors": "Gray, Silver, Champagne Gold, Rose Gold",
+        "models": "MX6, MZ-MX6",
+        "price": "About 300 EUR",
+        "tbench": "Basemark X: 12621",
+        "batlife": "Endurance rating 68h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2016, July. Released 2016, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153.6 x 75.2 x 7.3 mm (6.05 x 2.96 x 0.29 in)",
+        "weight": "155 g (5.47 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TDDI",
+        "size": "5.5 inches, 82.6 cm2 (~71.5% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), Flyme 7.3",
+        "chipset": "Mediatek MT6797 Helio X20 (20 nm)",
+        "cpu": "Deca-core (2x2.3GHz Cortex-A72, 4x1.9GHz Cortex-A53, 4x1.4GHz Cortex-A53)",
+        "gpu": "Mali-T880 MP4"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 3GB RAM, 32GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3060 mAh, non-removable",
+        "charging": "24W wired"
+      },
+      "misc": {
+        "colors": "Gray, Silver, Champagne Gold, Rose Gold",
+        "models": "MX6, MZ-MX6",
+        "price": "About 300 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark X: 12621",
+        "display": "Contrast ratio: 1344:1 (nominal), 2.751 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 65dB / Noise 71dB / Ring 72dB",
+        "audio_quality": "Noise -94.2dB / Crosstalk -89.3dB",
+        "battery_(old)": "Endurance rating 68h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:46.550Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:46.653Z"
+}

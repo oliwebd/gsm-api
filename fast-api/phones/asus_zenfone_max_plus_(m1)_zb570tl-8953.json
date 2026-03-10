@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Max Plus (M1) ZB570TL",
+    "slug": "asus-zenfone-max-plus-m1-zb570tl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-max-m1.jpg",
+    "source": "asus_zenfone_max_plus_(m1)_zb570tl-8953.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Max Plus (M1) ZB570TL",
+        "released-hl": "Released 2017, December",
+        "body-hl": "160g, 8.8mm thickness",
+        "os-hl": "Android 7, ZenUI 4",
+        "storage-hl": "16GB/32GB/64GB storage, microSDXC",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2-4",
+        "chipset-hl": "MT6750T",
+        "batsize-hl": "4130",
+        "battype-hl": "10W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - Global, China",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 40 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, November. Released 2017, December",
+        "status": "Discontinued",
+        "dimensions": "152.6 x 73 x 8.8 mm (6.01 x 2.87 x 0.35 in)",
+        "weight": "160 g (5.64 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.7 inches, 83.8 cm2 (~75.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~424 ppi density)",
+        "os": "Android 7 (Nougat), ZenUI 4",
+        "chipset": "Mediatek MT6750T (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 3GB RAM, 64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, f/2.0, 35mm (standard), PDAF\n8 MP, 17mm (ultrawide), no AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 25mm (wide)",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 4130 mAh, non-removable",
+        "colors": "Sunlight Gold, Azure Silver, Deepsea Black",
+        "models": "X018D",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "extra": "1, 3, 5, 7, 8, 34, 38, 39, 40, 41 - China",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - Global, China",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 40 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, November. Released 2017, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152.6 x 73 x 8.8 mm (6.01 x 2.87 x 0.35 in)",
+        "weight": "160 g (5.64 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.7 inches, 83.8 cm2 (~75.3% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~424 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7 (Nougat), ZenUI 4",
+        "chipset": "Mediatek MT6750T (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 3GB RAM, 64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/2.0, 35mm (standard), PDAF\n8 MP, 17mm (ultrawide), no AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 25mm (wide)"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4130 mAh, non-removable",
+        "charging": "10W wired\nReverse wired"
+      },
+      "misc": {
+        "colors": "Sunlight Gold, Azure Silver, Deepsea Black",
+        "models": "X018D",
+        "price": "About 250 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:58.068Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:58.212Z"
+}

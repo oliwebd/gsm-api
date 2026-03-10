@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia C21",
+    "slug": "nokia-c21",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c21-gray.jpg",
+    "source": "nokia_c21-11380.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C21",
+        "released-hl": "Released 2022, May 03",
+        "body-hl": "195g, 8.8mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100 - International",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2022, February 28",
+        "status": "Available. Released 2022, May 03",
+        "dimensions": "169.9 x 77.9 x 8.8 mm (6.69 x 3.07 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "build": "Glass front, aluminum frame, plastic back",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~77.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 11 (Go edition)",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM, 32GB 3GB RAM, 64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "720p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, removable",
+        "colors": "Dark Blue, Warm Gray",
+        "models": "TA-1356, TA-1352",
+        "sar-eu": "0.43 W/kg (head)     1.55 W/kg (body)",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - International",
+        "extra": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - LATAM, Brazil",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2022, February 28",
+        "status": "Available. Released 2022, May 03"
+      },
+      "body": {
+        "dimensions": "169.9 x 77.9 x 8.8 mm (6.69 x 3.07 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "build": "Glass front, aluminum frame, plastic back",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~77.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11 (Go edition)",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM, 32GB 3GB RAM, 64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash, HDR",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, removable"
+      },
+      "misc": {
+        "colors": "Dark Blue, Warm Gray",
+        "models": "TA-1356, TA-1352",
+        "sar_eu": "0.43 W/kg (head)     1.55 W/kg (body)",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:00.089Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:00.197Z"
+}

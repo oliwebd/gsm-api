@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos Crystal",
+    "slug": "sharp-aquos-crystal",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-crystal.jpg",
+    "source": "sharp_aquos_crystal-6590.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1.5GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos Crystal",
+        "released-hl": "Released 2014, August",
+        "body-hl": "141g, 10mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "8GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1.5",
+        "chipset-hl": "Snapdragon 400",
+        "batsize-hl": "2040",
+        "comment": "For Sprint, Boost Mobile, Virgin Mobile\nAlso known as Sharp Aquos Crystal 306SH",
+        "nettech": "CDMA / EVDO / LTE",
+        "net2g": "CDMA 800 / 1900",
+        "net3g": "CDMA2000 1xEV-DO",
+        "net4g": "25, 26, 41",
+        "speed": "EV-DO Rev.A 3.1 Mbps, LTE",
+        "year": "2014, August. Released 2014, August",
+        "status": "Discontinued",
+        "dimensions": "131 x 67 x 10 mm (5.16 x 2.64 x 0.39 in)",
+        "weight": "141 g (4.97 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Micro-SIM",
+        "displaytype": "TFT",
+        "displaysize": "5.0 inches, 68.9 cm2 (~78.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "8GB 1.5GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "1.2 MP",
+        "optionalother": "Tuned by Harman Kardon\nDirect Wave Receiver",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2040 mAh, non-removable",
+        "battalktime1": "Up to 13 h",
+        "colors": "Black, White",
+        "models": "305SH, 306SH, SH825Wi",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "CDMA / EVDO / LTE",
+        "2g_bands": "CDMA 800 / 1900",
+        "3g_bands": "CDMA2000 1xEV-DO",
+        "4g_bands": "25, 26, 41",
+        "speed": "EV-DO Rev.A 3.1 Mbps, LTE"
+      },
+      "launch": {
+        "announced": "2014, August. Released 2014, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "131 x 67 x 10 mm (5.16 x 2.64 x 0.39 in)",
+        "weight": "141 g (4.97 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "5.0 inches, 68.9 cm2 (~78.5% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "8GB 1.5GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "1.2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "Tuned by Harman Kardon\nDirect Wave Receiver"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2040 mAh, non-removable",
+        "talk_time": "Up to 13 h"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "305SH, 306SH, SH825Wi",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:15.211Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:15.443Z"
+}

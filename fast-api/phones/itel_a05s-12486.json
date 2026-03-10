@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel A05s",
+    "slug": "itel-a05s",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-a05s.jpg",
+    "source": "itel_a05s-12486.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel A05s",
+        "released-hl": "Released 2023",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023",
+        "status": "Available. Released 2023",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 104.6 cm2",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, compass",
+        "batdescription1": "4000 mAh",
+        "colors": "Meadow Green, Nebula Black",
+        "models": "A663LC",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023",
+        "status": "Available. Released 2023"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 104.6 cm2",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, compass"
+      },
+      "battery": {
+        "type": "4000 mAh"
+      },
+      "misc": {
+        "colors": "Meadow Green, Nebula Black",
+        "models": "A663LC",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.504Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.591Z"
+}

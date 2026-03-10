@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 3 Max ZC553KL",
+    "slug": "asus-zenfone-3-max-zc553kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-3-max-zc553kl.jpg",
+    "source": "asus_zenfone_3_max_zc553kl-8425.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 3 Max ZC553KL",
+        "released-hl": "Released 2016, November",
+        "body-hl": "175g, 8.3mm thickness",
+        "os-hl": "Android 6.0.1, up to Android 8.1, ZenUI 4",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2-4",
+        "chipset-hl": "Snapdragon 430",
+        "batsize-hl": "4100",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "net4g": "1, 2, 3, 5, 7, 8, 20 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, November. Released 2016, November",
+        "status": "Discontinued",
+        "dimensions": "151.4 x 76.2 x 8.3 mm (5.96 x 3.00 x 0.33 in)",
+        "weight": "175 g (6.17 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~72.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Oleophobic coating",
+        "os": "Android 6.0.1 (Marshmallow), upgradable to Android 8.1 (Oreo), ZenUI 4",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 505",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 2GB RAM, 32GB 3GB RAM, 32GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, f/2.0, 1/3.0\", PDAF",
+        "cam1features": "Laser AF, Dual-LED dual-tone flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 4100 mAh, non-removable",
+        "batstandby1": "Up to 912 h (3G)",
+        "battalktime1": "Up to 17 h (3G)",
+        "batmusicplayback1": "Up to 72 h",
+        "colors": "Titanium Gray, Glacier Silver, Rose Pink, Sand Gold",
+        "models": "X00DDB, X00DDA, X00DD",
+        "price": "About 190 EUR",
+        "tbench": "GFXBench: 2.4fps (ES 3.1 onscreen)"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "extra": "1, 3, 5, 8, 40 - India",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20 - Global",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, November. Released 2016, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "151.4 x 76.2 x 8.3 mm (5.96 x 3.00 x 0.33 in)",
+        "weight": "175 g (6.17 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~72.3% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Oleophobic coating"
+      },
+      "platform": {
+        "os": "Android 6.0.1 (Marshmallow), upgradable to Android 8.1 (Oreo), ZenUI 4",
+        "chipset": "Qualcomm MSM8937 Snapdragon 430 (28 nm)",
+        "cpu": "Octa-core 1.4 GHz Cortex-A53",
+        "gpu": "Adreno 505"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 2GB RAM, 32GB 3GB RAM, 32GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "16 MP, f/2.0, 1/3.0\", PDAF",
+        "features": "Laser AF, Dual-LED dual-tone flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 4100 mAh, non-removable",
+        "charging": "18W wired\n2.5W reverse wired",
+        "stand-by": "Up to 912 h (3G)",
+        "talk_time": "Up to 17 h (3G)",
+        "music_play": "Up to 72 h"
+      },
+      "misc": {
+        "colors": "Titanium Gray, Glacier Silver, Rose Pink, Sand Gold",
+        "models": "X00DDB, X00DDA, X00DD",
+        "price": "About 190 EUR"
+      },
+      "our_tests": {
+        "performance": "GFXBench: 2.4fps (ES 3.1 onscreen)"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:01.942Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:02.040Z"
+}

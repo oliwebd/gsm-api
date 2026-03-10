@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp GX25/GZ200",
+    "slug": "sharp-gx25-gz200",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shgx25.gif",
+    "source": "sharp_gx25_gz200-924.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp GX25/GZ200",
+        "released-hl": "Released 2004, Q3",
+        "body-hl": "90g, 23.5mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displayres-hl": "320x240 pixels",
+        "camerapixels-hl": "0.3",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "780",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "gprstext": "Class 10",
+        "edge": "No",
+        "year": "2004, Q3",
+        "status": "Discontinued",
+        "dimensions": "92 x 46 x 23.5 mm (3.62 x 1.81 x 0.93 in)",
+        "weight": "90 g (3.17 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displayresolution": "320 x 240 pixels, 4:3 ratio",
+        "displayother": "Static and animated(GIF) wallpapers",
+        "memoryslot": "No",
+        "memoryother": "2.1 MB memory for gallery\n0.8 MB memory for MMS\n200 short messages",
+        "cam1modules": "VGA",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "gps": "No",
+        "radio": "No",
+        "featuresother": "Predictive text input\nOrganizer\nVoice memo",
+        "batdescription1": "Removable Li-Ion 780 mAh battery",
+        "batstandby1": "Up to 250 h",
+        "battalktime1": "Up to 3 h 30 min"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "gprs": "Class 10",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2004, Q3",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "92 x 46 x 23.5 mm (3.62 x 1.81 x 0.93 in)",
+        "weight": "90 g (3.17 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "resolution": "320 x 240 pixels, 4:3 ratio",
+        "extra": "Static and animated(GIF) wallpapers"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "500 x 8 fields, Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "extra": "2.1 MB memory for gallery\n0.8 MB memory for MMS\n200 short messages"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No"
+      },
+      "features": {
+        "messaging": "SMS, EMS, MMS, Email",
+        "browser": "WAP",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "Predictive text input\nOrganizer\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 780 mAh battery",
+        "stand-by": "Up to 250 h",
+        "talk_time": "Up to 3 h 30 min"
+      },
+      "misc": {}
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:20.031Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:20.582Z"
+}

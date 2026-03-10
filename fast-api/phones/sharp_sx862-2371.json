@@ -1,0 +1,120 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp SX862",
+    "slug": "sharp-sx862",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-sx862.jpg",
+    "source": "sharp_sx862-2371.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp SX862",
+        "released-hl": "Released 2008",
+        "body-hl": "120g, 18mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "50MB storage, microSD slot",
+        "displaysize-hl": "3.2\"",
+        "displayres-hl": "854x480 pixels (Wide-VGA)",
+        "camerapixels-hl": "3",
+        "videopixels-hl": "480p",
+        "batsize-hl": "1500",
+        "comment": "Sharp WX-T92 for Taiwan",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 2100",
+        "speed": "HSPA 3.6/0.384 Mbps",
+        "year": "2008, May. Released 2008",
+        "status": "Discontinued",
+        "dimensions": "110 x 50 x 18 mm (4.33 x 1.97 x 0.71 in)",
+        "weight": "120 g (4.23 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "3.2 inches, 28.2 cm2 (~51.3% screen-to-body ratio)",
+        "displayresolution": "854 x 480 pixels (Wide-VGA), 16:9 ratio (~306 ppi density)",
+        "displayother": "Swivel and rotate display\nDownloadable wallpapers",
+        "memoryslot": "microSD (dedicated slot)",
+        "internalmemory": "50MB",
+        "cam1modules": "3.15 MP, AF",
+        "cam1video": "480p",
+        "cam2modules": "Yes",
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "gps": "No",
+        "radio": "No",
+        "usb": "2.0",
+        "featuresother": "MP3/MP4/3gp player\nPredictive text input\nOrganizer\nVoice memo\nDocument viewer (Word, Excel, PowerPoint, PDF)",
+        "batdescription1": "Removable Li-Ion battery",
+        "batstandby1": "Up to 350 h",
+        "battalktime1": "Up to 4 h 40 min",
+        "colors": "Black, Silver"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 2100",
+        "speed": "HSPA 3.6/0.384 Mbps"
+      },
+      "launch": {
+        "announced": "2008, May. Released 2008",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "110 x 50 x 18 mm (4.33 x 1.97 x 0.71 in)",
+        "weight": "120 g (4.23 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "3.2 inches, 28.2 cm2 (~51.3% screen-to-body ratio)",
+        "resolution": "854 x 480 pixels (Wide-VGA), 16:9 ratio (~306 ppi density)",
+        "extra": "Swivel and rotate display\nDownloadable wallpapers"
+      },
+      "memory": {
+        "card_slot": "microSD (dedicated slot)",
+        "phonebook": "Yes, up to 750 entries",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "50MB"
+      },
+      "main_camera": {
+        "single": "3.15 MP, AF",
+        "video": "480p"
+      },
+      "selfie_camera": {
+        "single": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "alert_types": "Vibration; Downloadable polyphonic, MP3, AAC+ ringtones",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "2.0"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email (POP3 only)",
+        "browser": "WAP 2.0/xHTML",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "MP3/MP4/3gp player\nPredictive text input\nOrganizer\nVoice memo\nDocument viewer (Word, Excel, PowerPoint, PDF)"
+      },
+      "battery": {
+        "type": "Removable Li-Ion battery",
+        "stand-by": "Up to 350 h",
+        "talk_time": "Up to 4 h 40 min"
+      },
+      "misc": {
+        "colors": "Black, Silver"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:17.538Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:17.680Z"
+}

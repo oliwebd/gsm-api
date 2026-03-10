@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel A100",
+    "slug": "itel-a100",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-a100.jpg",
+    "source": "itel_a100-14211.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel A100",
+        "released-hl": "Released 2025, October",
+        "os-hl": "Android 15, itel OS 15",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3-8",
+        "chipset-hl": "Unisoc T7250",
+        "batsize-hl": "5000",
+        "battype-hl": "15W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, September 25",
+        "status": "Available. Released 2025, October",
+        "dimensions": "8.1 mm thickness",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP65 dust tight and water resistant (low pressure water jets)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "IPS LCD, 90Hz, 700 nits",
+        "displaysize": "6.75 inches, 110.0 cm2",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "os": "Android 15 (Go edition), itel OS 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 3GB RAM, 128GB 4GB RAM, 128GB 8GB RAM",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer",
+        "batdescription1": "5000 mAh",
+        "colors": "Fresh Green, Star Titanium, Shadow Titanium"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September 25",
+        "status": "Available. Released 2025, October"
+      },
+      "body": {
+        "dimensions": "8.1 mm thickness",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP65 dust tight and water resistant (low pressure water jets)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 700 nits",
+        "size": "6.75 inches, 110.0 cm2",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15 (Go edition), itel OS 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 3GB RAM, 128GB 4GB RAM, 128GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "infrared_port": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Fresh Green, Star Titanium, Shadow Titanium"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:41.899Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:41.983Z"
+}

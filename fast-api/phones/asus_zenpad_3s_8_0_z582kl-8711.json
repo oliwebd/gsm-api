@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenpad 3s 8.0 Z582KL",
+    "slug": "asus-zenpad-3s-8-0-z582kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenpad-3-80-z581kl-.jpg",
+    "source": "asus_zenpad_3s_8_0_z582kl-8711.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenpad 3s 8.0 Z582KL",
+        "released-hl": "Released 2017, November",
+        "body-hl": "6.9mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "7.9\"",
+        "displayres-hl": "1536x2048 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon 652",
+        "batsize-hl": "4680",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2017, May. Released 2017, November",
+        "status": "Discontinued",
+        "dimensions": "6.9 mm thickness",
+        "weight": "-",
+        "sim": "Micro-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "7.9 inches, 193.3 cm2",
+        "displayresolution": "1536 x 2048 pixels, 4:3 ratio (~324 ppi density)",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8976 Snapdragon 652 (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A72 & 4x1.4 GHz Cortex-A53)",
+        "gpu": "Adreno 510",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM, 64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "optionalother": "24-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 4680 mAh, non-removable (18 Wh)",
+        "colors": "Black",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, May. Released 2017, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "6.9 mm thickness",
+        "weight": "-",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "7.9 inches, 193.3 cm2",
+        "resolution": "1536 x 2048 pixels, 4:3 ratio (~324 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Qualcomm MSM8976 Snapdragon 652 (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A72 & 4x1.4 GHz Cortex-A53)",
+        "gpu": "Adreno 510"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM, 64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 4680 mAh, non-removable (18 Wh)"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 250 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:59.957Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:00.165Z"
+}

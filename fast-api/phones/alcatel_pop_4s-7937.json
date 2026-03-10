@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Pop 4S",
+    "slug": "alcatel-pop-4s",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-pop-4s.jpg",
+    "source": "alcatel_pop_4s-7937.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Pop 4S",
+        "released-hl": "Released 2016, Q3",
+        "body-hl": "7.9mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6755M",
+        "batsize-hl": "2960",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - EMEA",
+        "net4g": "1, 3, 7, 8, 20, 28 - EMEA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps or LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2016, February. Released 2016, Q3",
+        "status": "Discontinued",
+        "dimensions": "152 x 77 x 7.9 mm (5.98 x 3.03 x 0.31 in)",
+        "weight": "-",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6755M (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "cam1modules": "13 MP, f/2.0, 1/3.0\", PDAF",
+        "cam1features": "Dual-LED dual-tone flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "Yes (optional)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity/ gyro, compass (optional)",
+        "batdescription1": "Li-Ion 2960 mAh, non-removable",
+        "batstandby1": "Up to 500 h (2G) / Up to 480 h (3G)",
+        "battalktime1": "Up to 15 h (2G) / Up to 12 h (3G)",
+        "colors": "‎Black, Brown, Green, Blue, Red",
+        "models": "5095K, 5095I",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - EMEA",
+        "extra": "2, 3, 4, 5, 7, 17, 27, 28 - USA",
+        "4g_bands": "1, 3, 7, 8, 20, 28 - EMEA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps or LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, February. Released 2016, Q3",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152 x 77 x 7.9 mm (5.98 x 3.03 x 0.31 in)",
+        "weight": "-",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~71.3% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6755M (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, 1/3.0\", PDAF",
+        "features": "Dual-LED dual-tone flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "Yes (optional)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity/ gyro, compass (optional)"
+      },
+      "battery": {
+        "type": "Li-Ion 2960 mAh, non-removable",
+        "charging": "10W wired",
+        "stand-by": "Up to 500 h (2G) / Up to 480 h (3G)",
+        "talk_time": "Up to 15 h (2G) / Up to 12 h (3G)"
+      },
+      "misc": {
+        "colors": "‎Black, Brown, Green, Blue, Red",
+        "models": "5095K, 5095I",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:20.761Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:21.027Z"
+}

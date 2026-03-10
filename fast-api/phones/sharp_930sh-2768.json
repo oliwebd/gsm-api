@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp 930SH",
+    "slug": "sharp-930sh",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-930sh.jpg",
+    "source": "sharp_930sh-2768.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp 930SH",
+        "released-hl": "Released 2008, November",
+        "body-hl": "110g, 15.2mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "100MB storage, microSDHC slot",
+        "displaysize-hl": "3.0\"",
+        "displayres-hl": "854x480 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "480p",
+        "batsize-hl": "680",
+        "comment": "Sharp WX-T930 for Taiwan\nSharp 1810C for China",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 2100",
+        "speed": "HSPA 3.6/0.384 Mbps",
+        "year": "2008, October. Released 2008, November",
+        "status": "Discontinued",
+        "dimensions": "105 x 48 x 15.2 mm (4.13 x 1.89 x 0.60 in)",
+        "weight": "110 g (3.88 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 16M colors",
+        "displaysize": "3.0 inches, 24.8 cm2 (~49.2% screen-to-body ratio)",
+        "displayresolution": "854 x 480 pixels, 16:9 ratio (~327 ppi density)",
+        "displayother": "External 0.8 inch display, 86x16 pixels",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "100MB",
+        "cam1modules": "8 MP, AF",
+        "cam1video": "w480p@30fps",
+        "cam2modules": "Yes",
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "gps": "No",
+        "radio": "No",
+        "usb": "2.0",
+        "sensors": "Accelerometer",
+        "featuresother": "MP3/WAV/eAAC+ player\nMP4/H.264 player\nOrganizer\nDocument viewer\nQR code reader\nVoice memo",
+        "batdescription1": "Removable Li-Ion 680 mAh battery",
+        "batstandby1": "Up to 260 h (2G) / Up to 250 h (3G)",
+        "battalktime1": "Up to 3 h 30 min (2G) / Up to 3 h 10 min (3G)",
+        "colors": "Black, Blue Green, Pink, White Silver, Silver Violet"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 2100",
+        "speed": "HSPA 3.6/0.384 Mbps"
+      },
+      "launch": {
+        "announced": "2008, October. Released 2008, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "105 x 48 x 15.2 mm (4.13 x 1.89 x 0.60 in)",
+        "weight": "110 g (3.88 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 16M colors",
+        "size": "3.0 inches, 24.8 cm2 (~49.2% screen-to-body ratio)",
+        "resolution": "854 x 480 pixels, 16:9 ratio (~327 ppi density)",
+        "extra": "External 0.8 inch display, 86x16 pixels"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "phonebook": "1000 entries, Photocall",
+        "call_records": "30 dialed, 30 received, 30 missed calls",
+        "internal": "100MB"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "video": "w480p@30fps"
+      },
+      "selfie_camera": {
+        "single": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer",
+        "messaging": "SMS, MMS, Email, IM",
+        "browser": "WAP 2.0/xHTML, HTML",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "MP3/WAV/eAAC+ player\nMP4/H.264 player\nOrganizer\nDocument viewer\nQR code reader\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 680 mAh battery",
+        "stand-by": "Up to 260 h (2G) / Up to 250 h (3G)",
+        "talk_time": "Up to 3 h 30 min (2G) / Up to 3 h 10 min (3G)"
+      },
+      "misc": {
+        "colors": "Black, Blue Green, Pink, White Silver, Silver Violet"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:16.677Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:16.765Z"
+}

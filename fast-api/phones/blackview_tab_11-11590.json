@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Tab 11",
+    "slug": "blackview-tab-11",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-TAB11.jpg",
+    "source": "blackview_tab_11-11590.php",
+    "price": {
+      "unofficial_price": 23200,
+      "official_price": 30160
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Tab 11",
+        "released-hl": "Released 2021, November",
+        "body-hl": "460g, 8.1mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.36\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc Tiger T618",
+        "batsize-hl": "6580",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE",
+        "year": "2021, November 15",
+        "status": "Available. Released 2021, November",
+        "dimensions": "247 x 156.7 x 8.1 mm (9.72 x 6.17 x 0.32 in)",
+        "weight": "460 g (1.01 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.36 inches, 305.5 cm2 (~78.9% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~225 ppi density)",
+        "displayprotection": "Asahi Glass",
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T618 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali G52 MP2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, (wide)\nother unspecified camera",
+        "cam1features": "LED flash",
+        "cam1video": "720p",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "6580 mAh",
+        "colors": "Gray, Green, Silver",
+        "price": "About 210 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, November 15",
+        "status": "Available. Released 2021, November"
+      },
+      "body": {
+        "dimensions": "247 x 156.7 x 8.1 mm (9.72 x 6.17 x 0.32 in)",
+        "weight": "460 g (1.01 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.36 inches, 305.5 cm2 (~78.9% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~225 ppi density)",
+        "protection": "Asahi Glass"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T618 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali G52 MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.0, (wide)\nother unspecified camera",
+        "features": "LED flash",
+        "video": "720p"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "6580 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Gray, Green, Silver",
+        "price": "About 210 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:20.738Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:21.013Z"
+}

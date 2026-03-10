@@ -1,0 +1,176 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE nubia Z80 Ultra",
+    "slug": "zte-nubia-z80-ultra",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-z80-ultra.jpg",
+    "source": "zte_nubia_z80_ultra_5g-14247.php",
+    "price": {
+      "unofficial_price": 71600,
+      "official_price": 93080
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE nubia Z80 Ultra",
+        "released-hl": "Released 2025, October 22",
+        "body-hl": "227g, 8.6mm thickness",
+        "os-hl": "Android 16, Nebula AIOS 2",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.85\"",
+        "displayres-hl": "1216x2688 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Elite Gen 5",
+        "batsize-hl": "7200",
+        "battype-hl": "80W80W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 83, 84, 89 SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, October 22",
+        "status": "Available. Released 2025, October 22",
+        "dimensions": "164.5 x 77.2 x 8.6 mm (6.48 x 3.04 x 0.34 in)",
+        "weight": "227 g (8.01 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 144Hz, 2592Hz PWM, HDR10, 2000 nits (peak)",
+        "displaysize": "6.85 inches, 113.7 cm2 (~89.5% screen-to-body ratio)",
+        "displayresolution": "1216 x 2688 pixels (~431 ppi density)",
+        "displayprotection": "Unspecified",
+        "os": "Android 16, Nebula AIOS 2",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "50 MP, f/1.7, 35mm (standard), 1/1.3\", 1.2µm, PDAF, OIS\n64 MP, f/2.5, 70mm (periscope telephoto), 1/2.0\", 0.7µm, multi-directional PDAF (15cm - ∞), OIS, 2.7x optical zoom (vs. 26mm cam)\n50 MP, f/1.8, 18mm (ultrawide), 1/1.55\", PDAF",
+        "cam1features": "Laser AF, color spectrum sensor, Ring-LED, dual-tone flash, panorama, DSG HDR",
+        "cam1video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60fps, gyro-EIS, HDR10, 10‑bit video",
+        "cam2modules": "16 MP, f/2.0, 24mm (wide), 1/2.8\", 1.12µm, under display",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio\nSnapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless / 5.4 (China)",
+        "gps": "GPS (L1+L2+L5), GLONASS (G1+G5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 7200 mAh",
+        "colors": "Black, White, Starry Night Blue, Luo Tian Yi Red",
+        "models": "NX741J",
+        "price": "About 650 EUR",
+        "tbench": "AnTuTu: 2941801 (v10), 3874804 (v11)\nGeekBench: 10971 (v6)\n3DMark: 7604 (Wild Life Extreme)",
+        "batlife2": "Active use score 20:13h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 83, 84, 89 SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, October 22",
+        "status": "Available. Released 2025, October 22"
+      },
+      "body": {
+        "dimensions": "164.5 x 77.2 x 8.6 mm (6.48 x 3.04 x 0.34 in)",
+        "weight": "227 g (8.01 oz)",
+        "build": "Glass front, aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 144Hz, 2592Hz PWM, HDR10, 2000 nits (peak)",
+        "size": "6.85 inches, 113.7 cm2 (~89.5% screen-to-body ratio)",
+        "resolution": "1216 x 2688 pixels (~431 ppi density)",
+        "protection": "Unspecified"
+      },
+      "platform": {
+        "os": "Android 16, Nebula AIOS 2",
+        "chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+        "cpu": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+        "gpu": "Adreno 840"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.7, 35mm (standard), 1/1.3\", 1.2µm, PDAF, OIS\n64 MP, f/2.5, 70mm (periscope telephoto), 1/2.0\", 0.7µm, multi-directional PDAF (15cm - ∞), OIS, 2.7x optical zoom (vs. 26mm cam)\n50 MP, f/1.8, 18mm (ultrawide), 1/1.55\", PDAF",
+        "features": "Laser AF, color spectrum sensor, Ring-LED, dual-tone flash, panorama, DSG HDR",
+        "video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60fps, gyro-EIS, HDR10, 10‑bit video"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, 24mm (wide), 1/2.8\", 1.12µm, under display",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio\nSnapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+        "bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless / 5.4 (China)",
+        "positioning": "GPS (L1+L2+L5), GLONASS (G1+G5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a), QZSS (L1+L5)",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 7200 mAh",
+        "charging": "80W wired, PD3.0, QC4 (International)\n90W wired, PD3.0, QC4 (China)\n80W wireless"
+      },
+      "misc": {
+        "colors": "Black, White, Starry Night Blue, Luo Tian Yi Red",
+        "models": "NX741J",
+        "price": "About 650 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 2941801 (v10), 3874804 (v11)\nGeekBench: 10971 (v6)\n3DMark: 7604 (Wild Life Extreme)",
+        "display": "1723 nits max brightness (measured)",
+        "loudspeaker": "-24.7 LUFS (Very good)",
+        "battery": "Active use score 20:13h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:28.294Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:28.414Z"
+}

@@ -46,27 +46,25 @@ const getScrapedContent = async (env: Env, urlSegment: string): Promise<string> 
     'Pragma': 'no-cache',
   };
 
-  // ── Try proxy first (if credentials configured) ──────────────────────────
-  if (env.PROXY_USER && env.PROXY_PASS) {
-    try {
-      const response = await fetchWithProxyRotation(
-        targetUrl,
-        env.PROXY_USER,
-        env.PROXY_PASS,
-        headers
-      );
+  // ── Try scrape.do proxy rotation first ───────────────────────────────────
+  try {
+    const response = await fetchWithProxyRotation(
+      targetUrl,
+      env.PROXY_USER ?? '',
+      env.PROXY_PASS ?? '',
+      headers
+    );
 
-      if (!response.ok) {
-        throw new Error(`Proxy returned HTTP ${response.status}`);
-      }
-
-      return await response.text();
-
-    } catch (proxyErr) {
-      // All 10 proxies failed — fall through to direct fetch
-      console.warn('[scraper] All proxies exhausted, falling back to direct fetch');
-      await logError(env.DB, 'Proxy rotation exhausted', proxyErr, { urlSegment, targetUrl });
+    if (!response.ok) {
+      throw new Error(`Proxy returned HTTP ${response.status}`);
     }
+
+    return await response.text();
+
+  } catch (proxyErr) {
+    // All 4 scrape.do keys failed — fall through to direct fetch
+    console.warn('[scraper] All scrape.do keys exhausted, falling back to direct fetch');
+    await logError(env.DB, 'scrape.do rotation exhausted', proxyErr, { urlSegment, targetUrl });
   }
 
   // ── Direct fetch fallback (CF PoP IPs rotate naturally) ──────────────────
@@ -348,8 +346,6 @@ export const parseBrand = async (
 
 // ---------------------------------------------------------------------------
 // Google Cache fetch — for phone specs pages only
-// Tries to get a cached copy from Google before hitting GSMarena directly.
-// Strips Google's injected header wrapper from the response HTML.
 // ---------------------------------------------------------------------------
 
 const fetchViaGoogleCache = async (targetUrl: string): Promise<string> => {
@@ -376,8 +372,6 @@ const fetchViaGoogleCache = async (targetUrl: string): Promise<string> => {
     }
 
     const html = await response.text();
-
-    // Google injects a header bar at the top — strip everything before <html
     const htmlStart = html.indexOf('<!DOCTYPE') !== -1
       ? html.indexOf('<!DOCTYPE')
       : html.indexOf('<html');
@@ -408,7 +402,7 @@ export const parsePhoneData = async (
     if (cached) return cached as PhoneDetails;
   }
 
-  // ── Fetch order for specs: Google Cache → proxy → direct ─────────────────
+  // ── Fetch order: Google Cache → scrape.do → direct ────────────────────────
   let html: string;
   const targetUrl = `https://www.gsmarena.com/${item}.php`;
 
@@ -417,15 +411,13 @@ export const parsePhoneData = async (
     html = await fetchViaGoogleCache(targetUrl);
     console.log(`[scraper] Google Cache hit for ${item}`);
   } catch (googleErr) {
-    console.warn(`[scraper] Google Cache failed for ${item}, falling back to proxy/direct`);
+    console.warn(`[scraper] Google Cache failed for ${item}, falling back to scrape.do`);
     await logError(env.DB, 'Google Cache failed', googleErr, { item, targetUrl });
-    // Fall back to normal scraper (proxy → direct)
     html = await getScrapedContent(env, `${item}.php`);
   }
 
   try {
     const $    = cheerio.load(html);
-
     const data: PhoneDetails  = {};
     const scriptText = $('script:contains("HISTORY_ITEM_ID")').first().html() ?? '';
 
@@ -462,16 +454,13 @@ export const parsePhoneData = async (
 
     // ── Smart TTL ────────────────────────────────────────────────────────────
     let ttl = TTL_PHONE_DEFAULT;
-
     const specs  = data.specifications ?? {};
     const status = specs.launch?.status ?? '';
 
-    // Available device → cache 1 week (price may change)
     if (status.toLowerCase().includes('available')) {
       ttl = TTL_PHONE_WEEK;
     }
 
-    // Fully reviewed device → cache 3 months (stable data)
     const tests = specs.our_tests ?? {};
     if (tests.performance && tests.display && tests.loudspeaker && tests.battery) {
       ttl = TTL_PHONE_3MONTHS;

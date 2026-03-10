@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M5c",
+    "slug": "meizu-m5c",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5c-.jpg",
+    "source": "meizu_m5c-8697.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M5c",
+        "released-hl": "Released 2017, June",
+        "body-hl": "135g, 8.3mm thickness",
+        "os-hl": "Android 6.0, Flyme 6",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6737",
+        "batsize-hl": "3000",
+        "comment": "Also known as Meizu A5, Meizu Charm Blue A5",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 38, 40",
+        "speed": "HSPA, LTE",
+        "year": "2017, May. Released 2017, June",
+        "status": "Discontinued",
+        "dimensions": "144 x 70.5 x 8.3 mm (5.67 x 2.78 x 0.33 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~67.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 6.0 (Marshmallow), Flyme 6",
+        "chipset": "Mediatek MT6737 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "8 MP, f/2.0, AF",
+        "cam1features": "Dual-LED dual-tone flash, panorama",
+        "cam1video": "720p@30fps",
+        "cam2modules": "5 MP, f/2.2",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, gyro (digital), proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Black, Blue, Red, Gold, Pink",
+        "models": "M5c, MZ-M5c",
+        "price": "About 140 EUR",
+        "tbench": "GeekBench: 1285 (v4.4)"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 38, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, May. Released 2017, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "144 x 70.5 x 8.3 mm (5.67 x 2.78 x 0.33 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~67.9% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), Flyme 6",
+        "chipset": "Mediatek MT6737 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.0, AF",
+        "features": "Dual-LED dual-tone flash, panorama",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro (digital), proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, Blue, Red, Gold, Pink",
+        "models": "M5c, MZ-M5c",
+        "price": "About 140 EUR"
+      },
+      "our_tests": {
+        "performance": "GeekBench: 1285 (v4.4)"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:40.162Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:40.250Z"
+}

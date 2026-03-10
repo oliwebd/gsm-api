@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Zero 40 4G",
+    "slug": "infinix-zero-40-4g",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-zero-40-4g-.jpg",
+    "source": "infinix_zero_40_4g-13276.php",
+    "price": {
+      "unofficial_price": 27600,
+      "official_price": 35880
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Zero 40 4G",
+        "released-hl": "Released 2024, September 08",
+        "body-hl": "180g, 7.7mm thickness",
+        "os-hl": "Android 14, up to 2 major upgrades, XOS 14.5",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2436 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G100",
+        "batsize-hl": "5000",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, August 29",
+        "status": "Available. Released 2024, September 08",
+        "dimensions": "164.3 x 74.6 x 7.7 mm (6.47 x 2.94 x 0.30 in)",
+        "weight": "180 g (6.35 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 1300 nits (HBM)",
+        "displaysize": "6.78 inches, 109.9 cm2 (~89.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2436 pixels (~393 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 14, up to 2 major Android upgrades, XOS 14.5",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 512GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "108 MP, f/1.8, (wide), 1/1.67\", PDAF, OIS\n50 MP, f/2.0, 120˚, (ultrawide), 1/2.76\", PDAF\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30/60fps, gyro-EIS, OIS",
+        "cam2modules": "50 MP, f/2.5, 21mm (wide), 1/2.76\", PDAF",
+        "cam2features": "Dual-LED flash",
+        "cam2video": "1440p@30fps, 1080p@30/60fps",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio\nTuned by JBL",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Misty Aqua, Rock Black, Blossom Glow",
+        "models": "X6860",
+        "price": "About 250 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, August 29",
+        "status": "Available. Released 2024, September 08"
+      },
+      "body": {
+        "dimensions": "164.3 x 74.6 x 7.7 mm (6.47 x 2.94 x 0.30 in)",
+        "weight": "180 g (6.35 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 1300 nits (HBM)",
+        "size": "6.78 inches, 109.9 cm2 (~89.7% screen-to-body ratio)",
+        "resolution": "1080 x 2436 pixels (~393 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 14, up to 2 major Android upgrades, XOS 14.5",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 512GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "108 MP, f/1.8, (wide), 1/1.67\", PDAF, OIS\n50 MP, f/2.0, 120˚, (ultrawide), 1/2.76\", PDAF\nAuxiliary lens",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30/60fps, gyro-EIS, OIS"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.5, 21mm (wide), 1/2.76\", PDAF",
+        "features": "Dual-LED flash",
+        "video": "1440p@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio\nTuned by JBL"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "45W wired, 50% in 25 min\n10W reverse wired\nBypass Charging 2.0"
+      },
+      "misc": {
+        "colors": "Misty Aqua, Rock Black, Blossom Glow",
+        "models": "X6860",
+        "price": "About 250 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:22.222Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:22.307Z"
+}

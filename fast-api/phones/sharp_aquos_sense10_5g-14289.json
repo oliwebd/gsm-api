@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos sense10",
+    "slug": "sharp-aquos-sense10",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sense10.jpg",
+    "source": "sharp_aquos_sense10_5g-14289.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos sense10",
+        "released-hl": "Released 2025, November",
+        "body-hl": "166g, 8.9mm thickness",
+        "os-hl": "Android 16, up to 3 major Android upgrades",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.1\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Snapdragon 7s Gen 3",
+        "batsize-hl": "5000",
+        "battype-hl": "36W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, October 31",
+        "status": "Available. Released 2025, November",
+        "dimensions": "149 x 73 x 8.9 mm (5.87 x 2.87 x 0.35 in)",
+        "weight": "166 g (5.86 oz)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H/MIL-STD-810G compliant\nDrop resistant up to 1.2m",
+        "displaytype": "LTPO IGZO OLED, 1B colors, 240Hz, 1500 nits (HBM), 2000 nits (peak)",
+        "displaysize": "6.1 inches, 91.3 cm2 (~84.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~422 ppi density)",
+        "os": "Android 16, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+        "gpu": "Adreno 810",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n50 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.5\", PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "Yes, gyro-EIS",
+        "cam2modules": "32 MP, f/2.2, 25mm (wide)",
+        "cam2video": "Yes, gyro-EIS",
+        "optionalother": "24-bit/192kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "5.2, A2DP, LE, aptX Adaptive",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, DisplayPort 1.4",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Denim Navy, Khaki Green, Pale Pink, Pale Mint, Full Black, Light Silver",
+        "price": "About 350 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, October 31",
+        "status": "Available. Released 2025, November"
+      },
+      "body": {
+        "dimensions": "149 x 73 x 8.9 mm (5.87 x 2.87 x 0.35 in)",
+        "weight": "166 g (5.86 oz)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H/MIL-STD-810G compliant\nDrop resistant up to 1.2m"
+      },
+      "display": {
+        "type": "LTPO IGZO OLED, 1B colors, 240Hz, 1500 nits (HBM), 2000 nits (peak)",
+        "size": "6.1 inches, 91.3 cm2 (~84.0% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~422 ppi density)"
+      },
+      "platform": {
+        "os": "Android 16, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM7635 Snapdragon 7s Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.5 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)",
+        "gpu": "Adreno 810"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n50 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.5\", PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "Yes, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.2, 25mm (wide)",
+        "video": "Yes, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "5.2, A2DP, LE, aptX Adaptive",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, DisplayPort 1.4"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "36W wired"
+      },
+      "misc": {
+        "colors": "Denim Navy, Khaki Green, Pale Pink, Pale Mint, Full Black, Light Silver",
+        "price": "About 350 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:09.107Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:09.527Z"
+}

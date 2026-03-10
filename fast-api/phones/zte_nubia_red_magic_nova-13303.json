@@ -1,0 +1,165 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE nubia RedMagic Nova",
+    "slug": "zte-nubia-redmagic-nova",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-red-magic-nova.jpg",
+    "source": "zte_nubia_red_magic_nova-13303.php",
+    "price": {
+      "unofficial_price": 55100,
+      "official_price": 71630
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "24GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE nubia RedMagic Nova",
+        "released-hl": "Released 2024, September 05",
+        "body-hl": "530g, 7.3mm thickness",
+        "os-hl": "Android 14, Redmagic OS 9.5",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "10.9\"",
+        "displayres-hl": "1800x2880 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12-24",
+        "chipset-hl": "Snapdragon 8 Gen 3",
+        "batsize-hl": "10100",
+        "battype-hl": "120W",
+        "comment": "Also known as ZTE nubia Red Magic Nova Gaming Tablet, Zte nubia Red Magic Gaming Tablet Pro",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, September 05",
+        "status": "Available. Released 2024, September 05",
+        "dimensions": "253.3 x 164.6 x 7.3 mm (9.97 x 6.48 x 0.29 in)",
+        "weight": "530 g (1.17 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "RGB light on the back\nBuilt-in cooling fan (Illuminated)\nAviation-grade aluminum frame",
+        "displaytype": "IPS LCD, 144Hz, 550 nits",
+        "displaysize": "10.9 inches, 344.5 cm2 (~82.6% screen-to-body ratio)",
+        "displayresolution": "1800 x 2880 pixels, 16:10 ratio (~312 ppi density)",
+        "os": "Android 14, Redmagic OS 9.5",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "8-core (1x3.4GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.8, 26mm (wide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "20 MP, f/2.0, 26mm (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "No",
+        "nfc": "Yes (no payments support)",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, video output, magnetic connector pins",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "10100 mAh",
+        "colors": "Cyclone, Snowfall, Midnight",
+        "price": "About 500 EUR",
+        "tbench": "AnTuTu: 2128514 (v10)\nGeekBench: 7206 (v6)\n3DMark: 5399 (Wild Life Extreme)",
+        "batlife2": "Active use score 10:51h"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, September 05",
+        "status": "Available. Released 2024, September 05"
+      },
+      "body": {
+        "dimensions": "253.3 x 164.6 x 7.3 mm (9.97 x 6.48 x 0.29 in)",
+        "weight": "530 g (1.17 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "RGB light on the back\nBuilt-in cooling fan (Illuminated)\nAviation-grade aluminum frame"
+      },
+      "display": {
+        "type": "IPS LCD, 144Hz, 550 nits",
+        "size": "10.9 inches, 344.5 cm2 (~82.6% screen-to-body ratio)",
+        "resolution": "1800 x 2880 pixels, 16:10 ratio (~312 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, Redmagic OS 9.5",
+        "chipset": "Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "8-core (1x3.4GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520)",
+        "gpu": "Adreno 750 (1 GHz)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.8, 26mm (wide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.0, 26mm (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "No",
+        "nfc": "Yes (no payments support)",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, video output, magnetic connector pins"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "10100 mAh",
+        "charging": "80W wired, 100% in 55 min - International model\n120W wired, 50% in 15 min, 100% in 45 min - China model"
+      },
+      "misc": {
+        "colors": "Cyclone, Snowfall, Midnight",
+        "price": "About 500 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 2128514 (v10)\nGeekBench: 7206 (v6)\n3DMark: 5399 (Wild Life Extreme)",
+        "display": "517 nits max brightness (measured)",
+        "loudspeaker": "-23.9 LUFS (Very good)",
+        "battery": "Active use score 10:51h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:32.462Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:32.592Z"
+}

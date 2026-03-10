@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi Power 5",
+    "slug": "umidigi-power-5",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-power5.jpg",
+    "source": "umidigi_power_5-13105.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi Power 5",
+        "released-hl": "Released 2021",
+        "body-hl": "211g, 9.9mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.53\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Helio G25",
+        "batsize-hl": "6150",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2021. Released 2021",
+        "status": "Discontinued",
+        "dimensions": "164.8 x 76.9 x 9.9 mm (6.49 x 3.03 x 0.39 in)",
+        "weight": "211 g (7.44 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.53 inches, 102.9 cm2 (~81.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 3GB RAM, 128GB 4GB RAM",
+        "cam1modules": "16 MP, f/2.0, (wide), AF\n8 MP, 120˚ (ultrawide)\n5 MP (macro)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass, thermometer (skin temperature)",
+        "batdescription1": "6150 mAh",
+        "colors": "Carbon Grey, Jade Green, Sapphire Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021. Released 2021",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "164.8 x 76.9 x 9.9 mm (6.49 x 3.03 x 0.39 in)",
+        "weight": "211 g (7.44 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.53 inches, 102.9 cm2 (~81.2% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek Helio G25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 3GB RAM, 128GB 4GB RAM"
+      },
+      "main_camera": {
+        "triple": "16 MP, f/2.0, (wide), AF\n8 MP, 120˚ (ultrawide)\n5 MP (macro)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass, thermometer (skin temperature)"
+      },
+      "battery": {
+        "type": "6150 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Carbon Grey, Jade Green, Sapphire Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:01.622Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:02.174Z"
+}

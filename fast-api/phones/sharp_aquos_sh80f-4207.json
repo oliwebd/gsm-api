@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos SH80F",
+    "slug": "sharp-aquos-sh80f",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/orange-sharp-AQUOS-PHONE-SH80F.jpg",
+    "source": "sharp_aquos_sh80f-4207.php",
+    "price": {
+      "unofficial_price": 51800,
+      "official_price": 67340
+    },
+    "variants": [
+      {
+        "rom": "2GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos SH80F",
+        "released-hl": "Released 2011, October",
+        "body-hl": "135g, 11.9mm thickness",
+        "os-hl": "Android 2.3",
+        "storage-hl": "2GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.2\"",
+        "displayres-hl": "540x960 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "512",
+        "batsize-hl": "1240",
+        "comment": "For Orange\nAlso known as Sharp AQUOS PHONE SH80F",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA",
+        "year": "2011, September. Released 2011, October",
+        "status": "Discontinued",
+        "dimensions": "127 x 64 x 11.9 mm (5.0 x 2.52 x 0.47 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "3D LCD",
+        "displaysize": "4.2 inches, 48.6 cm2 (~59.8% screen-to-body ratio)",
+        "displayresolution": "540 x 960 pixels, 16:9 ratio (~262 ppi density)",
+        "displayother": "TapFlow UI",
+        "os": "Android 2.3 (Gingerbread)",
+        "cpu": "1.0 GHz Scorpion",
+        "gpu": "Adreno 205",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "2GB 512MB RAM",
+        "cam1modules": "8 MP, AF\n8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p (2D), 720p (3D)",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, DLNA, hotspot",
+        "bluetooth": "3.0, A2DP, EDR",
+        "gps": "GPS, A-GPS",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "HDMI port\nMP3/AAC+/WAV/WMA player\nMP4/Xvid/H.264/WMV player\nOrganizer\n3D photo viewer\nDocument viewer/editor\nVoice memo/dial\nPredictive text input",
+        "batdescription1": "Removable Li-Ion 1240 mAh battery",
+        "batstandby1": "Up to 450 h (2G) / Up to 410 h (3G)",
+        "battalktime1": "Up to 5 h 20 min (2G) / Up to 5 h 20 min (3G)",
+        "colors": "Black",
+        "price": "About 470 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA"
+      },
+      "launch": {
+        "announced": "2011, September. Released 2011, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "127 x 64 x 11.9 mm (5.0 x 2.52 x 0.47 in)",
+        "weight": "135 g (4.76 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "3D LCD",
+        "size": "4.2 inches, 48.6 cm2 (~59.8% screen-to-body ratio)",
+        "resolution": "540 x 960 pixels, 16:9 ratio (~262 ppi density)",
+        "extra": "TapFlow UI"
+      },
+      "platform": {
+        "os": "Android 2.3 (Gingerbread)",
+        "cpu": "1.0 GHz Scorpion",
+        "gpu": "Adreno 205"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "2GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF\n8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p (2D), 720p (3D)"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, DLNA, hotspot",
+        "bluetooth": "3.0, A2DP, EDR",
+        "positioning": "GPS, A-GPS",
+        "infrared_port": "Yes",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "HDMI port\nMP3/AAC+/WAV/WMA player\nMP4/Xvid/H.264/WMV player\nOrganizer\n3D photo viewer\nDocument viewer/editor\nVoice memo/dial\nPredictive text input"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 1240 mAh battery",
+        "stand-by": "Up to 450 h (2G) / Up to 410 h (3G)",
+        "talk_time": "Up to 5 h 20 min (2G) / Up to 5 h 20 min (3G)"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 470 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:16.922Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:17.032Z"
+}

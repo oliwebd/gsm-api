@@ -1,0 +1,110 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot N1",
+    "slug": "cubot-n1",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-n1.jpg",
+    "source": "cubot_n1-12358.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot N1",
+        "released-hl": "Released 2021",
+        "body-hl": "55g, 14.5mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.28\"",
+        "displayres-hl": "240x240 pixels",
+        "batsize-hl": "450",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2021",
+        "status": "Available. Released 2021",
+        "dimensions": "49.5 x 49.5 x 14.5 mm (1.95 x 1.95 x 0.57 in)",
+        "weight": "55 g (1.94 oz)",
+        "sim": "No",
+        "bodyother": "Waterproof (5ATM)\n50m water resistant",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.28 inches",
+        "displayresolution": "240 x 240 pixels (~265 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "batdescription1": "450 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2021",
+        "status": "Available. Released 2021"
+      },
+      "body": {
+        "dimensions": "49.5 x 49.5 x 14.5 mm (1.95 x 1.95 x 0.57 in)",
+        "weight": "55 g (1.94 oz)",
+        "sim": "No",
+        "extra": "Waterproof (5ATM)\n50m water resistant"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.28 inches",
+        "resolution": "240 x 240 pixels (~265 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "450 mAh"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:41.683Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:41.783Z"
+}

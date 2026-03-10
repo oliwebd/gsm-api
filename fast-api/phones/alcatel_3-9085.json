@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel 3",
+    "slug": "alcatel-3",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-3-.jpg",
+    "source": "alcatel_3-9085.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 3",
+        "released-hl": "Released 2018, May",
+        "body-hl": "145g, 8.5mm thickness",
+        "os-hl": "Android 8.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6739",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - 5052A",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 28 - 5052A",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, February. Released 2018, May",
+        "status": "Discontinued",
+        "dimensions": "147.1 x 68.8 x 8.5 mm (5.79 x 2.71 x 0.33 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 78.1 cm2 (~77.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)",
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Mediatek MT6739 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100",
+        "memoryslot": "microSDXC",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, 1/3.1\", 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes (5052Y only)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Spectrum Black, Spectrum Gold (LATAM), Spectrum Black, Spectrum Blue (APAC), Spectrum Black, Spectrum Blue, Spectrum Gold (EU/MEA)",
+        "models": "5052D, 5052A, 5052Y",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - 5052A",
+        "extra": "1, 3, 7, 8, 20 - 5052Y/D",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 28 - 5052A",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, February. Released 2018, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "147.1 x 68.8 x 8.5 mm (5.79 x 2.71 x 0.33 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 78.1 cm2 (~77.1% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~293 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Mediatek MT6739 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, 1/3.1\", 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes (5052Y only)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Spectrum Black, Spectrum Gold (LATAM), Spectrum Black, Spectrum Blue (APAC), Spectrum Black, Spectrum Blue, Spectrum Gold (EU/MEA)",
+        "models": "5052D, 5052A, 5052Y",
+        "price": "About 170 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:16.940Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:17.091Z"
+}

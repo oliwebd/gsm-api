@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos SH8298U",
+    "slug": "sharp-aquos-sh8298u",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-sh8298u.jpg",
+    "source": "sharp_aquos_sh8298u-4149.php",
+    "variants": [
+      {
+        "rom": "2GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos SH8298U",
+        "released-hl": "Released 2011, September",
+        "os-hl": "Android 2.3.4",
+        "storage-hl": "2GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.2\"",
+        "displayres-hl": "540x960 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "512",
+        "batsize-hl": "1240",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA",
+        "speed": "HSPA",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2011, September. Released 2011, September",
+        "status": "Discontinued",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Mini-SIM",
+        "displaytype": "3D LCD",
+        "displaysize": "4.2 inches, 48.6 cm2",
+        "displayresolution": "540 x 960 pixels, 16:9 ratio (~262 ppi density)",
+        "os": "Android 2.3.4 (Gingerbread)",
+        "cpu": "1.4 GHz Scorpion",
+        "gpu": "Adreno 205",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "2GB 512MB RAM",
+        "cam1modules": "8 MP, AF\n8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n, DLNA, hotspot",
+        "bluetooth": "3.0, A2DP, EDR",
+        "gps": "GPS, A-GPS",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "MP3/AAC+/WAV/WMA player\nMP4/Xvid/H.264/WMV player\nOrganizer\nDocument viewer/editor\nVoice memo/dial\nPredictive text input",
+        "batdescription1": "Removable Li-Ion 1240 mAh battery",
+        "colors": "Black, red, white"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA",
+        "speed": "HSPA",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2011, September. Released 2011, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "3D LCD",
+        "size": "4.2 inches, 48.6 cm2",
+        "resolution": "540 x 960 pixels, 16:9 ratio (~262 ppi density)"
+      },
+      "platform": {
+        "os": "Android 2.3.4 (Gingerbread)",
+        "cpu": "1.4 GHz Scorpion",
+        "gpu": "Adreno 205"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "2GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF\n8 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, DLNA, hotspot",
+        "bluetooth": "3.0, A2DP, EDR",
+        "positioning": "GPS, A-GPS",
+        "radio": "Stereo FM radio, RDS",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "MP3/AAC+/WAV/WMA player\nMP4/Xvid/H.264/WMV player\nOrganizer\nDocument viewer/editor\nVoice memo/dial\nPredictive text input"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 1240 mAh battery"
+      },
+      "misc": {
+        "colors": "Black, red, white"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:16.033Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:16.123Z"
+}

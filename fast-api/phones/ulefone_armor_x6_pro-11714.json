@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Armor X6 Pro",
+    "slug": "ulefone-armor-x6-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-x6-pro.jpg",
+    "source": "ulefone_armor_x6_pro-11714.php",
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Armor X6 Pro",
+        "released-hl": "Released 2022, July 16",
+        "body-hl": "227g, 14.4mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20",
+        "speed": "HSPA, LTE",
+        "year": "2022, July 16",
+        "status": "Available. Released 2022, July 16",
+        "dimensions": "150 x 78.9 x 14.4 mm (5.91 x 3.11 x 0.57 in)",
+        "weight": "227 g (8.01 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.2m\nMIL-STD-810G compliant",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~58.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 12",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, (wide), AF",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "Stereo FM radio, RDS, recording",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Black, Orange"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, July 16",
+        "status": "Available. Released 2022, July 16"
+      },
+      "body": {
+        "dimensions": "150 x 78.9 x 14.4 mm (5.91 x 3.11 x 0.57 in)",
+        "weight": "227 g (8.01 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nDrop resistant up to 1.2m\nMIL-STD-810G compliant"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~58.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek MT6761 Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, (wide), AF",
+        "features": "Dual-LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "Stereo FM radio, RDS, recording",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh"
+      },
+      "misc": {
+        "colors": "Black, Orange"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:40.487Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:40.606Z"
+}

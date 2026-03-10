@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Smartphone for Snapdragon Insiders",
+    "slug": "asus-smartphone-for-snapdragon-insiders",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-smartphone-for-snapdragon-insiders.jpg",
+    "source": "asus_smartphone_for_snapdragon_insiders-11006.php",
+    "price": {
+      "unofficial_price": 139800,
+      "official_price": 181740
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Smartphone for Snapdragon Insiders",
+        "released-hl": "Released 2021, August 31",
+        "body-hl": "210g, 9.6mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "16",
+        "chipset-hl": "Snapdragon 888 5G",
+        "batsize-hl": "4000",
+        "battype-hl": "65W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 43, 46, 48, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 11, 12, 13, 14, 18, 20, 21, 25, 26, 28, 30, 38, 40, 41, 42, 43, 46, 48, 66, 71, 77, 78, 79, 257, 258, 260, 261 SA/NSA/Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (6CA) Cat20 2000/150 Mbps, 5G",
+        "year": "2021, July 08",
+        "status": "Available. Released 2021, August 31",
+        "dimensions": "173.2 x 77.3 x 9.6 mm (6.82 x 3.04 x 0.38 in)",
+        "weight": "210 g (7.41 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Super AMOLED, 144Hz, HDR10+, 800 nits (HBM), 1200 nits (peak)",
+        "displaysize": "6.78 inches, 109.5 cm2 (~81.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus",
+        "os": "Android 11",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660",
+        "memoryslot": "No",
+        "internalmemory": "512GB 16GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), PDAF, 3x optical zoom, OIS\n12 MP, f/2.2, 112˚, 14mm (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "8K@30fps, 4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR",
+        "cam2modules": "24 MP, f/2.5, 27mm (wide), 0.9µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Snapdragon Sound Technology\n32-bit/384kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (rear-mounted, ultrasonic), accelerometer, gyro, proximity, compass",
+        "featuresother": "Illuminated Snapdragon fireball icon on the back",
+        "batdescription1": "Li-Po 4000 mAh",
+        "colors": "Midnight blue",
+        "models": "I007D",
+        "price": "About 1270 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 34, 38, 39, 40, 41, 42, 43, 46, 48, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 11, 12, 13, 14, 18, 20, 21, 25, 26, 28, 30, 38, 40, 41, 42, 43, 46, 48, 66, 71, 77, 78, 79, 257, 258, 260, 261 SA/NSA/Sub6/mmWave",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (6CA) Cat20 2000/150 Mbps, 5G"
+      },
+      "launch": {
+        "announced": "2021, July 08",
+        "status": "Available. Released 2021, August 31"
+      },
+      "body": {
+        "dimensions": "173.2 x 77.3 x 9.6 mm (6.82 x 3.04 x 0.38 in)",
+        "weight": "210 g (7.41 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Super AMOLED, 144Hz, HDR10+, 800 nits (HBM), 1200 nits (peak)",
+        "size": "6.78 inches, 109.5 cm2 (~81.8% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels (~395 ppi density)",
+        "protection": "Corning Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "512GB 16GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF, OIS\n8 MP, f/2.4, 80mm (telephoto), PDAF, 3x optical zoom, OIS\n12 MP, f/2.2, 112˚, 14mm (ultrawide), 1/2.55\", 1.4µm, dual pixel PDAF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "8K@30fps, 4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+      },
+      "selfie_camera": {
+        "single": "24 MP, f/2.5, 27mm (wide), 0.9µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound Technology\n32-bit/384kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted, ultrasonic), accelerometer, gyro, proximity, compass",
+        "extra": "Illuminated Snapdragon fireball icon on the back"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh",
+        "charging": "65W wired, PD3.0, QC5, 50% in 30 min, 100% in 50 min"
+      },
+      "misc": {
+        "colors": "Midnight blue",
+        "models": "I007D",
+        "price": "About 1270 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:54.229Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:54.327Z"
+}

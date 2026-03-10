@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp GX20",
+    "slug": "sharp-gx20",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shgx20.gif",
+    "source": "sharp_gx20-510.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp GX20",
+        "released-hl": "Released 2003, Q3",
+        "body-hl": "102g, 25mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "2MB storage, no card slot",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.3",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "720",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "gprstext": "Class 8",
+        "edge": "No",
+        "year": "2003, Q3",
+        "status": "Discontinued",
+        "dimensions": "95 x 49 x 25 mm (3.74 x 1.93 x 0.98 in)",
+        "weight": "102 g (3.60 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "CGS, 65K colors",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio",
+        "displayother": "Second external display (80 x 60 pixels), 65K colors\nFour-way navigation\nStatus light in 7 colors",
+        "memoryslot": "No",
+        "internalmemory": "2MB",
+        "cam1modules": "VGA",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "radio": "No",
+        "featuresother": "Predictive text input\nOrganizer\nVoice memo",
+        "batdescription1": "Removable Li-Ion 720 mAh battery",
+        "batstandby1": "Up to 250 h",
+        "battalktime1": "Up to 3 h 30 min"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "gprs": "Class 8",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2003, Q3",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "95 x 49 x 25 mm (3.74 x 1.93 x 0.98 in)",
+        "weight": "102 g (3.60 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "CGS, 65K colors",
+        "resolution": "240 x 320 pixels, 4:3 ratio",
+        "extra": "Second external display (80 x 60 pixels), 65K colors\nFour-way navigation\nStatus light in 7 colors"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "500 entries, Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "2MB"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic, recorded ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No"
+      },
+      "features": {
+        "messaging": "SMS, EMS, MMS",
+        "browser": "WAP 2.0/xHTML",
+        "games": "Yes + downloadable",
+        "java": "Yes",
+        "extra": "Predictive text input\nOrganizer\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 720 mAh battery",
+        "stand-by": "Up to 250 h",
+        "talk_time": "Up to 3 h 30 min"
+      },
+      "misc": {}
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:21.761Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:21.855Z"
+}

@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Note 17 Pro",
+    "slug": "ulefone-note-17-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-note-17-pro.jpg",
+    "source": "ulefone_note_17_pro-12815.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Note 17 Pro",
+        "released-hl": "Released 2024, January",
+        "body-hl": "197.8g, 9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "108",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "5050",
+        "battype-hl": "33W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2024, January 25",
+        "status": "Available. Released 2024, January",
+        "dimensions": "163.8 x 74.2 x 9 mm (6.45 x 2.92 x 0.35 in)",
+        "weight": "197.8 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash proof",
+        "displaytype": "AMOLED, 120Hz, 500 nits (HBM)",
+        "displaysize": "6.78 inches, 111.0 cm2 (~91.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5, Mohs level 4",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "108 MP, f/1.9, (wide), 0.7µm, PDAF\n5 MP (macro)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "32 MP, f/2.5, (wide), 0.7µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Stereo FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 5050 mAh",
+        "colors": "Velvet Black, Pearl White, Amber Orange",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, January 25",
+        "status": "Available. Released 2024, January"
+      },
+      "body": {
+        "dimensions": "163.8 x 74.2 x 9 mm (6.45 x 2.92 x 0.35 in)",
+        "weight": "197.8 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash proof"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz, 500 nits (HBM)",
+        "size": "6.78 inches, 111.0 cm2 (~91.3% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "protection": "Corning Gorilla Glass 5, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "108 MP, f/1.9, (wide), 0.7µm, PDAF\n5 MP (macro)",
+        "features": "LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, (wide), 0.7µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "Stereo FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5050 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Velvet Black, Pearl White, Amber Orange",
+        "price": "About 300 EUR"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "47:33h endurance, 1000 cycles",
+        "free_fall": "Class C (112 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:34.406Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:34.495Z"
+}

@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu 15",
+    "slug": "meizu-15",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-15.jpg",
+    "source": "meizu_15-9159.php",
+    "price": {
+      "unofficial_price": 44100,
+      "official_price": 57330
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu 15",
+        "released-hl": "Released 2018, April",
+        "body-hl": "152g, 7.3mm thickness",
+        "os-hl": "Android 7.1.2, Flyme 7.3",
+        "storage-hl": "64GB/128GB storage, no card slot",
+        "displaysize-hl": "5.46\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "20",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Snapdragon 660",
+        "batsize-hl": "3000",
+        "battype-hl": "24W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 4, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2018, April. Released 2018, April",
+        "status": "Discontinued",
+        "dimensions": "143 x 72 x 7.3 mm (5.63 x 2.83 x 0.29 in)",
+        "weight": "152 g (5.36 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Super AMOLED",
+        "displaysize": "5.46 inches, 82.2 cm2 (~79.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "os": "Android 7.1.2 (Nougat), Flyme 7.3",
+        "chipset": "Qualcomm SDM660 Snapdragon 660 (14 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Kryo 260 Gold & 4x1.8 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 512",
+        "memoryslot": "No",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, f/1.8, 1/2.3\", 1.55 µm, dual pixel PDAF, 4-axis OIS\n20 MP, 1/2.8\", 1.0 µm, AF, portraits only",
+        "cam1features": "Laser AF, Six-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "20 MP, f/2.0, (wide), 1/2.8\", 1.0µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Ink, Yakin, Indigo, White",
+        "price": "About 400 EUR",
+        "tbench": "AnTuTu: 128680 (v7)\nGeekBench: 5770 (v4.4)\nGFXBench: 9.2fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 77h"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 3, 5, 8, 34, 38, 39, 40, 41",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 4, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, April. Released 2018, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "143 x 72 x 7.3 mm (5.63 x 2.83 x 0.29 in)",
+        "weight": "152 g (5.36 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "size": "5.46 inches, 82.2 cm2 (~79.8% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1.2 (Nougat), Flyme 7.3",
+        "chipset": "Qualcomm SDM660 Snapdragon 660 (14 nm)",
+        "cpu": "Octa-core (4x2.2 GHz Kryo 260 Gold & 4x1.8 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 512"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 1/2.3\", 1.55 µm, dual pixel PDAF, 4-axis OIS\n20 MP, 1/2.8\", 1.0 µm, AF, portraits only",
+        "features": "Laser AF, Six-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.0, (wide), 1/2.8\", 1.0µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable",
+        "charging": "24W wired"
+      },
+      "misc": {
+        "colors": "Ink, Yakin, Indigo, White",
+        "price": "About 400 EUR"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 128680 (v7)\nGeekBench: 5770 (v4.4)\nGFXBench: 9.2fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: Infinite (nominal), 4.082 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 77dB / Noise 74dB / Ring 80dB",
+        "audio_quality": "Noise -93.2dB / Crosstalk -93.9dB",
+        "battery_(old)": "Endurance rating 77h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:38.977Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:39.088Z"
+}

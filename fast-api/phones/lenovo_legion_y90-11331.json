@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo Legion Y90",
+    "slug": "lenovo-legion-y90",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-legion-y90.jpg",
+    "source": "lenovo_legion_y90-11331.php",
+    "price": {
+      "unofficial_price": 62800,
+      "official_price": 81640
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "640GB",
+        "ram": "18GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Legion Y90",
+        "released-hl": "Released 2022, March 10",
+        "body-hl": "252g, 10.1mm thickness",
+        "os-hl": "Android 12, ZUI 13",
+        "storage-hl": "256GB/640GB storage, no card slot",
+        "displaysize-hl": "6.92\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12-18",
+        "chipset-hl": "Snapdragon 8 Gen 1",
+        "batsize-hl": "5600",
+        "battype-hl": "68W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2022, March 01",
+        "status": "Available. Released 2022, March 10",
+        "dimensions": "177 x 78.4 x 10.1 mm (6.97 x 3.09 x 0.40 in)",
+        "weight": "252 g (8.89 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Built-in two cooling fans\nRGB light panel (on the back)\n4 ultrasonic buttons (Gaming triggers)",
+        "displaytype": "AMOLED, 144Hz, HDR10+, 1300 nits (peak)",
+        "displaysize": "6.92 inches, 113.7 cm2 (~81.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~388 ppi density)",
+        "os": "Android 12, ZUI 13",
+        "chipset": "Qualcomm SM8450 Snapdragon 8 Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.00 GHz Cortex-X2 & 3x2.50 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 256GB 16GB RAM, 640GB 18GB RAM",
+        "memoryother": "UFS 3.1\n640GB (512GB UFS + 128GB SSD)",
+        "cam1modules": "64 MP, f/1.9, 25mm (wide), 1/1.32\", 1.0µm, PDAF\n13 MP, 120˚ (ultrawide)",
+        "cam1features": "Dual-LED flash, panorama, HDR",
+        "cam1video": "8K@24fps, 4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, HDR10+ rec.",
+        "cam2modules": "16 MP",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60/120fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 5600 mAh",
+        "colors": "Gray",
+        "models": "L71061",
+        "price": "About 570 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2022, March 01",
+        "status": "Available. Released 2022, March 10"
+      },
+      "body": {
+        "dimensions": "177 x 78.4 x 10.1 mm (6.97 x 3.09 x 0.40 in)",
+        "weight": "252 g (8.89 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Built-in two cooling fans\nRGB light panel (on the back)\n4 ultrasonic buttons (Gaming triggers)"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz, HDR10+, 1300 nits (peak)",
+        "size": "6.92 inches, 113.7 cm2 (~81.9% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~388 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, ZUI 13",
+        "chipset": "Qualcomm SM8450 Snapdragon 8 Gen 1 (4 nm)",
+        "cpu": "Octa-core (1x3.00 GHz Cortex-X2 & 3x2.50 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)",
+        "gpu": "Adreno 730"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 256GB 16GB RAM, 640GB 18GB RAM",
+        "extra": "UFS 3.1\n640GB (512GB UFS + 128GB SSD)"
+      },
+      "main_camera": {
+        "dual": "64 MP, f/1.9, 25mm (wide), 1/1.32\", 1.0µm, PDAF\n13 MP, 120˚ (ultrawide)",
+        "features": "Dual-LED flash, panorama, HDR",
+        "video": "8K@24fps, 4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, HDR10+ rec."
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60/120fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 Gen2, USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5600 mAh",
+        "charging": "68W wired, 100% in 35 min"
+      },
+      "misc": {
+        "colors": "Gray",
+        "models": "L71061",
+        "price": "About 570 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:18.427Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:18.562Z"
+}

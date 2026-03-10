@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone RugKing 2 Pro",
+    "slug": "ulefone-rugking-2-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-2pro.jpg",
+    "source": "ulefone_rugking_2_pro-14338.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone RugKing 2 Pro",
+        "released-hl": "Released 2025, December 08",
+        "body-hl": "253.7g, 15.7mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "5.45\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T7250",
+        "batsize-hl": "4550",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, November",
+        "status": "Available. Released 2025, December 08",
+        "dimensions": "159 x 80 x 15.7 mm (6.26 x 3.15 x 0.62 in)",
+        "weight": "253.7 g (8.96 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "5.45 inches, 76.7 cm2 (~60.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~295 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "13 MP, f/2.0, (wide), 1.12µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide), 1.12µm",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 4550 mAh",
+        "colors": "Black, Green, Orange",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, November",
+        "status": "Available. Released 2025, December 08"
+      },
+      "body": {
+        "dimensions": "159 x 80 x 15.7 mm (6.26 x 3.15 x 0.62 in)",
+        "weight": "253.7 g (8.96 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "5.45 inches, 76.7 cm2 (~60.3% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~295 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, (wide), 1.12µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide), 1.12µm",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4550 mAh",
+        "charging": "10W wired\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Green, Orange",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:24.544Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:24.693Z"
+}

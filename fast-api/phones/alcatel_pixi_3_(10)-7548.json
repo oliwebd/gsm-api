@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Pixi 3 (10)",
+    "slug": "alcatel-pixi-3-10",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-pixi-3-10.jpg",
+    "source": "alcatel_pixi_3_(10)-7548.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Pixi 3 (10)",
+        "released-hl": "Released 2015, Q4",
+        "body-hl": "9.5mm thickness",
+        "os-hl": "Android 5.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT8127",
+        "batsize-hl": "4060",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2015, September. Released 2015, Q4",
+        "status": "Discontinued",
+        "dimensions": "255.5 x 155 x 9.5 mm (10.06 x 6.10 x 0.37 in)",
+        "weight": "-",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~74.7% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Mediatek MT8127 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-450MP4",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 1GB RAM",
+        "cam1modules": "5 MP",
+        "cam1video": "Yes",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 4060 mAh, non-removable",
+        "colors": "Black, White",
+        "models": "9010X"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2015, September. Released 2015, Q4",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "255.5 x 155 x 9.5 mm (10.06 x 6.10 x 0.37 in)",
+        "weight": "-",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~74.7% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Mediatek MT8127 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-450MP4"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 4060 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "models": "9010X"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:23.311Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:23.853Z"
+}

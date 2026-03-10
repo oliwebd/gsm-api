@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenwatch WI500Q",
+    "slug": "asus-zenwatch-wi500q",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenwatch-wi500q.jpg",
+    "source": "asus_zenwatch_wi500q-7688.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenwatch WI500Q",
+        "released-hl": "Released 2014, September",
+        "body-hl": "75g (50g body), 9.4mm thickness",
+        "os-hl": "Android Wear OS",
+        "storage-hl": "4GB 512MB RAM storage, no card slot",
+        "displaysize-hl": "1.63\"",
+        "displayres-hl": "320x320 pixels",
+        "videopixels-hl": "No video recorder",
+        "ramsize-hl": "512",
+        "chipset-hl": "Snapdragon 400",
+        "batsize-hl": "370",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2014, September. Released 2014, September",
+        "status": "Discontinued",
+        "dimensions": "51 x 39.9 x 9.4 mm (2.01 x 1.57 x 0.37 in)",
+        "weight": "75 g (50 g body) (2.65 oz)",
+        "build": "Glass front (Gorilla Glass 3), stainless steel frame",
+        "sim": "No",
+        "bodyother": "IP55 dust protected and water resistant (low pressure water jets)\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED",
+        "displaysize": "1.63 inches",
+        "displayresolution": "320 x 320 pixels (~278 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android Wear OS",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305",
+        "memoryslot": "No",
+        "internalmemory": "4GB 512MB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "4.0, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer",
+        "featuresother": "MP3 player\nVoice dial/commands",
+        "batdescription1": "Li-Ion 370 mAh (1.4 Wh), non-removable",
+        "colors": "Silver/Rose gold",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2014, September. Released 2014, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "51 x 39.9 x 9.4 mm (2.01 x 1.57 x 0.37 in)",
+        "weight": "75 g (50 g body) (2.65 oz)",
+        "build": "Glass front (Gorilla Glass 3), stainless steel frame",
+        "sim": "No",
+        "extra": "IP55 dust protected and water resistant (low pressure water jets)\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.63 inches",
+        "resolution": "320 x 320 pixels (~278 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android Wear OS",
+        "chipset": "Qualcomm MSM8926 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A7",
+        "gpu": "Adreno 305"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 512MB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer",
+        "extra": "MP3 player\nVoice dial/commands"
+      },
+      "battery": {
+        "type": "Li-Ion 370 mAh (1.4 Wh), non-removable"
+      },
+      "misc": {
+        "colors": "Silver/Rose gold",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:05.000Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:05.570Z"
+}

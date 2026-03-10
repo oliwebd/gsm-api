@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Go ZB551KL",
+    "slug": "asus-zenfone-go-zb551kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-go-zb551kl.jpg",
+    "source": "asus_zenfone_go_zb551kl-8095.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Go ZB551KL",
+        "released-hl": "Released 2016, May",
+        "body-hl": "160g, 10.7mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 400",
+        "batsize-hl": "3010",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 20 - Global",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2016, April. Released 2016, May",
+        "status": "Discontinued",
+        "dimensions": "151 x 76.9 x 10.7 mm (5.94 x 3.03 x 0.42 in)",
+        "weight": "160 g (5.64 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~71.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8928 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.6 GHz Cortex-A7",
+        "gpu": "Adreno 305",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP or 13 MP, f/2.0, AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Ion 3010 mAh, removable",
+        "batstandby1": "Up to 335 h (3G)",
+        "battalktime1": "Up to 16 h (3G)",
+        "colors": "Charcoal Black, Pearl White, Lake Blue, Glacier Gray, Sheer Gold, Glamour Red, Floral Pink, Silver Blue",
+        "models": "X013D, X013DC, X013DA, X013DB",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20 - Global",
+        "extra": "1, 3, 5 - India",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, April. Released 2016, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "151 x 76.9 x 10.7 mm (5.94 x 3.03 x 0.42 in)",
+        "weight": "160 g (5.64 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~71.8% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~267 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Qualcomm MSM8928 Snapdragon 400 (28 nm)",
+        "cpu": "Quad-core 1.6 GHz Cortex-A7",
+        "gpu": "Adreno 305"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP or 13 MP, f/2.0, AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3010 mAh, removable",
+        "stand-by": "Up to 335 h (3G)",
+        "talk_time": "Up to 16 h (3G)"
+      },
+      "misc": {
+        "colors": "Charcoal Black, Pearl White, Lake Blue, Glacier Gray, Sheer Gold, Glamour Red, Floral Pink, Silver Blue",
+        "models": "X013D, X013DC, X013DA, X013DB",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:04.844Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:05.572Z"
+}

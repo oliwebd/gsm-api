@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos R10",
+    "slug": "sharp-aquos-r10",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r10.jpg",
+    "source": "sharp_aquos_r10_5g-13934.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos R10",
+        "released-hl": "Released 2025, July",
+        "body-hl": "197g, 8.9mm thickness",
+        "os-hl": "Android 15, up to 3 major Android upgrades",
+        "storage-hl": "256GB/512GB storage, microSDXC",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Snapdragon 7+ Gen 3",
+        "batsize-hl": "5000",
+        "battype-hl": "36W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, May 29",
+        "status": "Available. Released 2025, July",
+        "dimensions": "156 x 75 x 8.9 mm (6.14 x 2.95 x 0.35 in)",
+        "weight": "197 g (6.95 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant",
+        "displaytype": "PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1500 nits (HBM), 3000 nits (peak)",
+        "displaysize": "6.5 inches, 103.7 cm2 (~88.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 15, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM7675-AB Snapdragon 7+ Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.8 GHz Cortex-X4 & 4x2.6 GHz Cortex-A720 & 3x1.9 GHz Cortex-A520)",
+        "gpu": "Adreno 732",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 12GB RAM, 512GB 12GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF",
+        "cam1features": "Color spectrum sensor, Leica lens, LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60fps, gyro-EIS",
+        "cam2modules": "50.3 MP, f/2.2, 23mm (wide), 1/2.88\", PDAF",
+        "cam2video": "1080p@30/60fps, gyro-EIS",
+        "optionalother": "Snapdragon Sound\n24-bit/192kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.4",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Cashmere White, Charcoal Black, Trench Beige",
+        "models": "SH-51F, SH-M31"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, May 29",
+        "status": "Available. Released 2025, July"
+      },
+      "body": {
+        "dimensions": "156 x 75 x 8.9 mm (6.14 x 2.95 x 0.35 in)",
+        "weight": "197 g (6.95 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass Victus 2), aluminum frame",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant"
+      },
+      "display": {
+        "type": "PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1500 nits (HBM), 3000 nits (peak)",
+        "size": "6.5 inches, 103.7 cm2 (~88.6% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 15, up to 3 major Android upgrades",
+        "chipset": "Qualcomm SM7675-AB Snapdragon 7+ Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x2.8 GHz Cortex-X4 & 4x2.6 GHz Cortex-A720 & 3x1.9 GHz Cortex-A520)",
+        "gpu": "Adreno 732"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 12GB RAM, 512GB 12GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "dual": "50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS\n50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF",
+        "features": "Color spectrum sensor, Leica lens, LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "50.3 MP, f/2.2, 23mm (wide), 1/2.88\", PDAF",
+        "video": "1080p@30/60fps, gyro-EIS"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound\n24-bit/192kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, Display Port 1.4"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "36W wired, PD3.0"
+      },
+      "misc": {
+        "colors": "Cashmere White, Charcoal Black, Trench Beige",
+        "models": "SH-51F, SH-M31"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:09.042Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:09.519Z"
+}

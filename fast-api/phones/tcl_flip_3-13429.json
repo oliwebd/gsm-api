@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL Flip 3",
+    "slug": "tcl-flip-3",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-flip3.jpg",
+    "source": "tcl_flip_3-13429.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL Flip 3",
+        "released-hl": "Released 2024",
+        "body-hl": "143.5g, 19.8mm thickness",
+        "os-hl": "KaiOS 3.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "3.2\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "480p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Snapdragon 215",
+        "batsize-hl": "1850",
+        "battype-hl": "5W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "net4g": "2, 4, 5, 12, 13, 41, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2024",
+        "status": "Available. Released 2024",
+        "dimensions": "107.2 x 59.4 x 19.8 mm (4.22 x 2.34 x 0.78 in)",
+        "weight": "143.5 g (5.04 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "TFT LCD",
+        "displaysize": "3.2 inches, 31.7 cm2 (~49.8% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~125 ppi density)",
+        "displayother": "External display: 1.77\", TFT-TN LCD",
+        "os": "KaiOS 3.1",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 1GB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "480p@30fps",
+        "cam2modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Barometer",
+        "batdescription1": "1850 mAh",
+        "colors": "Black",
+        "models": "T435D",
+        "sar-us": "1.36 W/kg (head)     0.94 W/kg (body)",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "2, 4, 5, 12, 13, 41, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024",
+        "status": "Available. Released 2024"
+      },
+      "body": {
+        "dimensions": "107.2 x 59.4 x 19.8 mm (4.22 x 2.34 x 0.78 in)",
+        "weight": "143.5 g (5.04 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "3.2 inches, 31.7 cm2 (~49.8% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~125 ppi density)",
+        "extra": "External display: 1.77\", TFT-TN LCD"
+      },
+      "platform": {
+        "os": "KaiOS 3.1",
+        "chipset": "Qualcomm QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "480p@30fps"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Barometer"
+      },
+      "battery": {
+        "type": "1850 mAh",
+        "charging": "5W wired"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "T435D",
+        "sar": "1.36 W/kg (head)     0.94 W/kg (body)",
+        "price": "About 80 EUR"
+      },
+      "our_tests": {
+        "loudspeaker": "-25.1 LUFS (Very good)"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:48.866Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:48.962Z"
+}

@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oscal Pilot 1",
+    "slug": "oscal-pilot-1",
+    "brand": "Oscal",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pilot1.jpg",
+    "source": "oscal_pilot_1-13642.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oscal Pilot 1",
+        "released-hl": "Released 2025, January",
+        "body-hl": "540g, 22mm thickness",
+        "os-hl": "Android 14, DokeOS 4.0",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Helio G81",
+        "batsize-hl": "15000",
+        "battype-hl": "33W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, January",
+        "status": "Available. Released 2025, January",
+        "dimensions": "185.5 x 85 x 22 mm (7.30 x 3.35 x 0.87 in)",
+        "weight": "540 g (1.19 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight 170 lumens (top mounted)",
+        "displaytype": "IPS LCD, 90Hz, 700 nits",
+        "displaysize": "6.67 inches, 107.4 cm2 (~68.1% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5, Mohs level 5",
+        "os": "Android 14, DokeOS 4.0",
+        "chipset": "Mediatek Helio G81 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/2.76\", PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "32 MP, (wide), 1/3.1\"",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "15000 mAh",
+        "colors": "Black, Orange",
+        "price": "About 170 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, January",
+        "status": "Available. Released 2025, January"
+      },
+      "body": {
+        "dimensions": "185.5 x 85 x 22 mm (7.30 x 3.35 x 0.87 in)",
+        "weight": "540 g (1.19 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight 170 lumens (top mounted)"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 700 nits",
+        "size": "6.67 inches, 107.4 cm2 (~68.1% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass 5, Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 14, DokeOS 4.0",
+        "chipset": "Mediatek Helio G81 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), 1/2.76\", PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, (wide), 1/3.1\"",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (138dB, 5W)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "15000 mAh",
+        "charging": "33W wired, 20% in 27 min\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Orange",
+        "price": "About 170 EUR"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "166:39h endurance, 800 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:05.169Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:05.435Z"
+}

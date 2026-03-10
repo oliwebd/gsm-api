@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL NxtPaper 10s",
+    "slug": "tcl-nxtpaper-10s",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-nxtpaper-10s.jpg",
+    "source": "tcl_nxtpaper_10s-11304.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL NxtPaper 10s",
+        "released-hl": "Released 2022, Q3",
+        "body-hl": "490g, 8.3mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "MT8768",
+        "batsize-hl": "8000",
+        "battype-hl": "18W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2022, January 04",
+        "status": "Available. Released 2022, Q3",
+        "dimensions": "241 x 158.6 x 8.3 mm (9.49 x 6.24 x 0.33 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "NCVM IPS",
+        "displaysize": "10.1 inches, 295.8 cm2 (~77.4% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek MT8768",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Po 8000 mAh",
+        "colors": "Dark Gray, Ethereal Green",
+        "models": "9081X, 9081X2"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2022, January 04",
+        "status": "Available. Released 2022, Q3"
+      },
+      "body": {
+        "dimensions": "241 x 158.6 x 8.3 mm (9.49 x 6.24 x 0.33 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "NCVM IPS",
+        "size": "10.1 inches, 295.8 cm2 (~77.4% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek MT8768",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 8000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Dark Gray, Ethereal Green",
+        "models": "9081X, 9081X2"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:56.700Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:56.798Z"
+}

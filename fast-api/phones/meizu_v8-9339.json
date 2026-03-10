@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu V8",
+    "slug": "meizu-v8",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-v8.jpg",
+    "source": "meizu_v8-9339.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu V8",
+        "released-hl": "Released 2018, September",
+        "body-hl": "145g, 8.4mm thickness",
+        "os-hl": "Android 8.0, Flyme UI",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "720x1440 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6739",
+        "batsize-hl": "3200",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100 - China",
+        "net4g": "1, 3, 5, 7, 8, 38, 39, 40, 41 - China",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, September. Released 2018, September",
+        "status": "Discontinued",
+        "dimensions": "148 x 73 x 8.4 mm (5.83 x 2.87 x 0.33 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.7 inches, 83.8 cm2 (~77.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1440 pixels, 18:9 ratio (~282 ppi density)",
+        "os": "Android 8.0 (Oreo), Flyme UI",
+        "chipset": "Mediatek MT6739 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, AF",
+        "cam1features": "Dual-LED dual-tone flash, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/1.9",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3200 mAh, non-removable",
+        "colors": "Black, White",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 & TD-SCDMA - China",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - China",
+        "4g_bands": "1, 3, 5, 7, 8, 38, 39, 40, 41 - China",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, September. Released 2018, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148 x 73 x 8.4 mm (5.83 x 2.87 x 0.33 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.7 inches, 83.8 cm2 (~77.6% screen-to-body ratio)",
+        "resolution": "720 x 1440 pixels, 18:9 ratio (~282 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo), Flyme UI",
+        "chipset": "Mediatek MT6739 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, AF",
+        "features": "Dual-LED dual-tone flash, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/1.9"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3200 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black, White",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:38.185Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:38.343Z"
+}

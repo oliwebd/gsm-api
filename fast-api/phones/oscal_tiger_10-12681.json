@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oscal Tiger 10",
+    "slug": "oscal-tiger-10",
+    "brand": "Oscal",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-tiger10.jpg",
+    "source": "oscal_tiger_10-12681.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oscal Tiger 10",
+        "released-hl": "Released 2023, November",
+        "body-hl": "195g, 8.8mm thickness",
+        "os-hl": "Android 13, Doke OS 4.0",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "5180",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 19, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2023, November",
+        "status": "Available. Released 2023, November",
+        "dimensions": "163.2 x 75.2 x 8.8 mm (6.43 x 2.96 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 400 nits",
+        "displaysize": "6.6 inches, 104.6 cm2 (~85.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13, Doke OS 4.0",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "50 MP, (wide), 1/2.76, 0.64µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5180 mAh",
+        "colors": "Dim Forest Green, Summer Sky Blue, Stardust Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 19, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, November",
+        "status": "Available. Released 2023, November"
+      },
+      "body": {
+        "dimensions": "163.2 x 75.2 x 8.8 mm (6.43 x 2.96 x 0.35 in)",
+        "weight": "195 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 400 nits",
+        "size": "6.6 inches, 104.6 cm2 (~85.3% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13, Doke OS 4.0",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "dual": "50 MP, (wide), 1/2.76, 0.64µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5180 mAh"
+      },
+      "misc": {
+        "colors": "Dim Forest Green, Summer Sky Blue, Stardust Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:06.707Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:06.844Z"
+}

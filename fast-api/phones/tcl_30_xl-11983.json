@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL 30 XL",
+    "slug": "tcl-30-xl",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-30-xl.jpg",
+    "source": "tcl_30_xl-11983.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL 30 XL",
+        "released-hl": "Released 2022, June 01",
+        "body-hl": "204.4g, 9.1mm thickness",
+        "os-hl": "Android 12, TCL UI 3.0",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.82\"",
+        "displayres-hl": "720x1640 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Helio A25",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "comment": "Also known as TCL 30XL 2022",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 13, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2022, June 01",
+        "status": "Available. Released 2022, June 01",
+        "dimensions": "172.2 x 77 x 9.1 mm (6.78 x 3.03 x 0.36 in)",
+        "weight": "204.4 g (7.20 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.82 inches, 110.5 cm2 (~83.3% screen-to-body ratio)",
+        "displayresolution": "720 x 1640 pixels (~263 ppi density)",
+        "os": "Android 12, TCL UI 3.0",
+        "chipset": "Mediatek MT6762V Helio A25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 6GB RAM",
+        "cam1modules": "50 MP, f/1.9, 29mm (wide), PDAF\n5 MP, 17mm, 115˚ (ultrawide)\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "13 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Dark Blue",
+        "models": "T671G",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 13, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, June 01",
+        "status": "Available. Released 2022, June 01"
+      },
+      "body": {
+        "dimensions": "172.2 x 77 x 9.1 mm (6.78 x 3.03 x 0.36 in)",
+        "weight": "204.4 g (7.20 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.82 inches, 110.5 cm2 (~83.3% screen-to-body ratio)",
+        "resolution": "720 x 1640 pixels (~263 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, TCL UI 3.0",
+        "chipset": "Mediatek MT6762V Helio A25 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 6GB RAM"
+      },
+      "main_camera": {
+        "quad": "50 MP, f/1.9, 29mm (wide), PDAF\n5 MP, 17mm, 115˚ (ultrawide)\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Dark Blue",
+        "models": "T671G",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:54.418Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:54.792Z"
+}

@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL Tab 10L Gen 4",
+    "slug": "tcl-tab-10l-gen-4",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l-gen4.jpg",
+    "source": "tcl_tab_10l_gen_4-14466.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL Tab 10L Gen 4",
+        "released-hl": "Released 2025, July",
+        "body-hl": "430g, 7.6mm thickness",
+        "os-hl": "Android 15, planned upgrade to Android 16",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "MT8786",
+        "batsize-hl": "6000",
+        "battype-hl": "18W",
+        "comment": "Also known as TCL TAB 10L LTE Gen 4\nVersions: Wi-Fi only; LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66 - cellular model only",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2025, July",
+        "status": "Available. Released 2025, July",
+        "dimensions": "238.9 x 155.2 x 7.6 mm (9.41 x 6.11 x 0.30 in)",
+        "weight": "430 g (15.17 oz)",
+        "sim": "Nano-SIM (cellular model only)",
+        "bodyother": "IP54 dust protected and water resistant (water splashes)",
+        "displaytype": "IPS LCD, 400 nits",
+        "displaysize": "10.1 inches, 295.8 cm2 (~79.8% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 15, planned upgrade to Android 16",
+        "chipset": "Mediatek MT8786",
+        "cpu": "Octa-core",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "cam1modules": "8 MP (10L LTE Gen 4)\n5 MP (10L Gen 4)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP (10L LTE Gen 4)\n2 MP (10L Gen 4)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "6000 mAh",
+        "colors": "Future Dusk",
+        "models": "1162, 1389"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66 - cellular model only",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, July",
+        "status": "Available. Released 2025, July"
+      },
+      "body": {
+        "dimensions": "238.9 x 155.2 x 7.6 mm (9.41 x 6.11 x 0.30 in)",
+        "weight": "430 g (15.17 oz)",
+        "sim": "Nano-SIM (cellular model only)",
+        "extra": "IP54 dust protected and water resistant (water splashes)"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits",
+        "size": "10.1 inches, 295.8 cm2 (~79.8% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, planned upgrade to Android 16",
+        "chipset": "Mediatek MT8786",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP (10L LTE Gen 4)\n5 MP (10L Gen 4)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP (10L LTE Gen 4)\n2 MP (10L Gen 4)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "18W wired, PD"
+      },
+      "misc": {
+        "colors": "Future Dusk",
+        "models": "1162, 1389"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:44.268Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:44.357Z"
+}

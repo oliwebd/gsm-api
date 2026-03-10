@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi Bison X10G NFC",
+    "slug": "umidigi-bison-x10g-nfc",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-bison-x10g-nfc.jpg",
+    "source": "umidigi_bison_x10g_nfc-13080.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi Bison X10G NFC",
+        "released-hl": "Released 2021",
+        "body-hl": "13.1mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.53\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc Tiger T310",
+        "batsize-hl": "6150",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2021. Released 2021",
+        "status": "Discontinued",
+        "dimensions": "172.1 x 83.8 x 13.1 mm (6.78 x 3.30 x 0.52 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.53 inches, 102.9 cm2 (~71.4% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T310 (12nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "PowerVR GE8300",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, f/2.2, (wide), AF\n8 MP, 119˚ (ultrawide)\n5 MP (macro)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "6150 mAh",
+        "colors": "Hack Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021. Released 2021",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "172.1 x 83.8 x 13.1 mm (6.78 x 3.30 x 0.52 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.53 inches, 102.9 cm2 (~71.4% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T310 (12nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "PowerVR GE8300"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "16 MP, f/2.2, (wide), AF\n8 MP, 119˚ (ultrawide)\n5 MP (macro)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "6150 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Hack Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:59.501Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:59.905Z"
+}

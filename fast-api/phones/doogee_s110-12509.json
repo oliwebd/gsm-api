@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee S110",
+    "slug": "doogee-s110",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s110.jpg",
+    "source": "doogee_s110-12509.php",
+    "price": {
+      "unofficial_price": 35300,
+      "official_price": 45890
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee S110",
+        "released-hl": "Released 2023, August",
+        "body-hl": "390g, 17.9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.58\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "10800",
+        "battype-hl": "66W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2023, August 03",
+        "status": "Available. Released 2023, August",
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "390 g (13.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Dust/water proof",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.58 inches, 104.5 cm2 (~70.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~400 ppi density)",
+        "displayprotection": "Corning Gorilla Glass",
+        "displayother": "Secondary 1.1\" screen on the back",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/1.67\", PDAF\n24 MP, f/1.8, (night vision), 2 infrared night vision lights\n16 MP, f/2.2, 130˚ (ultrawide)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p, 1080p",
+        "cam2modules": "32 MP, f/2.0, (wide), 1/2.8\", 0.8µm",
+        "cam2video": "1440p, 1080p",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "10800 mAh",
+        "colors": "Black, Silver, Gold",
+        "price": "About 320 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, August 03",
+        "status": "Available. Released 2023, August"
+      },
+      "body": {
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "390 g (13.76 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Dust/water proof"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.58 inches, 104.5 cm2 (~70.5% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~400 ppi density)",
+        "protection": "Corning Gorilla Glass",
+        "extra": "Secondary 1.1\" screen on the back"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, (wide), 1/1.67\", PDAF\n24 MP, f/1.8, (night vision), 2 infrared night vision lights\n16 MP, f/2.2, 130˚ (ultrawide)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p, 1080p"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.0, (wide), 1/2.8\", 0.8µm",
+        "video": "1440p, 1080p"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "10800 mAh",
+        "charging": "66W wired\nReverse wired"
+      },
+      "misc": {
+        "colors": "Black, Silver, Gold",
+        "price": "About 320 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:02.747Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:03.007Z"
+}

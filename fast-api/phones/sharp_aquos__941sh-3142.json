@@ -1,0 +1,118 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp AQUOS  941SH",
+    "slug": "sharp-aquos-941sh",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-941sh.jpg",
+    "source": "sharp_aquos__941sh-3142.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp AQUOS  941SH",
+        "released-hl": "Released 2010, January",
+        "body-hl": "130g, 16.6mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "microSDHC slot",
+        "displaysize-hl": "4.0\"",
+        "displayres-hl": "480x1024",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "1300",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA",
+        "speed": "HSPA",
+        "gprstext": "Class 10",
+        "edge": "Class 10",
+        "year": "2009, October. Released 2010, January",
+        "status": "Discontinued",
+        "dimensions": "119 x 53 x 16.6 mm (4.69 x 2.09 x 0.65 in)",
+        "weight": "130 g (4.59 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT resistive touchscreen, 16M colors",
+        "displaysize": "4.0 inches, 39.7 cm2 (~62.9% screen-to-body ratio)",
+        "displayresolution": "480 x 1024 (~283 ppi density)",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g",
+        "bluetooth": "2.0, A2DP",
+        "gps": "GPS, A-GPS",
+        "radio": "No",
+        "usb": "2.0",
+        "sensors": "Accelerometer, proximity",
+        "featuresother": "Digital TV tuner\nMP3/eAAC+/WAV player\nMP4/H.264 player\nDocument viewer (Word, Excel, PowerPoint, PDF)\nOrganizer\nVoice memo/dial",
+        "batdescription1": "Removable Li-Ion battery",
+        "batstandby1": "Up to 310 h (2G) / Up to 350 h (3G)",
+        "battalktime1": "Up to 3 h 40 min (2G) / Up to 3 h 30 min (3G)",
+        "colors": "Black, Blue, Red, White"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA",
+        "speed": "HSPA",
+        "gprs": "Class 10",
+        "edge": "Class 10"
+      },
+      "launch": {
+        "announced": "2009, October. Released 2010, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "119 x 53 x 16.6 mm (4.69 x 2.09 x 0.65 in)",
+        "weight": "130 g (4.59 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT resistive touchscreen, 16M colors",
+        "size": "4.0 inches, 39.7 cm2 (~62.9% screen-to-body ratio)",
+        "resolution": "480 x 1024 (~283 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "phonebook": "2000 entries, Photocall",
+        "call_records": "Yes"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {},
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g",
+        "bluetooth": "2.0, A2DP",
+        "positioning": "GPS, A-GPS",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity",
+        "messaging": "SMS, MMS, Email, Push Email",
+        "browser": "WAP 2.0/xHTML, HTML",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "Digital TV tuner\nMP3/eAAC+/WAV player\nMP4/H.264 player\nDocument viewer (Word, Excel, PowerPoint, PDF)\nOrganizer\nVoice memo/dial"
+      },
+      "battery": {
+        "type": "Removable Li-Ion battery",
+        "stand-by": "Up to 310 h (2G) / Up to 350 h (3G)",
+        "talk_time": "Up to 3 h 40 min (2G) / Up to 3 h 30 min (3G)"
+      },
+      "misc": {
+        "colors": "Black, Blue, Red, White"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:17.955Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:19.164Z"
+}

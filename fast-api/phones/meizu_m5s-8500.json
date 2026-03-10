@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M5s",
+    "slug": "meizu-m5s",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m5s.jpg",
+    "source": "meizu_m5s-8500.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M5s",
+        "released-hl": "Released 2017, February",
+        "body-hl": "143g, 8.4mm thickness",
+        "os-hl": "Android 6.0, Flyme 5.2",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6753",
+        "batsize-hl": "3000",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 1900 / 2100",
+        "net4g": "LTE 1800 / 2100 / 2600 TD-LTE 2300 / 2600",
+        "speed": "HSPA, LTE",
+        "year": "2017, February. Released 2017, February",
+        "status": "Discontinued",
+        "dimensions": "148.2 x 72.5 x 8.4 mm (5.83 x 2.85 x 0.33 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2 (~69.4% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)",
+        "os": "Android 6.0 (Marshmallow), Flyme 5.2",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 3GB RAM, 32GB 3GB RAM",
+        "cam1modules": "13 MP, f/2.2, PDAF",
+        "cam1features": "Dual-LED dual-tone flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro (digital), proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Champanage Gold, Rose Gold, Stay Gray, Moonlight Silver",
+        "models": "M5s, MZ-M5s",
+        "price": "About 130 EUR",
+        "tbench": "Basemark OS II 2.0: 781Basemark X: 4646",
+        "batlife": "Endurance rating 56h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 1900 / 2100",
+        "4g_bands": "LTE 1800 / 2100 / 2600 TD-LTE 2300 / 2600",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, February. Released 2017, February",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.2 x 72.5 x 8.4 mm (5.83 x 2.85 x 0.33 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2 (~69.4% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), Flyme 5.2",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 3GB RAM, 32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, PDAF",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro (digital), proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable",
+        "charging": "24W wired"
+      },
+      "misc": {
+        "colors": "Champanage Gold, Rose Gold, Stay Gray, Moonlight Silver",
+        "models": "M5s, MZ-M5s",
+        "price": "About 130 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 781Basemark X: 4646",
+        "display": "Contrast ratio: 955:1 (nominal), 2.580 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 65dB / Noise 69dB / Ring 84dB",
+        "audio_quality": "Noise -91.3dB / Crosstalk -86.1dB",
+        "battery_(old)": "Endurance rating 56h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:40.023Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:40.114Z"
+}

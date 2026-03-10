@@ -1,0 +1,111 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot GT3",
+    "slug": "cubot-gt3",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-gt3.jpg",
+    "source": "cubot_gt3-13765.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot GT3",
+        "released-hl": "Released 2025, March",
+        "body-hl": "57g, 13.4mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "32MB storage, no card slot",
+        "displaysize-hl": "1.96\"",
+        "displayres-hl": "410x502 pixels",
+        "batsize-hl": "530",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, March",
+        "status": "Available. Released 2025, March",
+        "dimensions": "59.3 x 48.2 x 13.4 mm (2.33 x 1.90 x 0.53 in)",
+        "weight": "57 g (2.01 oz)",
+        "sim": "No",
+        "bodyother": "Waterproof (5ATM)",
+        "displaytype": "AMOLED",
+        "displaysize": "1.96 inches",
+        "displayresolution": "410 x 502 pixels (~331 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "32MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2",
+        "batdescription1": "530 mAh",
+        "colors": "Black, Gray"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, March",
+        "status": "Available. Released 2025, March"
+      },
+      "body": {
+        "dimensions": "59.3 x 48.2 x 13.4 mm (2.33 x 1.90 x 0.53 in)",
+        "weight": "57 g (2.01 oz)",
+        "sim": "No",
+        "extra": "Waterproof (5ATM)"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.96 inches",
+        "resolution": "410 x 502 pixels (~331 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5)",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, barometer, compass, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "530 mAh"
+      },
+      "misc": {
+        "colors": "Black, Gray"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:27.194Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:27.313Z"
+}

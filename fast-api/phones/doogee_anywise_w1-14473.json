@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee Anywise W1",
+    "slug": "doogee-anywise-w1",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-anywise-w1.jpg",
+    "source": "doogee_anywise_w1-14473.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee Anywise W1",
+        "released-hl": "Released 2026, February",
+        "body-hl": "70g, 13.7mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "32MB storage, no card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "550",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2026, February",
+        "status": "Available. Released 2026, February",
+        "dimensions": "47.5 x 47.5 x 13.7 mm (1.87 x 1.87 x 0.54 in)",
+        "weight": "70 g (2.47 oz)",
+        "sim": "No",
+        "bodyother": "Waterproof (5ATM)",
+        "displaytype": "AMOLED",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~461 ppi density)",
+        "displayprotection": "Panda Glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "32MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, compass",
+        "batdescription1": "Li-Po 550 mAh",
+        "colors": "Dawn Gold, Stardust Silver, Hidden Shadow Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2026, February",
+        "status": "Available. Released 2026, February"
+      },
+      "body": {
+        "dimensions": "47.5 x 47.5 x 13.7 mm (1.87 x 1.87 x 0.54 in)",
+        "weight": "70 g (2.47 oz)",
+        "sim": "No",
+        "extra": "Waterproof (5ATM)"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~461 ppi density)",
+        "protection": "Panda Glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, compass"
+      },
+      "battery": {
+        "type": "Li-Po 550 mAh"
+      },
+      "misc": {
+        "colors": "Dawn Gold, Stardust Silver, Hidden Shadow Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:43.619Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:43.941Z"
+}

@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL Tab 10L Gen 3",
+    "slug": "tcl-tab-10l-gen-3",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-tab-10l-gen3.jpg",
+    "source": "tcl_tab_10l_gen_3-13299.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL Tab 10L Gen 3",
+        "released-hl": "Released 2024, August",
+        "body-hl": "472g, 8mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "MT8768V",
+        "batsize-hl": "6000",
+        "battype-hl": "10W",
+        "comment": "Also known as TCL Tab 10L LTE Gen 3\nVersions: Wi-Fi only; LTE",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2024, July",
+        "status": "Available. Released 2024, August",
+        "dimensions": "241.2 x 156.6 x 8 mm (9.50 x 6.17 x 0.31 in)",
+        "weight": "472 g (1.04 lb)",
+        "build": "Glass front, aluminum frame",
+        "sim": "Nano-SIM (cellular model only)",
+        "displaytype": "IPS LCD, 350 nits",
+        "displaysize": "10.1 inches, 295.8 cm2 (~78.3% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 14",
+        "chipset": "Mediatek MT8768V/CX",
+        "cpu": "Octa-core",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer, proximity (accessories only)",
+        "batdescription1": "6000 mAh",
+        "colors": "Gray",
+        "models": "8493A",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2024, July",
+        "status": "Available. Released 2024, August"
+      },
+      "body": {
+        "dimensions": "241.2 x 156.6 x 8 mm (9.50 x 6.17 x 0.31 in)",
+        "weight": "472 g (1.04 lb)",
+        "build": "Glass front, aluminum frame",
+        "sim": "Nano-SIM (cellular model only)"
+      },
+      "display": {
+        "type": "IPS LCD, 350 nits",
+        "size": "10.1 inches, 295.8 cm2 (~78.3% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek MT8768V/CX",
+        "cpu": "Octa-core",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS - cellular model only",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only)"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Gray",
+        "models": "8493A",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:47.747Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:47.849Z"
+}

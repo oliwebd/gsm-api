@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview BV9900E",
+    "slug": "blackview-bv9900e",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-BV9900E-b.jpg",
+    "source": "blackview_bv9900e-11558.php",
+    "price": {
+      "unofficial_price": 28700,
+      "official_price": 37310
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview BV9900E",
+        "released-hl": "Released 2020, September",
+        "body-hl": "273g, 14.2mm thickness",
+        "os-hl": "Android 10",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "5.84\"",
+        "displayres-hl": "1080x2280 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "MT6779V",
+        "batsize-hl": "4380",
+        "battype-hl": "15W18W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2020, September 10. Released 2020, September",
+        "status": "Discontinued",
+        "dimensions": "156.5 x 78.3 x 14.2 mm (6.16 x 3.08 x 0.56 in)",
+        "weight": "273 g (9.63 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810G compliant",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.84 inches, 85.1 cm2 (~69.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 2280 pixels, 19:9 ratio (~432 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 10",
+        "chipset": "Mediatek MT6779V/CE Helio P90 (12 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A75 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "PowerVR GM9446",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 6GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "48 MP, f/1.8, (wide), PDAF\n16 MP, 120˚ (ultrawide)\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@60fps",
+        "cam2modules": "16 MP, f/2.0, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "4380 mAh",
+        "colors": "Black, Silver",
+        "price": "About 260 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2020, September 10. Released 2020, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "156.5 x 78.3 x 14.2 mm (6.16 x 3.08 x 0.56 in)",
+        "weight": "273 g (9.63 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810G compliant"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.84 inches, 85.1 cm2 (~69.5% screen-to-body ratio)",
+        "resolution": "1080 x 2280 pixels, 19:9 ratio (~432 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 10",
+        "chipset": "Mediatek MT6779V/CE Helio P90 (12 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A75 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "PowerVR GM9446"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 6GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "quad": "48 MP, f/1.8, (wide), PDAF\n16 MP, 120˚ (ultrawide)\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@60fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "4380 mAh",
+        "charging": "15W wired\n18W wireless"
+      },
+      "misc": {
+        "colors": "Black, Silver",
+        "price": "About 260 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:24.377Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:24.538Z"
+}

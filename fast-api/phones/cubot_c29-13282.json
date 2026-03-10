@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot C29",
+    "slug": "cubot-c29",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-c29.jpg",
+    "source": "cubot_c29-13282.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot C29",
+        "released-hl": "Released 2024, August",
+        "body-hl": "42.1g, 13.4mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "128Mb storage, no card slot",
+        "displaysize-hl": "1.52\"",
+        "displayres-hl": "360x360 pixels",
+        "batsize-hl": "410",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2024, August",
+        "status": "Available. Released 2024, August",
+        "dimensions": "51.9 x 49.5 x 13.4 mm (2.04 x 1.95 x 0.53 in)",
+        "weight": "42.1 g (1.48 oz)",
+        "build": "Zinc alloy/ Stainless steel frame, titanium bezel",
+        "sim": "No",
+        "bodyother": "1 ATM waterproof",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.52 inches",
+        "displayresolution": "360 x 360 pixels (~335 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "128Mb",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure",
+        "batdescription1": "410 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2024, August",
+        "status": "Available. Released 2024, August"
+      },
+      "body": {
+        "dimensions": "51.9 x 49.5 x 13.4 mm (2.04 x 1.95 x 0.53 in)",
+        "weight": "42.1 g (1.48 oz)",
+        "build": "Zinc alloy/ Stainless steel frame, titanium bezel",
+        "sim": "No",
+        "extra": "1 ATM waterproof"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.52 inches",
+        "resolution": "360 x 360 pixels (~335 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128Mb"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure"
+      },
+      "battery": {
+        "type": "410 mAh"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:29.942Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:30.033Z"
+}

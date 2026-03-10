@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee T10Plus",
+    "slug": "doogee-t10plus",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-t10-plus.jpg",
+    "source": "doogee_t10plus-12576.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee T10Plus",
+        "released-hl": "Released 2023, September",
+        "body-hl": "505g, 7.4mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "10.5\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "8250",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 34, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2023, September",
+        "status": "Available. Released 2023, September",
+        "dimensions": "246.4 x 161.5 x 7.4 mm (9.70 x 6.36 x 0.29 in)",
+        "weight": "505 g (1.11 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.5 inches, 319.7 cm2 (~80.3% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~216 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "еMMC 5.1",
+        "cam1modules": "13 MP\nsecondary unspecified camera",
+        "cam1features": "LED flash",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector",
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass",
+        "batdescription1": "8250 mAh",
+        "colors": "Black, Green, Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 34, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, September",
+        "status": "Available. Released 2023, September"
+      },
+      "body": {
+        "dimensions": "246.4 x 161.5 x 7.4 mm (9.70 x 6.36 x 0.29 in)",
+        "weight": "505 g (1.11 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.5 inches, 319.7 cm2 (~80.3% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~216 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM",
+        "extra": "еMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP\nsecondary unspecified camera",
+        "features": "LED flash",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), gyro, compass"
+      },
+      "battery": {
+        "type": "8250 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Green, Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:01.024Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:01.111Z"
+}

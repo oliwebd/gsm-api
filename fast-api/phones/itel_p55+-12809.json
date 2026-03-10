@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel P55+",
+    "slug": "itel-p55",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-p55-plus.jpg",
+    "source": "itel_p55+-12809.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel P55+",
+        "released-hl": "Released 2024, February 13",
+        "body-hl": "187 g",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/8",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "5000",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, January 26",
+        "status": "Available. Released 2024, February 13",
+        "dimensions": "8.0 mm thickness",
+        "weight": "187 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.6 inches, 104.6 cm2",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2 - 256GB",
+        "cam1modules": "50 MP\nAuxiliary lens",
+        "cam1features": "Dual-LED flash, panorama",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "5000 mAh",
+        "colors": "Royal Green, Galaxy Blue, Meteor Purple",
+        "models": "P663LN, P663L"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, January 26",
+        "status": "Available. Released 2024, February 13"
+      },
+      "body": {
+        "dimensions": "8.0 mm thickness",
+        "weight": "187 g (6.88 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.6 inches, 104.6 cm2",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2 - 256GB"
+      },
+      "main_camera": {
+        "single": "50 MP\nAuxiliary lens",
+        "features": "Dual-LED flash, panorama",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "45W wired, 70% in 30 min"
+      },
+      "misc": {
+        "colors": "Royal Green, Galaxy Blue, Meteor Purple",
+        "models": "P663LN, P663L"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.267Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.352Z"
+}

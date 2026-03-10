@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu Pro 7 Plus",
+    "slug": "meizu-pro-7-plus",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-7-plus.jpg",
+    "source": "meizu_pro_7_plus-8791.php",
+    "price": {
+      "unofficial_price": 55100,
+      "official_price": 71630
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu Pro 7 Plus",
+        "released-hl": "Released 2017, August",
+        "body-hl": "170g, 7.3mm thickness",
+        "os-hl": "Android 7.0, Flyme 7.3",
+        "storage-hl": "64GB/128GB storage, no card slot",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "1440x2560 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Helio X30",
+        "batsize-hl": "3500",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2017, July. Released 2017, August",
+        "status": "Discontinued",
+        "dimensions": "157.3 x 77.2 x 7.3 mm (6.19 x 3.04 x 0.29 in)",
+        "weight": "170 g (6.00 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Super AMOLED",
+        "displaysize": "5.7 inches, 88.5 cm2 (~72.9% screen-to-body ratio)",
+        "displayresolution": "1440 x 2560 pixels, 16:9 ratio (~518 ppi density)",
+        "displayother": "Secondary 2\" AMOLED display, 240 x 536 pixels",
+        "os": "Android 7.0 (Nougat), Flyme 7.3",
+        "chipset": "Mediatek MT6799 Helio X30 (10 nm)",
+        "cpu": "Deca-core (2x2.6 GHz Cortex-A73, 4x1.9 GHz Cortex-A35, 4x2.2 GHz Cortex-A53)",
+        "gpu": "PowerVR 7XTP",
+        "memoryslot": "No",
+        "internalmemory": "64GB 6GB RAM, 128GB 6GB RAM",
+        "cam1modules": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps",
+        "cam2modules": "16 MP, f/2.0, 26mm (wide), 1/3.06\", 1.0µm",
+        "optionalother": "32-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3500 mAh, non-removable",
+        "colors": "Black, gold, silver",
+        "models": "PRO 7 Plus",
+        "price": "About 500 EUR",
+        "tbench": "GFXBench: 4.8fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 70h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "CDMA2000 1xEV-DO & TD-SCDMA",
+        "4g_bands": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, July. Released 2017, August",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "157.3 x 77.2 x 7.3 mm (6.19 x 3.04 x 0.29 in)",
+        "weight": "170 g (6.00 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "size": "5.7 inches, 88.5 cm2 (~72.9% screen-to-body ratio)",
+        "resolution": "1440 x 2560 pixels, 16:9 ratio (~518 ppi density)",
+        "extra": "Secondary 2\" AMOLED display, 240 x 536 pixels"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat), Flyme 7.3",
+        "chipset": "Mediatek MT6799 Helio X30 (10 nm)",
+        "cpu": "Deca-core (2x2.6 GHz Cortex-A73, 4x1.9 GHz Cortex-A35, 4x2.2 GHz Cortex-A53)",
+        "gpu": "PowerVR 7XTP"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 6GB RAM, 128GB 6GB RAM"
+      },
+      "main_camera": {
+        "single": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.0, 26mm (wide), 1/3.06\", 1.0µm"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3500 mAh, non-removable",
+        "charging": "24W wired, 45% in 30 min"
+      },
+      "misc": {
+        "colors": "Black, gold, silver",
+        "models": "PRO 7 Plus",
+        "price": "About 500 EUR"
+      },
+      "our_tests": {
+        "performance": "GFXBench: 4.8fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: Infinite (nominal), 4.147 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 87dB / Noise 72dB / Ring 90dB",
+        "audio_quality": "Noise -92.1dB / Crosstalk -92.8dB",
+        "battery_(old)": "Endurance rating 70h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:40.144Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:40.260Z"
+}

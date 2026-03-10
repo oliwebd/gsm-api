@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot Tab 40",
+    "slug": "cubot-tab-40",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-tab40.jpg",
+    "source": "cubot_tab_40-12554.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot Tab 40",
+        "released-hl": "Released 2023, September 18",
+        "body-hl": "449g, 7.7mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.4\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "7000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE",
+        "year": "2023, September 11",
+        "status": "Available. Released 2023, September 18",
+        "dimensions": "247.3 x 157.1 x 7.7 mm (9.74 x 6.19 x 0.30 in)",
+        "weight": "449 g (15.84 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.4 inches, 307.9 cm2 (~79.2% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~224 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "13 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer, gyro, compass",
+        "batdescription1": "7000 mAh",
+        "colors": "Gray",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, September 11",
+        "status": "Available. Released 2023, September 18"
+      },
+      "body": {
+        "dimensions": "247.3 x 157.1 x 7.7 mm (9.74 x 6.19 x 0.30 in)",
+        "weight": "449 g (15.84 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.4 inches, 307.9 cm2 (~79.2% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~224 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, compass"
+      },
+      "battery": {
+        "type": "7000 mAh"
+      },
+      "misc": {
+        "colors": "Gray",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:34.366Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:34.737Z"
+}

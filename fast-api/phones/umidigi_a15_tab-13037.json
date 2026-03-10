@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi A15 Tab",
+    "slug": "umidigi-a15-tab",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a15-tab.jpg",
+    "source": "umidigi_a15_tab-13037.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi A15 Tab",
+        "released-hl": "Released 2023",
+        "body-hl": "491g, 7.5mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "7500",
+        "battype-hl": "20W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2023",
+        "status": "Available. Released 2023",
+        "dimensions": "257.5 x 162 x 7.5 mm (10.14 x 6.38 x 0.30 in)",
+        "weight": "491 g (1.08 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 420 nits",
+        "displaysize": "11.0 inches, 344.4 cm2 (~82.6% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~212 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "13 MP, f/2.2, (wide)\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, proximity (accessories only), compass",
+        "batdescription1": "7500 mAh",
+        "colors": "Space Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023",
+        "status": "Available. Released 2023"
+      },
+      "body": {
+        "dimensions": "257.5 x 162 x 7.5 mm (10.14 x 6.38 x 0.30 in)",
+        "weight": "491 g (1.08 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 420 nits",
+        "size": "11.0 inches, 344.4 cm2 (~82.6% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~212 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.2, (wide)\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity (accessories only), compass"
+      },
+      "battery": {
+        "type": "7500 mAh",
+        "charging": "20W wired"
+      },
+      "misc": {
+        "colors": "Space Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:47.791Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:47.920Z"
+}

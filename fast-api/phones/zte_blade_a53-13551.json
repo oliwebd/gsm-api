@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE Blade A53",
+    "slug": "zte-blade-a53",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a53.jpg",
+    "source": "zte_blade_a53-13551.php",
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade A53",
+        "released-hl": "Released 2023, April",
+        "body-hl": "9.1mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023, April",
+        "status": "Available. Released 2023, April",
+        "dimensions": "165.7 x 76.4 x 9.1 mm (6.52 x 3.01 x 0.36 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~81.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "microUSB",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "4000 mAh",
+        "colors": "Gray, Blue, Green"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, April",
+        "status": "Available. Released 2023, April"
+      },
+      "body": {
+        "dimensions": "165.7 x 76.4 x 9.1 mm (6.52 x 3.01 x 0.36 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~81.1% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "microUSB"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "4000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Gray, Blue, Green"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:39.458Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:39.550Z"
+}

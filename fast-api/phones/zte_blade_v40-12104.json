@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE Blade V40",
+    "slug": "zte-blade-v40",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v40-5g-.jpg",
+    "source": "zte_blade_v40-12104.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade V40",
+        "released-hl": "Released 2023, January",
+        "os-hl": "Android 12",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Dimensity 700",
+        "batsize-hl": "6000",
+        "battype-hl": "23W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2022, February 28",
+        "status": "Available. Released 2023, January",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.67 inches, 107.4 cm2",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "os": "Android 12",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 6GB RAM",
+        "cam1modules": "48 MP, f/1.8, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Po 6000 mAh",
+        "colors": "Black, Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2022, February 28",
+        "status": "Available. Released 2023, January"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.67 inches, 107.4 cm2",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 6GB RAM"
+      },
+      "main_camera": {
+        "triple": "48 MP, f/1.8, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh",
+        "charging": "22.5W wired"
+      },
+      "misc": {
+        "colors": "Black, Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:41.597Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:41.722Z"
+}

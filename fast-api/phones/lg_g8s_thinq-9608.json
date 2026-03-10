@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "LG G8S ThinQ",
+    "slug": "lg-g8s-thinq",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-g8s-thinq.jpg",
+    "source": "lg_g8s_thinq-9608.php",
+    "price": {
+      "unofficial_price": 52900,
+      "official_price": 68770
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG G8S ThinQ",
+        "released-hl": "Released 2019, July 02",
+        "body-hl": "181g, 8mm thickness",
+        "os-hl": "Android 9.0, up to Android 12",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.21\"",
+        "displayres-hl": "1080x2248 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 855",
+        "batsize-hl": "3550",
+        "battype-hl": "18W5W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat19 1600/150 Mbps",
+        "year": "2019, February 24. Released 2019, July 02",
+        "status": "Discontinued",
+        "dimensions": "155.3 x 76.6 x 8 mm (6.11 x 3.02 x 0.31 in)",
+        "weight": "181 g (6.38 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 6), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "G-OLED, HDR10",
+        "displaysize": "6.21 inches, 97.6 cm2 (~82.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2248 pixels (~401 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SM8150 Snapdragon 855 (7 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Kryo 485 & 3x2.42 GHz Kryo 485 & 4x1.78 GHz Kryo 485)",
+        "gpu": "Adreno 640",
+        "memoryslot": "microSDXC (dedicated slot) - single-SIM modelmicroSDXC (uses shared SIM slot) - dual-SIM model",
+        "internalmemory": "64GB 6GB RAM, 128GB 6GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "12 MP, f/1.8, 27mm (wide), 1.4µm, PDAF, OIS\n12 MP, f/2.6, 49mm (telephoto), 1.0µm, PDAF, 2x optical zoom\n13 MP, f/2.4, 14mm (ultrawide), 1.0µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30/60fps, 1080p@30/60fps, 1080p@240fps, HDR, 24-bit/192kHz stereo sound rec.",
+        "cam2modules": "8 MP, f/1.9, 26mm (wide), 1/4.0\", 1.12µm, AF\nTOF 3D, f/1.4, (depth sensor)",
+        "cam2features": "HDR",
+        "cam2video": "1080p@60fps",
+        "optionalother": "32-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 3550 mAh, non-removable",
+        "colors": "Mirror Black, Mirror Teal, Mirror White, Carmine Red, New Aurora Black, New Moroccan Blue",
+        "models": "LMG810, LM-G810, LMG810EAW",
+        "price": "About 480 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 32, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat19 1600/150 Mbps"
+      },
+      "launch": {
+        "announced": "2019, February 24. Released 2019, July 02",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "155.3 x 76.6 x 8 mm (6.11 x 3.02 x 0.31 in)",
+        "weight": "181 g (6.38 oz)",
+        "build": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 6), aluminum frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\nMIL-STD-810G compliant*\n*does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "G-OLED, HDR10",
+        "size": "6.21 inches, 97.6 cm2 (~82.0% screen-to-body ratio)",
+        "resolution": "1080 x 2248 pixels (~401 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), upgradable to Android 12",
+        "chipset": "Qualcomm SM8150 Snapdragon 855 (7 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Kryo 485 & 3x2.42 GHz Kryo 485 & 4x1.78 GHz Kryo 485)",
+        "gpu": "Adreno 640"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot) - single-SIM modelmicroSDXC (uses shared SIM slot) - dual-SIM model",
+        "internal": "64GB 6GB RAM, 128GB 6GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "triple": "12 MP, f/1.8, 27mm (wide), 1.4µm, PDAF, OIS\n12 MP, f/2.6, 49mm (telephoto), 1.0µm, PDAF, 2x optical zoom\n13 MP, f/2.4, 14mm (ultrawide), 1.0µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30/60fps, 1080p@30/60fps, 1080p@240fps, HDR, 24-bit/192kHz stereo sound rec."
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/1.9, 26mm (wide), 1/4.0\", 1.12µm, AF\nTOF 3D, f/1.4, (depth sensor)",
+        "features": "HDR",
+        "video": "1080p@60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "5.0, A2DP, LE, aptX HD",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 3.1, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 3550 mAh, non-removable",
+        "charging": "18W wired, QC3\nWireless"
+      },
+      "misc": {
+        "colors": "Mirror Black, Mirror Teal, Mirror White, Carmine Red, New Aurora Black, New Moroccan Blue",
+        "models": "LMG810, LM-G810, LMG810EAW",
+        "price": "About 480 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:10.583Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:10.680Z"
+}

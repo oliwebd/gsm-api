@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M1 Metal",
+    "slug": "meizu-m1-metal",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-metal1.jpg",
+    "source": "meizu_m1_metal-7674.php",
+    "price": {
+      "unofficial_price": 18800,
+      "official_price": 24440
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M1 Metal",
+        "released-hl": "Released 2015, October",
+        "body-hl": "162g, 8.2mm thickness",
+        "os-hl": "Android, 5.1.1, Flyme 5.1",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Helio X10",
+        "batsize-hl": "3140",
+        "comment": "Also known as Meizu Blue Charm Metal",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 1900 / 2100",
+        "net4g": "1, 3, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, October. Released 2015, October",
+        "status": "Discontinued",
+        "dimensions": "150.7 x 75.3 x 8.2 mm (5.93 x 2.96 x 0.32 in)",
+        "weight": "162g (5.71 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 82.6 cm2 (~72.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "displayprotection": "Dinorex T2X-1 scratch/shock resistant glass",
+        "os": "Android, 5.1.1 (Lollipop), Flyme 5.1",
+        "chipset": "Mediatek MT6795 Helio X10 (28 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR G6200",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "13 MP, f/2.2, AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3140 mAh, non-removable",
+        "colors": "White, Gold, Gray, Blue, Pink",
+        "price": "About 170 EUR",
+        "tbench": "Basemark OS II 2.0: 1039Basemark X: 8526",
+        "batlife": "Endurance rating 61h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 1900 / 2100",
+        "extra": "TD-SCDMA",
+        "4g_bands": "1, 3, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, October. Released 2015, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "150.7 x 75.3 x 8.2 mm (5.93 x 2.96 x 0.32 in)",
+        "weight": "162g (5.71 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 82.6 cm2 (~72.8% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "protection": "Dinorex T2X-1 scratch/shock resistant glass"
+      },
+      "platform": {
+        "os": "Android, 5.1.1 (Lollipop), Flyme 5.1",
+        "chipset": "Mediatek MT6795 Helio X10 (28 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR G6200"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3140 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "White, Gold, Gray, Blue, Pink",
+        "price": "About 170 EUR"
+      },
+      "our_tests": {
+        "performance": "Basemark OS II 2.0: 1039Basemark X: 8526",
+        "display": "Contrast ratio: 780 (nominal),  2.675 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 68dB / Noise 66dB / Ring 73dB",
+        "audio_quality": "Noise -93.6dB / Crosstalk -93.9dB",
+        "battery_(old)": "Endurance rating 61h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:46.797Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:46.922Z"
+}

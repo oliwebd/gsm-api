@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenpad 10 Z300M",
+    "slug": "asus-zenpad-10-z300m",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenpad-10-z300c.jpg",
+    "source": "asus_zenpad_10_z300m-8465.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenpad 10 Z300M",
+        "released-hl": "Released 2016, May",
+        "body-hl": "490g, 7.9mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT8163",
+        "batsize-hl": "4890",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2016, May. Released 2016, May",
+        "status": "Discontinued",
+        "dimensions": "251.6 x 172 x 7.9 mm (9.91 x 6.77 x 0.31 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~68.4% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "displayprotection": "Oleophobic coating",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT8163 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "cam1modules": "5 MP, AF",
+        "cam1video": "Yes",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n",
+        "bluetooth": "4.0, aptX",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, compass",
+        "batdescription1": "Li-Po 4890 mAh, non-removable (18 Wh)",
+        "battalktime1": "Up to 11 h (multimedia)",
+        "colors": "Dark Gray, Pearl White, Rose Gold"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2016, May. Released 2016, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "251.6 x 172 x 7.9 mm (9.91 x 6.77 x 0.31 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~68.4% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "protection": "Oleophobic coating"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT8163 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n",
+        "bluetooth": "4.0, aptX",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4890 mAh, non-removable (18 Wh)",
+        "talk_time": "Up to 11 h (multimedia)"
+      },
+      "misc": {
+        "colors": "Dark Gray, Pearl White, Rose Gold"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:07.468Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:08.649Z"
+}

@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL MoveTime",
+    "slug": "tcl-movetime",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-movetime.jpg",
+    "source": "tcl_movetime-10488.php",
+    "price": {
+      "unofficial_price": 25400,
+      "official_price": 33020
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL MoveTime",
+        "released-hl": "Released 2021, Q1",
+        "body-hl": "50g, 14.5mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "4GB 512MB RAM storage, no card slot",
+        "displaysize-hl": "1.41\"",
+        "displayres-hl": "320x360 pixels",
+        "ramsize-hl": "512",
+        "chipset-hl": "Snapdragon Wear 2500",
+        "batsize-hl": "600",
+        "comment": "Also known as TCL MoveTime Family Watch MT43A",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "3, 8, 20",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE, Cat4 150/50 Mbps",
+        "year": "2020, September 03. Released 2021, Q1",
+        "status": "Discontinued",
+        "dimensions": "45 x 41 x 14.5 mm (1.77 x 1.61 x 0.57 in)",
+        "weight": "50 g (1.76 oz)",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP67 dust/water resistant (up to 1m for 30 min)",
+        "displaytype": "AMOLED",
+        "displaysize": "1.41 inches",
+        "displayresolution": "320 x 360 pixels (~342 ppi density)",
+        "os": "Proprietary OS",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2500 (28 nm)",
+        "cpu": "Quad-core 1.09 GHz Cortex-A7",
+        "gpu": "Adreno 304",
+        "memoryslot": "No",
+        "internalmemory": "4GB 512MB RAM",
+        "memoryother": "eMMC",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate",
+        "batdescription1": "Li-Ion 600 mAh",
+        "colors": "Black",
+        "models": "MT43A",
+        "price": "About 230 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "3, 8, 20",
+        "speed": "HSPA 21.1/5.76 Mbps, LTE, Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2020, September 03. Released 2021, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "45 x 41 x 14.5 mm (1.77 x 1.61 x 0.57 in)",
+        "weight": "50 g (1.76 oz)",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP67 dust/water resistant (up to 1m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED",
+        "size": "1.41 inches",
+        "resolution": "320 x 360 pixels (~342 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS",
+        "chipset": "Qualcomm MSM8909W Snapdragon Wear 2500 (28 nm)",
+        "cpu": "Quad-core 1.09 GHz Cortex-A7",
+        "gpu": "Adreno 304"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "4GB 512MB RAM",
+        "extra": "eMMC"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate"
+      },
+      "battery": {
+        "type": "Li-Ion 600 mAh"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "MT43A",
+        "price": "About 230 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:36:00.918Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:36:01.341Z"
+}

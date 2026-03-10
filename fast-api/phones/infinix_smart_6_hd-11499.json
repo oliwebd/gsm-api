@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Smart 6 HD",
+    "slug": "infinix-smart-6-hd",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-smart-6-hd.jpg",
+    "source": "infinix_smart_6_hd-11499.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Smart 6 HD",
+        "released-hl": "Released 2022, April 26",
+        "body-hl": "9.1mm thickness",
+        "os-hl": "Android 11, XOS 7.6",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Unisoc SC9863A",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2022, April 26",
+        "status": "Available. Released 2022, April 26",
+        "dimensions": "165.6 x 76.4 x 9.1 mm (6.52 x 3.01 x 0.36 in)",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 500 nits (peak)",
+        "displaysize": "6.6 inches, 105.2 cm2 (~83.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~266 ppi density)",
+        "os": "Android 11 (Go edition), XOS 7.6",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM, 64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF\nAuxiliary lens",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Force Black, Origin Blue, Aqua Sky",
+        "models": "X6512",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "extra": "1, 3, 7, 8, 20",
+        "4g_bands": "1, 3, 5, 8, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, April 26",
+        "status": "Available. Released 2022, April 26"
+      },
+      "body": {
+        "dimensions": "165.6 x 76.4 x 9.1 mm (6.52 x 3.01 x 0.36 in)",
+        "weight": "-",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 500 nits (peak)",
+        "size": "6.6 inches, 105.2 cm2 (~83.1% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~266 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11 (Go edition), XOS 7.6",
+        "chipset": "Unisoc SC9863A (28 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM, 64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "8 MP, AF\nAuxiliary lens",
+        "features": "Dual-LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Force Black, Origin Blue, Aqua Sky",
+        "models": "X6512",
+        "price": "About 80 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:23.217Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:23.295Z"
+}

@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oscal Pad 70 WiFi",
+    "slug": "oscal-pad-70-wifi",
+    "brand": "Oscal",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/oscal-pad70-wifi.jpg",
+    "source": "oscal_pad_70_wifi-13643.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oscal Pad 70 WiFi",
+        "released-hl": "Released 2025, January",
+        "body-hl": "520.5g, 9.9mm thickness",
+        "os-hl": "Android 14, Doke OS_P 4.0",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Rockchip RK3562",
+        "batsize-hl": "6580",
+        "battype-hl": "10W",
+        "nettech": "GSM",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, January",
+        "status": "Available. Released 2025, January",
+        "dimensions": "246.5 x 163 x 9.9 mm (9.70 x 6.42 x 0.39 in)",
+        "weight": "520.5 g (1.15 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~73.6% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "displayprotection": "Asahi glass",
+        "os": "Android 14, Doke OS_P 4.0",
+        "chipset": "Rockchip RK3562",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "Mali-G52",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "480p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer",
+        "batdescription1": "6580 mAh",
+        "colors": "Grey, Blue"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, January",
+        "status": "Available. Released 2025, January"
+      },
+      "body": {
+        "dimensions": "246.5 x 163 x 9.9 mm (9.70 x 6.42 x 0.39 in)",
+        "weight": "520.5 g (1.15 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~73.6% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "protection": "Asahi glass"
+      },
+      "platform": {
+        "os": "Android 14, Doke OS_P 4.0",
+        "chipset": "Rockchip RK3562",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "Mali-G52"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "480p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "6580 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Grey, Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:04.158Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:04.249Z"
+}

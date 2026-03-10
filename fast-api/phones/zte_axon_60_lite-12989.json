@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE Axon 60 Lite",
+    "slug": "zte-axon-60-lite",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-axon-60-lite.jpg",
+    "source": "zte_axon_60_lite-12989.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Axon 60 Lite",
+        "released-hl": "Released 2024, May",
+        "body-hl": "8.6mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, Unspecified",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "5000",
+        "battype-hl": "23W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, May 07",
+        "status": "Available. Released 2024, May",
+        "dimensions": "164.2 x 75.3 x 8.6 mm (6.46 x 2.96 x 0.34 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 104.6 cm2 (~84.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "Unspecified",
+        "internalmemory": "256GB 4GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Unspecified",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Gold, Blue, Purple",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, May 07",
+        "status": "Available. Released 2024, May"
+      },
+      "body": {
+        "dimensions": "164.2 x 75.3 x 8.6 mm (6.46 x 2.96 x 0.34 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 104.6 cm2 (~84.6% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "256GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Unspecified",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "22.5W wired"
+      },
+      "misc": {
+        "colors": "Gold, Blue, Purple",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:38.324Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:38.427Z"
+}

@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Mega 2 WiFi",
+    "slug": "blackview-mega-2-wifi",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-mega2-wifi.jpg",
+    "source": "blackview_mega_2_wifi-13840.php",
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Mega 2 WiFi",
+        "released-hl": "Released 2025, April",
+        "body-hl": "615g, 8mm thickness",
+        "os-hl": "Android 15, DokeOS_P 4.1",
+        "storage-hl": "256GB storage, Unspecified",
+        "displaysize-hl": "12.0\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Allwinner A733",
+        "batsize-hl": "9000",
+        "battype-hl": "18W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, April",
+        "status": "Available. Released 2025, April",
+        "dimensions": "281.7 x 177.2 x 8 mm (11.09 x 6.98 x 0.31 in)",
+        "weight": "615 g (1.36 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "12.0 inches, 409.9 cm2 (~82.1% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~194 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15, DokeOS_P 4.1",
+        "chipset": "Allwinner A733 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A76 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "IMG BXM-4-64 MC01",
+        "memoryslot": "Unspecified",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "16 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Po 9000 mAh",
+        "colors": "Celestial Grey, Ice Blue, Moss Green"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, April",
+        "status": "Available. Released 2025, April"
+      },
+      "body": {
+        "dimensions": "281.7 x 177.2 x 8 mm (11.09 x 6.98 x 0.31 in)",
+        "weight": "615 g (1.36 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "12.0 inches, 409.9 cm2 (~82.1% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~194 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15, DokeOS_P 4.1",
+        "chipset": "Allwinner A733 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A76 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "IMG BXM-4-64 MC01"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "single": "16 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.2, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 9000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Celestial Grey, Ice Blue, Moss Green"
+      },
+      "eu_label": {
+        "energy": "Class E",
+        "battery": "114:00h endurance, 900 cycles",
+        "free_fall": "Class C (104 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:05.830Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:06.069Z"
+}

@@ -1,0 +1,115 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Armor Watch Pro",
+    "slug": "ulefone-armor-watch-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-watch-pro.jpg",
+    "source": "ulefone_armor_watch_pro-14422.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Armor Watch Pro",
+        "released-hl": "Released 2026, January",
+        "body-hl": "42g, 12.6mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.5\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "410",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2026, January",
+        "status": "Available. Released 2026, January",
+        "dimensions": "48 x 48 x 12.6 mm (1.89 x 1.89 x 0.50 in)",
+        "weight": "42 g (1.48 oz)",
+        "sim": "No",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM)",
+        "displaytype": "AMOLED, 550 nits",
+        "displaysize": "1.5 inches",
+        "displayresolution": "466 x 466 pixels (~320 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, compass, heart rate, SpO2",
+        "batdescription1": "Li-Po 410 mAh",
+        "colors": "Black",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2026, January",
+        "status": "Available. Released 2026, January"
+      },
+      "body": {
+        "dimensions": "48 x 48 x 12.6 mm (1.89 x 1.89 x 0.50 in)",
+        "weight": "42 g (1.48 oz)",
+        "sim": "No",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM)"
+      },
+      "display": {
+        "type": "AMOLED, 550 nits",
+        "size": "1.5 inches",
+        "resolution": "466 x 466 pixels (~320 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "No",
+        "call_records": "Yes"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, compass, heart rate, SpO2",
+        "messaging": "SMS(threaded view), Email, IM",
+        "games": "No",
+        "java": "No"
+      },
+      "battery": {
+        "type": "Li-Po 410 mAh"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 90 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:25.086Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:25.289Z"
+}

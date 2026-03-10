@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot Hafury V1",
+    "slug": "cubot-hafury-v1",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-hafury-v1.jpg",
+    "source": "cubot_hafury_v1-12924.php",
+    "price": {
+      "unofficial_price": 16600,
+      "official_price": 21580
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot Hafury V1",
+        "released-hl": "Released 2024, April",
+        "body-hl": "200g, 9mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.58\"",
+        "displayres-hl": "1080x2408 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "MT8788V",
+        "batsize-hl": "4350",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2024, April 02",
+        "status": "Available. Released 2024, April",
+        "dimensions": "165.8 x 75.8 x 9 mm (6.53 x 2.98 x 0.35 in)",
+        "weight": "200 g (7.05 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.58 inches, 104.3 cm2 (~83.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2408 pixels, 20:9 ratio (~401 ppi density)",
+        "displayother": "Secondary 1.41\" AMOLED display on the back",
+        "os": "Android 13",
+        "chipset": "Mediatek MT8788V/WA (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)",
+        "gpu": "Mali-G72 MP3",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "64 MP, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "32 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "4350 mAh",
+        "colors": "Black, Pink, Light Blue",
+        "price": "About 150 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, April 02",
+        "status": "Available. Released 2024, April"
+      },
+      "body": {
+        "dimensions": "165.8 x 75.8 x 9 mm (6.53 x 2.98 x 0.35 in)",
+        "weight": "200 g (7.05 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.58 inches, 104.3 cm2 (~83.0% screen-to-body ratio)",
+        "resolution": "1080 x 2408 pixels, 20:9 ratio (~401 ppi density)",
+        "extra": "Secondary 1.41\" AMOLED display on the back"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek MT8788V/WA (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)",
+        "gpu": "Mali-G72 MP3"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "triple": "64 MP, (wide), PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "4350 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Pink, Light Blue",
+        "price": "About 150 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:31.626Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:31.751Z"
+}

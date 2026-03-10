@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel S23+",
+    "slug": "itel-s23",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-s23-plus-.jpg",
+    "source": "itel_s23+-12571.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel S23+",
+        "released-hl": "Released 2023, September 19",
+        "body-hl": "178 g",
+        "os-hl": "Android 13, itel OS 13",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/8",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "1, 3, 5, 8, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2023, September 19",
+        "status": "Available. Released 2023, September 19",
+        "dimensions": "7.9 mm thickness",
+        "weight": "178 g (6.28 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "AMOLED, 500 nits (peak)",
+        "displaysize": "6.78 inches, 111.0 cm2",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 5",
+        "os": "Android 13, itel OS 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "No",
+        "internalmemory": "128GB 4GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "50 MP, f/1.6, (wide), AF\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "32 MP, f/2.0",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Black, Cyan",
+        "models": "S681LN",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "1, 3, 5, 8, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, September 19",
+        "status": "Available. Released 2023, September 19"
+      },
+      "body": {
+        "dimensions": "7.9 mm thickness",
+        "weight": "178 g (6.28 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "AMOLED, 500 nits (peak)",
+        "size": "6.78 inches, 111.0 cm2",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "protection": "Corning Gorilla Glass 5"
+      },
+      "platform": {
+        "os": "Android 13, itel OS 13",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 4GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.6, (wide), AF\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.0",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Cyan",
+        "models": "S681LN",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.339Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.440Z"
+}

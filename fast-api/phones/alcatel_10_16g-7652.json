@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel 10.16G",
+    "slug": "alcatel-10-16g",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-10-16g.jpg",
+    "source": "alcatel_10_16g-7652.php",
+    "price": {
+      "unofficial_price": 2300,
+      "official_price": 2990
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 10.16G",
+        "released-hl": "Released 2015",
+        "body-hl": "63g, 12.6mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "4MB storage, no card slot",
+        "displaysize-hl": "1.8\"",
+        "displayres-hl": "128x160 pixels",
+        "videopixels-hl": "No video recorder",
+        "ramsize-hl": "4",
+        "batsize-hl": "400",
+        "nettech": "GSM",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "gprstext": "Yes",
+        "edge": "No",
+        "year": "2015. Released 2015",
+        "status": "Discontinued",
+        "dimensions": "108.5 x 45 x 12.6 mm (4.27 x 1.77 x 0.50 in)",
+        "weight": "63 g (2.22 oz)",
+        "sim": "Mini-SIM",
+        "bodyother": "Flashlight",
+        "displaytype": "TFT",
+        "displaysize": "1.8 inches, 10.2 cm2 (~20.9% screen-to-body ratio)",
+        "displayresolution": "128 x 160 pixels",
+        "memoryslot": "No",
+        "internalmemory": "4MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "No",
+        "featuresother": "Audio player\nCalculator\nVoice memo\nConverter",
+        "batdescription1": "Li-Ion 400 mAh, removable",
+        "batstandby1": "Up to 160 h",
+        "battalktime1": "Up to 3 h",
+        "colors": "Black",
+        "models": "1016G",
+        "price": "About 20 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "gprs": "Yes",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2015. Released 2015",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "108.5 x 45 x 12.6 mm (4.27 x 1.77 x 0.50 in)",
+        "weight": "63 g (2.22 oz)",
+        "sim": "Mini-SIM",
+        "extra": "Flashlight"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "1.8 inches, 10.2 cm2 (~20.9% screen-to-body ratio)",
+        "resolution": "128 x 160 pixels"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "4MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "No"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "No",
+        "java": "No",
+        "extra": "Audio player\nCalculator\nVoice memo\nConverter"
+      },
+      "battery": {
+        "type": "Li-Ion 400 mAh, removable",
+        "stand-by": "Up to 160 h",
+        "talk_time": "Up to 3 h"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "1016G",
+        "price": "About 20 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:23.876Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:23.990Z"
+}

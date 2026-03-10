@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel 3 (2025)",
+    "slug": "alcatel-3-2025",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-3-2025.jpg",
+    "source": "alcatel_3_(2025)-13886.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 3 (2025)",
+        "released-hl": "Released 2025, June",
+        "body-hl": "185g, 8.8mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "576x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Unisoc SC9863A1",
+        "batsize-hl": "5010",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, May 21",
+        "status": "Available. Released 2025, June",
+        "dimensions": "164.4 x 75.8 x 8.8 mm (6.47 x 2.98 x 0.35 in)",
+        "weight": "185 g (6.53 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 400 nits",
+        "displaysize": "6.52 inches, 102.6 cm2 (~82.4% screen-to-body ratio)",
+        "displayresolution": "576 x 1280 pixels, 20:9 ratio (~215 ppi density)",
+        "os": "Android 15 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 3GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, f/1.8, (wide), 1/4.0\", 1.12µm, AF\nor\n13 MP, AF (region dependent)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5010 mAh",
+        "colors": "Space Gray, Teal Blue",
+        "models": "T451H"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, May 21",
+        "status": "Available. Released 2025, June"
+      },
+      "body": {
+        "dimensions": "164.4 x 75.8 x 8.8 mm (6.47 x 2.98 x 0.35 in)",
+        "weight": "185 g (6.53 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits",
+        "size": "6.52 inches, 102.6 cm2 (~82.4% screen-to-body ratio)",
+        "resolution": "576 x 1280 pixels, 20:9 ratio (~215 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15 (Go edition)",
+        "chipset": "Unisoc SC9863A1 (22 nm)",
+        "cpu": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 3GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, f/1.8, (wide), 1/4.0\", 1.12µm, AF\nor\n13 MP, AF (region dependent)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5010 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Space Gray, Teal Blue",
+        "models": "T451H"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:12.301Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:12.617Z"
+}

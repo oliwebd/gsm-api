@@ -1,0 +1,122 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp TM200",
+    "slug": "sharp-tm200",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shtm200.gif",
+    "source": "sharp_tm200-938.php",
+    "price": {
+      "unofficial_price": 50700,
+      "official_price": 65910
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp TM200",
+        "released-hl": "Released 2004, Q4",
+        "body-hl": "120g, 27mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "9MB storage, SD slot",
+        "displaysize-hl": "2.2\"",
+        "displayres-hl": "320x240 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "840",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "gprstext": "Class 10",
+        "edge": "No",
+        "year": "2004, Q4",
+        "status": "Discontinued",
+        "dimensions": "96 x 49 x 27 mm (3.78 x 1.93 x 1.06 in)",
+        "weight": "120 g (4.23 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "2.2 inches, 33 x 45 mm, 15.0 cm2 (~31.9% screen-to-body ratio)",
+        "displayresolution": "320 x 240 pixels, 4:3 ratio (~182 ppi density)",
+        "displayother": "Second external TFT display (64 x 96 pixels), 65K colors",
+        "memoryslot": "SD",
+        "internalmemory": "9MB",
+        "cam1modules": "2 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "gps": "No",
+        "radio": "No",
+        "featuresother": "MP3/AAC/MP4 player\nPredictive text input\nOrganizer\nVoice memo",
+        "batdescription1": "Removable Li-Ion 840 mAh battery",
+        "batstandby1": "Up to 220 h",
+        "battalktime1": "Up to 3 h 20 min",
+        "price": "About 460 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "gprs": "Class 10",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2004, Q4",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "96 x 49 x 27 mm (3.78 x 1.93 x 1.06 in)",
+        "weight": "120 g (4.23 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "2.2 inches, 33 x 45 mm, 15.0 cm2 (~31.9% screen-to-body ratio)",
+        "resolution": "320 x 240 pixels, 4:3 ratio (~182 ppi density)",
+        "extra": "Second external TFT display (64 x 96 pixels), 65K colors"
+      },
+      "memory": {
+        "card_slot": "SD",
+        "phonebook": "Yes",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "9MB"
+      },
+      "main_camera": {
+        "single": "2 MP, AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "positioning": "No",
+        "radio": "No"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email",
+        "browser": "WAP 2.0/xHTML",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "MP3/AAC/MP4 player\nPredictive text input\nOrganizer\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 840 mAh battery",
+        "stand-by": "Up to 220 h",
+        "talk_time": "Up to 3 h 20 min"
+      },
+      "misc": {
+        "price": "About 460 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:20.289Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:20.591Z"
+}

@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Go Play",
+    "slug": "alcatel-go-play",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-go-play.jpg",
+    "source": "alcatel_go_play-7543.php",
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Go Play",
+        "released-hl": "Released 2015, December",
+        "body-hl": "9.2mm thickness",
+        "os-hl": "Android 5.0",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Snapdragon 410",
+        "batsize-hl": "2500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "net4g": "2, 4, 5, 7, 17",
+        "speed": "HSPA, LTE",
+        "year": "2015, September. Released 2015, December",
+        "status": "Discontinued",
+        "dimensions": "143.3 x 73.3 x 9.2 mm (5.64 x 2.89 x 0.36 in)",
+        "weight": "-",
+        "sim": "Micro-SIM",
+        "bodyother": "IP67 dust/water resistant (up to 1m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.0 inches, 68.9 cm2 (~65.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)",
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Qualcomm MSM8916 Snapdragon 410 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A53",
+        "gpu": "Adreno 306",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Yes",
+        "batdescription1": "Li-Ion 2500 mAh, removable",
+        "batstandby1": "Up to 500 h (3G)",
+        "battalktime1": "Up to 8 h 30 min (3G)",
+        "colors": "Dark Grey, Dark Red, Dark Green, Orange Blue, Pink, Lime Green, Blue, Orange",
+        "models": "7048X"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "2, 4, 5, 7, 17",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2015, September. Released 2015, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "143.3 x 73.3 x 9.2 mm (5.64 x 2.89 x 0.36 in)",
+        "weight": "-",
+        "sim": "Micro-SIM",
+        "extra": "IP67 dust/water resistant (up to 1m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.0 inches, 68.9 cm2 (~65.6% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~294 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop)",
+        "chipset": "Qualcomm MSM8916 Snapdragon 410 (28 nm)",
+        "cpu": "Quad-core 1.2 GHz Cortex-A53",
+        "gpu": "Adreno 306"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Yes"
+      },
+      "battery": {
+        "type": "Li-Ion 2500 mAh, removable",
+        "stand-by": "Up to 500 h (3G)",
+        "talk_time": "Up to 8 h 30 min (3G)"
+      },
+      "misc": {
+        "colors": "Dark Grey, Dark Red, Dark Green, Orange Blue, Pink, Lime Green, Blue, Orange",
+        "models": "7048X"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:25.008Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:26.133Z"
+}

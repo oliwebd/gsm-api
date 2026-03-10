@@ -1,0 +1,161 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu Pro 6 Plus",
+    "slug": "meizu-pro-6-plus",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-pro-6-plus.jpg",
+    "source": "meizu_pro_6_plus-8451.php",
+    "price": {
+      "unofficial_price": 60600,
+      "official_price": 78780
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu Pro 6 Plus",
+        "released-hl": "Released 2016, November",
+        "body-hl": "158g, 7.3mm thickness",
+        "os-hl": "Android 6, Flyme 7.3",
+        "storage-hl": "64GB/128GB storage, no card slot",
+        "displaysize-hl": "5.7\"",
+        "displayres-hl": "1440x2560 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Exynos 8890 Octa",
+        "batsize-hl": "3400",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2016, November. Released 2016, November",
+        "status": "Discontinued",
+        "dimensions": "155.6 x 77.3 x 7.3 mm (6.13 x 3.04 x 0.29 in)",
+        "weight": "158 g (5.57 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "Super AMOLED",
+        "displaysize": "5.7 inches, 89.6 cm2 (~74.5% screen-to-body ratio)",
+        "displayresolution": "1440 x 2560 pixels, 16:9 ratio (~515 ppi density)",
+        "displayother": "3D Touch display",
+        "os": "Android 6 (Marshmallow), Flyme 7.3",
+        "chipset": "Exynos 8890 Octa (14 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Mongoose & 4x1.5 GHz Cortex-A53) - 64 GB versionOcta-core (4x2.3 GHz Mongoose & 4x1.6 GHz Cortex-A53) - 128 GB version",
+        "gpu": "Mali-T880 MP10 - 64 GB versionMali-T880 MP12 - 128 GB version",
+        "memoryslot": "No",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "UFS 2.0",
+        "cam1modules": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF, 4-axis OIS",
+        "cam1features": "Laser AF, Ten-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "5 MP, f/2.0, 1/4.0\", 1.4µm",
+        "cam2video": "1080p@30fps",
+        "optionalother": "32-bit/192kHz audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass, heart rate",
+        "batdescription1": "Li-Ion 3400 mAh, non-removable",
+        "colors": "Gold, Silver, Gray",
+        "models": "PRO 6 Plus",
+        "price": "About 550 EUR",
+        "tbench": "GFXBench: 7fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 96h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "CDMA2000 1xEV-DO & TD-SCDMA",
+        "4g_bands": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2016, November. Released 2016, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "155.6 x 77.3 x 7.3 mm (6.13 x 3.04 x 0.29 in)",
+        "weight": "158 g (5.57 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "size": "5.7 inches, 89.6 cm2 (~74.5% screen-to-body ratio)",
+        "resolution": "1440 x 2560 pixels, 16:9 ratio (~515 ppi density)",
+        "extra": "3D Touch display"
+      },
+      "platform": {
+        "os": "Android 6 (Marshmallow), Flyme 7.3",
+        "chipset": "Exynos 8890 Octa (14 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Mongoose & 4x1.5 GHz Cortex-A53) - 64 GB versionOcta-core (4x2.3 GHz Mongoose & 4x1.6 GHz Cortex-A53) - 128 GB version",
+        "gpu": "Mali-T880 MP10 - 64 GB versionMali-T880 MP12 - 128 GB version"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "UFS 2.0"
+      },
+      "main_camera": {
+        "single": "12 MP, f/2.0, 1/2.9\", 1.25µm, PDAF, 4-axis OIS",
+        "features": "Laser AF, Ten-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0, 1/4.0\", 1.4µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/192kHz audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass, heart rate"
+      },
+      "battery": {
+        "type": "Li-Ion 3400 mAh, non-removable",
+        "charging": "24W wired"
+      },
+      "misc": {
+        "colors": "Gold, Silver, Gray",
+        "models": "PRO 6 Plus",
+        "price": "About 550 EUR"
+      },
+      "our_tests": {
+        "performance": "GFXBench: 7fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: Infinite (nominal), 3.935 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 60dB / Noise 69dB / Ring 70dB",
+        "audio_quality": "Noise -93.5dB / Crosstalk -92.6dB",
+        "battery_(old)": "Endurance rating 96h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:40.751Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:40.908Z"
+}

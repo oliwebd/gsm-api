@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel A04",
+    "slug": "itel-a04",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-a04.jpg",
+    "source": "itel_a04-12491.php",
+    "price": {
+      "unofficial_price": 5600,
+      "official_price": 7280
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel A04",
+        "released-hl": "Released 2023",
+        "os-hl": "Android",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "480x960 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "batsize-hl": "4000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2023",
+        "status": "Available. Released 2023",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.3 inches, 102.4 cm2",
+        "displayresolution": "480 x 960 pixels, 18:9 ratio (~170 ppi density)",
+        "os": "Android (Go edition)",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 2GB RAM",
+        "cam1modules": "5 MP (wide)\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB",
+        "sensors": "Fingerprint (rear-mounted), accelerometer",
+        "batdescription1": "4000 mAh",
+        "colors": "Lake Cyan, Violet, Sandstone Black",
+        "price": "About 50 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023",
+        "status": "Available. Released 2023"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.3 inches, 102.4 cm2",
+        "resolution": "480 x 960 pixels, 18:9 ratio (~170 ppi density)"
+      },
+      "platform": {
+        "os": "Android (Go edition)"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP (wide)\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "microUSB"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "4000 mAh"
+      },
+      "misc": {
+        "colors": "Lake Cyan, Violet, Sandstone Black",
+        "price": "About 50 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.603Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.698Z"
+}

@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp V801SH",
+    "slug": "sharp-v801sh",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shv801.gif",
+    "source": "sharp_v801sh-645.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp V801SH",
+        "released-hl": "Released 2004, Q1",
+        "body-hl": "126g, 26mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "5MB storage, SD slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "240x320 pixels, 20 lines",
+        "camerapixels-hl": "1",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "750",
+        "nettech": "GSM / UMTS",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "UMTS 2100",
+        "speed": "Yes, 384 kbps",
+        "year": "2004, Q1",
+        "status": "Discontinued",
+        "dimensions": "102 x 50 x 26 mm (4.02 x 1.97 x 1.02 in)",
+        "weight": "126 g (4.44 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "2.4 inches, 36 x 48 mm, 17.8 cm2 (~35.0% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 20 lines, 4:3 ratio (~167 ppi density)",
+        "displayother": "Second external display (64 x 96 pixels), 65K colors\nFour-way navigation",
+        "memoryslot": "SD, 16 MB included",
+        "internalmemory": "5MB",
+        "cam1modules": "1 MP",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "radio": "No",
+        "usb": "Proprietary",
+        "featuresother": "Audio/video player\nPredictive text input\nBarcode reading/creation\nOrganizer\nWorld Clock\nVoice memo",
+        "batdescription1": "Removable Li-Ion battery",
+        "batstandby1": "Up to 220 h",
+        "battalktime1": "Up to 3 h",
+        "colors": "4 - Noble White, Precious Black, Shanghai Red..."
+      },
+      "network": {
+        "technology": "GSM / UMTS",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "UMTS 2100",
+        "speed": "Yes, 384 kbps"
+      },
+      "launch": {
+        "announced": "2004, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "102 x 50 x 26 mm (4.02 x 1.97 x 1.02 in)",
+        "weight": "126 g (4.44 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "2.4 inches, 36 x 48 mm, 17.8 cm2 (~35.0% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 20 lines, 4:3 ratio (~167 ppi density)",
+        "extra": "Second external display (64 x 96 pixels), 65K colors\nFour-way navigation"
+      },
+      "memory": {
+        "card_slot": "SD, 16 MB included",
+        "phonebook": "500 X 6 fields",
+        "call_records": "20 received, dialed and missed calls",
+        "internal": "5MB"
+      },
+      "main_camera": {
+        "single": "1 MP",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "Proprietary"
+      },
+      "features": {
+        "messaging": "SMS, EMS, MMS, Email",
+        "browser": "WAP 2.0/xHTML",
+        "games": "Yes",
+        "java": "Yes",
+        "extra": "Audio/video player\nPredictive text input\nBarcode reading/creation\nOrganizer\nWorld Clock\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion battery",
+        "stand-by": "Up to 220 h",
+        "talk_time": "Up to 3 h"
+      },
+      "misc": {
+        "colors": "4 - Noble White, Precious Black, Shanghai Red..."
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:21.789Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:21.890Z"
+}

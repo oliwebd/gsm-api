@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Tab 5",
+    "slug": "blackview-tab-5",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-tab-5.jpg",
+    "source": "blackview_tab_5-12166.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Tab 5",
+        "released-hl": "Released 2023, March",
+        "body-hl": "355g, 9.7mm thickness",
+        "os-hl": "Android 12, Doke OS Go 3.0",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "8.0\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Rockchip RK3326S",
+        "batsize-hl": "5580",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, March 03",
+        "status": "Available. Released 2023, March",
+        "dimensions": "211.2 x 126.2 x 9.7 mm (8.31 x 4.97 x 0.38 in)",
+        "weight": "355 g (12.52 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "8.0 inches, 185.6 cm2 (~69.6% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)",
+        "os": "Android 12, Doke OS Go 3.0",
+        "chipset": "Rockchip RK3326S",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "2 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "0.3 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "No",
+        "batdescription1": "5580 mAh",
+        "colors": "Twilight Blue, Space Gray"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, March 03",
+        "status": "Available. Released 2023, March"
+      },
+      "body": {
+        "dimensions": "211.2 x 126.2 x 9.7 mm (8.31 x 4.97 x 0.38 in)",
+        "weight": "355 g (12.52 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "8.0 inches, 185.6 cm2 (~69.6% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, Doke OS Go 3.0",
+        "chipset": "Rockchip RK3326S"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "0.3 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "No"
+      },
+      "battery": {
+        "type": "5580 mAh"
+      },
+      "misc": {
+        "colors": "Twilight Blue, Space Gray"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:15.511Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:15.612Z"
+}

@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview A55",
+    "slug": "blackview-a55",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-A55.jpg",
+    "source": "blackview_a55-11587.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview A55",
+        "released-hl": "Released 2021, December",
+        "body-hl": "196g, 9.1mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "6.53\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio A22",
+        "batsize-hl": "4780",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2021, December 06",
+        "status": "Available. Released 2021, December",
+        "dimensions": "164.5 x 76.7 x 9.1 mm (6.48 x 3.02 x 0.36 in)",
+        "weight": "196 g (6.91 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.53 inches, 102.9 cm2 (~81.6% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek MT6761V Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8300",
+        "memoryslot": "microSDXC",
+        "internalmemory": "16GB 3GB RAM",
+        "memoryother": "eMMC",
+        "cam1modules": "8 MP, f/2.2, (wide), AF\nother unspecified cameras",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "4780 mAh",
+        "colors": "Gray, Green, Blue, Gradient",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, December 06",
+        "status": "Available. Released 2021, December"
+      },
+      "body": {
+        "dimensions": "164.5 x 76.7 x 9.1 mm (6.48 x 3.02 x 0.36 in)",
+        "weight": "196 g (6.91 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.53 inches, 102.9 cm2 (~81.6% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek MT6761V Helio A22 (12 nm)",
+        "cpu": "Quad-core 2.0 GHz Cortex-A53",
+        "gpu": "PowerVR GE8300"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "16GB 3GB RAM",
+        "extra": "eMMC"
+      },
+      "main_camera": {
+        "triple": "8 MP, f/2.2, (wide), AF\nother unspecified cameras",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "4780 mAh"
+      },
+      "misc": {
+        "colors": "Gray, Green, Blue, Gradient",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:24.568Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:24.686Z"
+}

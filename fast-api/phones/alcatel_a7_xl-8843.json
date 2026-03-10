@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel A7 XL",
+    "slug": "alcatel-a7-xl",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-a7-xl.jpg",
+    "source": "alcatel_a7_xl-8843.php",
+    "price": {
+      "unofficial_price": 28700,
+      "official_price": 37310
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel A7 XL",
+        "released-hl": "Released 2017, November",
+        "body-hl": "175g, 8.7mm thickness",
+        "os-hl": "Android 7.1",
+        "storage-hl": "32GB storage, microSDHC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "MT6750S",
+        "batsize-hl": "4000",
+        "battype-hl": "15W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, September. Released 2017, November",
+        "status": "Discontinued",
+        "dimensions": "159.6 x 81.5 x 8.7 mm (6.28 x 3.21 x 0.34 in)",
+        "weight": "175 g (6.17 oz)",
+        "sim": "Single SIM or Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.0 inches, 99.2 cm2 (~76.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~367 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass",
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT6750S (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDHC",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, PDAF\nAuxiliary lens",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2features": "LED flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 4000 mAh, non-removable",
+        "batstandby1": "Up to 800 h (2G) / Up to 750 h (3G)",
+        "battalktime1": "Up to 18 h (2G) / Up to 17 h (3G)",
+        "colors": "Metal Black, Metal Blue, Metal Gold, Rose Gold",
+        "models": "7071D",
+        "price": "About 260 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/11.5 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, September. Released 2017, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "159.6 x 81.5 x 8.7 mm (6.28 x 3.21 x 0.34 in)",
+        "weight": "175 g (6.17 oz)",
+        "sim": "Single SIM or Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.0 inches, 99.2 cm2 (~76.3% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~367 ppi density)",
+        "protection": "Asahi Dragontrail Glass"
+      },
+      "platform": {
+        "os": "Android 7.1 (Nougat)",
+        "chipset": "Mediatek MT6750S (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, PDAF\nAuxiliary lens",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 4000 mAh, non-removable",
+        "charging": "15W wired",
+        "stand-by": "Up to 800 h (2G) / Up to 750 h (3G)",
+        "talk_time": "Up to 18 h (2G) / Up to 17 h (3G)"
+      },
+      "misc": {
+        "colors": "Metal Black, Metal Blue, Metal Gold, Rose Gold",
+        "models": "7071D",
+        "price": "About 260 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:19.147Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:19.625Z"
+}

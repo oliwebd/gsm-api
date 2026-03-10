@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M10",
+    "slug": "meizu-m10",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m10.jpg",
+    "source": "meizu_m10-9953.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M10",
+        "released-hl": "Released 2019, October",
+        "body-hl": "184g, 8.5mm thickness",
+        "os-hl": "Android 9.0, Flyme 8",
+        "storage-hl": "32GB storage, no card slot",
+        "displaysize-hl": "6.5\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "Helio P25",
+        "batsize-hl": "4000",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "net4g": "1, 2, 3, 5, 7, 8, 20, 40 - Global",
+        "speed": "HSPA, LTE",
+        "year": "2019, September. Released 2019, October",
+        "status": "Discontinued",
+        "dimensions": "164.9 x 76.3 x 8.5 mm (6.49 x 3.00 x 0.33 in)",
+        "weight": "184 g (6.49 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 450 nits (typ)",
+        "displaysize": "6.5 inches, 102.0 cm2 (~81.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)",
+        "os": "Android 9.0 (Pie), Flyme 8",
+        "chipset": "Mediatek MT6757T Helio P25 (16 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A53 & 4x1.6 GHz Cortex-A53)",
+        "gpu": "Mali-T880MP2",
+        "memoryslot": "No",
+        "internalmemory": "32GB 2GB RAM, 32GB 3GB RAM",
+        "cam1modules": "13 MP, f/2.0, (wide), PDAF\n2 MP, f/2.2\n2 MP, f/2.2",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "colors": "Phantom Black, Purplish Red, Sea Blue",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "1, 2, 3, 4, 5, 7, 8, 28, 40 - LATAM",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - Global",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 20, 40 - Global",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2019, September. Released 2019, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "164.9 x 76.3 x 8.5 mm (6.49 x 3.00 x 0.33 in)",
+        "weight": "184 g (6.49 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 450 nits (typ)",
+        "size": "6.5 inches, 102.0 cm2 (~81.1% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~270 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie), Flyme 8",
+        "chipset": "Mediatek MT6757T Helio P25 (16 nm)",
+        "cpu": "Octa-core (4x2.5 GHz Cortex-A53 & 4x1.6 GHz Cortex-A53)",
+        "gpu": "Mali-T880MP2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "32GB 2GB RAM, 32GB 3GB RAM"
+      },
+      "main_camera": {
+        "triple": "13 MP, f/2.0, (wide), PDAF\n2 MP, f/2.2\n2 MP, f/2.2",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Phantom Black, Purplish Red, Sea Blue",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:36.954Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:37.046Z"
+}

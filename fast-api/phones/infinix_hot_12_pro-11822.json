@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Hot 12 Pro",
+    "slug": "infinix-hot-12-pro",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-hot12-pro.jpg",
+    "source": "infinix_hot_12_pro-11822.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Hot 12 Pro",
+        "released-hl": "Released 2022, August 02",
+        "body-hl": "191g, 8.4mm thickness",
+        "os-hl": "Android 12, XOS 10.6",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2022, August 02",
+        "status": "Available. Released 2022, August 02",
+        "dimensions": "164.2 x 75.8 x 8.4 mm (6.46 x 2.98 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.6 inches, 104.6 cm2 (~84.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 12, XOS 10.6",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "cam1modules": "50 MP, f/1.6, (wide), AF\nAuxiliary lens",
+        "cam1features": "Dual-LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2features": "LED flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "Yes",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 5000 mAh",
+        "colors": "Racing Black, Electric Blue, Lightsaber Green, Halo White",
+        "models": "X668C",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022, August 02",
+        "status": "Available. Released 2022, August 02"
+      },
+      "body": {
+        "dimensions": "164.2 x 75.8 x 8.4 mm (6.46 x 2.98 x 0.33 in)",
+        "weight": "191 g (6.74 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.6 inches, 104.6 cm2 (~84.1% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, XOS 10.6",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.6, (wide), AF\nAuxiliary lens",
+        "features": "Dual-LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "Yes"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5000 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Racing Black, Electric Blue, Lightsaber Green, Halo White",
+        "models": "X668C",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:22.953Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:23.078Z"
+}

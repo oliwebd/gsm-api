@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 5310 (2020)",
+    "slug": "nokia-5310-2020",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-5310.jpg",
+    "source": "nokia_5310_(2020)-10144.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "16MB",
+        "ram": "8MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 5310 (2020)",
+        "released-hl": "Released 2020, April 02",
+        "body-hl": "88.2g, 13.1mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "16MB 8MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.2",
+        "ramsize-hl": "8",
+        "chipset-hl": "MT6260A",
+        "batsize-hl": "1200",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "speed": "No",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2020, March 19. Released 2020, April 02",
+        "status": "Discontinued",
+        "dimensions": "123.7 x 52.4 x 13.1 mm, 44.8 cc (4.87 x 2.06 x 0.52 in)",
+        "weight": "88.2 g (3.10 oz)",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)",
+        "bodyother": "Dedicated hardware music keys",
+        "displaytype": "TFT LCD",
+        "displaysize": "2.4 inches, 17.8 cm2 (~27.5% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)",
+        "chipset": "Mediatek MT6260A",
+        "memoryslot": "microSDHC",
+        "internalmemory": "16MB 8MB RAM",
+        "cam1modules": "VGA",
+        "cam1features": "LED flash",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "3.0, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 1.1",
+        "featuresother": "MP3 player",
+        "batdescription1": "Li-Ion 1200 mAh, removable",
+        "colors": "White/Red, Black/Red",
+        "models": "TA-1230, TA-1212",
+        "sar-eu": "1.13 W/kg (head)     1.57 W/kg (body)",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "speed": "No",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2020, March 19. Released 2020, April 02",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "123.7 x 52.4 x 13.1 mm, 44.8 cc (4.87 x 2.06 x 0.52 in)",
+        "weight": "88.2 g (3.10 oz)",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)",
+        "extra": "Dedicated hardware music keys"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "2.4 inches, 17.8 cm2 (~27.5% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+      },
+      "platform": {
+        "chipset": "Mediatek MT6260A"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "16MB 8MB RAM"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "features": "LED flash"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "3.0, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 1.1"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email, IM",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "Li-Ion 1200 mAh, removable"
+      },
+      "misc": {
+        "colors": "White/Red, Black/Red",
+        "models": "TA-1230, TA-1212",
+        "sar_eu": "1.13 W/kg (head)     1.57 W/kg (body)",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:04.074Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:04.170Z"
+}

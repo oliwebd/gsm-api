@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel Zeno 10",
+    "slug": "itel-zeno-10",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-zeno10.jpg",
+    "source": "itel_zeno_10-13618.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel Zeno 10",
+        "released-hl": "Released 2025, January 10",
+        "body-hl": "186g, 9mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Unisoc T603",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, January 02",
+        "status": "Available. Released 2025, January 10",
+        "dimensions": "164 x 76 x 9 mm (6.46 x 2.99 x 0.35 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.6 inches, 104.6 cm2 (~84.0% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 14 (Go edition)",
+        "chipset": "Unisoc T603",
+        "cpu": "Octa-core",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 3GB RAM, 64GB 4GB RAM",
+        "cam1modules": "8 MP\nauxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "5000 mAh",
+        "colors": "Opal purple, Phantom crystal",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, January 02",
+        "status": "Available. Released 2025, January 10"
+      },
+      "body": {
+        "dimensions": "164 x 76 x 9 mm (6.46 x 2.99 x 0.35 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.6 inches, 104.6 cm2 (~84.0% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14 (Go edition)",
+        "chipset": "Unisoc T603",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 3GB RAM, 64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP\nauxiliary lens",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Opal purple, Phantom crystal",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.063Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.149Z"
+}

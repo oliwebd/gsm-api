@@ -1,0 +1,167 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo X200s",
+    "slug": "vivo-x200s",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200s.jpg",
+    "source": "vivo_x200s_5g-13783.php",
+    "price": {
+      "unofficial_price": 56200,
+      "official_price": 73060
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "vivo X200s",
+        "released-hl": "Released 2025, April 25",
+        "body-hl": "203g, 8mm thickness",
+        "os-hl": "Android 15, up to 4 major upgrades",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1260x2800 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Dimensity 9400+",
+        "batsize-hl": "6200",
+        "battype-hl": "90W40W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+        "net5g": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28A, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, April 21",
+        "status": "Available. Released 2025, April 25",
+        "dimensions": "160 x 74.3 x 8 mm (6.30 x 2.93 x 0.31 in)",
+        "weight": "203 g (7.16 oz)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 1B colors, 120Hz, 2160Hz PWM, HDR10+, HDR Vivid, 5000 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~90.4% screen-to-body ratio)",
+        "displayresolution": "1260 x 2800 pixels, 20:9 ratio (~460 ppi density)",
+        "displayother": "Ultra HDR image support",
+        "os": "Android 15, up to 4 major Android upgrades, Funtouch 15 (International), OriginOS 5 (China)",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "50 MP, f/1.6, 23mm (wide), 1/1.56\", PDAF, OIS\n50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom\n50 MP, f/2.0, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "cam1features": "Laser AF, Zeiss optics, Zeiss T* lens coating, LED flash, panorama, HDR, 3D LUT import",
+        "cam1video": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS",
+        "cam2modules": "32 MP, f/2.0, 20mm (ultrawide)",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Si/C Li-Ion 6200 mAh",
+        "colors": "Gray, Silver, Mint, Purple",
+        "models": "V2458A",
+        "price": "About 510 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28A, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, April 21",
+        "status": "Available. Released 2025, April 25"
+      },
+      "body": {
+        "dimensions": "160 x 74.3 x 8 mm (6.30 x 2.93 x 0.31 in)",
+        "weight": "203 g (7.16 oz)",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time)· Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 120Hz, 2160Hz PWM, HDR10+, HDR Vivid, 5000 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~90.4% screen-to-body ratio)",
+        "resolution": "1260 x 2800 pixels, 20:9 ratio (~460 ppi density)",
+        "extra": "Ultra HDR image support"
+      },
+      "platform": {
+        "os": "Android 15, up to 4 major Android upgrades, Funtouch 15 (International), OriginOS 5 (China)",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.6, 23mm (wide), 1/1.56\", PDAF, OIS\n50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom\n50 MP, f/2.0, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "features": "Laser AF, Zeiss optics, Zeiss T* lens coating, LED flash, panorama, HDR, 3D LUT import",
+        "video": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.0, 20mm (ultrawide)",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Si/C Li-Ion 6200 mAh",
+        "charging": "90W wired\n40W wireless\nReverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Silver, Mint, Purple",
+        "models": "V2458A",
+        "price": "About 510 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:31.372Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:31.448Z"
+}

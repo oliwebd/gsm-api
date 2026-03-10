@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo IQOO Pad5 Pro",
+    "slug": "vivo-iqoo-pad5-pro",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-pad5-pro.jpg",
+    "source": "vivo_iqoo_pad5_pro-13887.php",
+    "price": {
+      "unofficial_price": 43000,
+      "official_price": 55900
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "vivo IQOO Pad5 Pro",
+        "released-hl": "Released 2025, May 20",
+        "body-hl": "635g, 6.1mm thickness",
+        "os-hl": "Android 15, OriginOS 5 HD",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "13.0\"",
+        "displayres-hl": "2064x3096 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Dimensity 9400+",
+        "batsize-hl": "12050",
+        "battype-hl": "66W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, May 20",
+        "status": "Available. Released 2025, May 20",
+        "dimensions": "289.6 x 198.3 x 6.1 mm (11.40 x 7.81 x 0.24 in)",
+        "weight": "635 g (1.40 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 144Hz, HDR10, 1200 nits (peak)",
+        "displaysize": "13.0 inches, 503.2 cm2 (~87.6% screen-to-body ratio)",
+        "displayresolution": "2064 x 3096 pixels, 3:2 ratio (~286 ppi density)",
+        "os": "Android 15, OriginOS 5 HD",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925 MC12",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "13 MP",
+        "cam1features": "LED flash, panorama",
+        "cam1video": "4K, 1080p",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic connector",
+        "sensors": "Accelerometer, gyro, proximity (accessories only)",
+        "batdescription1": "12050 mAh",
+        "colors": "Gray, Green, Silver",
+        "price": "About 390 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, May 20",
+        "status": "Available. Released 2025, May 20"
+      },
+      "body": {
+        "dimensions": "289.6 x 198.3 x 6.1 mm (11.40 x 7.81 x 0.24 in)",
+        "weight": "635 g (1.40 lb)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz, HDR10, 1200 nits (peak)",
+        "size": "13.0 inches, 503.2 cm2 (~87.6% screen-to-body ratio)",
+        "resolution": "2064 x 3096 pixels, 3:2 ratio (~286 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15, OriginOS 5 HD",
+        "chipset": "Mediatek Dimensity 9400+ (3 nm)",
+        "cpu": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+        "gpu": "Immortalis-G925 MC12"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "single": "13 MP",
+        "features": "LED flash, panorama",
+        "video": "4K, 1080p"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (8 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG, magnetic connector"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity (accessories only)"
+      },
+      "battery": {
+        "type": "12050 mAh",
+        "charging": "66W wired, PD\n5W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Green, Silver",
+        "price": "About 390 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:31.265Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:31.338Z"
+}

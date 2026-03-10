@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Go ZC451TG",
+    "slug": "asus-zenfone-go-zc451tg",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-go-zc451tg.jpg",
+    "source": "asus_zenfone_go_zc451tg-8048.php",
+    "price": {
+      "unofficial_price": 7800,
+      "official_price": 10140
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Go ZC451TG",
+        "released-hl": "Released 2015, December",
+        "body-hl": "133.5g, 10.1mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB storage, microSDXC",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6580M",
+        "batsize-hl": "1600",
+        "comment": "Also known as Asus ZenFone Go 4.5",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, December. Released 2015, December",
+        "status": "Discontinued",
+        "dimensions": "135 x 67 x 10.1 mm (5.31 x 2.64 x 0.40 in)",
+        "weight": "133.5 g (4.73 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "4.5 inches, 55.8 cm2 (~61.7% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6580M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "5 MP, f/2.0, AF",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 1600 mAh, removable",
+        "batstandby1": "Up to 355 h (3G)",
+        "battalktime1": "Up to 11 h (3G)",
+        "colors": "Charcoal Black, Pearl White, Rouge Pink, Flash Blue",
+        "models": "Z00SD",
+        "price": "About 70 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, December. Released 2015, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "135 x 67 x 10.1 mm (5.31 x 2.64 x 0.40 in)",
+        "weight": "133.5 g (4.73 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "4.5 inches, 55.8 cm2 (~61.7% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~218 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "chipset": "Mediatek MT6580M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, f/2.0, AF",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP, EDR",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 1600 mAh, removable",
+        "stand-by": "Up to 355 h (3G)",
+        "talk_time": "Up to 11 h (3G)"
+      },
+      "misc": {
+        "colors": "Charcoal Black, Pearl White, Rouge Pink, Flash Blue",
+        "models": "Z00SD",
+        "price": "About 70 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:05.381Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:05.581Z"
+}

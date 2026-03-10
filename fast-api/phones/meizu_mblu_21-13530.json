@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu mblu 21",
+    "slug": "meizu-mblu-21",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mblu-21.jpg",
+    "source": "meizu_mblu_21-13530.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu mblu 21",
+        "released-hl": "Released 2024, November",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, Unspecified",
+        "displaysize-hl": "6.79\"",
+        "displayres-hl": "720x1640 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "4900",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, November 27",
+        "status": "Available. Released 2024, November",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.79 inches, 109.5 cm2",
+        "displayresolution": "720 x 1640 pixels (~264 ppi density)",
+        "os": "Android 14",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "Unspecified",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "13 MP, AF\nauxiliary lens",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "4900 mAh",
+        "colors": "Black, Blue, White",
+        "models": "M2416"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, November 27",
+        "status": "Available. Released 2024, November"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.79 inches, 109.5 cm2",
+        "resolution": "720 x 1640 pixels (~264 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, AF\nauxiliary lens",
+        "features": "LED flash, panorama, HDR",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "4900 mAh"
+      },
+      "misc": {
+        "colors": "Black, Blue, White",
+        "models": "M2416"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:33.115Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:33.204Z"
+}

@@ -1,0 +1,130 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Pixi First",
+    "slug": "alcatel-pixi-first",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-pixi-first.jpg",
+    "source": "alcatel_pixi_first-7547.php",
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Pixi First",
+        "released-hl": "Released 2015, Q4",
+        "body-hl": "9.7mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "4GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.0\"",
+        "displayres-hl": "480x800 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "512",
+        "chipset-hl": "Spreadtrum 7731",
+        "batsize-hl": "1450",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2015, September. Released 2015, Q4",
+        "status": "Discontinued",
+        "dimensions": "122.1 x 64.4 x 9.7 mm (4.81 x 2.54 x 0.38 in)",
+        "weight": "-",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)",
+        "displaytype": "TFT",
+        "displaysize": "4.0 inches, 45.5 cm2 (~57.9% screen-to-body ratio)",
+        "displayresolution": "480 x 800 pixels, 5:3 ratio (~233 ppi density)",
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Spreadtrum 7731",
+        "cpu": "Quad-core 1.2 GHz",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "4GB 512MB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@24fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "2.1, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Yes",
+        "batdescription1": "Li-Ion 1450 mAh, removable",
+        "batstandby1": "Up to 300 h (3G)",
+        "battalktime1": "Up to 7 h (3G)",
+        "colors": "Gray, Silver, Gold, Pink",
+        "models": "4024D, 4024E"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2015, September. Released 2015, Q4",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "122.1 x 64.4 x 9.7 mm (4.81 x 2.54 x 0.38 in)",
+        "weight": "-",
+        "sim": "Single SIM (Mini-SIM) or Dual SIM (Mini-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "4.0 inches, 45.5 cm2 (~57.9% screen-to-body ratio)",
+        "resolution": "480 x 800 pixels, 5:3 ratio (~233 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Spreadtrum 7731",
+        "cpu": "Quad-core 1.2 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "4GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "1080p@24fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "2.1, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Yes"
+      },
+      "battery": {
+        "type": "Li-Ion 1450 mAh, removable",
+        "stand-by": "Up to 300 h (3G)",
+        "talk_time": "Up to 7 h (3G)"
+      },
+      "misc": {
+        "colors": "Gray, Silver, Gold, Pink",
+        "models": "4024D, 4024E"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:23.455Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:23.847Z"
+}

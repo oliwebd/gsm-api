@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 110 Power",
+    "slug": "nokia-110-power",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-110-power.jpg",
+    "source": "nokia_110_power-14481.php",
+    "price": {
+      "unofficial_price": 2300,
+      "official_price": 2990
+    },
+    "variants": [
+      {
+        "rom": "4",
+        "ram": "MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 110 Power",
+        "released-hl": "Released 2026, February",
+        "body-hl": "88g, 14.2mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "4MB 4MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.0\"",
+        "displayres-hl": "120x160 pixels",
+        "camerapixels-hl": "0.1",
+        "ramsize-hl": "4",
+        "batsize-hl": "1750",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2026, February",
+        "status": "Available. Released 2026, February",
+        "dimensions": "117.7 x 50 x 14.2 mm (4.63 x 1.97 x 0.56 in)",
+        "weight": "88 g (3.10 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "displaytype": "TFT",
+        "displaysize": "2.0 inches, 12.4 cm2 (~21.0% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~100 ppi density)",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4 MB 4 MB RAM",
+        "cam1modules": "QVGA",
+        "cam1video": "No",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB",
+        "featuresother": "MP3 player",
+        "batdescription1": "1750 mAh, removable",
+        "colors": "Gray, Blue, Purple",
+        "price": "About 20 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2026, February",
+        "status": "Available. Released 2026, February"
+      },
+      "body": {
+        "dimensions": "117.7 x 50 x 14.2 mm (4.63 x 1.97 x 0.56 in)",
+        "weight": "88 g (3.10 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "2.0 inches, 12.4 cm2 (~21.0% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~100 ppi density)"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "4 MB 4 MB RAM"
+      },
+      "main_camera": {
+        "no": "QVGA",
+        "video": "No"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "1750 mAh, removable"
+      },
+      "misc": {
+        "colors": "Gray, Blue, Purple",
+        "price": "About 20 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:31:56.471Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:31:56.644Z"
+}

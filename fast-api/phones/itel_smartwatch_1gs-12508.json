@@ -1,0 +1,117 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel Smartwatch 1GS",
+    "slug": "itel-smartwatch-1gs",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-smart-watch-1gs.jpg",
+    "source": "itel_smartwatch_1gs-12508.php",
+    "variants": [
+      {
+        "rom": "Unspecified",
+        "ram": "storage"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel Smartwatch 1GS",
+        "released-hl": "Released 2022",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "Unspecified storage storage, no card slot",
+        "displaysize-hl": "1.32\"",
+        "displayres-hl": "360x360 pixels",
+        "batsize-hl": "250",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2022",
+        "status": "Available. Released 2022",
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Aluminum frame, plastic back",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant",
+        "displaytype": "IPS LCD",
+        "displaysize": "1.32 inches",
+        "displayresolution": "360 x 360 pixels (~386 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified storage",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2",
+        "batdescription1": "250 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2022",
+        "status": "Available. Released 2022"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "build": "Aluminum frame, plastic back",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "1.32 inches",
+        "resolution": "360 x 360 pixels (~386 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified storage"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "250 mAh"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.889Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.998Z"
+}

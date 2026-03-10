@@ -1,0 +1,164 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus ROG Phone 3 Strix",
+    "slug": "asus-rog-phone-3-strix",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-rog-phone3-strix.jpg",
+    "source": "asus_rog_phone_3_strix-10328.php",
+    "price": {
+      "unofficial_price": 154100,
+      "official_price": 200330
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus ROG Phone 3 Strix",
+        "released-hl": "Released 2020, July 23",
+        "body-hl": "240g, 9.9mm thickness",
+        "os-hl": "Android 10, ROG UI",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.59\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Snapdragon 865 5G",
+        "batsize-hl": "6000",
+        "battype-hl": "30W",
+        "comment": "Also known as Asus ROG Phone 3 Strix Edition",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 28, 34, 38, 39, 40, 41",
+        "net5g": "41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (6CA) Cat18 1200/150 Mbps, 5G 4.0 Gbps DL",
+        "year": "2020, July 22. Released 2020, July 23",
+        "status": "Discontinued",
+        "dimensions": "171 x 78 x 9.9 mm (6.73 x 3.07 x 0.39 in)",
+        "weight": "240 g (8.47 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back (Gorilla Glass 3), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "RGB light panel (on the back)\nPressure sensitive zones (Gaming triggers)",
+        "displaytype": "AMOLED, 1B colors, 144Hz, HDR10+, 650 nits (typ)",
+        "displaysize": "6.59 inches, 106.6 cm2 (~79.9% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~391 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 6",
+        "os": "Android 10, ROG UI",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 128GB 12GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF\n13 MP, f/2.4, 11mm, 125˚ (ultrawide)\n5 MP (macro)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/240fps, 720p@480fps; gyro-EIS",
+        "cam2modules": "24 MP, f/2.0, 27mm (wide), 0.9µm",
+        "cam2features": "Panorama, HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE, aptX HD, aptX Adaptive",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 (side), USB Type-C 2.0 (bottom), OTG, accessory connector",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 6000 mAh",
+        "colors": "Black Glare",
+        "models": "ASUS_I003DD",
+        "price": "About 1400 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 & TD-SCDMA",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 34, 38, 39, 40, 41",
+        "5g_bands": "41, 77, 78, 79 SA/NSA",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (6CA) Cat18 1200/150 Mbps, 5G 4.0 Gbps DL"
+      },
+      "launch": {
+        "announced": "2020, July 22. Released 2020, July 23",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "171 x 78 x 9.9 mm (6.73 x 3.07 x 0.39 in)",
+        "weight": "240 g (8.47 oz)",
+        "build": "Glass front (Gorilla Glass 6), glass back (Gorilla Glass 3), aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "RGB light panel (on the back)\nPressure sensitive zones (Gaming triggers)"
+      },
+      "display": {
+        "type": "AMOLED, 1B colors, 144Hz, HDR10+, 650 nits (typ)",
+        "size": "6.59 inches, 106.6 cm2 (~79.9% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~391 ppi density)",
+        "protection": "Corning Gorilla Glass 6"
+      },
+      "platform": {
+        "os": "Android 10, ROG UI",
+        "chipset": "Qualcomm SM8250 Snapdragon 865 5G (7 nm+)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-A77 & 3x2.42 GHz Cortex-A77 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 650"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 128GB 12GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "64 MP, f/1.8, 26mm (wide), 1/1.73\", 0.8µm, PDAF\n13 MP, f/2.4, 11mm, 125˚ (ultrawide)\n5 MP (macro)",
+        "features": "LED flash, HDR, panorama",
+        "video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/240fps, 720p@480fps; gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "24 MP, f/2.0, 27mm (wide), 0.9µm",
+        "features": "Panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with DTS:X stereo speakers (2 dedicated amplifiers)",
+        "3.5mm_jack": "No",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.1, A2DP, LE, aptX HD, aptX Adaptive",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.1 (side), USB Type-C 2.0 (bottom), OTG, accessory connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh",
+        "charging": "30W wired, PD3.0, QC4\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Black Glare",
+        "models": "ASUS_I003DD",
+        "price": "About 1400 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:55.011Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:55.109Z"
+}

@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M2 Note",
+    "slug": "meizu-m2-note",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m1-note2.jpg",
+    "source": "meizu_m2_note-7266.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M2 Note",
+        "released-hl": "Released 2015, June",
+        "body-hl": "149g, 8.7mm thickness",
+        "os-hl": "Android 5.0, Flyme 4.5",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6753",
+        "batsize-hl": "3100",
+        "comment": "Also known as Meizu Blue Charm Note2",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, June. Released 2015, June",
+        "status": "Discontinued",
+        "dimensions": "150.9 x 75.2 x 8.7 mm (5.94 x 2.96 x 0.34 in)",
+        "weight": "149 g (5.26 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IGZO IPS LCD",
+        "displaysize": "5.5 inches, 82.6 cm2 (~72.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass or Dinorex T2X-1 scratch/shock resistant glass",
+        "os": "Android 5.0 (Lollipop), Flyme 4.5",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "cam1modules": "13 MP, f/2.2, 1/3.0\", AF",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p, 1080p@30fps",
+        "cam2modules": "5 MP, f/2.0, 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3100 mAh, non-removable",
+        "colors": "Gray, White, Blue, Pink",
+        "models": "m2 note, MZ-m2 note",
+        "price": "About 200 EUR",
+        "batlife": "Endurance rating 69h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "TD-SCDMA",
+        "4g_bands": "1, 3, 7, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, June. Released 2015, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "150.9 x 75.2 x 8.7 mm (5.94 x 2.96 x 0.34 in)",
+        "weight": "149 g (5.26 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IGZO IPS LCD",
+        "size": "5.5 inches, 82.6 cm2 (~72.8% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~403 ppi density)",
+        "protection": "Asahi Dragontrail Glass or Dinorex T2X-1 scratch/shock resistant glass"
+      },
+      "platform": {
+        "os": "Android 5.0 (Lollipop), Flyme 4.5",
+        "chipset": "Mediatek MT6753 (28 nm)",
+        "cpu": "Octa-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720MP3"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.0\", AF",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0, 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3100 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gray, White, Blue, Pink",
+        "models": "m2 note, MZ-m2 note",
+        "price": "About 200 EUR"
+      },
+      "our_tests": {
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 65dB / Noise 62dB / Ring 75dB",
+        "battery_(old)": "Endurance rating 69h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:47.422Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:47.514Z"
+}

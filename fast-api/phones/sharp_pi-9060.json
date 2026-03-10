@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Pi",
+    "slug": "sharp-pi",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-pi.jpg",
+    "source": "sharp_pi-9060.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Pi",
+        "released-hl": "Released 2018, March",
+        "os-hl": "Android 7.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6737M",
+        "batsize-hl": "3000",
+        "comment": "For Indonesia, Vietnam",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2018, February. Released 2018, March",
+        "status": "Discontinued",
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT6737M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720",
+        "memoryslot": "microSDXC",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "13 MP, f/2.2, AF\nAuxiliary lens",
+        "cam1features": "LED flash, panorama, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh battery",
+        "colors": "White/Gold, black",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 40",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, February. Released 2018, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "-",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT6737M (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Mali-T720"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.2, AF\nAuxiliary lens",
+        "features": "LED flash, panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh battery"
+      },
+      "misc": {
+        "colors": "White/Gold, black",
+        "price": "About 110 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:13.752Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:13.861Z"
+}

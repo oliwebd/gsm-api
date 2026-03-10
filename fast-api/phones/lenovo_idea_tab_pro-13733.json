@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo Idea Tab Pro",
+    "slug": "lenovo-idea-tab-pro",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-idea-tab-pro.jpg",
+    "source": "lenovo_idea_tab_pro-13733.php",
+    "price": {
+      "unofficial_price": 43000,
+      "official_price": 55900
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Idea Tab Pro",
+        "released-hl": "Released 2025, March 14",
+        "body-hl": "620g, 6.9mm thickness",
+        "os-hl": "Android 14, up to 2 major Android upgrades",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "12.7\"",
+        "displayres-hl": "2944x1840 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Dimensity 8300",
+        "batsize-hl": "10200",
+        "battype-hl": "45W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, March 14",
+        "status": "Available. Released 2025, March 14",
+        "dimensions": "291.8 x 189.1 x 6.9 mm (11.49 x 7.44 x 0.27 in)",
+        "weight": "620 g (1.37 lb)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 144Hz, HDR10, 400 nits",
+        "displaysize": "12.7 inches, 467.7 cm2 (~84.8% screen-to-body ratio)",
+        "displayresolution": "2944 x 1840 pixels, 16:10 ratio (~273 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "displayother": "Anti-reflection coating (optional)",
+        "os": "Android 14, up to 2 major Android upgrades",
+        "chipset": "Mediatek Dimensity 8300 (4 nm)",
+        "cpu": "Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510)",
+        "gpu": "Mali G615-MC6",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "memoryother": "UFS 3.1 - 128GB\nUFS 4.0 - 256GB",
+        "cam1modules": "13 MP, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "optionalother": "JBL sound\n24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, DisplayPort, OTG, accessory connector pins",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity (accessories only), compass",
+        "batdescription1": "Li-Po 10200 mAh",
+        "colors": "Luna grey, Green",
+        "models": "ZAE40142GR, TB373FU",
+        "price": "About 390 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, March 14",
+        "status": "Available. Released 2025, March 14"
+      },
+      "body": {
+        "dimensions": "291.8 x 189.1 x 6.9 mm (11.49 x 7.44 x 0.27 in)",
+        "weight": "620 g (1.37 lb)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 144Hz, HDR10, 400 nits",
+        "size": "12.7 inches, 467.7 cm2 (~84.8% screen-to-body ratio)",
+        "resolution": "2944 x 1840 pixels, 16:10 ratio (~273 ppi density)",
+        "protection": "Mohs level 5",
+        "extra": "Anti-reflection coating (optional)"
+      },
+      "platform": {
+        "os": "Android 14, up to 2 major Android upgrades",
+        "chipset": "Mediatek Dimensity 8300 (4 nm)",
+        "cpu": "Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510)",
+        "gpu": "Mali G615-MC6"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 3.1 - 128GB\nUFS 4.0 - 256GB"
+      },
+      "main_camera": {
+        "single": "13 MP, (wide), AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "JBL sound\n24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, DisplayPort, OTG, accessory connector pins"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity (accessories only), compass"
+      },
+      "battery": {
+        "type": "Li-Po 10200 mAh",
+        "charging": "45W wired\nReverse wired"
+      },
+      "misc": {
+        "colors": "Luna grey, Green",
+        "models": "ZAE40142GR, TB373FU",
+        "price": "About 390 EUR"
+      },
+      "eu_label": {
+        "energy": "Class F",
+        "battery": "112:43h endurance, 1000 cycles",
+        "free_fall": "Class E (14 falls)",
+        "repairability": "Class A"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:15.486Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:15.626Z"
+}

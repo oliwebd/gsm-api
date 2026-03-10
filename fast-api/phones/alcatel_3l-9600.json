@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel 3L",
+    "slug": "alcatel-3l",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-3l.jpg",
+    "source": "alcatel_3l-9600.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel 3L",
+        "released-hl": "Released 2019, Q1",
+        "body-hl": "145g, 8mm thickness",
+        "os-hl": "Android 8.1",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "5.94\"",
+        "displayres-hl": "720x1560 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6739",
+        "batsize-hl": "3500",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2019, February. Released 2019, Q1",
+        "status": "Discontinued",
+        "dimensions": "151.1 x 69.7 x 8 mm (5.95 x 2.74 x 0.31 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.94 inches, 86.6 cm2 (~82.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1560 pixels, 19.5:9 ratio (~289 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass",
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Mediatek MT6739 (28 nm) - EuropeQualcomm SDM429 Snapdragon 429 (12 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53 - EuropeQuad-core 1.8 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100 - EuropeAdreno 504",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, 1/3.1\", 1.12µm\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+        "cam2features": "HDR",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes (market dependent)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted, market dependent), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3500 mAh battery",
+        "colors": "Anthracite black, Metallic Blue",
+        "models": "5039U, 5039D, 5039D_EEA"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2019, February. Released 2019, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "151.1 x 69.7 x 8 mm (5.95 x 2.74 x 0.31 in)",
+        "weight": "145 g (5.11 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.94 inches, 86.6 cm2 (~82.2% screen-to-body ratio)",
+        "resolution": "720 x 1560 pixels, 19.5:9 ratio (~289 ppi density)",
+        "protection": "Asahi Dragontrail Glass"
+      },
+      "platform": {
+        "os": "Android 8.1 (Oreo)",
+        "chipset": "Mediatek MT6739 (28 nm) - EuropeQualcomm SDM429 Snapdragon 429 (12 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53 - EuropeQuad-core 1.8 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100 - EuropeAdreno 504"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "13 MP, f/2.0, 1/3.1\", 1.12µm\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+        "features": "HDR",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "Yes (market dependent)",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted, market dependent), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3500 mAh battery"
+      },
+      "misc": {
+        "colors": "Anthracite black, Metallic Blue",
+        "models": "5039U, 5039D, 5039D_EEA"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:15.598Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:15.694Z"
+}

@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenpad Z10 ZT500KL",
+    "slug": "asus-zenpad-z10-zt500kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenpad-z10-zt500kl.jpg",
+    "source": "asus_zenpad_z10_zt500kl-8370.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenpad Z10 ZT500KL",
+        "released-hl": "Released 2016, October",
+        "body-hl": "490g, 7.1mm thickness",
+        "os-hl": "Android 6.0, up to 7.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "9.7\"",
+        "displayres-hl": "1536x2048 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 650",
+        "batsize-hl": "7800",
+        "nettech": "LTE",
+        "net2g": "N/A",
+        "net4g": "2, 4, 5, 13",
+        "speed": "LTE Cat6 300/50 Mbps",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2016, October. Released 2016, October",
+        "status": "Discontinued",
+        "dimensions": "242.3 x 166.1 x 7.1 mm (9.54 x 6.54 x 0.28 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "9.7 inches, 291.4 cm2 (~72.4% screen-to-body ratio)",
+        "displayresolution": "1536 x 2048 pixels, 4:3 ratio (~264 ppi density)",
+        "os": "Android 6.0 (Marshmallow), upgradable to 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8956 Snapdragon 650",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A72)",
+        "gpu": "Adreno 510",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP",
+        "cam1features": "HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Po 7800 mAh, non-removable",
+        "batstandby1": "Up to 1344 h (3G)",
+        "battalktime1": "Up to 20 h (3G)",
+        "colors": "Gray",
+        "sar-us": "1.25 W/kg (head)",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "LTE",
+        "2g_bands": "N/A",
+        "4g_bands": "2, 4, 5, 13",
+        "speed": "LTE Cat6 300/50 Mbps",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2016, October. Released 2016, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "242.3 x 166.1 x 7.1 mm (9.54 x 6.54 x 0.28 in)",
+        "weight": "490 g (1.08 lb)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "9.7 inches, 291.4 cm2 (~72.4% screen-to-body ratio)",
+        "resolution": "1536 x 2048 pixels, 4:3 ratio (~264 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), upgradable to 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8956 Snapdragon 650",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A72)",
+        "gpu": "Adreno 510"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 7800 mAh, non-removable",
+        "stand-by": "Up to 1344 h (3G)",
+        "talk_time": "Up to 20 h (3G)"
+      },
+      "misc": {
+        "colors": "Gray",
+        "sar": "1.25 W/kg (head)",
+        "price": "About 300 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:02.280Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:02.411Z"
+}

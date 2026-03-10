@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu MX",
+    "slug": "meizu-mx",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-mx.jpg",
+    "source": "meizu_mx-4373.php",
+    "price": {
+      "unofficial_price": 29800,
+      "official_price": 38740
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu MX",
+        "released-hl": "Released 2012, March",
+        "body-hl": "139g, 10.3mm thickness",
+        "os-hl": "Android 2.3.5, up to 4.0",
+        "storage-hl": "16GB storage, no card slot",
+        "displaysize-hl": "4.0\"",
+        "displayres-hl": "640x960 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "chipset-hl": "Exynos",
+        "batsize-hl": "1600",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "year": "2011, December. Released 2012, March",
+        "status": "Discontinued",
+        "dimensions": "121.3 x 63.3 x 10.3 mm (4.78 x 2.49 x 0.41 in)",
+        "weight": "139 g (4.90 oz)",
+        "sim": "Micro-SIM",
+        "displaytype": "ASV",
+        "displaysize": "4.0 inches, 47.6 cm2 (~62.0% screen-to-body ratio)",
+        "displayresolution": "640 x 960 pixels, 3:2 ratio (~288 ppi density)",
+        "os": "Android 2.3.5 (Gingerbread), upgradable to 4.0 (Ice Cream Sandwich)",
+        "chipset": "Exynos",
+        "cpu": "Dual-core 1.4 GHz Cortex-A9",
+        "gpu": "Mali-400",
+        "memoryslot": "No",
+        "internalmemory": "16GB 1GB RAM",
+        "cam1modules": "8 MP, f/2.2, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1, A2DP, EDR",
+        "gps": "GPS, A-GPS",
+        "radio": "No",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG",
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "featuresother": "MP3/WAV/eAAC+/FLAC player\nMP4/H.264 player\nOrganizer\nDocument viewer\nPhoto viewer\nVoice memo/dial\nPredictive text input",
+        "batdescription1": "Non-removable Li-Ion 1600 mAh battery",
+        "colors": "Black/White",
+        "price": "About 270 EUR",
+        "batlife": "Endurance rating 39h"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700 / 1900 / 2100",
+        "speed": "HSPA 21.1/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2011, December. Released 2012, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "121.3 x 63.3 x 10.3 mm (4.78 x 2.49 x 0.41 in)",
+        "weight": "139 g (4.90 oz)",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "ASV",
+        "size": "4.0 inches, 47.6 cm2 (~62.0% screen-to-body ratio)",
+        "resolution": "640 x 960 pixels, 3:2 ratio (~288 ppi density)"
+      },
+      "platform": {
+        "os": "Android 2.3.5 (Gingerbread), upgradable to 4.0 (Ice Cream Sandwich)",
+        "chipset": "Exynos",
+        "cpu": "Dual-core 1.4 GHz Cortex-A9",
+        "gpu": "Mali-400"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "16GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1, A2DP, EDR",
+        "positioning": "GPS, A-GPS",
+        "radio": "No",
+        "usb": "microUSB 2.0 (MHL TV-out), OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, proximity, compass",
+        "extra": "MP3/WAV/eAAC+/FLAC player\nMP4/H.264 player\nOrganizer\nDocument viewer\nPhoto viewer\nVoice memo/dial\nPredictive text input"
+      },
+      "battery": {
+        "type": "Non-removable Li-Ion 1600 mAh battery"
+      },
+      "misc": {
+        "colors": "Black/White",
+        "price": "About 270 EUR"
+      },
+      "our_tests": {
+        "display": "Contrast ratio: 708:1 (nominal) / 1.221:1 (sunlight)",
+        "camera": "Photo / Video",
+        "loudspeaker": "Voice 66dB / Noise 64dB / Ring 72dB",
+        "audio_quality": "Noise -90.6dB / Crosstalk -89.5dB",
+        "battery_(old)": "Endurance rating 39h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:49.781Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:49.872Z"
+}

@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu E3",
+    "slug": "meizu-e3",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-e3.jpg",
+    "source": "meizu_e3-9066.php",
+    "price": {
+      "unofficial_price": 30900,
+      "official_price": 40170
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu E3",
+        "released-hl": "Released 2018, April",
+        "body-hl": "160g, 7.6mm thickness",
+        "os-hl": "Android 7.1.2, Flyme 7",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "5.99\"",
+        "displayres-hl": "1080x2160 pixels",
+        "camerapixels-hl": "20",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 636",
+        "batsize-hl": "3360",
+        "battype-hl": "24W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2018, March. Released 2018, April",
+        "status": "Discontinued",
+        "dimensions": "156.8 x 75 x 7.6 mm (6.17 x 2.95 x 0.30 in)",
+        "weight": "160 g (5.64 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.99 inches, 92.6 cm2 (~78.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2160 pixels, 18:9 ratio (~403 ppi density)",
+        "os": "Android 7.1.2 (Nougat), Flyme 7",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 6GB RAM, 128GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "12 MP, f/1.9, 1/2.55\", 1.4µm, dual pixel PDAF\n20 MP, f/2.6, 1/2.8\", 1.0µm, PDAF",
+        "cam1features": "Dual-LED dual tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, 1/3.2\", 1.4µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3360 mAh, non-removable",
+        "colors": "Black Stone, Moonlight Silver, Champagne Gold",
+        "price": "About 280 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2018, March. Released 2018, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "156.8 x 75 x 7.6 mm (6.17 x 2.95 x 0.30 in)",
+        "weight": "160 g (5.64 oz)",
+        "build": "Glass front, aluminum back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.99 inches, 92.6 cm2 (~78.7% screen-to-body ratio)",
+        "resolution": "1080 x 2160 pixels, 18:9 ratio (~403 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.1.2 (Nougat), Flyme 7",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 6GB RAM, 128GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.9, 1/2.55\", 1.4µm, dual pixel PDAF\n20 MP, f/2.6, 1/2.8\", 1.0µm, PDAF",
+        "features": "Dual-LED dual tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, 1/3.2\", 1.4µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3360 mAh, non-removable",
+        "charging": "24W wired, 53% in 30 min"
+      },
+      "misc": {
+        "colors": "Black Stone, Moonlight Silver, Champagne Gold",
+        "price": "About 280 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:39.604Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:39.695Z"
+}

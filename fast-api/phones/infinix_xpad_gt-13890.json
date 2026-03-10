@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Xpad GT",
+    "slug": "infinix-xpad-gt",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-xpad-gt.jpg",
+    "source": "infinix_xpad_gt-13890.php",
+    "price": {
+      "unofficial_price": 38600,
+      "official_price": 50180
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Xpad GT",
+        "released-hl": "Released 2025, June 04",
+        "body-hl": "655g, 6.5mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "256GB storage, no card slot",
+        "displaysize-hl": "13.0\"",
+        "displayres-hl": "2880x1840 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Snapdragon 888 5G",
+        "batsize-hl": "10000",
+        "battype-hl": "33W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, May 21",
+        "status": "Available. Released 2025, June 04",
+        "dimensions": "291.7 x 191.1 x 6.5 mm (11.48 x 7.52 x 0.26 in)",
+        "weight": "655 g (1.44 lb)",
+        "build": "Glass front (Gorilla Glass 3), aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 144Hz, HDR10, 700 nits (peak)",
+        "displaysize": "13.0 inches, 494.7 cm2 (~88.7% screen-to-body ratio)",
+        "displayresolution": "2880 x 1840 pixels (~263 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 14",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "13 MP, f/2.0, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "9 MP, f/2.2",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG, accessory connector pins",
+        "sensors": "Accelerometer",
+        "batdescription1": "10000 mAh",
+        "colors": "Stellar Gray",
+        "models": "X1301",
+        "price": "About 350 EUR",
+        "batlife2": "Active use score 11:23h"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, May 21",
+        "status": "Available. Released 2025, June 04"
+      },
+      "body": {
+        "dimensions": "291.7 x 191.1 x 6.5 mm (11.48 x 7.52 x 0.26 in)",
+        "weight": "655 g (1.44 lb)",
+        "build": "Glass front (Gorilla Glass 3), aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz, HDR10, 700 nits (peak)",
+        "size": "13.0 inches, 494.7 cm2 (~88.7% screen-to-body ratio)",
+        "resolution": "2880 x 1840 pixels (~263 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Qualcomm SM8350 Snapdragon 888 5G (5 nm)",
+        "cpu": "Octa-core (1x2.84 GHz Cortex-X1 & 3x2.42 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)",
+        "gpu": "Adreno 660"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "9 MP, f/2.2",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (8 speakers)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG, accessory connector pins"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "10000 mAh",
+        "charging": "33W wired\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Stellar Gray",
+        "models": "X1301",
+        "price": "About 350 EUR"
+      },
+      "our_tests": {
+        "loudspeaker": "-20.7 LUFS (Excellent)",
+        "battery": "Active use score 11:23h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:21.962Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:22.042Z"
+}

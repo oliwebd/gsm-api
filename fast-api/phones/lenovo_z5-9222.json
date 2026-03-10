@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo Z5",
+    "slug": "lenovo-z5",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-z5.jpg",
+    "source": "lenovo_z5-9222.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo Z5",
+        "released-hl": "Released 2018, June",
+        "body-hl": "165g, 7.9mm thickness",
+        "os-hl": "Android 8.1, ZUI 3.9",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.2\"",
+        "displayres-hl": "1080x2246 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Snapdragon 636",
+        "batsize-hl": "3300",
+        "battype-hl": "15W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2018, June. Released 2018, June",
+        "status": "Discontinued",
+        "dimensions": "153 x 75.7 x 7.9 mm (6.02 x 2.98 x 0.31 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Gorilla Glass 3), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.2 inches, 96.9 cm2 (~83.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2246 pixels, 18.7:9 ratio (~402 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3",
+        "os": "Android 8.1 (Oreo), ZUI 3.9",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 6GB RAM, 128GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, f/2.0, PDAF\n8 MP",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3300 mAh, non-removable",
+        "colors": "Black, Aurora, Blue",
+        "models": "L78011",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 & TD-SCDMA",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 5, 7, 8, 34, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2018, June. Released 2018, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "153 x 75.7 x 7.9 mm (6.02 x 2.98 x 0.31 in)",
+        "weight": "165 g (5.82 oz)",
+        "build": "Glass front (Gorilla Glass 3), glass back, aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.2 inches, 96.9 cm2 (~83.6% screen-to-body ratio)",
+        "resolution": "1080 x 2246 pixels, 18.7:9 ratio (~402 ppi density)",
+        "protection": "Corning Gorilla Glass 3"
+      },
+      "platform": {
+        "os": "Android 8.1 (Oreo), ZUI 3.9",
+        "chipset": "Qualcomm SDM636 Snapdragon 636 (14 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Kryo 260 Gold & 4x1.6 GHz Kryo 260 Silver)",
+        "gpu": "Adreno 509"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 6GB RAM, 128GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/2.0, PDAF\n8 MP",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3300 mAh, non-removable",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Black, Aurora, Blue",
+        "models": "L78011",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:21.467Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:21.582Z"
+}

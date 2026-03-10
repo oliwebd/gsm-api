@@ -1,0 +1,111 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp GX17",
+    "slug": "sharp-gx17",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-gx17.gif",
+    "source": "sharp_gx17-1246.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp GX17",
+        "released-hl": "Released 2005, Q1",
+        "body-hl": "85g, 17.4mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.9\"",
+        "displayres-hl": "120x160 pixels",
+        "camerapixels-hl": "0.3",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "900",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "gprstext": "Class 10",
+        "edge": "No",
+        "year": "2005, Q1",
+        "status": "Discontinued",
+        "dimensions": "106 x 45.5 x 17.4 mm (4.17 x 1.79 x 0.69 in)",
+        "weight": "85 g (3.00 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 65K colors",
+        "displaysize": "1.9 inches, 11.2 cm2 (~23.2% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~105 ppi density)",
+        "memoryslot": "No",
+        "cam1modules": "VGA",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "gps": "No",
+        "radio": "No",
+        "usb": "Proprietary",
+        "featuresother": "Predictive text input\nOrganizer\nVoice memo",
+        "batdescription1": "Removable Li-Ion (XN-1BT30)",
+        "batstandby1": "Up to 290 h",
+        "battalktime1": "Up to 3 h 50 min"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "gprs": "Class 10",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2005, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "106 x 45.5 x 17.4 mm (4.17 x 1.79 x 0.69 in)",
+        "weight": "85 g (3.00 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 65K colors",
+        "size": "1.9 inches, 11.2 cm2 (~23.2% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~105 ppi density)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "Yes",
+        "call_records": "10 dialed, 10 received, 10 missed calls"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "1.1",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "Proprietary"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email",
+        "browser": "WAP",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "Predictive text input\nOrganizer\nVoice memo"
+      },
+      "battery": {
+        "type": "Removable Li-Ion (XN-1BT30)",
+        "stand-by": "Up to 290 h",
+        "talk_time": "Up to 3 h 50 min"
+      },
+      "misc": {}
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:20.274Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:20.588Z"
+}

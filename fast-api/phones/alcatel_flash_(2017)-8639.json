@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Flash (2017)",
+    "slug": "alcatel-flash-2017",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-flash-1.jpg",
+    "source": "alcatel_flash_(2017)-8639.php",
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Flash (2017)",
+        "released-hl": "Released 2017, May",
+        "body-hl": "155g, 8.7mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio X20",
+        "batsize-hl": "3100",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 38, 39, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2017, April. Released 2017, May",
+        "status": "Discontinued",
+        "dimensions": "152.6 x 75.4 x 8.7 mm (6.01 x 2.97 x 0.34 in)",
+        "weight": "155 g (5.47 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 83.4 cm2 (~72.5% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "displayprotection": "Asahi Dragontrail Glass, oleophobic coating",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6797 Helio X20 (20 nm)",
+        "cpu": "Deca-core (2x2.3 GHz Cortex-A72, 4x1.9 GHz Cortex-A53, 4x1.4 GHz Cortex-A53)",
+        "gpu": "Mali-T880 MP4",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 3GB RAM",
+        "cam1modules": "13 MP, f/2.0, 1/3.1\", 1.12µm, PDAF\n13 MP B/W, f/2.0, 1/3.1\", 1.12µm, PDAF",
+        "cam1features": "Dual-LED dual-tone flash, panorama",
+        "cam1video": "4K@30fps, 1080p@60fps",
+        "cam2modules": "8 MP, f/2.0, AF\n5 MP, depth sensor",
+        "cam2features": "Dual-LED dual-tone flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3100 mAh, non-removable",
+        "batstandby1": "Up to 466 h (3G)",
+        "battalktime1": "Up to 20 h (3G)",
+        "colors": "Titanium Grey",
+        "models": "FL03"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 38, 39, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, April. Released 2017, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "152.6 x 75.4 x 8.7 mm (6.01 x 2.97 x 0.34 in)",
+        "weight": "155 g (5.47 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 83.4 cm2 (~72.5% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+        "protection": "Asahi Dragontrail Glass, oleophobic coating"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT6797 Helio X20 (20 nm)",
+        "cpu": "Deca-core (2x2.3 GHz Cortex-A72, 4x1.9 GHz Cortex-A53, 4x1.4 GHz Cortex-A53)",
+        "gpu": "Mali-T880 MP4"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 3GB RAM"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, 1/3.1\", 1.12µm, PDAF\n13 MP B/W, f/2.0, 1/3.1\", 1.12µm, PDAF",
+        "features": "Dual-LED dual-tone flash, panorama",
+        "video": "4K@30fps, 1080p@60fps"
+      },
+      "selfie_camera": {
+        "dual": "8 MP, f/2.0, AF\n5 MP, depth sensor",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3100 mAh, non-removable",
+        "stand-by": "Up to 466 h (3G)",
+        "talk_time": "Up to 20 h (3G)"
+      },
+      "misc": {
+        "colors": "Titanium Grey",
+        "models": "FL03"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:18.467Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:18.695Z"
+}

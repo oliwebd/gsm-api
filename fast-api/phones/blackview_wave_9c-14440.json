@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Wave 9C",
+    "slug": "blackview-wave-9c",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-wave-9c.jpg",
+    "source": "blackview_wave_9c-14440.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Wave 9C",
+        "released-hl": "Released 2025",
+        "body-hl": "191.8g, 9.2mm thickness",
+        "os-hl": "Android 15, DokeOS 4.2",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.56\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc Tiger T603",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025",
+        "status": "Available. Released 2025",
+        "dimensions": "163.6 x 75.8 x 9.2 mm (6.44 x 2.98 x 0.36 in)",
+        "weight": "191.8 g (6.77 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 600 nits",
+        "displaysize": "6.56 inches, 103.4 cm2 (~83.4% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)",
+        "displayprotection": "Mohs level 7",
+        "os": "Android 15, DokeOS 4.2",
+        "chipset": "Unisoc Tiger T603",
+        "cpu": "Octa-core 1.6 GHz Cortex-A55",
+        "gpu": "IMG8322",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.0, (wide), 1/4.0\"",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Black, Blue"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025",
+        "status": "Available. Released 2025"
+      },
+      "body": {
+        "dimensions": "163.6 x 75.8 x 9.2 mm (6.44 x 2.98 x 0.36 in)",
+        "weight": "191.8 g (6.77 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 600 nits",
+        "size": "6.56 inches, 103.4 cm2 (~83.4% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)",
+        "protection": "Mohs level 7"
+      },
+      "platform": {
+        "os": "Android 15, DokeOS 4.2",
+        "chipset": "Unisoc Tiger T603",
+        "cpu": "Octa-core 1.6 GHz Cortex-A55",
+        "gpu": "IMG8322"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.0, (wide), 1/4.0\"",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Blue"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "49:21h endurance, 800 cycles",
+        "free_fall": "Class C (108 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:03.973Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:04.264Z"
+}

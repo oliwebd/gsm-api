@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee Tab A9",
+    "slug": "doogee-tab-a9",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a-9.jpg",
+    "source": "doogee_tab_a9-13909.php",
+    "price": {
+      "unofficial_price": 12200,
+      "official_price": 15860
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee Tab A9",
+        "released-hl": "Released 2025, May",
+        "body-hl": "512g, 9.7mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Unisoc T310",
+        "batsize-hl": "6580",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, May",
+        "status": "Available. Released 2025, May",
+        "dimensions": "242.5 x 160.9 x 9.7 mm (9.55 x 6.33 x 0.38 in)",
+        "weight": "512 g (1.13 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~75.8% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15",
+        "chipset": "Unisoc T310 (12 nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "6580 mAh",
+        "colors": "Black, Gray, Blue",
+        "price": "About 110 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, May",
+        "status": "Available. Released 2025, May"
+      },
+      "body": {
+        "dimensions": "242.5 x 160.9 x 9.7 mm (9.55 x 6.33 x 0.38 in)",
+        "weight": "512 g (1.13 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~75.8% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T310 (12 nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "6580 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Gray, Blue",
+        "price": "About 110 EUR"
+      },
+      "eu_label": {
+        "energy": "Class E",
+        "battery": "92:32h endurance, 800 cycles",
+        "free_fall": "Class C (104 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:48.509Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:48.602Z"
+}

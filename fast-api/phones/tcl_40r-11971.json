@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "TCL 40R",
+    "slug": "tcl-40r",
+    "brand": "Tcl",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/tcl-40r-5g.jpg",
+    "source": "tcl_40r-11971.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "TCL 40R",
+        "released-hl": "Released 2022, October 21",
+        "body-hl": "192g, 9mm thickness",
+        "os-hl": "Android 12, TCL UI 4.0",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Dimensity 700",
+        "batsize-hl": "5000",
+        "battype-hl": "15W",
+        "comment": "Also known as TCL 40 R 5G",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 78 SA/NSA - T771K, T771K1",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2022, October 26",
+        "status": "Available. Released 2022, October 21",
+        "dimensions": "164.5 x 75.4 x 9 mm (6.48 x 2.97 x 0.35 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 400 nits (typ)",
+        "displaysize": "6.6 inches, 104.6 cm2 (~84.4% screen-to-body ratio)",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)",
+        "os": "Android 12, TCL UI 4.0",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF\n2 MP (macro)\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "optionalother": "24-bit/192kHz Hi-Res audio",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.1, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Stardust Purple, Starlight Black",
+        "models": "T771K, T771K1, T771H, T771A",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "extra": "7, 28, 66, 71, 78 SA/NSA - T771A",
+        "4g_bands": "LTE",
+        "5g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 78 SA/NSA - T771K, T771K1",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2022, October 26",
+        "status": "Available. Released 2022, October 21"
+      },
+      "body": {
+        "dimensions": "164.5 x 75.4 x 9 mm (6.48 x 2.97 x 0.35 in)",
+        "weight": "192 g (6.77 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 400 nits (typ)",
+        "size": "6.6 inches, 104.6 cm2 (~84.4% screen-to-body ratio)",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, TCL UI 4.0",
+        "chipset": "Mediatek Dimensity 700 (7 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF\n2 MP (macro)\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes",
+        "extra": "24-bit/192kHz Hi-Res audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.1, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "15W wired"
+      },
+      "misc": {
+        "colors": "Stardust Purple, Starlight Black",
+        "models": "T771K, T771K1, T771H, T771A",
+        "price": "About 240 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:55.292Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:55.596Z"
+}

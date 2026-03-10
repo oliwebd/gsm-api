@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Pixi 4 (7)",
+    "slug": "alcatel-pixi-4-7",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-pixi4-70.jpg",
+    "source": "alcatel_pixi_4_(7)-7847.php",
+    "price": {
+      "unofficial_price": 8900,
+      "official_price": 11570
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Pixi 4 (7)",
+        "released-hl": "Released 2016, Q3",
+        "body-hl": "9.2mm thickness",
+        "os-hl": "Android 6.0",
+        "storage-hl": "8GB storage, microSDHC",
+        "displaysize-hl": "7.0\"",
+        "displayres-hl": "600x1024 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT8321",
+        "batsize-hl": "2580",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "speed": "HSPA",
+        "year": "2016, January. Released 2016, Q3",
+        "status": "Discontinued",
+        "dimensions": "189.2 x 107.6 x 9.2 mm (7.45 x 4.24 x 0.36 in)",
+        "weight": "-",
+        "sim": "Micro-SIM",
+        "displaytype": "TFT",
+        "displaysize": "7.0 inches, 137.9 cm2 (~67.7% screen-to-body ratio)",
+        "displayresolution": "600 x 1024 pixels, 16:9 ratio (~170 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT8321 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "2 MP",
+        "cam1video": "720p@30fps",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 2580 mAh, non-removable",
+        "colors": "Gray, White",
+        "models": "9003X",
+        "price": "About 80 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "speed": "HSPA"
+      },
+      "launch": {
+        "announced": "2016, January. Released 2016, Q3",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "189.2 x 107.6 x 9.2 mm (7.45 x 4.24 x 0.36 in)",
+        "weight": "-",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "7.0 inches, 137.9 cm2 (~67.7% screen-to-body ratio)",
+        "resolution": "600 x 1024 pixels, 16:9 ratio (~170 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Mediatek MT8321 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A7",
+        "gpu": "Mali-400"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 2580 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Gray, White",
+        "models": "9003X",
+        "price": "About 80 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:21.985Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:22.078Z"
+}

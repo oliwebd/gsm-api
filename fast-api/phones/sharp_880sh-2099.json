@@ -1,0 +1,120 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp 880SH",
+    "slug": "sharp-880sh",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-880sh.gif",
+    "source": "sharp_880sh-2099.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp 880SH",
+        "released-hl": "Released 2007, September",
+        "body-hl": "93g, 15mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "50MB storage, microSD slot",
+        "displaysize-hl": "2.2\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "240p",
+        "batsize-hl": "1200",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100",
+        "speed": "HSPA 3.6/0.384 Mbps",
+        "year": "2007, September",
+        "status": "Discontinued",
+        "dimensions": "101 x 47.8 x 15 mm (3.98 x 1.88 x 0.59 in)",
+        "weight": "93 g (3.28 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "2.2 inches, 15.0 cm2 (~31.0% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~182 ppi density)",
+        "displayother": "Four-way navigation\nStatus light in 2 colors",
+        "memoryslot": "microSD (dedicated slot)",
+        "internalmemory": "50MB",
+        "cam1modules": "2 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "320p",
+        "cam2modules": "Videocall camera",
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "gps": "No",
+        "radio": "FM radio",
+        "usb": "2.0",
+        "featuresother": "MP3/MP3/AAC/AAC+ player\nVideo player\nPredictive text input\nOrganizer\nVoice recorder",
+        "batdescription1": "Removable Li-Ion (XN-1BT80)",
+        "batstandby1": "Up to 320 h",
+        "battalktime1": "Up to 4 h 20 min",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100",
+        "speed": "HSPA 3.6/0.384 Mbps"
+      },
+      "launch": {
+        "announced": "2007, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "101 x 47.8 x 15 mm (3.98 x 1.88 x 0.59 in)",
+        "weight": "93 g (3.28 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "2.2 inches, 15.0 cm2 (~31.0% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~182 ppi density)",
+        "extra": "Four-way navigation\nStatus light in 2 colors"
+      },
+      "memory": {
+        "card_slot": "microSD (dedicated slot)",
+        "phonebook": "750 entries,  Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "50MB"
+      },
+      "main_camera": {
+        "single": "2 MP, AF",
+        "features": "LED flash",
+        "video": "320p"
+      },
+      "selfie_camera": {
+        "single": "Videocall camera"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "alert_types": "Vibration; Downloadable polyphonic, MP3 ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "2.0, A2DP",
+        "positioning": "No",
+        "radio": "FM radio",
+        "usb": "2.0"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email, Instant Messaging",
+        "browser": "WAP 2.0/xHTML, HTML(NetFront v3.3)",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "MP3/MP3/AAC/AAC+ player\nVideo player\nPredictive text input\nOrganizer\nVoice recorder"
+      },
+      "battery": {
+        "type": "Removable Li-Ion (XN-1BT80)",
+        "stand-by": "Up to 320 h",
+        "talk_time": "Up to 4 h 20 min"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:17.723Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:17.819Z"
+}

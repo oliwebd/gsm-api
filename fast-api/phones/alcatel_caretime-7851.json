@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel CareTime",
+    "slug": "alcatel-caretime",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-caretime.jpg",
+    "source": "alcatel_caretime-7851.php",
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel CareTime",
+        "released-hl": "Released 2016, Q3",
+        "body-hl": "15.8mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "0.95\"",
+        "displayres-hl": "96x64 pixels",
+        "videopixels-hl": "No video recorder",
+        "chipset-hl": "MT7198D",
+        "batsize-hl": "380",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "Yes",
+        "edge": "No",
+        "year": "2016, January. Released 2016, Q3",
+        "status": "Discontinued",
+        "dimensions": "40 x 40 x 15.8 mm (1.57 x 1.57 x 0.62 in)",
+        "weight": "-",
+        "sim": "Pre-installed",
+        "bodyother": "IP65 dust tight and water resistant (low pressure water jets)",
+        "displaytype": "OLED (single white color)",
+        "displaysize": "0.95 inches",
+        "displayresolution": "96 x 64 pixels (~121 ppi density)",
+        "os": "Proprietary OS",
+        "chipset": "MT7198D",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "featuresother": "Voice memo",
+        "batdescription1": "Li-Ion 380 mAh, non-removable",
+        "colors": "Blue, Orange"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "Yes",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2016, January. Released 2016, Q3",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "40 x 40 x 15.8 mm (1.57 x 1.57 x 0.62 in)",
+        "weight": "-",
+        "sim": "Pre-installed",
+        "extra": "IP65 dust tight and water resistant (low pressure water jets)"
+      },
+      "display": {
+        "type": "OLED (single white color)",
+        "size": "0.95 inches",
+        "resolution": "96 x 64 pixels (~121 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS",
+        "chipset": "MT7198D"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "extra": "Voice memo"
+      },
+      "battery": {
+        "type": "Li-Ion 380 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Blue, Orange"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:22.246Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:22.361Z"
+}

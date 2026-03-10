@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Go Flip 4",
+    "slug": "alcatel-go-flip-4",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-go-flip-4.jpg",
+    "source": "alcatel_go_flip_4-12017.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Go Flip 4",
+        "released-hl": "Released 2021, September",
+        "body-hl": "133g, 19.9mm thickness",
+        "os-hl": "KaiOS 3.0",
+        "storage-hl": "4GB 512MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.8\"",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "480p",
+        "ramsize-hl": "512",
+        "chipset-hl": "Snapdragon 215",
+        "batsize-hl": "1850",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 5, 12, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2021, September",
+        "status": "Available. Released 2021, September",
+        "dimensions": "107.3 x 55.6 x 19.9 mm (4.22 x 2.19 x 0.78 in)",
+        "weight": "133 g (4.69 oz)",
+        "sim": "Nano-SIM",
+        "displaytype": "TN TFT LCD",
+        "displaysize": "2.8 inches, 24.3 cm2 (~40.7% screen-to-body ratio)",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)",
+        "displayother": "Second external TN TFT display, 1.44 inches, 128 x 128 pixels",
+        "os": "KaiOS 3.0",
+        "chipset": "QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "4GB 512MB RAM",
+        "cam1modules": "2 MP",
+        "cam1video": "480p@30fps",
+        "cam2modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "batdescription1": "Li-Ion 1850 mAh",
+        "colors": "Midnight Blue",
+        "models": "4056W",
+        "sar-us": "0.78 W/kg (head)     1.27 W/kg (body)",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 5, 12, 25, 26, 41, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, September",
+        "status": "Available. Released 2021, September"
+      },
+      "body": {
+        "dimensions": "107.3 x 55.6 x 19.9 mm (4.22 x 2.19 x 0.78 in)",
+        "weight": "133 g (4.69 oz)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "TN TFT LCD",
+        "size": "2.8 inches, 24.3 cm2 (~40.7% screen-to-body ratio)",
+        "resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)",
+        "extra": "Second external TN TFT display, 1.44 inches, 128 x 128 pixels"
+      },
+      "platform": {
+        "os": "KaiOS 3.0",
+        "chipset": "QM215 Snapdragon 215 (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "Adreno 308"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "4GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "video": "480p@30fps"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {},
+      "battery": {
+        "type": "Li-Ion 1850 mAh"
+      },
+      "misc": {
+        "colors": "Midnight Blue",
+        "models": "4056W",
+        "sar": "0.78 W/kg (head)     1.27 W/kg (body)",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:13.310Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:13.478Z"
+}

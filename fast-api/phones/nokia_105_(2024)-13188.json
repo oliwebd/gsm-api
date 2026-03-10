@@ -1,0 +1,108 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 105 (2024)",
+    "slug": "nokia-105-2024",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-2024.jpg",
+    "source": "nokia_105_(2024)-13188.php",
+    "variants": [
+      {
+        "rom": "4",
+        "ram": "MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 105 (2024)",
+        "released-hl": "Released 2024, July",
+        "body-hl": "77.5g, 14mm thickness",
+        "os-hl": "RTOS OS",
+        "storage-hl": "4MB 4MB RAM storage, microSDHC slot",
+        "displaysize-hl": "2.0\"",
+        "displayres-hl": "120x160 pixels",
+        "ramsize-hl": "4",
+        "batsize-hl": "1000",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2024, July 03",
+        "status": "Available. Released 2024, July",
+        "dimensions": "115.5 x 49.5 x 14 mm (4.55 x 1.95 x 0.55 in)",
+        "weight": "77.5 g (2.75 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "bodyother": "Splash resistant",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "2.0 inches, 12.4 cm2 (~21.7% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~100 ppi density)",
+        "os": "RTOS OS",
+        "memoryslot": "microSDHC",
+        "internalmemory": "4 MB 4 MB RAM",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB",
+        "featuresother": "MP3 player",
+        "batdescription1": "1000 mAh, removable",
+        "colors": "Black, Blue, Purple"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2024, July 03",
+        "status": "Available. Released 2024, July"
+      },
+      "body": {
+        "dimensions": "115.5 x 49.5 x 14 mm (4.55 x 1.95 x 0.55 in)",
+        "weight": "77.5 g (2.75 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "extra": "Splash resistant"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "2.0 inches, 12.4 cm2 (~21.7% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~100 ppi density)"
+      },
+      "platform": {
+        "os": "RTOS OS"
+      },
+      "memory": {
+        "card_slot": "microSDHC",
+        "internal": "4 MB 4 MB RAM"
+      },
+      "camera": {},
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB"
+      },
+      "features": {
+        "extra": "MP3 player"
+      },
+      "battery": {
+        "type": "1000 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, Blue, Purple"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:31:56.971Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:31:57.085Z"
+}

@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel RS4",
+    "slug": "itel-rs4",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-rs4.jpg",
+    "source": "itel_rs4-12930.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel RS4",
+        "released-hl": "Released 2024, April",
+        "body-hl": "198 g",
+        "os-hl": "Android 13",
+        "storage-hl": "128GB/256GB storage, Unspecified",
+        "displaysize-hl": "6.56\"",
+        "displayres-hl": "720x1612 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Helio G99 Ultimate",
+        "batsize-hl": "5000",
+        "battype-hl": "45W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, April 06",
+        "status": "Available. Released 2024, April",
+        "dimensions": "8.2 mm thickness",
+        "weight": "198 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.56 inches, 103.4 cm2",
+        "displayresolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 Ultimate",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "Unspecified",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+        "cam1modules": "50 MP, f/1.6, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro",
+        "batdescription1": "5000 mAh",
+        "colors": "Silvery White, Elegant Beige, Lurex Black",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, April 06",
+        "status": "Available. Released 2024, April"
+      },
+      "body": {
+        "dimensions": "8.2 mm thickness",
+        "weight": "198 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.56 inches, 103.4 cm2",
+        "resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "Mediatek Helio G99 Ultimate",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "Unspecified",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+      },
+      "main_camera": {
+        "single": "50 MP, f/1.6, (wide), AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "45W wired, bypass charging, 80% in 30 min"
+      },
+      "misc": {
+        "colors": "Silvery White, Elegant Beige, Lurex Black",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.206Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.303Z"
+}

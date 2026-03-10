@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi F1",
+    "slug": "umidigi-f1",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-f1.jpg",
+    "source": "umidigi_f1-9524.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi F1",
+        "released-hl": "Released 2019, January",
+        "body-hl": "186g, 8.8mm thickness",
+        "os-hl": "Android 9.0",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "1080x2340 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Helio P60",
+        "batsize-hl": "5150",
+        "battype-hl": "18W",
+        "nettech": "GSM / CDMA / HSPA / EVDO / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat13 600/50 Mbps",
+        "year": "2018, December. Released 2019, January",
+        "status": "Discontinued",
+        "dimensions": "156.7 x 74.3 x 8.8 mm (6.17 x 2.93 x 0.35 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.3 inches, 97.4 cm2 (~83.7% screen-to-body ratio)",
+        "displayresolution": "1080 x 2340 pixels, 19.5:9 ratio (~409 ppi density)",
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6771 Helio P60 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)",
+        "gpu": "Mali-G72 MP3",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "16 MP, f/1.7, 1/2.8\", 1.12µm, PDAF\n8 MP",
+        "cam1features": "Dual-LED dual-tone flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "16 MP, f/2.2, 26mm (wide), 1/3.06\", 1.0µm",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 5150 mAh, non-removable",
+        "colors": "Black, Red, Gold",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / EVDO / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1xEV-DO",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat13 600/50 Mbps"
+      },
+      "launch": {
+        "announced": "2018, December. Released 2019, January",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "156.7 x 74.3 x 8.8 mm (6.17 x 2.93 x 0.35 in)",
+        "weight": "186 g (6.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.3 inches, 97.4 cm2 (~83.7% screen-to-body ratio)",
+        "resolution": "1080 x 2340 pixels, 19.5:9 ratio (~409 ppi density)"
+      },
+      "platform": {
+        "os": "Android 9.0 (Pie)",
+        "chipset": "Mediatek MT6771 Helio P60 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A73 & 4x2.0 GHz Cortex-A53)",
+        "gpu": "Mali-G72 MP3"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "dual": "16 MP, f/1.7, 1/2.8\", 1.12µm, PDAF\n8 MP",
+        "features": "Dual-LED dual-tone flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, f/2.2, 26mm (wide), 1/3.06\", 1.0µm",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 5150 mAh, non-removable",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Black, Red, Gold",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:01.564Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:02.170Z"
+}

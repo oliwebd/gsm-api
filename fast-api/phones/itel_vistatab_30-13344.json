@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel VistaTab 30",
+    "slug": "itel-vistatab-30",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-vistatab-30.jpg",
+    "source": "itel_vistatab_30-13344.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel VistaTab 30",
+        "released-hl": "Released 2024, September",
+        "body-hl": "550 g",
+        "os-hl": "Android 13 or Android 14",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "7000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2024, September",
+        "status": "Available. Released 2024, September",
+        "dimensions": "8.0 mm thickness",
+        "weight": "550 g (1.21 lb)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD, 450 nits",
+        "displaysize": "11.0 inches, 350.9 cm2",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)",
+        "os": "Android 13 or Android 14 (market/region dependent)",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC",
+        "internalmemory": "128GB 4GB RAM",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "7000 mAh",
+        "colors": "Light Blue, Deep Grey"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September",
+        "status": "Available. Released 2024, September"
+      },
+      "body": {
+        "dimensions": "8.0 mm thickness",
+        "weight": "550 g (1.21 lb)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 450 nits",
+        "size": "11.0 inches, 350.9 cm2",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~206 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13 or Android 14 (market/region dependent)",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "128GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with dual speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "7000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Light Blue, Deep Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:42.089Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:42.182Z"
+}

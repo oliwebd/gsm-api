@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone Armor 27T",
+    "slug": "ulefone-armor-27t",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor27t.jpg",
+    "source": "ulefone_armor_27t-13545.php",
+    "price": {
+      "unofficial_price": 46300,
+      "official_price": 60190
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone Armor 27T",
+        "released-hl": "Released 2024, November",
+        "body-hl": "441g, 18.5mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "10600",
+        "battype-hl": "33W30W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2024, November",
+        "status": "Available. Released 2024, November",
+        "dimensions": "182.8 x 86.8 x 18.5 mm (7.20 x 3.42 x 0.73 in)",
+        "weight": "441 g (15.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)",
+        "displaytype": "IPS LCD, 120Hz",
+        "displaysize": "6.78 inches, 109.2 cm2 (~68.8% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus, Mohs level 4",
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/2.0, (wide), 1/1.31\", 1.2µm, PDAF\n64 MP, f/1.8, (night vision), 2 infrared lights\nThermal camera by Flir, 80x60 px, 9Hz, 17μm",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "32 MP, f/2.5, (wide), 0.8µm",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 10600 mAh",
+        "colors": "Black",
+        "price": "About 420 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, November",
+        "status": "Available. Released 2024, November"
+      },
+      "body": {
+        "dimensions": "182.8 x 86.8 x 18.5 mm (7.20 x 3.42 x 0.73 in)",
+        "weight": "441 g (15.56 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz",
+        "size": "6.78 inches, 109.2 cm2 (~68.8% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)",
+        "protection": "Corning Gorilla Glass Victus, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/2.0, (wide), 1/1.31\", 1.2µm, PDAF\n64 MP, f/1.8, (night vision), 2 infrared lights\nThermal camera by Flir, 80x60 px, 9Hz, 17μm",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, (wide), 0.8µm",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 10600 mAh",
+        "charging": "33W wired\n30W wireless\n5W reverse wireless"
+      },
+      "misc": {
+        "colors": "Black",
+        "price": "About 420 EUR"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "112:15h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:29.916Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:30.378Z"
+}

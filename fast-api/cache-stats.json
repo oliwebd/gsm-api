@@ -1,11 +1,11 @@
 {
   "success": true,
   "data": {
-    "total": 1358,
-    "live": 1332,
-    "expired": 26
+    "total": 1432,
+    "live": 1421,
+    "expired": 11
   },
-  "timestamp": "2026-03-09T21:55:04.459Z",
+  "timestamp": "2026-03-10T01:31:51.185Z",
   "_static": true,
-  "_generated_at": "2026-03-09T21:55:04.526Z"
+  "_generated_at": "2026-03-10T01:31:51.294Z"
 }

@@ -1,0 +1,125 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nothing CMF Watch 3 Pro",
+    "slug": "nothing-cmf-watch-3-pro",
+    "brand": "Nothing",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nothing-cmf-watch-3-pro.jpg",
+    "source": "nothing_cmf_watch_3_pro-14217.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256",
+        "ram": "MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nothing CMF Watch 3 Pro",
+        "released-hl": "Released 2025, July 22",
+        "body-hl": "51g, 14.4mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "256MB storage, no card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "350",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, July 22",
+        "status": "Available. Released 2025, July 22",
+        "dimensions": "47 x 47 x 14.4 mm (1.85 x 1.85 x 0.57 in)",
+        "weight": "51 g (1.80 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "AMOLED, 650 nits (typ)",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "memoryslot": "No",
+        "internalmemory": "256 MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "gps": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "batdescription1": "Li-Ion 350 mAh",
+        "colors": "Dark Grey, Light Grey",
+        "models": "D399",
+        "price": "$ 76.94 / € 59.28"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, July 22",
+        "status": "Available. Released 2025, July 22"
+      },
+      "body": {
+        "dimensions": "47 x 47 x 14.4 mm (1.85 x 1.85 x 0.57 in)",
+        "weight": "51 g (1.80 oz)",
+        "build": "Glass front, aluminum frame",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "AMOLED, 650 nits (typ)",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "No",
+        "call_records": "Yes",
+        "internal": "256 MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.3, A2DP, LE",
+        "positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, SpO2",
+        "messaging": "SMS(threaded view), Email, IM",
+        "games": "No",
+        "java": "No"
+      },
+      "battery": {
+        "type": "Li-Ion 350 mAh"
+      },
+      "misc": {
+        "colors": "Dark Grey, Light Grey",
+        "models": "D399",
+        "price": "$ 76.94 / € 59.28"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:30.516Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:30.590Z"
+}

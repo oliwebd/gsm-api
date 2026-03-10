@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "RugOne Xever 7",
+    "slug": "rugone-xever-7",
+    "brand": "Rugone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/rugone-xever7.jpg",
+    "source": "rugone_xever_7_5g-14387.php",
+    "price": {
+      "unofficial_price": 49600,
+      "official_price": 64480
+    },
+    "variants": [
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "RugOne Xever 7",
+        "released-hl": "Released 2025, November 11",
+        "body-hl": "325g, 14.1mm thickness",
+        "os-hl": "Android 15, up to 3 major Android upgrades",
+        "storage-hl": "512GB storage, microSDXC",
+        "displaysize-hl": "6.67\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Dimensity 7025",
+        "batsize-hl": "5550",
+        "battype-hl": "33W",
+        "nettech": "GSM / CDMA / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71",
+        "net5g": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, November 11",
+        "status": "Available. Released 2025, November 11",
+        "dimensions": "173.6 x 84.4 x 14.1 mm (6.83 x 3.32 x 0.56 in)",
+        "weight": "325 g (11.46 oz)",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight (230 lumens)",
+        "displaytype": "AMOLED, 120Hz, 500 nits (typ), 900 nits (HBM), 2200 nits (peak)",
+        "displaysize": "6.67 inches, 107.4 cm2 (~73.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3, Mohs level 4",
+        "os": "Android 15, up to 3 major Android upgrades",
+        "chipset": "Mediatek Dimensity 7025 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "IMG BXM-8-256",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "512GB 12GB RAM",
+        "memoryother": "UFS 3.1",
+        "cam1modules": "50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS\n64 MP, f/1.8, (night vision), 4 infrared lights\n50 MP, f/2.2, 117˚, (ultrawide), 0.64µm",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "32 MP, f/2.5, (wide), 0.7µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "Li-Po 5550 mAh, removable",
+        "colors": "Black, Beige",
+        "sar-us": "0.93 W/kg (head)     0.53 W/kg (body)",
+        "price": "About 450 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 66, 71, 77, 78, 79 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, November 11",
+        "status": "Available. Released 2025, November 11"
+      },
+      "body": {
+        "dimensions": "173.6 x 84.4 x 14.1 mm (6.83 x 3.32 x 0.56 in)",
+        "weight": "325 g (11.46 oz)",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nDrop resistant up to 2m\nMIL-STD-810H compliant\nDedicated flashlight (230 lumens)"
+      },
+      "display": {
+        "type": "AMOLED, 120Hz, 500 nits (typ), 900 nits (HBM), 2200 nits (peak)",
+        "size": "6.67 inches, 107.4 cm2 (~73.3% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+        "protection": "Corning Gorilla Glass 3, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 15, up to 3 major Android upgrades",
+        "chipset": "Mediatek Dimensity 7025 (6 nm)",
+        "cpu": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "IMG BXM-8-256"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "512GB 12GB RAM",
+        "extra": "UFS 3.1"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS\n64 MP, f/1.8, (night vision), 4 infrared lights\n50 MP, f/2.2, 117˚, (ultrawide), 0.64µm",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, (wide), 0.7µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "Wireless FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 5550 mAh, removable",
+        "charging": "33W wired\n18W wired, via pins\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Beige",
+        "sar": "0.93 W/kg (head)     0.53 W/kg (body)",
+        "price": "About 450 EUR"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "58:57h endurance, 1000 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:44.053Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:44.173Z"
+}

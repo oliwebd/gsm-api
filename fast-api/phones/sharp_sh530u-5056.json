@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp SH530U",
+    "slug": "sharp-sh530u",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-sh530u.jpg",
+    "source": "sharp_sh530u-5056.php",
+    "price": {
+      "unofficial_price": 35300,
+      "official_price": 45890
+    },
+    "variants": [
+      {
+        "rom": "20GB",
+        "ram": "512MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp SH530U",
+        "released-hl": "Released 2012, October",
+        "body-hl": "168.8g, 9.9mm thickness",
+        "os-hl": "Android 4.0",
+        "storage-hl": "20GB storage, microSDHC",
+        "displaysize-hl": "5.0\"",
+        "displayres-hl": "480x800 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "512",
+        "chipset-hl": "MT6577",
+        "batsize-hl": "1950",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 2100 - SIM 1 only",
+        "speed": "HSPA 7.2/5.76 Mbps",
+        "year": "2012, October. Released 2012, October",
+        "status": "Discontinued",
+        "dimensions": "146.5 x 81 x 9.9 mm (5.77 x 3.19 x 0.39 in)",
+        "weight": "168.8 g (5.93 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)",
+        "displaytype": "TFT",
+        "displaysize": "5.0 inches, 71.2 cm2 (~60.0% screen-to-body ratio)",
+        "displayresolution": "480 x 800 pixels, 5:3 ratio (~187 ppi density)",
+        "os": "Android 4.0 (Ice Cream Sandwich)",
+        "chipset": "Mediatek MT6577 (40 nm)",
+        "cpu": "Dual-core 1.0 GHz Cortex-A9",
+        "gpu": "PowerVR SGX531u",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "20GB 512MB RAM",
+        "cam1modules": "5 MP, AF",
+        "cam1video": "Yes",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "featuresother": "MP3/AAC+/WAV/WMA player\nMP4/Xvid/DivX/H.264/WMV player\nDocument viewer/editor\nPhoto viewer",
+        "batdescription1": "Li-Ion 1950 mAh, removable",
+        "batstandby1": "Up to 560 h",
+        "battalktime1": "Up to 9 h",
+        "colors": "Snowy White, Cherry Red",
+        "price": "About 320 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 2100 - SIM 1 only",
+        "speed": "HSPA 7.2/5.76 Mbps"
+      },
+      "launch": {
+        "announced": "2012, October. Released 2012, October",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "146.5 x 81 x 9.9 mm (5.77 x 3.19 x 0.39 in)",
+        "weight": "168.8 g (5.93 oz)",
+        "sim": "Dual SIM (Mini-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "5.0 inches, 71.2 cm2 (~60.0% screen-to-body ratio)",
+        "resolution": "480 x 800 pixels, 5:3 ratio (~187 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.0 (Ice Cream Sandwich)",
+        "chipset": "Mediatek MT6577 (40 nm)",
+        "cpu": "Dual-core 1.0 GHz Cortex-A9",
+        "gpu": "PowerVR SGX531u"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "20GB 512MB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass",
+        "extra": "MP3/AAC+/WAV/WMA player\nMP4/Xvid/DivX/H.264/WMV player\nDocument viewer/editor\nPhoto viewer"
+      },
+      "battery": {
+        "type": "Li-Ion 1950 mAh, removable",
+        "stand-by": "Up to 560 h",
+        "talk_time": "Up to 9 h"
+      },
+      "misc": {
+        "colors": "Snowy White, Cherry Red",
+        "price": "About 320 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:15.277Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:15.447Z"
+}

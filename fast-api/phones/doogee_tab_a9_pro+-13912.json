@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee Tab A9 Pro+",
+    "slug": "doogee-tab-a9-pro",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-a-9.jpg",
+    "source": "doogee_tab_a9_pro+-13912.php",
+    "price": {
+      "unofficial_price": 17700,
+      "official_price": 23010
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee Tab A9 Pro+",
+        "released-hl": "Released 2025, May",
+        "body-hl": "644g, 8.1mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "11.0\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Unisoc T7200",
+        "batsize-hl": "8580",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, May",
+        "status": "Available. Released 2025, May",
+        "dimensions": "257.3 x 168.8 x 8.1 mm (10.13 x 6.65 x 0.32 in)",
+        "weight": "644 g (1.42 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "11.0 inches, 345.8 cm2 (~79.6% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~138 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15",
+        "chipset": "Unisoc T7200 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 6GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "8580 mAh",
+        "colors": "Black, Gray, Blue",
+        "price": "About 160 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, May",
+        "status": "Available. Released 2025, May"
+      },
+      "body": {
+        "dimensions": "257.3 x 168.8 x 8.1 mm (10.13 x 6.65 x 0.32 in)",
+        "weight": "644 g (1.42 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "11.0 inches, 345.8 cm2 (~79.6% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~138 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T7200 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 6GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "8580 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Gray, Blue",
+        "price": "About 160 EUR"
+      },
+      "eu_label": {
+        "energy": "Class E",
+        "battery": "92:32h endurance, 800 cycles",
+        "free_fall": "Class C (104 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:49.615Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:49.736Z"
+}

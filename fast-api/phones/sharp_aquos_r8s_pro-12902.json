@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp Aquos R8s pro",
+    "slug": "sharp-aquos-r8s-pro",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-aquos-r8s-pro-.jpg",
+    "source": "sharp_aquos_r8s_pro-12902.php",
+    "price": {
+      "unofficial_price": 102400,
+      "official_price": 133120
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp Aquos R8s pro",
+        "released-hl": "Released 2023, December",
+        "body-hl": "203g, 9.3mm thickness",
+        "os-hl": "Android 13, up to Android 15",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.6\"",
+        "displayres-hl": "1260x2730 pixels",
+        "camerapixels-hl": "47",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12",
+        "chipset-hl": "Snapdragon 8 Gen 2",
+        "batsize-hl": "5000",
+        "battype-hl": "27W5W",
+        "comment": "Also known as Aquos R8 pro in Singapore",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2023, December 06",
+        "status": "Available. Released 2023, December",
+        "dimensions": "161 x 77 x 9.3 mm (6.34 x 3.03 x 0.37 in)",
+        "weight": "203 g (7.16 oz)",
+        "build": "Glass front (Gorilla Glass Victus), aluminum frame, plastic back",
+        "sim": "Nano-SIM + eSIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "PRO IGZO LTPO OLED, 1B colors, 120Hz, Dolby Vision, HDR, 2000 nits (peak)",
+        "displaysize": "6.6 inches, 106.9 cm2 (~86.3% screen-to-body ratio)",
+        "displayresolution": "1260 x 2730 pixels, 19.5:9 ratio (~456 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus",
+        "os": "Android 13, upgradable to Android 15",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 12GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "47.2 MP, f/1.9, 19mm (ultrawide), 1.0\"-type, dual pixel PDAF\nAuxiliary lens",
+        "cam1features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "cam1video": "8K, 4K, 1080p; gyro-EIS",
+        "cam2modules": "12.6 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "gps": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer",
+        "batdescription1": "5000 mAh",
+        "colors": "Black",
+        "models": "SH-R80P, SH‑51D",
+        "price": "About 930 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2023, December 06",
+        "status": "Available. Released 2023, December"
+      },
+      "body": {
+        "dimensions": "161 x 77 x 9.3 mm (6.34 x 3.03 x 0.37 in)",
+        "weight": "203 g (7.16 oz)",
+        "build": "Glass front (Gorilla Glass Victus), aluminum frame, plastic back",
+        "sim": "Nano-SIM + eSIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "PRO IGZO LTPO OLED, 1B colors, 120Hz, Dolby Vision, HDR, 2000 nits (peak)",
+        "size": "6.6 inches, 106.9 cm2 (~86.3% screen-to-body ratio)",
+        "resolution": "1260 x 2730 pixels, 19.5:9 ratio (~456 ppi density)",
+        "protection": "Corning Gorilla Glass Victus"
+      },
+      "platform": {
+        "os": "Android 13, upgradable to Android 15",
+        "chipset": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm)",
+        "cpu": "Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)",
+        "gpu": "Adreno 740"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 12GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "dual": "47.2 MP, f/1.9, 19mm (ultrawide), 1.0\"-type, dual pixel PDAF\nAuxiliary lens",
+        "features": "Color spectrum sensor, LED flash, HDR, panorama",
+        "video": "8K, 4K, 1080p; gyro-EIS"
+      },
+      "selfie_camera": {
+        "single": "12.6 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band",
+        "bluetooth": "5.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "positioning": "GPS (L1+L5), GLONASS, BDS, GALILEO, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "27W wired, PD3, PPS\nWireless\nReverse wireless"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "SH-R80P, SH‑51D",
+        "price": "About 930 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:10.319Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:10.540Z"
+}

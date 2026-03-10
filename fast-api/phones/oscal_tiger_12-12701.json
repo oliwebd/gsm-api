@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Oscal Tiger 12",
+    "slug": "oscal-tiger-12",
+    "brand": "Oscal",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-oscal-tiger12.jpg",
+    "source": "oscal_tiger_12-12701.php",
+    "price": {
+      "unofficial_price": 21000,
+      "official_price": 27300
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Oscal Tiger 12",
+        "released-hl": "Released 2023, November",
+        "body-hl": "198.3g, 8.4mm thickness",
+        "os-hl": "Android 13, Doke OS 4.0",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "64",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8/12",
+        "chipset-hl": "Helio G99",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2023, November 14",
+        "status": "Available. Released 2023, November",
+        "dimensions": "168.5 x 76.6 x 8.4 mm (6.63 x 3.02 x 0.33 in)",
+        "weight": "198.3 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 120Hz, 500 nits",
+        "displaysize": "6.78 inches, 109.2 cm2 (~84.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "displayprotection": "Mohs level 7",
+        "os": "Android 13, Doke OS 4.0",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM, 256GB 12GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "64 MP, (wide), 1/1.97\", 0.7µm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1440p@30fps, 1080p@30fps",
+        "cam2modules": "13 MP, (wide), 1/3\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "5000 mAh",
+        "colors": "Cerulean Blue, Flowing Purple, Cloudwing Grey",
+        "price": "About 190 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, November 14",
+        "status": "Available. Released 2023, November"
+      },
+      "body": {
+        "dimensions": "168.5 x 76.6 x 8.4 mm (6.63 x 3.02 x 0.33 in)",
+        "weight": "198.3 g (6.98 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 500 nits",
+        "size": "6.78 inches, 109.2 cm2 (~84.6% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)",
+        "protection": "Mohs level 7"
+      },
+      "platform": {
+        "os": "Android 13, Doke OS 4.0",
+        "chipset": "Mediatek Helio G99 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM, 256GB 12GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "64 MP, (wide), 1/1.97\", 0.7µm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1440p@30fps, 1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, (wide), 1/3\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "33W wired"
+      },
+      "misc": {
+        "colors": "Cerulean Blue, Flowing Purple, Cloudwing Grey",
+        "price": "About 190 EUR"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "48:18h endurance, 800 cycles",
+        "free_fall": "Class C (114 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:06.471Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:06.567Z"
+}

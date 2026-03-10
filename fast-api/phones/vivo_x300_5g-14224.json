@@ -1,0 +1,187 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo X300",
+    "slug": "vivo-x300",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x300.jpg",
+    "source": "vivo_x300_5g-14224.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "vivo X300",
+        "released-hl": "Released 2025, October 17",
+        "body-hl": "190g, 8mm thickness",
+        "os-hl": "Android 16, up to 5 major upgrades",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "6.31\"",
+        "displayres-hl": "1216x2640 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Dimensity 9500",
+        "batsize-hl": "6040",
+        "battype-hl": "90W40W",
+        "comment": "Versions:\nGlobal model with 6040 mAh battery\nEU model with 5360 mAh battery",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+        "net5g": "1, 2, 3, 5, 7, 8, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2025, October 13",
+        "status": "Available. Released 2025, October 17",
+        "dimensions": "150.6 x 71.9 x 8 mm (5.93 x 2.83 x 0.31 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, aluminum alloy frame, glass back",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) - International· Nano-SIM + Nano-SIM - China",
+        "bodyother": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO AMOLED, 1B colors, 120Hz, 2160Hz PWM, HDR10+, HDR Vivid, 4500 nits (peak)",
+        "displaysize": "6.31 inches, 98.0 cm2 (~90.5% screen-to-body ratio)",
+        "displayresolution": "1216 x 2640 pixels, 19.5:9 ratio (~460 ppi density)",
+        "displayprotection": "Reinforced Glass, Mohs level 4",
+        "displayother": "Ultra HDR image support",
+        "os": "Android 16, up to 5 major Android upgrades, OriginOS 6",
+        "chipset": "Mediatek Dimensity 9500 (3 nm)",
+        "cpu": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+        "gpu": "Arm G1-Ultra",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.1",
+        "cam1modules": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, PDAF, OIS\n50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom\n50 MP, f/2.0, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "cam1features": "Laser AF, Zeiss optics, Zeiss T* lens coating, LED flash, panorama, HDR, 3D LUT import",
+        "cam1video": "4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, 4K@120fps HDR",
+        "cam2modules": "50 MP, f/2.0, 20mm (wide), 1/2.76\", 0.64µm, AF",
+        "cam2features": "HDR",
+        "cam2video": "4K@30/60fps, 1080p@30/60fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "gps": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG",
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass",
+        "batdescription1": "· Si/C Li-Ion 6040 mAh (Global)· Si/C Li-Ion 5360 mAh (EU markets)",
+        "colors": "Phantom Black, Mist Blue, Summit Red, Iris Purple, Halo Pink",
+        "models": "V2515, V2509A",
+        "price": "€ 946.08 / ₹ 75,998",
+        "tbench": "AnTuTu: 2346352 (v10), 3416530 (v11)\nGeekBench: 9843 (v6)\n3DMark: 7510 (Wild Life Extreme)",
+        "batlife2": "Active use score 17:31h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - International",
+        "extra": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - China",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA/Sub6",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2025, October 13",
+        "status": "Available. Released 2025, October 17"
+      },
+      "body": {
+        "dimensions": "150.6 x 71.9 x 8 mm (5.93 x 2.83 x 0.31 in)",
+        "weight": "190 g (6.70 oz)",
+        "build": "Glass front, aluminum alloy frame, glass back",
+        "sim": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) - International· Nano-SIM + Nano-SIM - China",
+        "extra": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 1B colors, 120Hz, 2160Hz PWM, HDR10+, HDR Vivid, 4500 nits (peak)",
+        "size": "6.31 inches, 98.0 cm2 (~90.5% screen-to-body ratio)",
+        "resolution": "1216 x 2640 pixels, 19.5:9 ratio (~460 ppi density)",
+        "protection": "Reinforced Glass, Mohs level 4",
+        "extra": "Ultra HDR image support"
+      },
+      "platform": {
+        "os": "Android 16, up to 5 major Android upgrades, OriginOS 6",
+        "chipset": "Mediatek Dimensity 9500 (3 nm)",
+        "cpu": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+        "gpu": "Arm G1-Ultra"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.1"
+      },
+      "main_camera": {
+        "triple": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, PDAF, OIS\n50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom\n50 MP, f/2.0, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, AF",
+        "features": "Laser AF, Zeiss optics, Zeiss T* lens coating, LED flash, panorama, HDR, 3D LUT import",
+        "video": "4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, 4K@120fps HDR"
+      },
+      "selfie_camera": {
+        "single": "50 MP, f/2.0, 20mm (wide), 1/2.76\", 0.64µm, AF",
+        "features": "HDR",
+        "video": "4K@30/60fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+        "positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "· Si/C Li-Ion 6040 mAh (Global)· Si/C Li-Ion 5360 mAh (EU markets)",
+        "charging": "90W wired\n40W wireless\nReverse wired"
+      },
+      "misc": {
+        "colors": "Phantom Black, Mist Blue, Summit Red, Iris Purple, Halo Pink",
+        "models": "V2515, V2509A",
+        "price": "€ 946.08 / ₹ 75,998"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 2346352 (v10), 3416530 (v11)\nGeekBench: 9843 (v6)\n3DMark: 7510 (Wild Life Extreme)",
+        "display": "1930 nits max brightness (measured)",
+        "loudspeaker": "-24.8 LUFS (Very good)",
+        "battery": "Active use score 17:31h"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "52:15h endurance, 1200 cycles",
+        "free_fall": "Class B (180 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:30.883Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:30.960Z"
+}

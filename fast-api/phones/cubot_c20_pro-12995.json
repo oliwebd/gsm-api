@@ -1,0 +1,117 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot C20 Pro",
+    "slug": "cubot-c20-pro",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-c20-pro.jpg",
+    "source": "cubot_c20_pro-12995.php",
+    "price": {
+      "unofficial_price": 5600,
+      "official_price": 7280
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot C20 Pro",
+        "released-hl": "Released 2023, November",
+        "body-hl": "12.9mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "128MB storage, no card slot",
+        "displaysize-hl": "1.81\"",
+        "displayres-hl": "240x286 pixels",
+        "batsize-hl": "380",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, November",
+        "status": "Available. Released 2023, November",
+        "dimensions": "54 x 43 x 12.9 mm (2.13 x 1.69 x 0.51 in)",
+        "weight": "-",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.81 inches",
+        "displayresolution": "240 x 286 pixels (~206 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "128MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure",
+        "batdescription1": "380 mAh",
+        "colors": "Gray, Orange",
+        "price": "About 50 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, November",
+        "status": "Available. Released 2023, November"
+      },
+      "body": {
+        "dimensions": "54 x 43 x 12.9 mm (2.13 x 1.69 x 0.51 in)",
+        "weight": "-",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.81 inches",
+        "resolution": "240 x 286 pixels (~206 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate, SpO2, blood pressure"
+      },
+      "battery": {
+        "type": "380 mAh"
+      },
+      "misc": {
+        "colors": "Gray, Orange",
+        "price": "About 50 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:32.267Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:32.484Z"
+}

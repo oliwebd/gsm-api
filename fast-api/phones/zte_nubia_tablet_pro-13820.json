@@ -1,0 +1,161 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE nubia Pad Pro",
+    "slug": "zte-nubia-pad-pro",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-nubia-tablet-pro.jpg",
+    "source": "zte_nubia_tablet_pro-13820.php",
+    "price": {
+      "unofficial_price": 46300,
+      "official_price": 60190
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      },
+      {
+        "rom": "1TB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE nubia Pad Pro",
+        "released-hl": "Released 2025, April 28",
+        "body-hl": "523g, 7.3mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "256GB/512GB/1TB storage, no card slot",
+        "displaysize-hl": "10.9\"",
+        "displayres-hl": "1800x2880 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8-16",
+        "chipset-hl": "Snapdragon 8 Gen 3",
+        "batsize-hl": "10100",
+        "battype-hl": "66W",
+        "comment": "Also known as ZTE Nubia Tablet Pro in China",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2025, April 28",
+        "status": "Available. Released 2025, April 28",
+        "dimensions": "253.3 x 164.6 x 7.3 mm (9.97 x 6.48 x 0.29 in)",
+        "weight": "523 g (1.15 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD, 1B colors, 144Hz",
+        "displaysize": "10.9 inches, 344.5 cm2 (~82.6% screen-to-body ratio)",
+        "displayresolution": "1800 x 2880 pixels, 16:10 ratio (~312 ppi density)",
+        "os": "Android 15",
+        "chipset": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750",
+        "memoryslot": "No",
+        "internalmemory": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "13 MP, (wide)",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "Yes",
+        "cam2modules": "20 MP, f/2.0, 26mm (wide)",
+        "cam2video": "1080p@30fps",
+        "optionalother": "Snapdragon Sound",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, video output, magnetic connector pins",
+        "sensors": "Unspecified",
+        "batdescription1": "10100 mAh",
+        "colors": "Gray, White",
+        "price": "About 420 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2025, April 28",
+        "status": "Available. Released 2025, April 28"
+      },
+      "body": {
+        "dimensions": "253.3 x 164.6 x 7.3 mm (9.97 x 6.48 x 0.29 in)",
+        "weight": "523 g (1.15 lb)",
+        "build": "Glass front, aluminum frame, aluminum back",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD, 1B colors, 144Hz",
+        "size": "10.9 inches, 344.5 cm2 (~82.6% screen-to-body ratio)",
+        "resolution": "1800 x 2880 pixels, 16:10 ratio (~312 ppi density)"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "single": "13 MP, (wide)",
+        "features": "LED flash, HDR, panorama",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "20 MP, f/2.0, 26mm (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "No",
+        "extra": "Snapdragon Sound"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C 3.2, video output, magnetic connector pins"
+      },
+      "features": {
+        "sensors": "Unspecified"
+      },
+      "battery": {
+        "type": "10100 mAh",
+        "charging": "66W wired"
+      },
+      "misc": {
+        "colors": "Gray, White",
+        "price": "About 420 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:29.442Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:29.624Z"
+}

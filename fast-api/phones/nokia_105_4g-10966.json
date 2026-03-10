@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia 105 4G",
+    "slug": "nokia-105-4g",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-105-4g.jpg",
+    "source": "nokia_105_4g-10966.php",
+    "price": {
+      "unofficial_price": 4500,
+      "official_price": 5850
+    },
+    "variants": [
+      {
+        "rom": "48MB",
+        "ram": "128MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia 105 4G",
+        "released-hl": "Released 2021, July 15",
+        "body-hl": "80.2g, 14.5mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "48MB 128MB RAM storage, no card slot",
+        "displaysize-hl": "1.8\"",
+        "displayres-hl": "120x160 pixels",
+        "ramsize-hl": "128",
+        "batsize-hl": "1020",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 900 / 1800",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - LATAM",
+        "net4g": "1, 3, 5, 7, 8, 20 - KSA, EG, SSA, Rest of APAC",
+        "speed": "HSPA, LTE",
+        "year": "2021, June 15",
+        "status": "Available. Released 2021, July 15",
+        "dimensions": "121 x 50 x 14.5 mm (4.76 x 1.97 x 0.57 in)",
+        "weight": "80.2 g (2.82 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "bodyother": "Flashlight",
+        "displaytype": "TFT LCD, 65K colors",
+        "displaysize": "1.8 inches, 10.0 cm2 (~16.6% screen-to-body ratio)",
+        "displayresolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)",
+        "memoryslot": "No",
+        "internalmemory": "48MB 128MB RAM",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0",
+        "featuresother": "MP3 player\nReadout assist",
+        "batdescription1": "Li-Ion 1020 mAh, removable",
+        "colors": "Black, Blue, Red",
+        "models": "TA-1393, TA-1385, TA-1381, TA-1378, TA-1375",
+        "sar-us": "1.32 W/kg (head)     1.35 W/kg (body)",
+        "sar-eu": "1.32 W/kg (head)     1.78 W/kg (body)",
+        "price": "About 40 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 900 / 1800",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - LATAM",
+        "extra": "1, 3, 5, 8, 38, 39, 40, 41 - China",
+        "4g_bands": "1, 3, 5, 7, 8, 20 - KSA, EG, SSA, Rest of APAC",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, June 15",
+        "status": "Available. Released 2021, July 15"
+      },
+      "body": {
+        "dimensions": "121 x 50 x 14.5 mm (4.76 x 1.97 x 0.57 in)",
+        "weight": "80.2 g (2.82 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "extra": "Flashlight"
+      },
+      "display": {
+        "type": "TFT LCD, 65K colors",
+        "size": "1.8 inches, 10.0 cm2 (~16.6% screen-to-body ratio)",
+        "resolution": "120 x 160 pixels, 4:3 ratio (~111 ppi density)"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "Yes",
+        "call_records": "Yes",
+        "internal": "48MB 128MB RAM"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "Wireless FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "messaging": "SMS",
+        "games": "Yes",
+        "java": "No",
+        "extra": "MP3 player\nReadout assist"
+      },
+      "battery": {
+        "type": "Li-Ion 1020 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, Blue, Red",
+        "models": "TA-1393, TA-1385, TA-1381, TA-1378, TA-1375",
+        "sar": "1.32 W/kg (head)     1.35 W/kg (body)",
+        "sar_eu": "1.32 W/kg (head)     1.78 W/kg (body)",
+        "price": "About 40 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:01.472Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:01.563Z"
+}

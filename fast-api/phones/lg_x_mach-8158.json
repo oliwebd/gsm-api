@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "LG X mach",
+    "slug": "lg-x-mach",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-x-mach.jpg",
+    "source": "lg_x_mach-8158.php",
+    "price": {
+      "unofficial_price": 26500,
+      "official_price": 34450
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG X mach",
+        "released-hl": "Released 2016, September",
+        "body-hl": "150g, 8.9mm thickness",
+        "os-hl": "Android 6.0.1",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "5.5\"",
+        "displayres-hl": "1440x2560 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Snapdragon 808",
+        "batsize-hl": "3000",
+        "comment": "Also known as LG X Fast, LG K600",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps",
+        "year": "2016, June. Released 2016, September",
+        "status": "Discontinued",
+        "dimensions": "149.1 x 76.5 x 8.9 mm (5.87 x 3.01 x 0.35 in)",
+        "weight": "150 g (5.29 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.5 inches, 82.2 cm2 (~72.0% screen-to-body ratio)",
+        "displayresolution": "1440 x 2560 pixels, 16:9 ratio (~538 ppi density)",
+        "displayprotection": "Corning Gorilla Glass (unspecified version)",
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8992 Snapdragon 808 (20 nm)",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A57)",
+        "gpu": "Adreno 418",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.0",
+        "cam1modules": "12.3 MP, f/2.0, 1.55µm, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "4K@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3000 mAh, removable",
+        "batstandby1": "Up to 300 h (3G)",
+        "battalktime1": "Up to 13 h (3G)",
+        "colors": "Titan, White",
+        "models": "K600",
+        "sar-eu": "0.44 W/kg (head)",
+        "price": "About 240 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (3CA) Cat9 450/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, June. Released 2016, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "149.1 x 76.5 x 8.9 mm (5.87 x 3.01 x 0.35 in)",
+        "weight": "150 g (5.29 oz)",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.5 inches, 82.2 cm2 (~72.0% screen-to-body ratio)",
+        "resolution": "1440 x 2560 pixels, 16:9 ratio (~538 ppi density)",
+        "protection": "Corning Gorilla Glass (unspecified version)"
+      },
+      "platform": {
+        "os": "Android 6.0.1 (Marshmallow)",
+        "chipset": "Qualcomm MSM8992 Snapdragon 808 (20 nm)",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A57)",
+        "gpu": "Adreno 418"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.0"
+      },
+      "main_camera": {
+        "single": "12.3 MP, f/2.0, 1.55µm, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "4K@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, DLNA",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, removable",
+        "stand-by": "Up to 300 h (3G)",
+        "talk_time": "Up to 13 h (3G)"
+      },
+      "misc": {
+        "colors": "Titan, White",
+        "models": "K600",
+        "sar_eu": "0.44 W/kg (head)",
+        "price": "About 240 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:13.346Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:13.463Z"
+}

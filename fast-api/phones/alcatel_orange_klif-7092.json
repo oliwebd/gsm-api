@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Orange Klif",
+    "slug": "alcatel-orange-klif",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-klif.jpg",
+    "source": "alcatel_orange_klif-7092.php",
+    "variants": [
+      {
+        "rom": "512MB",
+        "ram": "256MB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Orange Klif",
+        "released-hl": "Released 2015, May",
+        "body-hl": "11.9mm thickness",
+        "os-hl": "Firefox 2.0",
+        "storage-hl": "512MB 256MB RAM storage, microSDHC slot",
+        "displaysize-hl": "3.5\"",
+        "displayres-hl": "320x480 pixels",
+        "camerapixels-hl": "2",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "256",
+        "batsize-hl": "1300",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (optional)",
+        "net3g": "HSDPA",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2015, March. Released 2015, May",
+        "status": "Discontinued",
+        "dimensions": "112.2 x 62 x 11.9 mm (4.42 x 2.44 x 0.47 in)",
+        "weight": "-",
+        "sim": "Dual SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "3.5 inches, 36.5 cm2 (~52.4% screen-to-body ratio)",
+        "displayresolution": "320 x 480 pixels, 3:2 ratio (~165 ppi density)",
+        "os": "Firefox 2.0",
+        "cpu": "Dual-core 1.0 GHz",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "512MB 256MB RAM",
+        "cam1modules": "2 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "featuresother": "MP3/AAC+/WAV player\nMP4/H.264 player\nPhoto viewer",
+        "batdescription1": "Li-Ion 1300 mAh, removable",
+        "batstandby1": "Up to 380 h (2G) / Up to 286 h (3G)",
+        "battalktime1": "Up to 7 h (2G) / Up to 6 h 10 min (3G)",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (optional)",
+        "3g_bands": "HSDPA",
+        "speed": "HSPA 21.1/5.76 Mbps",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2015, March. Released 2015, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "112.2 x 62 x 11.9 mm (4.42 x 2.44 x 0.47 in)",
+        "weight": "-",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "3.5 inches, 36.5 cm2 (~52.4% screen-to-body ratio)",
+        "resolution": "320 x 480 pixels, 3:2 ratio (~165 ppi density)"
+      },
+      "platform": {
+        "os": "Firefox 2.0",
+        "cpu": "Dual-core 1.0 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "512MB 256MB RAM"
+      },
+      "main_camera": {
+        "single": "2 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "2.1",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio, RDS",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer",
+        "extra": "MP3/AAC+/WAV player\nMP4/H.264 player\nPhoto viewer"
+      },
+      "battery": {
+        "type": "Li-Ion 1300 mAh, removable",
+        "stand-by": "Up to 380 h (2G) / Up to 286 h (3G)",
+        "talk_time": "Up to 7 h (2G) / Up to 6 h 10 min (3G)"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:26.098Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:26.366Z"
+}

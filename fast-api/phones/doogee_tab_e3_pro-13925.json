@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee Tab E3 Pro",
+    "slug": "doogee-tab-e3-pro",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-tab-e3-pro.jpg",
+    "source": "doogee_tab_e3_pro-13925.php",
+    "price": {
+      "unofficial_price": 28700,
+      "official_price": 37310
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee Tab E3 Pro",
+        "released-hl": "Released 2025, May",
+        "body-hl": "718g, 8mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "12.95\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Helio G100",
+        "batsize-hl": "11000",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, May",
+        "status": "Available. Released 2025, May",
+        "dimensions": "302.1 x 197.5 x 8 mm (11.89 x 7.78 x 0.31 in)",
+        "weight": "718 g (1.58 lb)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 350 nis",
+        "displaysize": "12.95 inches, 486.3 cm2 (~81.5% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~175 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "os": "Android 15",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "13 MP, f/2.2, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1440p@30/60fps, 1080p@30/60fps",
+        "cam2modules": "8 MP, f/2.0",
+        "cam2video": "1440p@30fps, 1080p@30/120fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer, compass",
+        "batdescription1": "11000 mAh",
+        "colors": "Black, Gray, Gold",
+        "price": "About 260 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, May",
+        "status": "Available. Released 2025, May"
+      },
+      "body": {
+        "dimensions": "302.1 x 197.5 x 8 mm (11.89 x 7.78 x 0.31 in)",
+        "weight": "718 g (1.58 lb)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 350 nis",
+        "size": "12.95 inches, 486.3 cm2 (~81.5% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~175 ppi density)",
+        "protection": "Mohs level 6"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, AF",
+        "features": "LED flash, HDR",
+        "video": "1440p@30/60fps, 1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0",
+        "video": "1440p@30fps, 1080p@30/120fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers (4 speakers)",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer, compass"
+      },
+      "battery": {
+        "type": "11000 mAh",
+        "charging": "18W wired\n2.5W reverse wired"
+      },
+      "misc": {
+        "colors": "Black, Gray, Gold",
+        "price": "About 260 EUR"
+      },
+      "eu_label": {
+        "energy": "Class G",
+        "battery": "89:58h endurance, 1000 cycles",
+        "free_fall": "Class E (52 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:48.562Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:48.654Z"
+}

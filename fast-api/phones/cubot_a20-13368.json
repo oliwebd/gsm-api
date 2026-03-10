@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot A20",
+    "slug": "cubot-a20",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-a20.jpg",
+    "source": "cubot_a20-13368.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot A20",
+        "released-hl": "Released 2024, September",
+        "body-hl": "214g, 9.6mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc Tiger T616",
+        "batsize-hl": "5100",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 41",
+        "speed": "HSPA, LTE",
+        "year": "2024, September",
+        "status": "Available. Released 2024, September",
+        "dimensions": "169.4 x 77.8 x 9.6 mm (6.67 x 3.06 x 0.38 in)",
+        "weight": "214 g (7.55 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.75 inches, 110.0 cm2 (~83.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "displayprotection": "Mohs level 6",
+        "displayother": "Secondary display on the back: 1.83 inches, 240 x 284 pixels",
+        "os": "Android 14",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "128GB 4GB RAM",
+        "cam1modules": "48 MP, (wide), PDAF\nAuxiliary lens",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "16 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer, proximity",
+        "batdescription1": "5100 mAh",
+        "colors": "Black, Blue, Pink"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September",
+        "status": "Available. Released 2024, September"
+      },
+      "body": {
+        "dimensions": "169.4 x 77.8 x 9.6 mm (6.67 x 3.06 x 0.38 in)",
+        "weight": "214 g (7.55 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.75 inches, 110.0 cm2 (~83.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "protection": "Mohs level 6",
+        "extra": "Secondary display on the back: 1.83 inches, 240 x 284 pixels"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc Tiger T616 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "128GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "48 MP, (wide), PDAF\nAuxiliary lens",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "16 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5100 mAh"
+      },
+      "misc": {
+        "colors": "Black, Blue, Pink"
+      },
+      "eu_label": {
+        "energy": "Class B",
+        "battery": "52:52h endurance, 800 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:28.951Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:29.196Z"
+}

@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "LG K10 (2017)",
+    "slug": "lg-k10-2017",
+    "brand": "Lg",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lg-k10-2017.jpg",
+    "source": "lg_k10_(2017)-8491.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "LG K10 (2017)",
+        "released-hl": "Released 2017, February",
+        "body-hl": "144g, 7.9mm thickness",
+        "os-hl": "Android 7.0, up to Android 8.0",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.3\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6750",
+        "batsize-hl": "2800",
+        "comment": "Also known as LG X400, LG M250N",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100 - Europe",
+        "net4g": "1, 3, 5, 7, 8, 20 - Europe",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps",
+        "year": "2016, December. Released 2017, February",
+        "status": "Discontinued",
+        "dimensions": "148.7 x 75.3 x 7.9 mm (5.85 x 2.96 x 0.31 in)",
+        "weight": "144 g (5.08 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.3 inches, 77.4 cm2 (~69.2% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)",
+        "os": "Android 7.0 (Nougat), upgradable to Android 8.0 (Oreo)",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, 1/3.1\", 1.12µm, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.4, 1/5.0\", 1.12µm",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2(Europe)/4.1(India), A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS, recording",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2800 mAh, removable",
+        "colors": "Black, Gold, Titan",
+        "models": "M250, X400, LGM-K121K, LGM-K121L",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2 (dual-SIM model only)",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100 - Europe",
+        "extra": "3, 5, 40 - India",
+        "4g_bands": "1, 3, 5, 7, 8, 20 - Europe",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat6 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2016, December. Released 2017, February",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.7 x 75.3 x 7.9 mm (5.85 x 2.96 x 0.31 in)",
+        "weight": "144 g (5.08 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "· Nano-SIM· Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.3 inches, 77.4 cm2 (~69.2% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~277 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat), upgradable to Android 8.0 (Oreo)",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM, 32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.1\", 1.12µm, AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.4, 1/5.0\", 1.12µm",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2(Europe)/4.1(India), A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "Yes",
+        "radio": "FM radio, RDS, recording",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2800 mAh, removable"
+      },
+      "misc": {
+        "colors": "Black, Gold, Titan",
+        "models": "M250, X400, LGM-K121K, LGM-K121L",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:12.247Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:12.336Z"
+}

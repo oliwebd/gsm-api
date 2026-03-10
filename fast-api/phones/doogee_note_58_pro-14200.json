@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee Note 58 Pro",
+    "slug": "doogee-note-58-pro",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-note-58-pro.jpg",
+    "source": "doogee_note_58_pro-14200.php",
+    "price": {
+      "unofficial_price": 15500,
+      "official_price": 20150
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee Note 58 Pro",
+        "released-hl": "Released 2025, September",
+        "body-hl": "199g, 8.6mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T7250",
+        "batsize-hl": "6250",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2025, September",
+        "status": "Available. Released 2025, September",
+        "dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+        "weight": "199 g (7.02 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz, 450 nits",
+        "displaysize": "6.75 inches, 110.0 cm2 (~84.5% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 8GB RAM",
+        "cam1modules": "16 MP, f/2.2, (wide), AF",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity",
+        "batdescription1": "6250 mAh",
+        "colors": "Black, Gold",
+        "price": "About 140 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 38, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September",
+        "status": "Available. Released 2025, September"
+      },
+      "body": {
+        "dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+        "weight": "199 g (7.02 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 450 nits",
+        "size": "6.75 inches, 110.0 cm2 (~84.5% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 8GB RAM"
+      },
+      "main_camera": {
+        "single": "16 MP, f/2.2, (wide), AF",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "6250 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Gold",
+        "price": "About 140 EUR"
+      },
+      "eu_label": {
+        "energy": "Class C",
+        "battery": "54:22h endurance, 1100 cycles",
+        "free_fall": "Class A (270 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:45.665Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:45.835Z"
+}

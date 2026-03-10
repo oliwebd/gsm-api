@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp 904",
+    "slug": "sharp-904",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/sharp-904sh.gif",
+    "source": "sharp_904-1490.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp 904",
+        "released-hl": "Released 2006, February",
+        "body-hl": "151g, 28mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "20MB storage, miniSD slot",
+        "displaysize-hl": "2.4\"",
+        "displayres-hl": "480x640 pixels",
+        "camerapixels-hl": "3",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "750",
+        "nettech": "GSM / UMTS",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "net3g": "UMTS 2100",
+        "speed": "Yes, 384 kbps",
+        "year": "2006, February",
+        "status": "Discontinued",
+        "dimensions": "104 x 50 x 28 mm (4.09 x 1.97 x 1.10 in)",
+        "weight": "151 g (5.33 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "TFT, 256K colors",
+        "displaysize": "2.4 inches, 37 x 48 mm, 17.8 cm2 (~34.3% screen-to-body ratio)",
+        "displayresolution": "480 x 640 pixels, 4:3 ratio (~333 ppi density)",
+        "displayother": "Second external mono display (12 x 72 pixels)",
+        "memoryslot": "miniSD",
+        "internalmemory": "20MB",
+        "cam1modules": "3.15 MP, AF, 2x optical zoom",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "CIF videocall camera",
+        "optionalother": "3D surround sound",
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "gps": "No",
+        "radio": "No",
+        "usb": "Proprietary",
+        "featuresother": "MP3/AAC player\nPredictive text input\nOrganizer\nFace recognition\nVoice memo\nKaraoke",
+        "batdescription1": "Removable Li-Ion battery",
+        "batstandby1": "Up to 350 h",
+        "battalktime1": "Up to 4 h 40 min",
+        "colors": "Violet, Black, Blue"
+      },
+      "network": {
+        "technology": "GSM / UMTS",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "3g_bands": "UMTS 2100",
+        "speed": "Yes, 384 kbps"
+      },
+      "launch": {
+        "announced": "2006, February",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "104 x 50 x 28 mm (4.09 x 1.97 x 1.10 in)",
+        "weight": "151 g (5.33 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "TFT, 256K colors",
+        "size": "2.4 inches, 37 x 48 mm, 17.8 cm2 (~34.3% screen-to-body ratio)",
+        "resolution": "480 x 640 pixels, 4:3 ratio (~333 ppi density)",
+        "extra": "Second external mono display (12 x 72 pixels)"
+      },
+      "memory": {
+        "card_slot": "miniSD",
+        "phonebook": "Yes, Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls",
+        "internal": "20MB"
+      },
+      "main_camera": {
+        "single": "3.15 MP, AF, 2x optical zoom",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "CIF videocall camera"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones",
+        "3.5mm_jack": "No",
+        "extra": "3D surround sound"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "Yes",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "Proprietary"
+      },
+      "features": {
+        "messaging": "SMS, MMS, Email, Instant Messaging",
+        "browser": "WAP",
+        "games": "Yes + downloadable",
+        "java": "Yes, MIDP 2.0",
+        "extra": "MP3/AAC player\nPredictive text input\nOrganizer\nFace recognition\nVoice memo\nKaraoke"
+      },
+      "battery": {
+        "type": "Removable Li-Ion battery",
+        "stand-by": "Up to 350 h",
+        "talk_time": "Up to 4 h 40 min"
+      },
+      "misc": {
+        "colors": "Violet, Black, Blue"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:17.836Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:19.161Z"
+}

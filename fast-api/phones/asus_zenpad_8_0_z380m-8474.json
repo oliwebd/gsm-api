@@ -1,0 +1,130 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenpad 8.0 Z380M",
+    "slug": "asus-zenpad-8-0-z380m",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenpad-80.jpg",
+    "source": "asus_zenpad_8_0_z380m-8474.php",
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      },
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenpad 8.0 Z380M",
+        "released-hl": "Released 2016, May",
+        "body-hl": "350g, 8.5mm thickness",
+        "os-hl": "Android 6.0, up to 7.0",
+        "storage-hl": "8GB/16GB storage, microSDXC",
+        "displaysize-hl": "8.0\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1/2",
+        "chipset-hl": "MT8163",
+        "batsize-hl": "4000",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2016, April. Released 2016, May",
+        "status": "Discontinued",
+        "dimensions": "209 x 123 x 8.5 mm (8.23 x 4.84 x 0.33 in)",
+        "weight": "350 g (12.35 oz)",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "8.0 inches, 185.6 cm2 (~72.2% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)",
+        "displayprotection": "Oleophobic coating",
+        "os": "Android 6.0 (Marshmallow), upgradable to 7.0 (Nougat)",
+        "chipset": "Mediatek MT8163 (28 nm)",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM, 16GB 2GB RAM",
+        "cam1modules": "5 MP, AF",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP, f/2.2",
+        "wlan": "Wi-Fi 802.11 a/b/g/n",
+        "bluetooth": "4.0, A2DP, LE, aptX",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, compass",
+        "batdescription1": "Li-Po 4000 mAh, non-removable (15.2 Wh)",
+        "battalktime1": "Up to 8 h (multimedia)",
+        "colors": "Dark Gray, Pearl White, Rose Gold"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2016, April. Released 2016, May",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "209 x 123 x 8.5 mm (8.23 x 4.84 x 0.33 in)",
+        "weight": "350 g (12.35 oz)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "8.0 inches, 185.6 cm2 (~72.2% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)",
+        "protection": "Oleophobic coating"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), upgradable to 7.0 (Nougat)",
+        "chipset": "Mediatek MT8163 (28 nm)",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "8GB 1GB RAM, 16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, AF",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP, f/2.2"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n",
+        "bluetooth": "4.0, A2DP, LE, aptX",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, compass"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable (15.2 Wh)",
+        "talk_time": "Up to 8 h (multimedia)"
+      },
+      "misc": {
+        "colors": "Dark Gray, Pearl White, Rose Gold"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:05.503Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:10.802Z"
+}

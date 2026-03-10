@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi G1 Tab",
+    "slug": "umidigi-g1-tab",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-g1-tab.jpg",
+    "source": "umidigi_g1_tab-13040.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi G1 Tab",
+        "released-hl": "Released 2023",
+        "body-hl": "576g, 9.3mm thickness",
+        "os-hl": "Android 13",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "4",
+        "chipset-hl": "RK3562",
+        "batsize-hl": "6000",
+        "battype-hl": "10W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "N/A",
+        "edge": "N/A",
+        "year": "2023",
+        "status": "Available. Released 2023",
+        "dimensions": "244.8 x 162.2 x 9.3 mm (9.64 x 6.39 x 0.37 in)",
+        "weight": "576 g (1.27 lb)",
+        "sim": "No",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)",
+        "os": "Android 13",
+        "chipset": "RK3562 (22 nm)",
+        "cpu": "Quad-core 2.0 GHz",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "8 MP, f/2.2, (wide)",
+        "cam1features": "LED flash",
+        "cam1video": "720p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide)",
+        "cam2video": "720p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Accelerometer",
+        "batdescription1": "6000 mAh",
+        "colors": "Space Grey"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "extra": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "N/A",
+        "edge": "N/A"
+      },
+      "launch": {
+        "announced": "2023",
+        "status": "Available. Released 2023"
+      },
+      "body": {
+        "dimensions": "244.8 x 162.2 x 9.3 mm (9.64 x 6.39 x 0.37 in)",
+        "weight": "576 g (1.27 lb)",
+        "sim": "No"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~74.5% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~149 ppi density)"
+      },
+      "platform": {
+        "os": "Android 13",
+        "chipset": "RK3562 (22 nm)",
+        "cpu": "Quad-core 2.0 GHz"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "features": "LED flash",
+        "video": "720p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide)",
+        "video": "720p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "6000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Space Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:49.090Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:49.470Z"
+}

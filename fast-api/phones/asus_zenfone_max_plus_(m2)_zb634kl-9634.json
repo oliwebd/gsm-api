@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Max Plus (M2) ZB634KL",
+    "slug": "asus-zenfone-max-plus-m2-zb634kl",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-max-plus-m2.jpg",
+    "source": "asus_zenfone_max_plus_(m2)_zb634kl-9634.php",
+    "price": {
+      "unofficial_price": 22100,
+      "official_price": 28730
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      },
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Max Plus (M2) ZB634KL",
+        "released-hl": "Released 2019, March",
+        "body-hl": "165g, 8.4mm thickness",
+        "os-hl": "Android 8.0",
+        "storage-hl": "32GB/64GB storage, microSDXC",
+        "displaysize-hl": "6.26\"",
+        "displayres-hl": "1080x2246 pixels",
+        "camerapixels-hl": "12",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3/4",
+        "chipset-hl": "Snapdragon SiP 1",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat7 300/50 Mbps",
+        "year": "2019, March. Released 2019, March",
+        "status": "Discontinued",
+        "dimensions": "159.2 x 76.2 x 8.4 mm (6.27 x 3.00 x 0.33 in)",
+        "weight": "165 g (5.82 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "S-IPS LCD",
+        "displaysize": "6.26 inches, 98.7 cm2 (~81.4% screen-to-body ratio)",
+        "displayresolution": "1080 x 2246 pixels, 18.7:9 ratio (~398 ppi density)",
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Qualcomm Snapdragon SiP 1",
+        "cpu": "Octa-core 1.8 GHz",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM, 64GB 4GB RAM",
+        "cam1modules": "12 MP, f/1.8, 1/2.9\", 1.25μm, PDAF\nAuxiliary lens",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2features": "LED flash",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity",
+        "batdescription1": "Li-Po 4000 mAh, non-removable",
+        "colors": "Red, Silver, Blue, Black",
+        "price": "About 200 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE (2CA) Cat7 300/50 Mbps"
+      },
+      "launch": {
+        "announced": "2019, March. Released 2019, March",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "159.2 x 76.2 x 8.4 mm (6.27 x 3.00 x 0.33 in)",
+        "weight": "165 g (5.82 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "S-IPS LCD",
+        "size": "6.26 inches, 98.7 cm2 (~81.4% screen-to-body ratio)",
+        "resolution": "1080 x 2246 pixels, 18.7:9 ratio (~398 ppi density)"
+      },
+      "platform": {
+        "os": "Android 8.0 (Oreo)",
+        "chipset": "Qualcomm Snapdragon SiP 1",
+        "cpu": "Octa-core 1.8 GHz",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM, 64GB 4GB RAM"
+      },
+      "main_camera": {
+        "dual": "12 MP, f/1.8, 1/2.9\", 1.25μm, PDAF\nAuxiliary lens",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, gyro, proximity"
+      },
+      "battery": {
+        "type": "Li-Po 4000 mAh, non-removable",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Red, Silver, Blue, Black",
+        "price": "About 200 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:55.683Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:55.772Z"
+}

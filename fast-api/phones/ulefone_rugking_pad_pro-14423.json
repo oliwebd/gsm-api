@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Ulefone RugKing Pad Pro",
+    "slug": "ulefone-rugking-pad-pro",
+    "brand": "Ulefone",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-rugking-pad-pro.jpg",
+    "source": "ulefone_rugking_pad_pro-14423.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Ulefone RugKing Pad Pro",
+        "released-hl": "Released 2026, January",
+        "body-hl": "540g, 12.4mm thickness",
+        "os-hl": "Android 16",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "8.68\"",
+        "displayres-hl": "800x1340 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Unisoc T7250",
+        "batsize-hl": "7100",
+        "battype-hl": "18W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, B34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2026, January",
+        "status": "Available. Released 2026, January",
+        "dimensions": "222 x 131.5 x 12.4 mm (8.74 x 5.18 x 0.49 in)",
+        "weight": "540 g (1.19 lb)",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 2m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)",
+        "displaytype": "IPS LCD, 90Hz, 860 nits",
+        "displaysize": "8.68 inches, 213.9 cm2 (~73.3% screen-to-body ratio)",
+        "displayresolution": "800 x 1340 pixels, 5:3 ratio (~180 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 3, Mohs level 4",
+        "os": "Android 16",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "16 MP, f/1.8, (wide), 1.12µm, PDAF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "Li-Po 7100 mAh",
+        "colors": "Gray, Black, Yellow",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, B34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2026, January",
+        "status": "Available. Released 2026, January"
+      },
+      "body": {
+        "dimensions": "222 x 131.5 x 12.4 mm (8.74 x 5.18 x 0.49 in)",
+        "weight": "540 g (1.19 lb)",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "extra": "IP68 dust tight and water resistant (immersible up to 2m for 30 min)\nDrop resistant up to 1.5m\nMIL-STD-810H compliant\nAccessory connector (ulefone endoscope, microscope)"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 860 nits",
+        "size": "8.68 inches, 213.9 cm2 (~73.3% screen-to-body ratio)",
+        "resolution": "800 x 1340 pixels, 5:3 ratio (~180 ppi density)",
+        "protection": "Corning Gorilla Glass 3, Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 16",
+        "chipset": "Unisoc T7250 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "single": "16 MP, f/1.8, (wide), 1.12µm, PDAF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "Wireless FM radio, RDS, recording",
+        "usb": "USB Type-C 2.0, OTG, magnetic connector"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Po 7100 mAh",
+        "charging": "18W wired\n6W reverse wired"
+      },
+      "misc": {
+        "colors": "Gray, Black, Yellow",
+        "price": "About 180 EUR"
+      },
+      "eu_label": {
+        "energy": "Class F",
+        "battery": "71:19h endurance, 1000 cycles",
+        "free_fall": "Class A (208 falls)",
+        "repairability": "Class C"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:24.110Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:24.677Z"
+}

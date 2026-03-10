@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Umidigi A11 Pro Max",
+    "slug": "umidigi-a11-pro-max",
+    "brand": "Umidigi",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/umidigi-a11-pro-max-.jpg",
+    "source": "umidigi_a11_pro_max-13100.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Umidigi A11 Pro Max",
+        "released-hl": "Released 2021",
+        "body-hl": "225g, 8.6mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "128GB storage, microSDXC",
+        "displaysize-hl": "6.8\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "48",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/8",
+        "chipset-hl": "Helio G80",
+        "batsize-hl": "5150",
+        "battype-hl": "10W",
+        "nettech": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2021. Released 2021",
+        "status": "Discontinued",
+        "dimensions": "167.8 x 75.6 x 8.6 mm (6.61 x 2.98 x 0.34 in)",
+        "weight": "225 g (7.94 oz)",
+        "build": "Aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.8 inches, 109.8 cm2 (~86.6% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~395 ppi density)",
+        "os": "Android 11",
+        "chipset": "Mediatek Helio G80 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 4GB RAM, 128GB 8GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "48 MP, f/1.8, (wide), 1/2.0\", AF\n16 MP, f/2.2, 120˚ (ultrawide)\n2 MP (macro)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "24 MP, f/1.8, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass, thermometer (skin temperature)",
+        "batdescription1": "5150 mAh",
+        "colors": "Mist Blue, Frost Grey"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / CDMA2000 / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA2000 1x",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021. Released 2021",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "167.8 x 75.6 x 8.6 mm (6.61 x 2.98 x 0.34 in)",
+        "weight": "225 g (7.94 oz)",
+        "build": "Aluminum frame",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.8 inches, 109.8 cm2 (~86.6% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~395 ppi density)"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Mediatek Helio G80 (12 nm)",
+        "cpu": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+        "gpu": "Mali-G52 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 4GB RAM, 128GB 8GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "triple": "48 MP, f/1.8, (wide), 1/2.0\", AF\n16 MP, f/2.2, 120˚ (ultrawide)\n2 MP (macro)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "24 MP, f/1.8, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass, thermometer (skin temperature)"
+      },
+      "battery": {
+        "type": "5150 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Mist Blue, Frost Grey"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:00.452Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:00.712Z"
+}

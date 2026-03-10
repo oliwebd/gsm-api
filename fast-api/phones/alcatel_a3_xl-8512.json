@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel A3 XL",
+    "slug": "alcatel-a3-xl",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-a3-xl-new.jpg",
+    "source": "alcatel_a3_xl-8512.php",
+    "price": {
+      "unofficial_price": 19900,
+      "official_price": 25870
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel A3 XL",
+        "released-hl": "Released 2017, July",
+        "body-hl": "7.9mm thickness",
+        "os-hl": "Android 7.0",
+        "storage-hl": "8GB/16GB storage, microSDHC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT8735B",
+        "batsize-hl": "3000",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, January. Released 2017, July",
+        "status": "Discontinued",
+        "dimensions": "165 x 82.5 x 7.9 mm (6.50 x 3.25 x 0.31 in)",
+        "weight": "-",
+        "sim": "Single SIM (Micro-SIM) or Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS FL LCD",
+        "displaysize": "6.0 inches, 99.2 cm2 (~72.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~245 ppi density)",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT8735B",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Mali-T720MP2",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "8GB 2GB RAM, 16GB 2GB RAM",
+        "cam1modules": "8 MP or 13 MP, AF",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP or 8 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 3000 mAh, non-removable",
+        "colors": "Sideral Gray/Silver,  White/Silver, White/Blue, White/Fuchsia, White/Yellow, Gold",
+        "models": "9008X, 9008A, 9008J, 9008T",
+        "price": "About 180 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 28",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, January. Released 2017, July",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "165 x 82.5 x 7.9 mm (6.50 x 3.25 x 0.31 in)",
+        "weight": "-",
+        "sim": "Single SIM (Micro-SIM) or Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS FL LCD",
+        "size": "6.0 inches, 99.2 cm2 (~72.9% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~245 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Mediatek MT8735B",
+        "cpu": "Quad-core 1.1 GHz Cortex-A7",
+        "gpu": "Mali-T720MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "8GB 2GB RAM, 16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP or 13 MP, AF",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP or 8 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 3000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Sideral Gray/Silver,  White/Silver, White/Blue, White/Fuchsia, White/Yellow, Gold",
+        "models": "9008X, 9008A, 9008J, 9008T",
+        "price": "About 180 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:19.397Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:19.632Z"
+}

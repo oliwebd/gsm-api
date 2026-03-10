@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot C9",
+    "slug": "cubot-c9",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-c9.jpg",
+    "source": "cubot_c9-12354.php",
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot C9",
+        "released-hl": "Released 2021",
+        "body-hl": "10mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "16MB storage, no card slot",
+        "displaysize-hl": "1.28\"",
+        "displayres-hl": "240x240 pixels",
+        "batsize-hl": "210",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2021",
+        "status": "Available. Released 2021",
+        "dimensions": "43 x 43 x 10 mm (1.69 x 1.69 x 0.39 in)",
+        "weight": "-",
+        "sim": "No",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "IPS LCD",
+        "displaysize": "1.28 inches",
+        "displayresolution": "240 x 240 pixels (~265 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "internalmemory": "16MB",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate",
+        "batdescription1": "210 mAh",
+        "colors": "Black, Blue, Pink"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2021",
+        "status": "Available. Released 2021"
+      },
+      "body": {
+        "dimensions": "43 x 43 x 10 mm (1.69 x 1.69 x 0.39 in)",
+        "weight": "-",
+        "sim": "No",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "1.28 inches",
+        "resolution": "240 x 240 pixels (~265 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "16MB"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate"
+      },
+      "battery": {
+        "type": "210 mAh"
+      },
+      "misc": {
+        "colors": "Black, Blue, Pink"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:41.285Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:41.457Z"
+}

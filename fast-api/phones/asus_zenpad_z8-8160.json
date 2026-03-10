@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenpad Z8",
+    "slug": "asus-zenpad-z8",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenpad-z8.jpg",
+    "source": "asus_zenpad_z8-8160.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenpad Z8",
+        "released-hl": "Released 2016, June",
+        "body-hl": "320.1 g",
+        "os-hl": "Android 6.0",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "7.9\"",
+        "displayres-hl": "1536x2048 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "Video recorder",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 650",
+        "batsize-hl": "4680",
+        "nettech": "LTE",
+        "net4g": "2, 4, 5, 13",
+        "speed": "LTE",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2016, June. Released 2016, June",
+        "status": "Discontinued",
+        "dimensions": "205.2 mm x 136.4 mm x (unknown thickness) mm",
+        "weight": "320.1 g (11.29 oz)",
+        "sim": "Micro-SIM (built-in)",
+        "displaytype": "IPS LCD",
+        "displaysize": "7.9 inches, 193.3 cm2 (~69.1% screen-to-body ratio)",
+        "displayresolution": "1536 x 2048 pixels, 4:3 ratio (~324 ppi density)",
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8956 Snapdragon 650",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A72)",
+        "gpu": "Adreno 510",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "memoryother": "eMMC 4.5",
+        "cam1modules": "8 MP",
+        "cam1video": "Yes",
+        "cam2modules": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Ion 4680 mAh, non-removable",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "LTE",
+        "4g_bands": "2, 4, 5, 13",
+        "speed": "LTE",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2016, June. Released 2016, June",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "205.2 mm x 136.4 mm x (unknown thickness) mm",
+        "weight": "320.1 g (11.29 oz)",
+        "sim": "Micro-SIM (built-in)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "7.9 inches, 193.3 cm2 (~69.1% screen-to-body ratio)",
+        "resolution": "1536 x 2048 pixels, 4:3 ratio (~324 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow)",
+        "chipset": "Qualcomm MSM8956 Snapdragon 650",
+        "cpu": "Hexa-core (4x1.4 GHz Cortex-A53 & 2x1.8 GHz Cortex-A72)",
+        "gpu": "Adreno 510"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM",
+        "extra": "eMMC 4.5"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes, dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Ion 4680 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:02.968Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:03.124Z"
+}

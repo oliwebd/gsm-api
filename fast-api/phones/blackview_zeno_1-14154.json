@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Zeno 1",
+    "slug": "blackview-zeno-1",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-zeno1.jpg",
+    "source": "blackview_zeno_1-14154.php",
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Zeno 1",
+        "released-hl": "Released 2025, September",
+        "body-hl": "336.5g, 8.2mm thickness",
+        "os-hl": "Android 15, DokeOS 4.2",
+        "storage-hl": "64GB/256GB storage, microSDXC",
+        "displaysize-hl": "8.0\"",
+        "displayres-hl": "800x1280 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4/6",
+        "chipset-hl": "Unisoc T615",
+        "batsize-hl": "6000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2025, September",
+        "status": "Available. Released 2025, September",
+        "dimensions": "198.6 x 125.9 x 8.2 mm (7.82 x 4.96 x 0.32 in)",
+        "weight": "336.5 g (11.89 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Stylus support\nBuilt-in kickstand",
+        "displaytype": "IPS LCD, 90Hz, 350 nits",
+        "displaysize": "8.0 inches, 185.6 cm2 (~74.2% screen-to-body ratio)",
+        "displayresolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)",
+        "displayprotection": "Mohs level 5",
+        "os": "Android 15, DokeOS 4.2",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 4GB RAM, 256GB 6GB RAM",
+        "memoryother": "eMMC 5.1 - 64GB\nUFS - 256GB",
+        "cam1modules": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "cam2features": "HDR",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Accelerometer",
+        "batdescription1": "Li-Po 6000 mAh",
+        "colors": "Rock Black, Space Orange, Jungle Green"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 19, 20, 28, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, September",
+        "status": "Available. Released 2025, September"
+      },
+      "body": {
+        "dimensions": "198.6 x 125.9 x 8.2 mm (7.82 x 4.96 x 0.32 in)",
+        "weight": "336.5 g (11.89 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Stylus support\nBuilt-in kickstand"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz, 350 nits",
+        "size": "8.0 inches, 185.6 cm2 (~74.2% screen-to-body ratio)",
+        "resolution": "800 x 1280 pixels, 16:10 ratio (~189 ppi density)",
+        "protection": "Mohs level 5"
+      },
+      "platform": {
+        "os": "Android 15, DokeOS 4.2",
+        "chipset": "Unisoc T615 (12 nm)",
+        "cpu": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 4GB RAM, 256GB 6GB RAM",
+        "extra": "eMMC 5.1 - 64GB\nUFS - 256GB"
+      },
+      "main_camera": {
+        "single": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "features": "LED flash, HDR, panorama",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.2, (wide), 1/5.0\"",
+        "features": "HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS",
+        "nfc": "No",
+        "radio": "FM Radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 6000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Rock Black, Space Orange, Jungle Green"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "166:39h endurance, 800 cycles",
+        "free_fall": "Class C (104 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:04.854Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:05.007Z"
+}

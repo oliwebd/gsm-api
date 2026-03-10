@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Note 60",
+    "slug": "infinix-note-60",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-note60-1.jpg",
+    "source": "infinix_note_60_5g-14498.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Note 60",
+        "released-hl": "Exp. release 2026, March",
+        "body-hl": "199g, 7.5mm thickness",
+        "os-hl": "Android 16, up to 3 major upgrades, XOS 16",
+        "storage-hl": "128GB/256GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1208x2644 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "2160p",
+        "ramsize-hl": "8",
+        "chipset-hl": "Dimensity 7400 Ultimate",
+        "batsize-hl": "6500",
+        "battype-hl": "45W30W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "net5g": "SA/NSA",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2026, February 18",
+        "status": "Coming soon. Exp. release 2026, March",
+        "dimensions": "162.4 x 77.2 x 7.5 mm (6.39 x 3.04 x 0.30 in)",
+        "weight": "199 g (7.02 oz)",
+        "build": "Glass front (Gorilla Glass 7i), aluminum frame, aluminum back",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "bodyother": "IP64 dust tight and water resistant (water splashes)\nRGB notification light (on the back)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions",
+        "displaytype": "AMOLED, 144Hz, 2304Hz PWM, 700 nits (typ), 1600 nits (HBM), 4500 nits (peak)",
+        "displaysize": "6.78 inches, 112.1 cm2 (~89.4% screen-to-body ratio)",
+        "displayresolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+        "displayprotection": "Corning Gorilla Glass 7i",
+        "displayother": "Ultra HDR support",
+        "os": "Android 16, up to 3 major Android upgrades, XOS 16",
+        "chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2",
+        "memoryslot": "No",
+        "internalmemory": "128GB 8GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS 2.2",
+        "cam1modules": "50 MP, f/1.6, (wide), 0.8µm, PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide), 1.12µm",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "4K@30fps, 1080p@30/60/120fps",
+        "cam2modules": "13 MP, f/2.2, (wide), 1.12µm",
+        "cam2video": "4K@30fps, 1080p@30/60fps",
+        "optionalother": "Tuned by JBL\n24-bit/192kHz Hi-Res & Hi-Res Wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, heart rate, SpO2",
+        "batdescription1": "6150 mAh or 6500 mAh",
+        "colors": "Mist Titanium, Midnight Black, Fizz Blue, Rose Gold, Mocha Brown",
+        "models": "X6879"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "5g_bands": "SA/NSA",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2026, February 18",
+        "status": "Coming soon. Exp. release 2026, March"
+      },
+      "body": {
+        "dimensions": "162.4 x 77.2 x 7.5 mm (6.39 x 3.04 x 0.30 in)",
+        "weight": "199 g (7.02 oz)",
+        "build": "Glass front (Gorilla Glass 7i), aluminum frame, aluminum back",
+        "sim": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+        "extra": "IP64 dust tight and water resistant (water splashes)\nRGB notification light (on the back)\nMIL-STD-810H compliant*\n* does not guarantee ruggedness or use in extreme conditions"
+      },
+      "display": {
+        "type": "AMOLED, 144Hz, 2304Hz PWM, 700 nits (typ), 1600 nits (HBM), 4500 nits (peak)",
+        "size": "6.78 inches, 112.1 cm2 (~89.4% screen-to-body ratio)",
+        "resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+        "protection": "Corning Gorilla Glass 7i",
+        "extra": "Ultra HDR support"
+      },
+      "platform": {
+        "os": "Android 16, up to 3 major Android upgrades, XOS 16",
+        "chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+        "cpu": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G615 MC2"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "128GB 8GB RAM, 256GB 8GB RAM",
+        "extra": "UFS 2.2"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.6, (wide), 0.8µm, PDAF, OIS\n8 MP, f/2.2, 112˚ (ultrawide), 1.12µm",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "4K@30fps, 1080p@30/60/120fps"
+      },
+      "selfie_camera": {
+        "single": "13 MP, f/2.2, (wide), 1.12µm",
+        "video": "4K@30fps, 1080p@30/60fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "No",
+        "extra": "Tuned by JBL\n24-bit/192kHz Hi-Res & Hi-Res Wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "infrared_port": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, heart rate, SpO2"
+      },
+      "battery": {
+        "type": "6150 mAh or 6500 mAh",
+        "charging": "45W wired, 50% in 26 min, 100% in 54 min\n30W wireless\nBypass Charging (gaming, navigating)"
+      },
+      "misc": {
+        "colors": "Mist Titanium, Midnight Black, Fizz Blue, Rose Gold, Mocha Brown",
+        "models": "X6879"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:21.484Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:21.566Z"
+}

@@ -1,0 +1,115 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Sharp TM100",
+    "slug": "sharp-tm100",
+    "brand": "Sharp",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/shtm100.gif",
+    "source": "sharp_tm100-714.php",
+    "price": {
+      "unofficial_price": 36400,
+      "official_price": 47320
+    },
+    "specifications": {
+      "hl": {
+        "modelname": "Sharp TM100",
+        "released-hl": "Released 2004, Q1",
+        "body-hl": "95g, 19mm thickness",
+        "os-hl": "Feature phone",
+        "storage-hl": "No card slot",
+        "displayres-hl": "240x320 pixels",
+        "camerapixels-hl": "0.3",
+        "videopixels-hl": "Video recorder",
+        "batsize-hl": "780",
+        "nettech": "GSM",
+        "net2g": "GSM 900 / 1800 / 1900",
+        "gprstext": "Class 10",
+        "edge": "No",
+        "year": "2004, Q1",
+        "status": "Discontinued",
+        "dimensions": "100 x 49 x 19 mm (3.94 x 1.93 x 0.75 in)",
+        "weight": "95 g (3.35 oz)",
+        "sim": "Mini-SIM",
+        "displaytype": "CGS, 256K colors",
+        "displayresolution": "240 x 320 pixels, 4:3 ratio",
+        "memoryslot": "No",
+        "cam1modules": "VGA",
+        "cam1video": "Yes",
+        "cam2modules": "No",
+        "wlan": "No",
+        "bluetooth": "No",
+        "gps": "No",
+        "radio": "No",
+        "usb": "Proprietary",
+        "featuresother": "Predictive text input\nPhoto editor\nOrganizer\nVoice memo (60 sec.)",
+        "batdescription1": "Removable Li-Ion 780 mAh battery",
+        "batstandby1": "Up to 200 h",
+        "battalktime1": "Up to 3 h",
+        "price": "About 330 EUR"
+      },
+      "network": {
+        "technology": "GSM",
+        "2g_bands": "GSM 900 / 1800 / 1900",
+        "gprs": "Class 10",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2004, Q1",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "100 x 49 x 19 mm (3.94 x 1.93 x 0.75 in)",
+        "weight": "95 g (3.35 oz)",
+        "sim": "Mini-SIM"
+      },
+      "display": {
+        "type": "CGS, 256K colors",
+        "resolution": "240 x 320 pixels, 4:3 ratio"
+      },
+      "memory": {
+        "card_slot": "No",
+        "phonebook": "500 entries, Photo call",
+        "call_records": "10 dialed, 10 received, 10 missed calls"
+      },
+      "main_camera": {
+        "single": "VGA",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "alert_types": "Vibration; Downloadable polyphonic ringtones, composer",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "No",
+        "positioning": "No",
+        "infrared_port": "Yes",
+        "radio": "No",
+        "usb": "Proprietary"
+      },
+      "features": {
+        "messaging": "SMS, EMS 5.0, MMS, Email",
+        "browser": "WAP 2.0/xHTML",
+        "games": "Yes",
+        "java": "Yes, MIDP 1.0",
+        "extra": "Predictive text input\nPhoto editor\nOrganizer\nVoice memo (60 sec.)"
+      },
+      "battery": {
+        "type": "Removable Li-Ion 780 mAh battery",
+        "stand-by": "Up to 200 h",
+        "talk_time": "Up to 3 h"
+      },
+      "misc": {
+        "price": "About 330 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:20.188Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:20.586Z"
+}

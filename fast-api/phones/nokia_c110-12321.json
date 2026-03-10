@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Nokia C110",
+    "slug": "nokia-c110",
+    "brand": "Nokia",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/nokia-c110.jpg",
+    "source": "nokia_c110-12321.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Nokia C110",
+        "released-hl": "Released 2023, June 14",
+        "body-hl": "172g, 8.5mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.3\"",
+        "displayres-hl": "720x1560 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio P22",
+        "batsize-hl": "3000",
+        "battype-hl": "5W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 1900",
+        "net3g": "HSDPA 850 / 1700 / 1900",
+        "net4g": "2, 4, 5, 12, 13, 41, 66, 71",
+        "speed": "HSPA, LTE",
+        "year": "2023, June 02",
+        "status": "Available. Released 2023, June 14",
+        "dimensions": "160.8 x 74 x 8.5 mm (6.33 x 2.91 x 0.33 in)",
+        "weight": "172 g (6.07 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "bodyother": "Splash and dust resistant",
+        "displaytype": "IPS LCD, 400 nits (typ)",
+        "displaysize": "6.3 inches, 97.4 cm2 (~81.9% screen-to-body ratio)",
+        "displayresolution": "720 x 1560 pixels, 19.5:9 ratio (~273 ppi density)",
+        "displayprotection": "Scratch-resistant glass",
+        "os": "Android 12",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, (wide), AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Accelerometer, proximity, barometer",
+        "batdescription1": "Li-Po 3000 mAh",
+        "colors": "Gray",
+        "models": "N156DL",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 1900",
+        "3g_bands": "HSDPA 850 / 1700 / 1900",
+        "4g_bands": "2, 4, 5, 12, 13, 41, 66, 71",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2023, June 02",
+        "status": "Available. Released 2023, June 14"
+      },
+      "body": {
+        "dimensions": "160.8 x 74 x 8.5 mm (6.33 x 2.91 x 0.33 in)",
+        "weight": "172 g (6.07 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM",
+        "extra": "Splash and dust resistant"
+      },
+      "display": {
+        "type": "IPS LCD, 400 nits (typ)",
+        "size": "6.3 inches, 97.4 cm2 (~81.9% screen-to-body ratio)",
+        "resolution": "720 x 1560 pixels, 19.5:9 ratio (~273 ppi density)",
+        "protection": "Scratch-resistant glass"
+      },
+      "platform": {
+        "os": "Android 12",
+        "chipset": "Mediatek MT6762 Helio P22 (12 nm)",
+        "cpu": "Octa-core (4x2.0 GHz Cortex-A53 & 4x1.5 GHz Cortex-A53)",
+        "gpu": "PowerVR GE8320"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, (wide), AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n/ac, dual-band, hotspot",
+        "bluetooth": "5.0, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, barometer"
+      },
+      "battery": {
+        "type": "Li-Po 3000 mAh",
+        "charging": "5W wired"
+      },
+      "misc": {
+        "colors": "Gray",
+        "models": "N156DL",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:31:59.068Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:31:59.172Z"
+}

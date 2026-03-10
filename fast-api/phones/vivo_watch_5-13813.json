@@ -1,0 +1,113 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo Watch 5",
+    "slug": "vivo-watch-5",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-watch5.jpg",
+    "source": "vivo_watch_5-13813.php",
+    "price": {
+      "unofficial_price": 11100,
+      "official_price": 14430
+    },
+    "specifications": {
+      "hl": {
+        "modelname": "vivo Watch 5",
+        "released-hl": "Released 2025, April 29",
+        "body-hl": "32g or 35g, 11.4mm thickness",
+        "os-hl": "Blue OS 2",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.43\"",
+        "displayres-hl": "466x466 pixels",
+        "batsize-hl": "505",
+        "comment": "Versions: eSIM; Bluethooth only\nAlso known as vivo IQOO Watch 5",
+        "nettech": "HSPA / LTE",
+        "net2g": "N/A",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE - cellular model only",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2025, April 21",
+        "status": "Available. Released 2025, April 29",
+        "dimensions": "45 x 45 x 11.4 mm (1.77 x 1.77 x 0.45 in)",
+        "weight": "32 g or 35 g (1.13 oz)",
+        "build": "Glass front, aluminum alloy frame or Stainless steel frame",
+        "sim": "eSIM - cellular model only",
+        "bodyother": "5ATM water resistant\nCompatible with standard 22mm straps (Stainless steel model only)",
+        "displaytype": "AMOLED, 1500 nits (peak)",
+        "displaysize": "1.43 inches",
+        "displayresolution": "466 x 466 pixels (~326 ppi density)",
+        "os": "Blue OS 2",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2",
+        "batdescription1": "505 mAh",
+        "colors": "Black, White, Stainless steel silver",
+        "price": "About 100 EUR"
+      },
+      "network": {
+        "technology": "HSPA / LTE",
+        "2g_bands": "N/A",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE - cellular model only",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, April 21",
+        "status": "Available. Released 2025, April 29"
+      },
+      "body": {
+        "dimensions": "45 x 45 x 11.4 mm (1.77 x 1.77 x 0.45 in)",
+        "weight": "32 g or 35 g (1.13 oz)",
+        "build": "Glass front, aluminum alloy frame or Stainless steel frame",
+        "sim": "eSIM - cellular model only",
+        "extra": "5ATM water resistant\nCompatible with standard 22mm straps (Stainless steel model only)"
+      },
+      "display": {
+        "type": "AMOLED, 1500 nits (peak)",
+        "size": "1.43 inches",
+        "resolution": "466 x 466 pixels (~326 ppi density)"
+      },
+      "platform": {
+        "os": "Blue OS 2"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "No",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2"
+      },
+      "battery": {
+        "type": "505 mAh"
+      },
+      "misc": {
+        "colors": "Black, White, Stainless steel silver",
+        "price": "About 100 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:31.462Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:31.551Z"
+}

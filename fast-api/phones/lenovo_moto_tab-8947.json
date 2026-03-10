@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Lenovo moto tab",
+    "slug": "lenovo-moto-tab",
+    "brand": "Lenovo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-moto-tab.jpg",
+    "source": "lenovo_moto_tab-8947.php",
+    "price": {
+      "unofficial_price": 25400,
+      "official_price": 33020
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Lenovo moto tab",
+        "released-hl": "Released 2017, November",
+        "body-hl": "500g, 7.6mm thickness",
+        "os-hl": "Android 7.0",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "10.1\"",
+        "displayres-hl": "1200x1920 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2",
+        "chipset-hl": "Snapdragon 625",
+        "batsize-hl": "7000",
+        "comment": "For AT&T",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 12, 20, 29, 30",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2017, November. Released 2017, November",
+        "status": "Discontinued",
+        "dimensions": "247 x 175 x 7.6 mm (9.72 x 6.89 x 0.30 in)",
+        "weight": "500 g (1.10 lb)",
+        "sim": "Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.1 inches, 295.8 cm2 (~68.4% screen-to-body ratio)",
+        "displayresolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)",
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "32GB 2GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "8 MP, AF",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity",
+        "batdescription1": "Li-Ion 7000 mAh, non-removable",
+        "colors": "Aurora Black",
+        "price": "About 230 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 12, 20, 29, 30",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2017, November. Released 2017, November",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "247 x 175 x 7.6 mm (9.72 x 6.89 x 0.30 in)",
+        "weight": "500 g (1.10 lb)",
+        "sim": "Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.1 inches, 295.8 cm2 (~68.4% screen-to-body ratio)",
+        "resolution": "1200 x 1920 pixels, 16:10 ratio (~224 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7.0 (Nougat)",
+        "chipset": "Qualcomm MSM8953 Snapdragon 625 (14 nm)",
+        "cpu": "Octa-core 2.0 GHz Cortex-A53",
+        "gpu": "Adreno 506"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "32GB 2GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "8 MP, AF",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes, dual speakers",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+        "bluetooth": "4.2, A2DP, LE",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "Li-Ion 7000 mAh, non-removable"
+      },
+      "misc": {
+        "colors": "Aurora Black",
+        "price": "About 230 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:21.942Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:22.050Z"
+}

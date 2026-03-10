@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview Tab 11 WiFi",
+    "slug": "blackview-tab-11-wifi",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-tab-11-wifi.jpg",
+    "source": "blackview_tab_11_wifi-12371.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview Tab 11 WiFi",
+        "released-hl": "Released 2023, June 12",
+        "body-hl": "442g, 7.6mm thickness",
+        "os-hl": "Android 12, DokeOS_P 3.0",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "10.36\"",
+        "displayres-hl": "1200x2000 pixels",
+        "camerapixels-hl": "16",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "8",
+        "chipset-hl": "MT8183",
+        "batsize-hl": "8380",
+        "battype-hl": "18W",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2023, June 12",
+        "status": "Available. Released 2023, June 12",
+        "dimensions": "247 x 156.8 x 7.6 mm (9.72 x 6.17 x 0.30 in)",
+        "weight": "442 g (15.59 oz)",
+        "sim": "No",
+        "bodyother": "Stylus support",
+        "displaytype": "IPS LCD",
+        "displaysize": "10.36 inches, 305.5 cm2 (~78.9% screen-to-body ratio)",
+        "displayresolution": "1200 x 2000 pixels, 5:3 ratio (~225 ppi density)",
+        "os": "Android 12, DokeOS_P 3.0",
+        "chipset": "Mediatek MT8183",
+        "cpu": "Octa-core",
+        "memoryslot": "microSDXC",
+        "internalmemory": "256GB 8GB RAM",
+        "memoryother": "UFS 2.1",
+        "cam1modules": "16 MP, (wide)",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "16 MP, (wide)",
+        "cam2video": "1080p@30fps",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "gps": "Unspecified",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG",
+        "sensors": "Unspecified",
+        "batdescription1": "8380 mAh",
+        "colors": "Gray, Green, Silver",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2023, June 12",
+        "status": "Available. Released 2023, June 12"
+      },
+      "body": {
+        "dimensions": "247 x 156.8 x 7.6 mm (9.72 x 6.17 x 0.30 in)",
+        "weight": "442 g (15.59 oz)",
+        "sim": "No",
+        "extra": "Stylus support"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "10.36 inches, 305.5 cm2 (~78.9% screen-to-body ratio)",
+        "resolution": "1200 x 2000 pixels, 5:3 ratio (~225 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12, DokeOS_P 3.0",
+        "chipset": "Mediatek MT8183",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "256GB 8GB RAM",
+        "extra": "UFS 2.1"
+      },
+      "main_camera": {
+        "single": "16 MP, (wide)",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "16 MP, (wide)",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "Unspecified",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C, OTG"
+      },
+      "features": {
+        "sensors": "Unspecified",
+        "languages": "Lagoon Green, Space Grey"
+      },
+      "battery": {
+        "type": "8380 mAh",
+        "charging": "18W wired"
+      },
+      "misc": {
+        "colors": "Gray, Green, Silver",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:15.192Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:15.457Z"
+}

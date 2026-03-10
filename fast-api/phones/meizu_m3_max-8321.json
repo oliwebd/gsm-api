@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M3 Max",
+    "slug": "meizu-m3-max",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m3m.jpg",
+    "source": "meizu_m3_max-8321.php",
+    "price": {
+      "unofficial_price": 29800,
+      "official_price": 38740
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M3 Max",
+        "released-hl": "Released 2016, September",
+        "body-hl": "189g, 7.9mm thickness",
+        "os-hl": "Android 6.0, Flyme 5.2",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.0\"",
+        "displayres-hl": "1080x1920 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "3",
+        "chipset-hl": "Helio P10",
+        "batsize-hl": "4100",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "gprstext": "Yes",
+        "edge": "Yes",
+        "year": "2016, September. Released 2016, September",
+        "status": "Discontinued",
+        "dimensions": "163.4 x 81.6 x 7.9 mm (6.43 x 3.21 x 0.31 in)",
+        "weight": "189 g (6.67 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.0 inches, 99.2 cm2 (~74.4% screen-to-body ratio)",
+        "displayresolution": "1080 x 1920 pixels, 16:9 ratio (~367 ppi density)",
+        "os": "Android 6.0 (Marshmallow), Flyme 5.2",
+        "chipset": "Mediatek MT6755 Helio P10 (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "64GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, 1/3.0\", PDAF",
+        "cam1features": "Dual-LED dual-tone flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.1, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 4100 mAh, non-removable",
+        "colors": "Champagne Gold, Silver, Gray, Rose Gold",
+        "price": "About 270 EUR",
+        "tbench": "GFXBench: 1.9fps (ES 3.1 onscreen)",
+        "batlife": "Endurance rating 100h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE",
+        "gprs": "Yes",
+        "edge": "Yes"
+      },
+      "launch": {
+        "announced": "2016, September. Released 2016, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "163.4 x 81.6 x 7.9 mm (6.43 x 3.21 x 0.31 in)",
+        "weight": "189 g (6.67 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.0 inches, 99.2 cm2 (~74.4% screen-to-body ratio)",
+        "resolution": "1080 x 1920 pixels, 16:9 ratio (~367 ppi density)"
+      },
+      "platform": {
+        "os": "Android 6.0 (Marshmallow), Flyme 5.2",
+        "chipset": "Mediatek MT6755 Helio P10 (28 nm)",
+        "cpu": "Octa-core (4x1.8 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "64GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, 1/3.0\", PDAF",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.1, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 4100 mAh, non-removable",
+        "charging": "24W wired, 50% in 30 min"
+      },
+      "misc": {
+        "colors": "Champagne Gold, Silver, Gray, Rose Gold",
+        "price": "About 270 EUR"
+      },
+      "our_tests": {
+        "performance": "GFXBench: 1.9fps (ES 3.1 onscreen)",
+        "display": "Contrast ratio: 976:1 (nominal), 2.447 (sunlight)",
+        "loudspeaker": "Voice 62dB / Noise 70dB / Ring 84dB",
+        "battery_(old)": "Endurance rating 100h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:41.795Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:41.898Z"
+}

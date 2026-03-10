@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Doogee S Punk",
+    "slug": "doogee-s-punk",
+    "brand": "Doogee",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/doogee-s-punk.jpg",
+    "source": "doogee_s_punk-13387.php",
+    "price": {
+      "unofficial_price": 33100,
+      "official_price": 43030
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Doogee S Punk",
+        "released-hl": "Released 2024, June",
+        "body-hl": "17.9mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "256GB storage, microSDXC",
+        "displaysize-hl": "6.58\"",
+        "displayres-hl": "1080x2408 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "6",
+        "chipset-hl": "Unisoc T606",
+        "batsize-hl": "10800",
+        "battype-hl": "33W",
+        "nettech": "GSM / CDMA / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE",
+        "year": "2024, May",
+        "status": "Available. Released 2024, June",
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nNotification light on the back",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.58 inches, 104.3 cm2 (~70.3% screen-to-body ratio)",
+        "displayresolution": "1080 x 2408 pixels, 20:9 ratio (~401 ppi density)",
+        "displayprotection": "Corning Gorilla Glass",
+        "os": "Android 14",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "256GB 6GB RAM",
+        "cam1modules": "50 MP, f/1.8, (wide), PDAF\n2 MP (macro)",
+        "cam1features": "Dual-LED flash, HDR, panorama",
+        "cam1video": "Yes",
+        "cam2modules": "16 MP, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "10800 mAh",
+        "colors": "Black, Green",
+        "price": "About 300 EUR"
+      },
+      "network": {
+        "technology": "GSM / CDMA / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "extra": "CDMA 800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, May",
+        "status": "Available. Released 2024, June"
+      },
+      "body": {
+        "dimensions": "178.5 x 83.1 x 17.9 mm (7.03 x 3.27 x 0.70 in)",
+        "weight": "-",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nMIL-STD-810H compliant\nNotification light on the back"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.58 inches, 104.3 cm2 (~70.3% screen-to-body ratio)",
+        "resolution": "1080 x 2408 pixels, 20:9 ratio (~401 ppi density)",
+        "protection": "Corning Gorilla Glass"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc T606 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "256GB 6GB RAM"
+      },
+      "main_camera": {
+        "dual": "50 MP, f/1.8, (wide), PDAF\n2 MP (macro)",
+        "features": "Dual-LED flash, HDR, panorama",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "16 MP, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes (126-decibel)",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS, GALILEO",
+        "nfc": "Yes (market/region dependent)",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "10800 mAh",
+        "charging": "33W wired\nReverse wired"
+      },
+      "misc": {
+        "colors": "Black, Green",
+        "price": "About 300 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:56.087Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:56.447Z"
+}

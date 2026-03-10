@@ -1,0 +1,130 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot J20",
+    "slug": "cubot-j20",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-j20.jpg",
+    "source": "cubot_j20-12313.php",
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot J20",
+        "released-hl": "Released 2022",
+        "body-hl": "143g, 12.7mm thickness",
+        "os-hl": "Android 12",
+        "storage-hl": "16GB storage, microSDXC",
+        "displaysize-hl": "4.0\"",
+        "displayres-hl": "480x854 pixels",
+        "camerapixels-hl": "5",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "2",
+        "chipset-hl": "MT6739WA",
+        "batsize-hl": "2350",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 19, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2022",
+        "status": "Available. Released 2022",
+        "dimensions": "126.3 x 60.6 x 12.7 mm (4.97 x 2.39 x 0.5 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "TN TFT",
+        "displaysize": "4.0 inches, 44.1 cm2 (~57.6% screen-to-body ratio)",
+        "displayresolution": "480 x 854 pixels, 16:9 ratio (~245 ppi density)",
+        "os": "Android 12 (Go edition)",
+        "chipset": "Mediatek MT6739WA (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "16GB 2GB RAM",
+        "cam1modules": "5 MP, (wide), AF",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "2 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "gps": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "Yes",
+        "sensors": "Accelerometer",
+        "batdescription1": "2350 mAh, removable",
+        "colors": "Blue, Black, Green"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 19, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2022",
+        "status": "Available. Released 2022"
+      },
+      "body": {
+        "dimensions": "126.3 x 60.6 x 12.7 mm (4.97 x 2.39 x 0.5 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "TN TFT",
+        "size": "4.0 inches, 44.1 cm2 (~57.6% screen-to-body ratio)",
+        "resolution": "480 x 854 pixels, 16:9 ratio (~245 ppi density)"
+      },
+      "platform": {
+        "os": "Android 12 (Go edition)",
+        "chipset": "Mediatek MT6739WA (28 nm)",
+        "cpu": "Quad-core 1.3 GHz Cortex-A53",
+        "gpu": "PowerVR GE8100"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "16GB 2GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP, (wide), AF",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "2 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Unspecified"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "4.2, A2DP",
+        "positioning": "GPS, GLONASS, GALILEO",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "Yes"
+      },
+      "features": {
+        "sensors": "Accelerometer"
+      },
+      "battery": {
+        "type": "2350 mAh, removable"
+      },
+      "misc": {
+        "colors": "Blue, Black, Green"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:34.951Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:35.349Z"
+}

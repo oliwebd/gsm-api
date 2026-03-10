@@ -1,0 +1,108 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Cubot Beatbox",
+    "slug": "cubot-beatbox",
+    "brand": "Cubot",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/cubot-beatbox.jpg",
+    "source": "cubot_beatbox-14460.php",
+    "specifications": {
+      "hl": {
+        "modelname": "Cubot Beatbox",
+        "released-hl": "Released 2026, February",
+        "body-hl": "64.9g, 13.1mm thickness",
+        "os-hl": "Proprietary OS",
+        "storage-hl": "No card slot",
+        "displaysize-hl": "1.65\"",
+        "displayres-hl": "360x360 pixels",
+        "batsize-hl": "730",
+        "nettech": "No cellular connectivity",
+        "net2g": "N/A",
+        "net3g": "N/A",
+        "net4g": "N/A",
+        "speed": "No",
+        "gprstext": "No",
+        "edge": "No",
+        "year": "2026, February",
+        "status": "Available. Released 2026, February",
+        "dimensions": "52.5 x 52.5 x 13.1 mm (2.07 x 2.07 x 0.52 in)",
+        "weight": "64.9 g (2.29 oz)",
+        "sim": "No",
+        "bodyother": "Waterproof (1ATM)",
+        "displaytype": "TFT LCD",
+        "displaysize": "1.65 inches",
+        "displayresolution": "360 x 360 pixels (~309 ppi density)",
+        "os": "Proprietary OS",
+        "memoryslot": "No",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP",
+        "gps": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, heart rate",
+        "batdescription1": "730 mAh",
+        "colors": "Black"
+      },
+      "network": {
+        "technology": "No cellular connectivity",
+        "2g_bands": "N/A",
+        "3g_bands": "N/A",
+        "4g_bands": "N/A",
+        "speed": "No",
+        "gprs": "No",
+        "edge": "No"
+      },
+      "launch": {
+        "announced": "2026, February",
+        "status": "Available. Released 2026, February"
+      },
+      "body": {
+        "dimensions": "52.5 x 52.5 x 13.1 mm (2.07 x 2.07 x 0.52 in)",
+        "weight": "64.9 g (2.29 oz)",
+        "sim": "No",
+        "extra": "Waterproof (1ATM)"
+      },
+      "display": {
+        "type": "TFT LCD",
+        "size": "1.65 inches",
+        "resolution": "360 x 360 pixels (~309 ppi density)"
+      },
+      "platform": {
+        "os": "Proprietary OS"
+      },
+      "memory": {
+        "card_slot": "No"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP",
+        "positioning": "No",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, heart rate"
+      },
+      "battery": {
+        "type": "730 mAh"
+      },
+      "misc": {
+        "colors": "Black"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:25.337Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:25.958Z"
+}

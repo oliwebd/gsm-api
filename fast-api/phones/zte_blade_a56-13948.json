@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "ZTE Blade A56",
+    "slug": "zte-blade-a56",
+    "brand": "Zte",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a56-.jpg",
+    "source": "zte_blade_a56-13948.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "ZTE Blade A56",
+        "released-hl": "Released 2025, July",
+        "body-hl": "193g, 8.3mm thickness",
+        "os-hl": "Android 15",
+        "storage-hl": "64GB/128GB storage, microSDXC",
+        "displaysize-hl": "6.75\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T7200",
+        "batsize-hl": "5000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "net4g": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE",
+        "year": "2025, June 11",
+        "status": "Available. Released 2025, July",
+        "dimensions": "167.6 x 77.4 x 8.3 mm (6.60 x 3.05 x 0.33 in)",
+        "weight": "193 g (6.81 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD, 90Hz",
+        "displaysize": "6.75 inches, 110.0 cm2 (~84.8% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "displayprotection": "Mohs level 4",
+        "os": "Android 15",
+        "chipset": "Unisoc T7200 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "64GB 4GB RAM, 128GB 4GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, AF\nAuxiliary lenses",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP, LE",
+        "gps": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer",
+        "batdescription1": "Li-Po 5000 mAh",
+        "colors": "Black, Yellow",
+        "models": "Z2473",
+        "price": "$ 86.86 / € 81.25"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "4g_bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, June 11",
+        "status": "Available. Released 2025, July"
+      },
+      "body": {
+        "dimensions": "167.6 x 77.4 x 8.3 mm (6.60 x 3.05 x 0.33 in)",
+        "weight": "193 g (6.81 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD, 90Hz",
+        "size": "6.75 inches, 110.0 cm2 (~84.8% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+        "protection": "Mohs level 4"
+      },
+      "platform": {
+        "os": "Android 15",
+        "chipset": "Unisoc T7200 (12 nm)",
+        "cpu": "Octa-core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MP1"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "64GB 4GB RAM, 128GB 4GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, AF\nAuxiliary lenses",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n",
+        "bluetooth": "5.2, A2DP, LE",
+        "positioning": "GPS, GALILEO, GLONASS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer"
+      },
+      "battery": {
+        "type": "Li-Po 5000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black, Yellow",
+        "models": "Z2473",
+        "price": "$ 86.86 / € 81.25"
+      },
+      "eu_label": {
+        "energy": "Class A",
+        "battery": "56:03h endurance, 800 cycles",
+        "free_fall": "Class D (80 falls)",
+        "repairability": "Class B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:30.214Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:30.358Z"
+}

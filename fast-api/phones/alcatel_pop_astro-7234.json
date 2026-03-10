@@ -1,0 +1,138 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "alcatel Pop Astro",
+    "slug": "alcatel-pop-astro",
+    "brand": "Alcatel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-onetouch-pop-astro1.jpg",
+    "source": "alcatel_pop_astro-7234.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "4GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "alcatel Pop Astro",
+        "released-hl": "Released 2015, April",
+        "body-hl": "144.9g, 9.9mm thickness",
+        "os-hl": "Android 4.4.2",
+        "storage-hl": "4GB 1GB RAM storage, microSDHC slot",
+        "displaysize-hl": "4.5\"",
+        "displayres-hl": "540x960 pixels",
+        "camerapixels-hl": "5",
+        "ramsize-hl": "1",
+        "chipset-hl": "MT6732",
+        "batsize-hl": "2000",
+        "comment": "For T-Mobile",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 1700(AWS) / 1900",
+        "net4g": "2, 4, 12",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps",
+        "year": "2015, April. Released 2015, April",
+        "status": "Discontinued",
+        "dimensions": "133.6 x 65.3 x 9.9 mm (5.26 x 2.57 x 0.39 in)",
+        "weight": "144.9 g (5.11 oz)",
+        "sim": "Micro-SIM",
+        "displaytype": "TFT",
+        "displaysize": "4.5 inches, 55.8 cm2 (~64.0% screen-to-body ratio)",
+        "displayresolution": "540 x 960 pixels, 16:9 ratio (~245 ppi density)",
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Mediatek MT6732 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "Mali-T760MP2",
+        "memoryslot": "microSDHC (dedicated slot)",
+        "internalmemory": "4GB 1GB RAM",
+        "cam1modules": "5 MP",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "VGA",
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 2000 mAh, removable",
+        "batstandby1": "Up to 288 h (3G)",
+        "battalktime1": "Up to 11 h (3G)",
+        "colors": "White",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 1700(AWS) / 1900",
+        "4g_bands": "2, 4, 12",
+        "speed": "HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps"
+      },
+      "launch": {
+        "announced": "2015, April. Released 2015, April",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "133.6 x 65.3 x 9.9 mm (5.26 x 2.57 x 0.39 in)",
+        "weight": "144.9 g (5.11 oz)",
+        "sim": "Micro-SIM"
+      },
+      "display": {
+        "type": "TFT",
+        "size": "4.5 inches, 55.8 cm2 (~64.0% screen-to-body ratio)",
+        "resolution": "540 x 960 pixels, 16:9 ratio (~245 ppi density)"
+      },
+      "platform": {
+        "os": "Android 4.4.2 (KitKat)",
+        "chipset": "Mediatek MT6732 (28 nm)",
+        "cpu": "Quad-core 1.5 GHz Cortex-A53",
+        "gpu": "Mali-T760MP2"
+      },
+      "memory": {
+        "card_slot": "microSDHC (dedicated slot)",
+        "internal": "4GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "VGA"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "bluetooth": "4.1, A2DP",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 2000 mAh, removable",
+        "stand-by": "Up to 288 h (3G)",
+        "talk_time": "Up to 11 h (3G)"
+      },
+      "misc": {
+        "colors": "White",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:24.814Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:26.126Z"
+}

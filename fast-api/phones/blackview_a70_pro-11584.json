@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Blackview A70 Pro",
+    "slug": "blackview-a70-pro",
+    "brand": "Blackview",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/blackview-A70pro.jpg",
+    "source": "blackview_a70_pro-11584.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "32GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Blackview A70 Pro",
+        "released-hl": "Released 2021, December",
+        "body-hl": "205g, 9.6mm thickness",
+        "os-hl": "Android 11",
+        "storage-hl": "32GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc Tiger T310",
+        "batsize-hl": "5380",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 900 / 2100",
+        "net4g": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE",
+        "year": "2021, December 24",
+        "status": "Available. Released 2021, December",
+        "dimensions": "165.2 x 77 x 9.6 mm (6.50 x 3.03 x 0.38 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~80.7% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "displayprotection": "Panda Glass",
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T310 (12 nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "PowerVR GE8300",
+        "memoryslot": "microSDXC",
+        "internalmemory": "32GB 4GB RAM",
+        "memoryother": "eMMC",
+        "cam1modules": "13 MP, f/2.2, (wide), AF\nother unspecified cameras",
+        "cam1features": "LED flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "5 MP, f/2.2, (wide)",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG",
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity",
+        "batdescription1": "5380 mAh",
+        "colors": "Black, Blue, Red, Green",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 900 / 2100",
+        "4g_bands": "1, 3, 7, 8, 20, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2021, December 24",
+        "status": "Available. Released 2021, December"
+      },
+      "body": {
+        "dimensions": "165.2 x 77 x 9.6 mm (6.50 x 3.03 x 0.38 in)",
+        "weight": "205 g (7.23 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~80.7% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "protection": "Panda Glass"
+      },
+      "platform": {
+        "os": "Android 11",
+        "chipset": "Unisoc Tiger T310 (12 nm)",
+        "cpu": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+        "gpu": "PowerVR GE8300"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "32GB 4GB RAM",
+        "extra": "eMMC"
+      },
+      "main_camera": {
+        "triple": "13 MP, f/2.2, (wide), AF\nother unspecified cameras",
+        "features": "LED flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "5 MP, f/2.2, (wide)",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "5.0, A2DP, LE",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "FM radio",
+        "usb": "microUSB 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (rear-mounted), accelerometer, proximity"
+      },
+      "battery": {
+        "type": "5380 mAh"
+      },
+      "misc": {
+        "colors": "Black, Blue, Red, Green",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:24.339Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:24.533Z"
+}

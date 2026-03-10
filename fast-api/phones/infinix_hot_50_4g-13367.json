@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Infinix Hot 50 4G",
+    "slug": "infinix-hot-50-4g",
+    "brand": "Infinix",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/infinix-hot-50-4g.jpg",
+    "source": "infinix_hot_50_4g-13367.php",
+    "variants": [
+      {
+        "rom": "128GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "128GB",
+        "ram": "8GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "6GB"
+      },
+      {
+        "rom": "256GB",
+        "ram": "8GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Infinix Hot 50 4G",
+        "released-hl": "Released 2024, October",
+        "body-hl": "187g, 7.7mm thickness",
+        "os-hl": "Android 14, XOS 14.5",
+        "storage-hl": "128GB/256GB storage, microSDXC",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2460 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "1440p",
+        "ramsize-hl": "6/8",
+        "chipset-hl": "Helio G100",
+        "batsize-hl": "5000",
+        "battype-hl": "18W",
+        "comment": "Not to be confused with Infinix Hot 50 5G",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 41, 40",
+        "speed": "HSPA, LTE",
+        "year": "2024, September 30",
+        "status": "Available. Released 2024, October",
+        "dimensions": "167.9 x 75.6 x 7.7 mm (6.61 x 2.98 x 0.30 in)",
+        "weight": "187 g (6.60 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "Splash proof",
+        "displaytype": "IPS LCD, 120Hz, 800 nits (typ)",
+        "displaysize": "6.78 inches, 109.2 cm2 (~86.0% screen-to-body ratio)",
+        "displayresolution": "1080 x 2460 pixels (~396 ppi density)",
+        "os": "Android 14, XOS 14.5",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
+        "memoryother": "UFS",
+        "cam1modules": "50 MP, f/1.6, 27mm (wide), 1/2.76\", AF\nother unspecified cameras",
+        "cam1features": "Dual-LED flash, panorama",
+        "cam1video": "1440p@30fps, 1080p@30/60fps",
+        "cam2modules": "8 MP, f/2.0, (wide), 1/4.0\"",
+        "cam2features": "LED flash",
+        "cam2video": "Yes",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG",
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass",
+        "batdescription1": "5000 mAh",
+        "colors": "Sleek Black, Sage Green, Titanium Grey",
+        "models": "X6882, X6882B"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 41, 40",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2024, September 30",
+        "status": "Available. Released 2024, October"
+      },
+      "body": {
+        "dimensions": "167.9 x 75.6 x 7.7 mm (6.61 x 2.98 x 0.30 in)",
+        "weight": "187 g (6.60 oz)",
+        "build": "Glass front, plastic back, plastic frame",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "Splash proof"
+      },
+      "display": {
+        "type": "IPS LCD, 120Hz, 800 nits (typ)",
+        "size": "6.78 inches, 109.2 cm2 (~86.0% screen-to-body ratio)",
+        "resolution": "1080 x 2460 pixels (~396 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14, XOS 14.5",
+        "chipset": "Mediatek Helio G100 (6 nm)",
+        "cpu": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "gpu": "Mali-G57 MC2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
+        "extra": "UFS"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.6, 27mm (wide), 1/2.76\", AF\nother unspecified cameras",
+        "features": "Dual-LED flash, panorama",
+        "video": "1440p@30fps, 1080p@30/60fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0, (wide), 1/4.0\"",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "Yes",
+        "radio": "FM radio",
+        "usb": "USB Type-C 2.0, OTG"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "5000 mAh",
+        "charging": "18W wired\nReverse wired\nBypass charging"
+      },
+      "misc": {
+        "colors": "Sleek Black, Sage Green, Titanium Grey",
+        "models": "X6882, X6882B"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:34:22.164Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:34:22.269Z"
+}

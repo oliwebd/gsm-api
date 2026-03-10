@@ -1,0 +1,118 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "vivo Watch GT 2",
+    "slug": "vivo-watch-gt-2",
+    "brand": "Vivo",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/vivo-watch-gt2.jpg",
+    "source": "vivo_watch_gt_2-14227.php",
+    "price": {
+      "unofficial_price": 10000,
+      "official_price": 13000
+    },
+    "variants": [],
+    "specifications": {
+      "hl": {
+        "modelname": "vivo Watch GT 2",
+        "released-hl": "Released 2025, October 17",
+        "body-hl": "34.8g or 35.8g, 11mm thickness",
+        "os-hl": "Blue OS 3.0",
+        "storage-hl": "Unspecified storage, no card slot",
+        "displaysize-hl": "2.07\"",
+        "displayres-hl": "432x514 pixels",
+        "batsize-hl": "595",
+        "comment": "Versions: bluetooth only; eSIM\nAlso known as vivo IQOO Watch GT 2",
+        "nettech": "HSPA / LTE",
+        "net2g": "N/A",
+        "net3g": "HSDPA 850 / 900 / 2100 - cellular model only",
+        "net4g": "LTE - cellular model only",
+        "speed": "HSPA, LTE - cellular model only",
+        "year": "2025, October 13",
+        "status": "Available. Released 2025, October 17",
+        "dimensions": "47.5 x 40.2 x 11 mm (1.87 x 1.58 x 0.43 in)",
+        "weight": "34.8 g or 35.8 g (1.23 oz)",
+        "build": "Glass front, aluminum alloy frame, plastic back",
+        "sim": "eSIM - cellular model only",
+        "bodyother": "2ATM water resistant\nCompatible with standard 22mm straps",
+        "displaytype": "AMOLED, 2400 nits (peak)",
+        "displaysize": "2.07 inches",
+        "displayresolution": "432 x 514 pixels (~324 ppi density)",
+        "os": "Blue OS 3.0",
+        "memoryslot": "No",
+        "internalmemory": "Unspecified",
+        "cam1modules": "No",
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "gps": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No",
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2",
+        "batdescription1": "· 595 mAh - eSIM version· 695 mAh - bluetooth version",
+        "colors": "Glossy Black (eSIM only), Matte Silver, Matte Dark Blue",
+        "models": "WA2536B",
+        "price": "About 90 EUR"
+      },
+      "network": {
+        "technology": "HSPA / LTE",
+        "2g_bands": "N/A",
+        "3g_bands": "HSDPA 850 / 900 / 2100 - cellular model only",
+        "4g_bands": "LTE - cellular model only",
+        "speed": "HSPA, LTE - cellular model only"
+      },
+      "launch": {
+        "announced": "2025, October 13",
+        "status": "Available. Released 2025, October 17"
+      },
+      "body": {
+        "dimensions": "47.5 x 40.2 x 11 mm (1.87 x 1.58 x 0.43 in)",
+        "weight": "34.8 g or 35.8 g (1.23 oz)",
+        "build": "Glass front, aluminum alloy frame, plastic back",
+        "sim": "eSIM - cellular model only",
+        "extra": "2ATM water resistant\nCompatible with standard 22mm straps"
+      },
+      "display": {
+        "type": "AMOLED, 2400 nits (peak)",
+        "size": "2.07 inches",
+        "resolution": "432 x 514 pixels (~324 ppi density)"
+      },
+      "platform": {
+        "os": "Blue OS 3.0"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "Unspecified"
+      },
+      "camera": {
+        "extra": "No"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "No"
+      },
+      "comms": {
+        "wlan": "No",
+        "bluetooth": "5.4, A2DP, LE",
+        "positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "No"
+      },
+      "features": {
+        "sensors": "Accelerometer, gyro, heart rate, compass, SpO2"
+      },
+      "battery": {
+        "type": "· 595 mAh - eSIM version· 695 mAh - bluetooth version"
+      },
+      "misc": {
+        "colors": "Glossy Black (eSIM only), Matte Silver, Matte Dark Blue",
+        "models": "WA2536B",
+        "price": "About 90 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:30.930Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:31.009Z"
+}

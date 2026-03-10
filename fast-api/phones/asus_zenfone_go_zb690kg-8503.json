@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone Go ZB690KG",
+    "slug": "asus-zenfone-go-zb690kg",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-go-zb690kg.jpg",
+    "source": "asus_zenfone_go_zb690kg-8503.php",
+    "price": {
+      "unofficial_price": 13300,
+      "official_price": 17290
+    },
+    "variants": [
+      {
+        "rom": "8GB",
+        "ram": "1GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone Go ZB690KG",
+        "released-hl": "Released 2016, December",
+        "body-hl": "270g, 8.9mm thickness",
+        "os-hl": "Android 5.1",
+        "storage-hl": "8GB storage, microSDXC",
+        "displaysize-hl": "6.9\"",
+        "displayres-hl": "600x1024 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "1",
+        "batsize-hl": "4680",
+        "nettech": "GSM / HSPA",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA",
+        "year": "2016, December. Released 2016, December",
+        "status": "Discontinued",
+        "dimensions": "188 x 101.4 x 8.9 mm (7.40 x 3.99 x 0.35 in)",
+        "weight": "270 g (9.52 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.9 inches, 134.0 cm2 (~70.3% screen-to-body ratio)",
+        "displayresolution": "600 x 1024 pixels, 16:9 ratio (~172 ppi density)",
+        "os": "Android 5.1 (Lollipop)",
+        "cpu": "Quad-core",
+        "memoryslot": "microSDXC (dedicated slot)",
+        "internalmemory": "8GB 1GB RAM",
+        "cam1modules": "5 MP or 8 MP, f/2.0, AF",
+        "cam1features": "LED flash, HDR",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "2 MP",
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "gps": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Accelerometer, proximity, compass",
+        "batdescription1": "Li-Ion 3480 mAh, non-removable",
+        "batstandby1": "Up to 735 h (3G)",
+        "battalktime1": "Up to 20 h (3G)",
+        "colors": "Glacier Grey, Pearl White",
+        "models": "L001",
+        "price": "About 120 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 1900 / 2100",
+        "speed": "HSPA"
+      },
+      "launch": {
+        "announced": "2016, December. Released 2016, December",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "188 x 101.4 x 8.9 mm (7.40 x 3.99 x 0.35 in)",
+        "weight": "270 g (9.52 oz)",
+        "sim": "Dual SIM (Micro-SIM, dual stand-by)"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.9 inches, 134.0 cm2 (~70.3% screen-to-body ratio)",
+        "resolution": "600 x 1024 pixels, 16:9 ratio (~172 ppi density)"
+      },
+      "platform": {
+        "os": "Android 5.1 (Lollipop)",
+        "cpu": "Quad-core"
+      },
+      "memory": {
+        "card_slot": "microSDXC (dedicated slot)",
+        "internal": "8GB 1GB RAM"
+      },
+      "main_camera": {
+        "single": "5 MP or 8 MP, f/2.0, AF",
+        "features": "LED flash, HDR",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "2 MP"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 b/g/n, hotspot",
+        "bluetooth": "4.0, A2DP",
+        "positioning": "GPS, GLONASS, BDS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Accelerometer, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3480 mAh, non-removable",
+        "stand-by": "Up to 735 h (3G)",
+        "talk_time": "Up to 20 h (3G)"
+      },
+      "misc": {
+        "colors": "Glacier Grey, Pearl White",
+        "models": "L001",
+        "price": "About 120 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:33:02.053Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:33:02.185Z"
+}

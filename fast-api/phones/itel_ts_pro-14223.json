@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "itel TS Pro",
+    "slug": "itel-ts-pro",
+    "brand": "Itel",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/itel-ts-pro.jpg",
+    "source": "itel_ts_pro-14223.php",
+    "price": {
+      "unofficial_price": 5600,
+      "official_price": 7280
+    },
+    "variants": [
+      {
+        "rom": "64GB",
+        "ram": "4GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "itel TS Pro",
+        "released-hl": "Released 2025, October",
+        "body-hl": "188g, 9mm thickness",
+        "os-hl": "Android 14",
+        "storage-hl": "64GB storage, microSDXC",
+        "displaysize-hl": "6.52\"",
+        "displayres-hl": "720x1600 pixels",
+        "camerapixels-hl": "8",
+        "videopixels-hl": "720p",
+        "ramsize-hl": "4",
+        "chipset-hl": "Unisoc T603",
+        "batsize-hl": "4000",
+        "battype-hl": "10W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 850 / 900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2025, October",
+        "status": "Available. Released 2025, October",
+        "dimensions": "165 x 76.7 x 9 mm (6.50 x 3.02 x 0.35 in)",
+        "weight": "188 g (6.63 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Dual SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "6.52 inches, 102.6 cm2 (~81.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+        "os": "Android 14",
+        "chipset": "Unisoc T603",
+        "cpu": "Octa-core",
+        "memoryslot": "microSDXC",
+        "internalmemory": "64GB 4GB RAM",
+        "cam1modules": "8 MP",
+        "cam1features": "LED flash",
+        "cam1video": "Yes",
+        "cam2modules": "5 MP",
+        "cam2video": "Yes",
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "gps": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0",
+        "sensors": "Fingerprint (side-mounted); unspecified sensors",
+        "batdescription1": "4000 mAh",
+        "colors": "Black",
+        "models": "V651L",
+        "price": "About 50 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 850 / 900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2025, October",
+        "status": "Available. Released 2025, October"
+      },
+      "body": {
+        "dimensions": "165 x 76.7 x 9 mm (6.50 x 3.02 x 0.35 in)",
+        "weight": "188 g (6.63 oz)",
+        "build": "Glass front, plastic frame, plastic back",
+        "sim": "Dual SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "6.52 inches, 102.6 cm2 (~81.1% screen-to-body ratio)",
+        "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)"
+      },
+      "platform": {
+        "os": "Android 14",
+        "chipset": "Unisoc T603",
+        "cpu": "Octa-core"
+      },
+      "memory": {
+        "card_slot": "microSDXC",
+        "internal": "64GB 4GB RAM"
+      },
+      "main_camera": {
+        "single": "8 MP",
+        "features": "LED flash",
+        "video": "Yes"
+      },
+      "selfie_camera": {
+        "single": "5 MP",
+        "video": "Yes"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Yes",
+        "bluetooth": "Yes",
+        "positioning": "GPS",
+        "nfc": "No",
+        "radio": "Unspecified",
+        "usb": "USB Type-C 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (side-mounted); unspecified sensors"
+      },
+      "battery": {
+        "type": "4000 mAh",
+        "charging": "10W wired"
+      },
+      "misc": {
+        "colors": "Black",
+        "models": "V651L",
+        "price": "About 50 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:35:41.867Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:35:41.955Z"
+}

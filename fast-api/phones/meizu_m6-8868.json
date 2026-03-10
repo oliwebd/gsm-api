@@ -1,0 +1,144 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Meizu M6",
+    "slug": "meizu-m6",
+    "brand": "Meizu",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/meizu-m6--.jpg",
+    "source": "meizu_m6-8868.php",
+    "price": {
+      "unofficial_price": 14400,
+      "official_price": 18720
+    },
+    "variants": [
+      {
+        "rom": "16GB",
+        "ram": "2GB"
+      },
+      {
+        "rom": "32GB",
+        "ram": "3GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Meizu M6",
+        "released-hl": "Released 2017, September",
+        "body-hl": "143g, 8.3mm thickness",
+        "os-hl": "Android 7, Flyme 7.3",
+        "storage-hl": "16GB/32GB storage, microSDXC",
+        "displaysize-hl": "5.2\"",
+        "displayres-hl": "720x1280 pixels",
+        "camerapixels-hl": "13",
+        "videopixels-hl": "1080p",
+        "ramsize-hl": "2/3",
+        "chipset-hl": "MT6750",
+        "batsize-hl": "3070",
+        "battype-hl": "24W",
+        "nettech": "GSM / HSPA / LTE",
+        "net2g": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "net3g": "HSDPA 900 / 1900 / 2100",
+        "net4g": "LTE",
+        "speed": "HSPA, LTE",
+        "year": "2017, September. Released 2017, September",
+        "status": "Discontinued",
+        "dimensions": "148.2 x 72.8 x 8.3 mm (5.83 x 2.87 x 0.33 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM",
+        "displaytype": "IPS LCD",
+        "displaysize": "5.2 inches, 74.5 cm2 (~69.1% screen-to-body ratio)",
+        "displayresolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)",
+        "os": "Android 7 (Nougat), Flyme 7.3",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2",
+        "memoryslot": "microSDXC (uses shared SIM slot)",
+        "internalmemory": "16GB 2GB RAM, 32GB 3GB RAM",
+        "memoryother": "eMMC 5.1",
+        "cam1modules": "13 MP, f/2.2, PDAF",
+        "cam1features": "Dual-LED dual-tone flash",
+        "cam1video": "1080p@30fps",
+        "cam2modules": "8 MP, f/2.0",
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.0, A2DP, LE",
+        "gps": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0",
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+        "batdescription1": "Li-Ion 3070 mAh, non-removable",
+        "colors": "Moonlight Silver, Champagne Gold, Matte Black, Electric Light Blue",
+        "models": "M6, MZ-MEIZU M6",
+        "price": "About 130 EUR"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900 - SIM 1 & SIM 2",
+        "3g_bands": "HSDPA 900 / 1900 / 2100",
+        "4g_bands": "LTE",
+        "speed": "HSPA, LTE"
+      },
+      "launch": {
+        "announced": "2017, September. Released 2017, September",
+        "status": "Discontinued"
+      },
+      "body": {
+        "dimensions": "148.2 x 72.8 x 8.3 mm (5.83 x 2.87 x 0.33 in)",
+        "weight": "143 g (5.04 oz)",
+        "sim": "Nano-SIM + Nano-SIM"
+      },
+      "display": {
+        "type": "IPS LCD",
+        "size": "5.2 inches, 74.5 cm2 (~69.1% screen-to-body ratio)",
+        "resolution": "720 x 1280 pixels, 16:9 ratio (~282 ppi density)"
+      },
+      "platform": {
+        "os": "Android 7 (Nougat), Flyme 7.3",
+        "chipset": "Mediatek MT6750 (28 nm)",
+        "cpu": "Octa-core (4x1.5 GHz Cortex-A53 & 4x1.0 GHz Cortex-A53)",
+        "gpu": "Mali-T860MP2"
+      },
+      "memory": {
+        "card_slot": "microSDXC (uses shared SIM slot)",
+        "internal": "16GB 2GB RAM, 32GB 3GB RAM",
+        "extra": "eMMC 5.1"
+      },
+      "main_camera": {
+        "single": "13 MP, f/2.2, PDAF",
+        "features": "Dual-LED dual-tone flash",
+        "video": "1080p@30fps"
+      },
+      "selfie_camera": {
+        "single": "8 MP, f/2.0"
+      },
+      "sound": {
+        "loudspeaker": "Yes",
+        "3.5mm_jack": "Yes"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n, dual-band",
+        "bluetooth": "4.0, A2DP, LE",
+        "positioning": "GPS, GLONASS",
+        "nfc": "No",
+        "radio": "No",
+        "usb": "microUSB 2.0"
+      },
+      "features": {
+        "sensors": "Fingerprint (front-mounted), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "Li-Ion 3070 mAh, non-removable",
+        "charging": "24W wired"
+      },
+      "misc": {
+        "colors": "Moonlight Silver, Champagne Gold, Matte Black, Electric Light Blue",
+        "models": "M6, MZ-MEIZU M6",
+        "price": "About 130 EUR"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:39.426Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:39.516Z"
+}

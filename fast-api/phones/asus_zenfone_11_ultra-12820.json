@@ -1,0 +1,167 @@
+{
+  "success": true,
+  "data": {
+    "modelName": "Asus Zenfone 11 Ultra",
+    "slug": "asus-zenfone-11-ultra",
+    "brand": "Asus",
+    "imageUrl": "https://fdn2.gsmarena.com/vv/bigpic/asus-zenfone-11-ultra.jpg",
+    "source": "asus_zenfone_11_ultra-12820.php",
+    "price": {
+      "unofficial_price": 0,
+      "official_price": 0
+    },
+    "variants": [
+      {
+        "rom": "256GB",
+        "ram": "12GB"
+      },
+      {
+        "rom": "512GB",
+        "ram": "16GB"
+      }
+    ],
+    "specifications": {
+      "hl": {
+        "modelname": "Asus Zenfone 11 Ultra",
+        "released-hl": "Released 2024, April 14",
+        "body-hl": "224g, 8.9mm thickness",
+        "os-hl": "Android 14, up to 2 major Android upgrades",
+        "storage-hl": "256GB/512GB storage, no card slot",
+        "displaysize-hl": "6.78\"",
+        "displayres-hl": "1080x2400 pixels",
+        "camerapixels-hl": "50",
+        "videopixels-hl": "4320p",
+        "ramsize-hl": "12/16",
+        "chipset-hl": "Snapdragon 8 Gen 3",
+        "batsize-hl": "5500",
+        "battype-hl": "65W15W",
+        "nettech": "GSM / HSPA / LTE / 5G",
+        "net2g": "GSM 850 / 900 / 1800 / 1900",
+        "net3g": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "net4g": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66 - International",
+        "net5g": "1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 28, 38, 40, 41, 48, 66, 77, 78, 79 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G",
+        "year": "2024, March 14",
+        "status": "Available. Released 2024, April 14",
+        "dimensions": "163.8 x 76.8 x 8.9 mm (6.45 x 3.02 x 0.35 in)",
+        "weight": "224 g (7.90 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "bodyother": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)",
+        "displaytype": "LTPO AMOLED, 144Hz, HDR10, 1600 nits (HBM), 2500 nits (peak)",
+        "displaysize": "6.78 inches, 111.0 cm2 (~88.2% screen-to-body ratio)",
+        "displayresolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "displayprotection": "Corning Gorilla Glass Victus 2",
+        "os": "Android 14, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750",
+        "memoryslot": "No",
+        "internalmemory": "256GB 12GB RAM, 512GB 16GB RAM",
+        "memoryother": "UFS 4.0",
+        "cam1modules": "50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, gimbal OIS\n32 MP, f/2.4, 65mm (telephoto), 1/3.2\", 0.7µm, PDAF, OIS, 3x optical zoom\n13 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/3.0\", 1.12µm",
+        "cam1features": "LED flash, HDR, panorama",
+        "cam1video": "8K@24fps, 4K@30/60fps, 1080p@30/60/120/240fps, 720p@480fps; gyro-EIS, HDR10+",
+        "cam2modules": "32 MP, f/2.5, 22mm (wide), 1/3.2\", 0.7µm",
+        "cam2features": "Panorama, HDR",
+        "cam2video": "1080p@30fps",
+        "optionalother": "32-bit/384kHz Hi-Res & Hi-Res wireless audio",
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "gps": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C",
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+        "batdescription1": "5500 mAh",
+        "colors": "Eternal Black, Skyline Blue, Misty Gray, Desert Sand",
+        "models": "AI2401, ASUS_AI2401_H",
+        "price": "£ 1,595.00",
+        "tbench": "AnTuTu: 1640547 (v9), 2147516 \n(v10)\nGeekBench: 5699 (v5), 7085 (v6)\n3DMark: 5246 (Wild Life Extreme)",
+        "batlife2": "Active use score 16:28h"
+      },
+      "network": {
+        "technology": "GSM / HSPA / LTE / 5G",
+        "2g_bands": "GSM 850 / 900 / 1800 / 1900",
+        "3g_bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+        "4g_bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66 - International",
+        "extra": "1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 29, 30, 38, 40, 41, 48, 66, 71, 77, 78, 79 SA/NSA/Sub6 - USA",
+        "5g_bands": "1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 28, 38, 40, 41, 48, 66, 77, 78, 79 SA/NSA/Sub6 - International",
+        "speed": "HSPA, LTE, 5G"
+      },
+      "launch": {
+        "announced": "2024, March 14",
+        "status": "Available. Released 2024, April 14"
+      },
+      "body": {
+        "dimensions": "163.8 x 76.8 x 8.9 mm (6.45 x 3.02 x 0.35 in)",
+        "weight": "224 g (7.90 oz)",
+        "build": "Glass front (Gorilla Glass Victus 2), aluminum frame, glass back",
+        "sim": "Nano-SIM + Nano-SIM",
+        "extra": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+      },
+      "display": {
+        "type": "LTPO AMOLED, 144Hz, HDR10, 1600 nits (HBM), 2500 nits (peak)",
+        "size": "6.78 inches, 111.0 cm2 (~88.2% screen-to-body ratio)",
+        "resolution": "1080 x 2400 pixels, 20:9 ratio (~388 ppi density)",
+        "protection": "Corning Gorilla Glass Victus 2"
+      },
+      "platform": {
+        "os": "Android 14, up to 2 major Android upgrades",
+        "chipset": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm)",
+        "cpu": "Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520)",
+        "gpu": "Adreno 750"
+      },
+      "memory": {
+        "card_slot": "No",
+        "internal": "256GB 12GB RAM, 512GB 16GB RAM",
+        "extra": "UFS 4.0"
+      },
+      "main_camera": {
+        "triple": "50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, gimbal OIS\n32 MP, f/2.4, 65mm (telephoto), 1/3.2\", 0.7µm, PDAF, OIS, 3x optical zoom\n13 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/3.0\", 1.12µm",
+        "features": "LED flash, HDR, panorama",
+        "video": "8K@24fps, 4K@30/60fps, 1080p@30/60/120/240fps, 720p@480fps; gyro-EIS, HDR10+"
+      },
+      "selfie_camera": {
+        "single": "32 MP, f/2.5, 22mm (wide), 1/3.2\", 0.7µm",
+        "features": "Panorama, HDR",
+        "video": "1080p@30fps"
+      },
+      "sound": {
+        "loudspeaker": "Yes, with stereo speakers",
+        "3.5mm_jack": "Yes",
+        "extra": "32-bit/384kHz Hi-Res & Hi-Res wireless audio"
+      },
+      "comms": {
+        "wlan": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+        "bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless",
+        "positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS",
+        "nfc": "Yes",
+        "radio": "No",
+        "usb": "USB Type-C"
+      },
+      "features": {
+        "sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+      },
+      "battery": {
+        "type": "5500 mAh",
+        "charging": "65W wired, PD3.0, PPS, QC5, 100% in 39 min\n15W wireless (Qi)\n10W reverse wired"
+      },
+      "misc": {
+        "colors": "Eternal Black, Skyline Blue, Misty Gray, Desert Sand",
+        "models": "AI2401, ASUS_AI2401_H",
+        "price": "£ 1,595.00"
+      },
+      "our_tests": {
+        "performance": "AnTuTu: 1640547 (v9), 2147516 \n(v10)\nGeekBench: 5699 (v5), 7085 (v6)\n3DMark: 5246 (Wild Life Extreme)",
+        "display": "1773 nits max brightness (measured)",
+        "loudspeaker": "-26.6 LUFS (Good)",
+        "battery": "Active use score 16:28h"
+      }
+    }
+  },
+  "cached": true,
+  "timestamp": "2026-03-10T01:32:49.649Z",
+  "_static": true,
+  "_generated_at": "2026-03-10T01:32:49.748Z"
+}
