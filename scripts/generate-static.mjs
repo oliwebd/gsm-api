@@ -19,6 +19,7 @@ import { fileURLToPath } from 'url';
 const __dir = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dir, '..', 'public', 'fast', 'api');
 const BASE = process.env.BASE_URL || 'http://localhost:8787';
+const ADMIN_KEY = process.env.ADMIN_KEY || 'oliwebd9900882121';
 const BRAND_PAGES = parseInt(process.env.BRAND_PAGES || '1', 10);
 const CONCURRENCY = parseInt(process.env.CONCURRENCY || '5', 10);
 const SKIP_PHONES = process.env.SKIP_PHONES === 'true';
@@ -30,7 +31,9 @@ function ensureDir(p) {
 }
 
 async function fetchJSON(route) {
-  const res = await fetch(`${BASE}${route}`);
+  const url = new URL(`${BASE}${route}`);
+  url.searchParams.set('key', ADMIN_KEY);
+  const res = await fetch(url.toString());
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
