@@ -156,17 +156,15 @@ function getDashboardHTML(): string {
 
   type Endpoint = { method: string; path: string; desc: string; example: string };
   const endpoints: Endpoint[] = [
-    { method: 'GET', path: '/fast/api/:asset.json', desc: 'Static JSON assets · Zero Worker Cost', example: 'Assets: phones.json · latest.json · instores.json · brands/samsung-phones-9.json\\n\\n{ "success": true, "data": [...] }' },
-    { method: 'GET', path: '/api/phones', desc: 'All brands list · ?refresh=true', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
-    { method: 'GET', path: '/api/latest', desc: 'Latest devices sidebar', example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
-    { method: 'GET', path: '/api/instores', desc: 'In stores now sidebar', example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
-    { method: 'GET', path: '/api/brands/:brand', desc: 'Brand phones · ?pages=1–3', example: 'Slugs: samsung-phones-9 · apple-phones-48 · xiaomi-phones-80\n\n{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 50 } }' },
-    { method: 'GET', path: '/api/rumored', desc: 'Rumored devices · ?pages=1–3', example: '{ "success": true, "data": { "phones": [...], "pages": 1, "totalCount": 12 } }' },
-    { method: 'GET', path: '/api/phones/:slug', desc: 'Full specs + price · ?refresh=true', example: '{ "success": true, "data": { "modelName": "Samsung Galaxy S25",\n  "price": { "unofficial_price": 98100, "official_price": 127530 },\n  "variants": [{ "rom": "128GB", "ram": "12GB" }] } }' },
-    { method: 'GET', path: '/api/cache/stats', desc: 'Cache row counts', example: '{ "success": true, "data": { "total": 42, "live": 38, "expired": 4 } }' },
-    { method: 'POST', path: '/api/cache/prune', desc: 'Delete expired rows · requires ?key=', example: '{ "success": true, "data": { "deleted": 14 } }' },
-    { method: 'DELETE', path: '/api/cache', desc: 'Wipe ALL cache entries · requires ?key=', example: '{ "success": true, "data": { "message": "All cache cleared" } }' },
+    { method: 'GET', path: '/fast/api/phones.json', desc: 'All brands list · Public · Zero Cost', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung" }, ...] }' },
+    { method: 'GET', path: '/fast/api/latest.json', desc: 'Latest devices · Public · Zero Cost', example: '{ "success": true, "data": [...] }' },
+    { method: 'GET', path: '/fast/api/brands/:brand.json', desc: 'Brand phones · Public · Zero Cost', example: 'Example: /fast/api/brands/samsung-phones-9.json' },
+    { method: 'GET', path: '/fast/api/phones/:slug.json', desc: 'Full specs · Public · Zero Cost', example: 'Example: /fast/api/phones/samsung_galaxy_s25-13610.json' },
+    { method: 'GET', path: '/api/phones', desc: 'Management · live data · requires ?key=', example: '{ "success": true, "data": [...] }' },
+    { method: 'GET', path: '/api/phones/:slug', desc: 'Management · bypass static · requires ?key=', example: '{ "success": true, "data": [...] }' },
+    { method: 'POST', path: '/api/cache/prune', desc: 'Prune cache · Admin only · requires ?key=', example: '{ "success": true, "data": { "deleted": 0 } }' },
   ];
+
 
   const infra: [string, string, string][] = [
     ['<svg class="w-6 h-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>', 'Cloudflare Workers', 'Edge runtime · zero cold starts · 200+ PoPs'],
@@ -378,8 +376,8 @@ function getDashboardHTML(): string {
     <select id="try-preset" onchange="applyPreset(this.value)"
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
-      <option value="GET|/api/phones">GET /api/phones</option>
       <option value="GET|/fast/api/phones.json">GET /fast/api/phones.json (Zero Cost)</option>
+      <option value="GET|/api/phones">GET /api/phones</option>
       <option value="GET|/api/latest">GET /api/latest</option>
       <option value="GET|/api/instores">GET /api/instores</option>
       <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
@@ -392,7 +390,7 @@ function getDashboardHTML(): string {
 
   <div class="flex gap-4 items-center mb-4">
     <label class="flex items-center gap-3 cursor-pointer group px-4 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-950/50 hover:border-cyan-500/50 transition-all shadow-sm">
-      <input type="checkbox" id="try-fast" onchange="toggleFast(this.checked)"
+      <input type="checkbox" id="try-fast" onchange="toggleFast(this.checked)" checked
         class="size-4 shrink-0 appearance-none rounded border-2 border-zinc-300 dark:border-zinc-700 checked:bg-cyan-500 checked:border-cyan-500 transition-all cursor-pointer relative after:content-['✓'] after:absolute after:inset-0 after:flex after:items-center after:justify-center after:text-[10px] after:text-white after:font-black after:opacity-0 checked:after:opacity-100"/>
       <span class="font-mono text-[10px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-400 group-hover:text-zinc-900 dark:group-hover:text-cyan-400 transition-colors select-none">Fast API Mode (Static)</span>
     </label>
@@ -403,7 +401,7 @@ function getDashboardHTML(): string {
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm font-bold text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option>GET</option><option>POST</option><option>DELETE</option>
     </select>
-    <input id="try-path" value="/api/phones" placeholder="/api/phones"
+    <input id="try-path" value="/fast/api/phones.json" placeholder="/fast/api/phones.json"
       class="font-mono flex-1 min-w-48 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-4 py-2 text-sm text-zinc-900 dark:text-zinc-100 outline-none focus:border-cyan-500 transition-colors shadow-sm placeholder:text-zinc-300"/>
     <button onclick="tryRequest()"
       class="px-8 py-2 rounded-lg bg-cyan-500 text-white dark:text-zinc-950 font-black text-sm hover:bg-cyan-600 dark:hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20">Send →</button>
