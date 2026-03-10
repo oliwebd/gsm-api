@@ -69,6 +69,20 @@ export default {
       });
     }
 
+    // ── Global Security: /api/* requires ADMIN_KEY ──────────────────────────
+    // /fast/api/* and the Dashboard (/) remain public.
+    if (pathname.startsWith('/api/')) {
+      const key = url.searchParams.get('key');
+      if (key !== env.ADMIN_KEY) {
+        return json<ApiResponse>({
+          success: false,
+          error: 'Unauthorized: Standard API requires a valid admin ?key=',
+          hint: 'Use the High Performance /fast/api/ for public access',
+          timestamp: new Date().toISOString(),
+        }, 401);
+      }
+    }
+
     try {
       // ── GET /api/phones ────────────────────────────────────────────────────
       if (pathname === '/api/phones' && request.method === 'GET') {
@@ -140,27 +154,18 @@ export default {
 
       // ── POST /api/cache/prune ──────────────────────────────────────────────
       if (pathname === '/api/cache/prune' && request.method === 'POST') {
-        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
-          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
-        }
         const deleted = await pruneExpiredCache(env.DB);
         return json<ApiResponse<{ deleted: number }>>({ success: true, data: { deleted }, timestamp: new Date().toISOString() });
       }
 
       // ── DELETE /api/cache ──────────────────────────────────────────────────
       if (pathname === '/api/cache' && request.method === 'DELETE') {
-        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
-          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
-        }
         await env.DB.prepare('DELETE FROM cache').run();
         return json<ApiResponse<{ message: string }>>({ success: true, data: { message: 'All cache cleared' }, timestamp: new Date().toISOString() });
       }
 
       // ── GET /api/logs ─────────────────────────────────────────────────────
       if (pathname === '/api/logs' && request.method === 'GET') {
-        if (url.searchParams.get('key') !== env.ADMIN_KEY) {
-          return json<ApiResponse>({ success: false, error: 'Unauthorized: Invalid or missing admin key', timestamp: new Date().toISOString() }, 401);
-        }
         const logs = await env.DB.prepare('SELECT * FROM error_log ORDER BY created_at DESC LIMIT 20').all();
         return json<ApiResponse<typeof logs.results>>({ success: true, data: logs.results, timestamp: new Date().toISOString() });
       }
@@ -371,7 +376,7 @@ function getDashboardHTML(): string {
         <div class="flex-1 min-w-0">
           <code class="block font-mono text-sm text-zinc-800 dark:text-zinc-100 tracking-tight mb-0.5 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors uppercase font-bold">${pathHtml(ep.path)}</code>
           <p class="font-mono text-[9px] text-zinc-400 dark:text-zinc-600 uppercase tracking-[0.1em] font-black opacity-60">
-            ${ep.desc.includes('supports') ? ep.desc : ep.desc + ' · supports ?refresh=true'}
+            ${ep.path.startsWith('/api/') ? 'Private Endpoints · requires ?key=' : 'Public Endpoints · zero latency'}
           </p>
         </div>
         <div class="text-zinc-300 dark:text-zinc-800 group-hover:text-zinc-500 transition-colors">
@@ -420,17 +425,14 @@ function getDashboardHTML(): string {
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
       <option value="GET|/api/phones">GET /api/phones</option>
-      <option value="GET|/fast/api/phones">GET /fast/api/phones (Static)</option>
+      <option value="GET|/fast/api/phones">GET /fast/api/phones (High Performance)</option>
       <option value="GET|/api/latest">GET /api/latest</option>
       <option value="GET|/api/instores">GET /api/instores</option>
-      <option value="GET|/api/cache/stats">GET /api/cache/stats</option>
       <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
       <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple</option>
       <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi</option>
-      <option value="GET|/api/rumored">GET /api/rumored</option>
       <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
-      <option value="POST|/api/cache/prune">POST /api/cache/prune</option>
-      <option value="DELETE|/api/cache">DELETE /api/cache</option>
+      <option value="GET|/api/rumored">GET /api/rumored</option>
     </select>
   </div>
 
