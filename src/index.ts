@@ -156,13 +156,10 @@ function getDashboardHTML(): string {
 
   type Endpoint = { method: string; path: string; desc: string; example: string };
   const endpoints: Endpoint[] = [
-    { method: 'GET', path: '/fast/api/phones.json', desc: 'All brands list · Public · Zero Cost', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung" }, ...] }' },
-    { method: 'GET', path: '/fast/api/latest.json', desc: 'Latest devices · Public · Zero Cost', example: '{ "success": true, "data": [...] }' },
-    { method: 'GET', path: '/fast/api/brands/:brand.json', desc: 'Brand phones · Public · Zero Cost', example: 'Example: /fast/api/brands/samsung-phones-9.json' },
-    { method: 'GET', path: '/fast/api/phones/:slug.json', desc: 'Full specs · Public · Zero Cost', example: 'Example: /fast/api/phones/samsung_galaxy_s25-13610.json' },
-    { method: 'GET', path: '/api/phones', desc: 'Management · live data · requires ?key=', example: '{ "success": true, "data": [...] }' },
-    { method: 'GET', path: '/api/phones/:slug', desc: 'Management · bypass static · requires ?key=', example: '{ "success": true, "data": [...] }' },
-    { method: 'POST', path: '/api/cache/prune', desc: 'Prune cache · Admin only · requires ?key=', example: '{ "success": true, "data": { "deleted": 0 } }' },
+    { method: 'GET', path: '/fast/api/phones.json', desc: 'All brands list · zero latency', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung" }, ...] }' },
+    { method: 'GET', path: '/fast/api/latest.json', desc: 'Latest devices snapshot', example: '{ "success": true, "data": [...] }' },
+    { method: 'GET', path: '/fast/api/brands/:brand.json', desc: 'Phones in a brand', example: 'Example: /fast/api/brands/samsung-phones-9.json' },
+    { method: 'GET', path: '/fast/api/phones/:slug.json', desc: 'Full device specifications', example: 'Example: /fast/api/phones/samsung_galaxy_s25-13610.json' },
   ];
 
 
@@ -328,7 +325,7 @@ function getDashboardHTML(): string {
         <div class="flex-1 min-w-0">
           <code class="block font-mono text-sm text-zinc-800 dark:text-zinc-100 tracking-tight mb-0.5 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors uppercase font-bold">${pathHtml(ep.path)}</code>
           <p class="font-mono text-[9px] text-zinc-400 dark:text-zinc-600 uppercase tracking-[0.1em] font-black opacity-60">
-            ${ep.path.startsWith('/api/') ? 'Private Endpoints · requires ?key=' : 'Public Endpoints · zero latency'}
+            ${ep.desc}
           </p>
         </div>
         <div class="text-zinc-300 dark:text-zinc-800 group-hover:text-zinc-500 transition-colors">
@@ -376,24 +373,11 @@ function getDashboardHTML(): string {
     <select id="try-preset" onchange="applyPreset(this.value)"
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
-      <option value="GET|/fast/api/phones.json">GET /fast/api/phones.json (Zero Cost)</option>
-      <option value="GET|/api/phones">GET /api/phones</option>
-      <option value="GET|/api/latest">GET /api/latest</option>
-      <option value="GET|/api/instores">GET /api/instores</option>
-      <option value="GET|/api/brands/samsung-phones-9">GET /api/brands/samsung</option>
-      <option value="GET|/api/brands/apple-phones-48">GET /api/brands/apple</option>
-      <option value="GET|/api/brands/xiaomi-phones-80">GET /api/brands/xiaomi</option>
-      <option value="GET|/api/phones/samsung_galaxy_s25-13610">GET /api/phones/:slug</option>
-      <option value="GET|/api/rumored">GET /api/rumored</option>
+      <option value="GET|/fast/api/phones.json">GET /fast/api/phones.json</option>
+      <option value="GET|/fast/api/latest.json">GET /fast/api/latest.json</option>
+      <option value="GET|/fast/api/brands/samsung-phones-9.json">GET /fast/api/brands/samsung</option>
+      <option value="GET|/fast/api/phones/samsung_galaxy_s25-13610.json">GET /fast/api/phones/:slug</option>
     </select>
-  </div>
-
-  <div class="flex gap-4 items-center mb-4">
-    <label class="flex items-center gap-3 cursor-pointer group px-4 py-2 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-950/50 hover:border-cyan-500/50 transition-all shadow-sm">
-      <input type="checkbox" id="try-fast" onchange="toggleFast(this.checked)" checked
-        class="size-4 shrink-0 appearance-none rounded border-2 border-zinc-300 dark:border-zinc-700 checked:bg-cyan-500 checked:border-cyan-500 transition-all cursor-pointer relative after:content-['✓'] after:absolute after:inset-0 after:flex after:items-center after:justify-center after:text-[10px] after:text-white after:font-black after:opacity-0 checked:after:opacity-100"/>
-      <span class="font-mono text-[10px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-400 group-hover:text-zinc-900 dark:group-hover:text-cyan-400 transition-colors select-none">Fast API Mode (Static)</span>
-    </label>
   </div>
 
   <div class="flex gap-2 flex-wrap mb-4">
@@ -513,20 +497,6 @@ function getDashboardHTML(): string {
     document.getElementById('try-path').value = p;
     document.getElementById('try-fast').checked = p.startsWith('/fast/api/');
     tryRequest();
-  }
-
-  function toggleFast(checked) {
-    const pathEl = document.getElementById('try-path');
-    let p = pathEl.value;
-    if (checked) {
-      if (p.startsWith('/api/')) {
-        pathEl.value = p.replace('/api/', '/fast/api/') + '.json';
-      }
-    } else {
-      if (p.startsWith('/fast/api/')) {
-        pathEl.value = p.replace('/fast/api/', '/api/').replace('.json', '');
-      }
-    }
   }
 
   async function tryRequest() {
