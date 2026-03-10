@@ -123,7 +123,7 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: |
           mkdir -p .cache
-          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest" > .cache/latest.json
+          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121" > .cache/latest.json
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add .cache/latest.json
