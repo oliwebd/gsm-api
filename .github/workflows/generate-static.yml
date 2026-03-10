@@ -54,7 +54,7 @@ jobs:
       - name: Generate static snapshots
         env:
           BASE_URL: https://gsm-api.oliwebd.workers.dev
-          BRAND_PAGES: ${{ github.event.inputs.brand_pages || '3' }}
+          BRAND_PAGES: ${{ github.event.inputs.brand_pages || '2' }}
           CONCURRENCY: ${{ github.event.inputs.concurrency || '10' }}
           SKIP_PHONES: ${{ github.event.inputs.skip_phones || 'false' }}
         run: node scripts/generate-static.mjs
