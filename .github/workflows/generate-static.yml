@@ -16,7 +16,7 @@ on:
       brand_pages:
         description: 'Pages per brand (1–5)'
         required: false
-        default: '2'
+        default: '3'
       concurrency:
         description: 'Parallel requests'
         required: false
@@ -36,15 +36,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        # No version: here — pnpm version is read from packageManager in package.json
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          version: latest
+          cache: 'pnpm'
 
       - name: Install dependencies
         run: pnpm install
