@@ -1,0 +1,63 @@
+# .github/workflows/generate-static.yml
+# Runs on schedule + manual trigger.
+# 1. Generates all static snapshots from the live worker
+# 2. Deploys the updated fast-api/ folder via wrangler
+
+name: Generate Static Snapshots
+
+on:
+  # Run every 4 hours — 6 times a day (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
+  schedule:
+    - cron: '0 */4 * * *'
+
+  # Manual trigger with options
+  workflow_dispatch:
+    inputs:
+      brand_pages:
+        description: 'Pages per brand (1–5)'
+        required: false
+        default: '2'
+      concurrency:
+        description: 'Parallel requests'
+        required: false
+        default: '10'
+      skip_phones:
+        description: 'Skip individual phone pages'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+
+jobs:
+  generate-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: latest
+
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Generate static snapshots
+        env:
+          BASE_URL: https://gsm-api.oliwebd.workers.dev
+          BRAND_PAGES: ${{ github.event.inputs.brand_pages || '3' }}
+          CONCURRENCY: ${{ github.event.inputs.concurrency || '10' }}
+          SKIP_PHONES: ${{ github.event.inputs.skip_phones || 'false' }}
+        run: node scripts/generate-static.mjs
+
+      - name: Deploy to Cloudflare Workers
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: pnpm run deploy
