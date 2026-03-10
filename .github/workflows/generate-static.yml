@@ -1,5 +1,5 @@
 # .github/workflows/generate-static.yml
-# Generates all static snapshots from the live worker, then deploys.
+# Checks /api/latest first — if unchanged, skips everything and exits early.
 
 name: Generate Static Snapshots
 
@@ -23,6 +23,12 @@ on:
         default: 'false'
         type: choice
         options: ['false', 'true']
+      force:
+        description: 'Force regeneration even if latest.json unchanged'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
 
 jobs:
   generate-and-deploy:
@@ -31,38 +37,82 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # ── Early-exit check ────────────────────────────────────────────────────
+      # Fetch the live /api/latest and compare it to the copy committed in the
+      # repo (public/fast/api/latest.json).  If they match, stop immediately.
+      - name: Check if latest.json changed
+        id: check
+        env:
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/fast/api/latest.json" || echo "FETCH_FAILED")
+
+          if [ "$LIVE" = "FETCH_FAILED" ]; then
+            echo "⚠️  Could not fetch live latest.json — proceeding anyway"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$FORCE" = "true" ]; then
+            echo "🔁 Force flag set — skipping diff check"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          elif [ ! -f "public/fast/api/latest.json" ]; then
+            echo "📄 No local latest.json found — first run"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            LOCAL=$(cat public/fast/api/latest.json)
+            if [ "$LIVE" = "$LOCAL" ]; then
+              echo "✅ latest.json is unchanged — nothing to do"
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "🆕 latest.json has changed — regenerating"
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      # ── All steps below are skipped when nothing changed ───────────────────
+
       - name: Install pnpm
+        if: steps.check.outputs.changed == 'true'
         uses: pnpm/action-setup@v4
 
       - name: Setup Node.js
+        if: steps.check.outputs.changed == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 'lts/*'
           cache: 'pnpm'
 
+      - name: Get pnpm store path
+        if: steps.check.outputs.changed == 'true'
+        id: pnpm-store
+        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+
       - name: Cache pnpm store
+        if: steps.check.outputs.changed == 'true'
         uses: actions/cache@v4
         with:
-          path: ~/.pnpm-store
+          path: ${{ steps.pnpm-store.outputs.path }}
           key: ${{ runner.os }}-pnpm10-${{ hashFiles('**/pnpm-lock.yaml') }}
           restore-keys: |
             ${{ runner.os }}-pnpm10-
 
       - name: Install dependencies
+        if: steps.check.outputs.changed == 'true'
         run: pnpm install --frozen-lockfile
 
       - name: Generate static snapshots
+        if: steps.check.outputs.changed == 'true'
         env:
           BASE_URL: https://gsm-api.oliwebd.workers.dev
           BRAND_PAGES: ${{ github.event.inputs.brand_pages || '2' }}
-          CONCURRENCY: ${{ github.event.inputs.concurrency || '10' }}
+          CONCURRENCY: ${{ github.event.inputs.concurrency || '100' }}
           SKIP_PHONES: ${{ github.event.inputs.skip_phones || 'false' }}
         run: node scripts/generate-static.mjs
 
       - name: Build Tailwind CSS
+        if: steps.check.outputs.changed == 'true'
         run: pnpm run build
 
       - name: Deploy to Cloudflare Workers
+        if: steps.check.outputs.changed == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
