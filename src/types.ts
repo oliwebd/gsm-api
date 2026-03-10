@@ -40,6 +40,7 @@ export interface ApiResponse<T = unknown> {
   success: boolean;
   data?: T;
   error?: string;
+  hint?: string;
   cached?: boolean;
   timestamp: string;
 }

@@ -29,7 +29,7 @@ export default {
       // /fast/api/brands/samsung-phones-9  →  /fast-api/brands/samsung-phones-9.json
       // /fast/api/phones/samsung_galaxy_s25-13610  →  /fast-api/phones/samsung_galaxy_s25-13610.json
       const sub = pathname.replace(/^\/fast\/api\/?/, '') || 'index';  // e.g. "brands/samsung-phones-9"
-      const assetPath = `/fast-api/${sub}.json`;
+      const assetPath = `/${sub}.json`;
 
       try {
         const assetRes = await env.ASSETS.fetch(
@@ -196,6 +196,7 @@ function getDashboardHTML(): string {
 
   type Endpoint = { method: string; path: string; desc: string; example: string };
   const endpoints: Endpoint[] = [
+    { method: 'GET', path: '/fast/api/:asset', desc: 'Static JSON assets · Instant load', example: 'Assets: phones · latest · instores · brands/samsung-phones-9\\n\\n{ "success": true, "data": [...], "_static": true }' },
     { method: 'GET', path: '/api/phones', desc: 'All brands list · ?refresh=true', example: '{ "success": true, "data": [{ "link": "samsung-phones-9", "name": "Samsung", "img": "" }, ...] }' },
     { method: 'GET', path: '/api/latest', desc: 'Latest devices sidebar', example: '{ "success": true, "data": [{ "link": "apple_iphone_17e-14487", "name": "Apple iPhone 17e", "img": "https://..." }] }' },
     { method: 'GET', path: '/api/instores', desc: 'In stores now sidebar', example: '{ "success": true, "data": [{ "link": "vivo_v70_5g-14505", "name": "vivo V70", "img": "https://..." }] }' },
@@ -229,7 +230,7 @@ function getDashboardHTML(): string {
     p.replace(/:(\w+)/g, '<span class="text-amber-400">:$1</span>');
 
   const tryPath = (p: string) =>
-    p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610');
+    p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610').replace(':asset', 'phones');
 
   const sectionLabel = (text: string) =>
     `<div class="mb-12">
@@ -418,6 +419,7 @@ function getDashboardHTML(): string {
       class="font-mono bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 outline-none focus:border-cyan-500 transition-colors shadow-sm">
       <option value="">Quick-select…</option>
       <option value="GET|/api/phones">GET /api/phones</option>
+      <option value="GET|/fast/api/phones">GET /fast/api/phones (Static)</option>
       <option value="GET|/api/latest">GET /api/latest</option>
       <option value="GET|/api/instores">GET /api/instores</option>
       <option value="GET|/api/cache/stats">GET /api/cache/stats</option>
