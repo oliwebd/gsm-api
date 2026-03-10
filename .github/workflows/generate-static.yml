@@ -1,22 +1,18 @@
 # .github/workflows/generate-static.yml
-# Runs on schedule + manual trigger.
-# 1. Generates all static snapshots from the live worker
-# 2. Deploys the updated fast-api/ folder via wrangler
+# Generates all static snapshots from the live worker, then deploys.
 
 name: Generate Static Snapshots
 
 on:
-  # Run every 4 hours — 6 times a day (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
   schedule:
     - cron: '0 */4 * * *'
 
-  # Manual trigger with options
   workflow_dispatch:
     inputs:
       brand_pages:
         description: 'Pages per brand (1–5)'
         required: false
-        default: '3'
+        default: '2'
       concurrency:
         description: 'Parallel requests'
         required: false
@@ -33,21 +29,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup pnpm
+      - name: Install pnpm
         uses: pnpm/action-setup@v4
-        # No version: here — pnpm version is read from packageManager in package.json
 
-      - name: Setup Node
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: 'lts/*'
           cache: 'pnpm'
 
+      - name: Cache pnpm store
+        uses: actions/cache@v4
+        with:
+          path: ~/.pnpm-store
+          key: ${{ runner.os }}-pnpm10-${{ hashFiles('**/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm10-
+
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
 
       - name: Generate static snapshots
         env:
@@ -57,7 +59,12 @@ jobs:
           SKIP_PHONES: ${{ github.event.inputs.skip_phones || 'false' }}
         run: node scripts/generate-static.mjs
 
+      - name: Build Tailwind CSS
+        run: pnpm run build
+
       - name: Deploy to Cloudflare Workers
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: pnpm run deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
