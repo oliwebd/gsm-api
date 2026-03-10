@@ -430,7 +430,7 @@ function getDashboardHTML(): string {
     <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
       <div>
         <h3 class="text-3xl font-black text-white uppercase tracking-tighter mb-6 leading-none">
-          Fast API <span class="text-cyan-400">Mobile Database</span>
+          Free Super Fast <span class="text-cyan-400">Smartphone Database API</span>
         </h3>
         <p class="text-zinc-400 font-mono text-sm leading-relaxed mb-8">
           Our global edge infrastructure ensures that your mobile application receives phone data with zero cold starts and industry-leading latency.
