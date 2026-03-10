@@ -16,7 +16,7 @@ on:
       concurrency:
         description: 'Parallel requests'
         required: false
-        default: '10'
+        default: '50'
       skip_phones:
         description: 'Skip individual phone pages'
         required: false
