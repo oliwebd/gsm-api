@@ -6,7 +6,7 @@ name: Generate Static Snapshots
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '0 */6 * * *'
 
   workflow_dispatch:
     inputs:
