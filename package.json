@@ -10,7 +10,8 @@
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
     "db:migrate:remote": "wrangler d1 execute gsmarena-cache --remote --file=./schema.sql",
     "type-check": "tsc --noEmit",
-    "fast-api": "BRAND_PAGES=2 CONCURRENCY=100 BASE_URL=https://gsm-api.oliwebd.workers.dev node scripts/generate-static.mjs"
+    "fast-api": "BRAND_PAGES=2 CONCURRENCY=100 BASE_URL=https://gsm-api.oliwebd.workers.dev node scripts/generate-static.mjs",
+    "img-dl": "JSON_DIR=./public/fast/api/phones IMAGES_DIR=./public/imagesDL node scripts/download-images.mjs"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260310.1",
@@ -20,7 +21,8 @@
     "wrangler": "^4.71.0"
   },
   "dependencies": {
-    "cheerio": "^1.2.0"
+    "cheerio": "^1.2.0",
+    "sharp": "^0.34.5"
   },
   "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017"
 }
