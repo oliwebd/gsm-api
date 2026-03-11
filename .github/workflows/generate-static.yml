@@ -46,7 +46,7 @@ jobs:
         env:
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
-          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121" || echo "FETCH_FAILED")
+          LIVE=$(curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121&refresh=true" || echo "FETCH_FAILED")
 
           if [ "$LIVE" = "FETCH_FAILED" ]; then
             echo "⚠️  Could not fetch live /api/latest — proceeding anyway"
@@ -128,7 +128,7 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: |
           mkdir -p .cache
-          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121" > .cache/latest.json
+          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121&refresh=true" > .cache/latest.json
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add .cache/latest.json
