@@ -59,7 +59,10 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             SAVED=$(cat .cache/latest.json)
-            if [ "$LIVE" = "$SAVED" ]; then
+            # Compare only the data array, ignoring timestamp/cached fields
+            LIVE_DATA=$(echo "$LIVE" | jq -c '.data')
+            SAVED_DATA=$(echo "$SAVED" | jq -c '.data')
+            if [ "$LIVE_DATA" = "$SAVED_DATA" ]; then
               echo "✅ /api/latest unchanged — nothing to do"
               echo "changed=false" >> "$GITHUB_OUTPUT"
             else
