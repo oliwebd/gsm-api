@@ -621,19 +621,32 @@ function getDashboardHTML(): string {
       .catch(() => showToast('Failed to copy', false));
   }
 
-  function copyAllUrls() {
+  async function copyAllUrls() {
     const origin = window.location.origin;
-    let fullText = "GSM-API v2.0 - API Reference\\\\n\\\\n";
+    const tryPath = p => p.replace(':brand', 'samsung-phones-9').replace(':slug', 'samsung_galaxy_s25-13610');
     
-    RAW_ENDPOINTS.forEach(ep => {
-      fullText += '[' + ep.method + '] ' + origin + ep.path + '\\\\n';
-      fullText += 'Description: ' + ep.desc + '\\\\n';
-      fullText += 'Example Response:\\\\n' + ep.example + '\\\\n';
-      fullText += '----------------------------------------\\\\n\\\\n';
+    showToast('Fetching live data…', true);
+    
+    const results = await Promise.all(RAW_ENDPOINTS.map(async ep => {
+      try {
+        const res = await fetch(tryPath(ep.path), { method: ep.method });
+        const data = await res.json();
+        return { ep, response: JSON.stringify(data, null, 2) };
+      } catch {
+        return { ep, response: ep.example };
+      }
+    }));
+
+    let fullText = "GSM-API v2.0 - API Reference\\n\\n";
+    results.forEach(({ ep, response }) => {
+      fullText += '[' + ep.method + '] ' + origin + ep.path + '\\n';
+      fullText += 'Description: ' + ep.desc + '\\n';
+      fullText += 'Example Response:\\n' + response + '\\n';
+      fullText += '----------------------------------------\\n\\n';
     });
 
     navigator.clipboard.writeText(fullText.trim())
-      .then(() => showToast('API Reference copied!', true))
+      .then(() => showToast('API Reference copied with live data!', true))
       .catch(() => showToast('Failed to copy', false));
   }
 
