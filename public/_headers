@@ -1,0 +1,13 @@
+# costom headers for fast api
+/fast/api/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, POST, DELETE, OPTIONS
+  Access-Control-Allow-Headers: *
+
+/imagesDL/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31556952, immutable
+
+/static/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31556952, immutable
