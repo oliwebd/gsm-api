@@ -10,7 +10,7 @@
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
     "db:migrate:remote": "wrangler d1 execute gsmarena-cache --remote --file=./schema.sql",
     "type-check": "tsc --noEmit",
-    "fast-api": "node scripts/gen-fadtapi.mjs",
+    "fast-api": "node scripts/gen-fastapi.mjs",
     "img-dl": "JSON_DIR=./public/fast/api/phones IMAGES_DIR=./public/imagesDL node scripts/download-images.mjs"
   },
   "devDependencies": {
@@ -18,7 +18,7 @@
     "@tailwindcss/cli": "^4.2.1",
     "tailwindcss": "^4.2.1",
     "typescript": "^5.9.3",
-    "wrangler": "^4.72.0"
+    "wrangler": "^4.71.0"
   },
   "dependencies": {
     "cheerio": "^1.2.0",

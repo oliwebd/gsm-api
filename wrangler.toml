@@ -24,3 +24,7 @@ ADMIN_KEY = "oliwebd9900882121"
 type = "Text"
 globs = ["**/*.css"]
 fallthrough = false
+
+[placement]
+mode = "smart"
+
