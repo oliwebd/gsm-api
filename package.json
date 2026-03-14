@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "description": "Smartphone Database Scraper API on Cloudflare Workers with D1",
   "scripts": {
-    "fast-api": "node scripts/gen-fastapi.mjs",
     "dev": "tailwindcss -i src/styles.css -o src/styles.built.css && (tailwindcss -i src/styles.css -o src/styles.built.css --watch & wrangler dev)",
     "build": "tailwindcss -i src/styles.css -o src/styles.built.css --minify",
     "deploy": "tailwindcss -i src/styles.css -o src/styles.built.css --minify && wrangler deploy",
     "db:create": "wrangler d1 create gsmarena-cache",
     "db:migrate": "wrangler d1 execute gsmarena-cache --file=./schema.sql",
     "db:migrate:remote": "wrangler d1 execute gsmarena-cache --remote --file=./schema.sql",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "fast-api": "node scripts/gen-fastapi.mjs",
+    "img-dl": "JSON_DIR=./public/fast/api/phones IMAGES_DIR=./public/imagesDL node scripts/download-images.mjs"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260310.1",
@@ -22,5 +23,6 @@
   "dependencies": {
     "cheerio": "^1.2.0",
     "sharp": "^0.34.5"
-  }
+  },
+  "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017"
 }
