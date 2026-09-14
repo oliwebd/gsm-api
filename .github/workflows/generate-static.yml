@@ -128,9 +128,14 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: |
           mkdir -p .cache
-          curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121&refresh=true" > .cache/latest.json
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add .cache/latest.json
-          git diff --cached --quiet || git commit -m "chore: update .cache/latest.json [skip ci]"
-          git push
+          if curl -sf "https://gsm-api.oliwebd.workers.dev/api/latest?key=oliwebd9900882121&refresh=true" > .cache/latest.json.tmp; then
+            mv .cache/latest.json.tmp .cache/latest.json
+            git config user.name  "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add .cache/latest.json
+            git diff --cached --quiet || git commit -m "chore: update .cache/latest.json [skip ci]"
+            git push
+          else
+            echo "⚠️  Could not refresh .cache/latest.json this run, will retry next scheduled run"
+            rm -f .cache/latest.json.tmp
+          fi
